@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T05:27:36.888Z",
+  "generatedAt": "2026-12-16T16:33:09.666Z",
   "site": "TSP.MMIII — tspmmiii.com",
   "count": 40,
   "topics": [
@@ -30,128 +30,427 @@
   ],
   "highlights": [
     {
-      "title": "Dólar tem leve queda e fecha a R$ 5,77 com foco em ata do Copom, G20 e novos dados dos EUA; Ibovespa recua",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/15/dolar-ibovespa.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-15T12:00:11.000Z",
-      "summary": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força ",
-      "image": "https://s2-g1.glbimg.com/en-e3pXXYmmv5grpZimBQ0X1DaM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/R/L/9pGXOhQjWMbLFeAbXt6w/2025-01-22t173936z-1-lynxnpel0l0qj-rtroptp-4-fluxo-cambial-semanal.jpg",
+      "title": "Dólar oscila, de olho em dados econômicos e quadro fiscal; Ibovespa sobe",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ucjZtQ2hHWkJpYTM4QWNCVWpGQjlmOFZISURtWUxKUzg4MUJ4QXJyMG9vZG1LMEY3VUNuTDdBdXlsb252Y0FhSWFVTUIwa3duTUotVWVNUG1HY3BwVi0yZ0xuNlNmaWc2TUVTcEpXUGlYcEZma3dUcNIBhwFBVV95cUxQblMwNXNFWVhvQjFBWmlvNUpIUE9DN2pOelJpVnFTRkk2R0VsMlpSNmFqV1VZNVU2eDBFNGZNeE4yQlRIbDl6M3hMVU16SnBhZXNNSVVjMkRReFRCTU9lS2lPV3hPRFFyTWptWC1PY3VkREpuYnNnWkt4ZnNyREtwRkcyVGpZbjQ?oc=5",
+      "source": "G1",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "summary": "Dólar oscila, de olho em dados econômicos e quadro fiscal; Ibovespa sobe G1",
+      "image": "https://s2-g1.glbimg.com/WWDRGDMxGNQZCy9ypuF1ackcQ90=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/a/S/u3TO0vRgyBsplTZYCmeA/2025-02-04t203004z-2-lynxmpel130tf-rtroptp-4-usa-trump-migration-colombia.jpg",
       "topics": [
         "negocios",
         "geopolitica"
       ],
-      "score": 8.58,
-      "relevance": 16.8
+      "score": 12.76,
+      "relevance": 15.2
     },
     {
-      "title": "Senado aprova projeto que endurece regras para empresas de criptomoedas no Brasil",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/16/senado-aprova-projeto-que-endurece-regras-para-empresas-de-criptomoedas-no-brasil.ghtml",
+      "title": "Governo sanciona lei que taxa big techs, aumenta imposto sobre bancos e acaba com isenção de investimentos",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/16/governo-sanciona-lei-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-acaba-com-isencao-de-investimentos.ghtml",
       "source": "G1 Economia",
-      "publishedAt": "2026-12-16T04:36:56.000Z",
-      "summary": "Fachada do Congresso Nacional Saulo Cruz/Agência Senado O Senado aprovou nesta terça-feira (15) um projeto com regras mais rígidas para corretoras e plataformas que negociam criptomoedas, como o bitcoin, no Brasil. O texto seguirá para sanç",
-      "image": "https://s2-g1.glbimg.com/30ozbkRyRhoJjbg5NDU-vQnjq-o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/w/yyaOkAQW25DRCNEHnA6Q/55151361284-ed773cbdf3-k.jpg",
+      "publishedAt": "2026-12-16T12:15:45.000Z",
+      "summary": "Entenda como vai funcionar o imposto sobre as big techs O governo federal sancionou, sem vetos, a lei que cria uma tributação para grandes empresas de tecnologia, as chamadas big techs, aumenta a contribuição de bancos e estabelece novas re",
+      "image": "https://s2-g1.glbimg.com/RMYHYQecnvmJGjuklpx8e0_hbPc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/Y/FH1J3kT6issrgIU6S8uQ/globo-canal-4-20261203-2000-frame-83861.jpeg",
       "topics": [
         "negocios"
       ],
-      "score": 8.32,
+      "score": 8.99,
+      "relevance": 10.6
+    },
+    {
+      "title": "Economia do ES deve crescer 4,1% em 2026, impulsionada pela indústria, mas ritmo deve desacelerar em 2027",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPLWFVLTJQLWdFaE5hT2NHWVRLZ1kwTXl4N1JPaC1EMDJMNnVkbThNNlcxN2VJcU9BSzZJaVNyekFIbm1hZG9IOG9UcnhfUDFoNU5jdkU0RnRvdUtTcEh0eHFER3d5ZmlMNThoeEhVQ0dIVjcyY2xMMmJrUVlIaFhhR3p1bWozaFlHU3JsWVNIaDR4Q0I2RGtOWHBnN0ZVSXJGNVRkMHpDM2NQbkd1ODFtTWdaN29BczRQSUxnZmM0bW9GY3JIdm9nS2xyYU9lbUNmc250UjNZX1JKX1VSYl9RSkotcUs0Z1BMUmxYcXE3a2JUTGRVYmh6eGJ2Y0VPY0N1RGfSAZACQVVfeXFMTVo1RHpMRDJlNVhhWk4zbVk1b1Rpakhrb2NzbEEySnZKYWNWUEl2UE5oWm1fcDlVai1samE5SlZKTHRNaG9heWJVM2RvbU5SZmt5VEVwcmJJcVlVZEdUMmtPUkpNVGVIVmJrQ3RweGY0WXlwSnNKNzlvUE9zTjBiYnF2ZmFVMG1qd3hfQkVzTTgwUDYwbFZMdjUtN29qRmt0VGRIZEltRjdkSGstYndNdW16WVE1MnJmUzJnWTBDYUl6Nm12R1N5elNmS0RVdTM2UERHellVS1VlZ1hQaWt0VmlZaTVxODZJa2c4RHdoVzBpR2FIYjFVaTAzU1o0cE54QlZrV0xjRW5zUmlMS2dIblE?oc=5",
+      "source": "G1",
+      "publishedAt": "2026-12-16T13:15:53.000Z",
+      "summary": "Economia do ES deve crescer 4,1% em 2026, impulsionada pela indústria, mas ritmo deve desacelerar em 2027 G1",
+      "image": "https://s2-g1.glbimg.com/8N-cJN_UjBiHEyv_9_Xyz8VsTZ0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/1/KNEfcHQs6XmtSMRM86dw/thumb-videos-g1-3-.jpg",
+      "topics": [
+        "negocios"
+      ],
+      "score": 8.81,
+      "relevance": 10
+    },
+    {
+      "title": "Zelensky diz que renunciaria se Rússia acabar com a guerra e que EUA estão ajudando Putin a se salvar politicamente",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/16/zelensky-renunciaria-se-russia-acabar-com-guerra-eua-estao-ajudando-putin-a-se-salvar.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2026-12-16T12:49:19.000Z",
+      "summary": "G20: Daniel Sousa diz que Trump tenta 'pressionar' presidente ucraniano O presidente da Ucrânia, Volodymyr Zelensky, disse que estaria disposto a renunciar ao cargo e não disputar a reeleição se isso significasse que a Rússia encerraria a g",
+      "image": "https://s2-g1.glbimg.com/XsFqBYkMYLxWDnc-seviHxULVUo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/B/wrjuAHSpydjL1GltFVhA/2026-12-15t191705z-2000227003-rc2g8pa2srmo-rtrmadp-3-ukraine-crisis-zelenskiy.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 8.66,
+      "relevance": 10
+    },
+    {
+      "title": "\"A Terra do Meu Pai\": filme premiado em Cannes e cotado ao Oscar 2027 ganha data de estreia no streaming",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZUhDYUFZZVRqN3liZk5QUmhxS3B2a1FwY09NaEtLcDBJQ1ZSSllRYzRwUUtESk5FcEplNFNqOG94UGlES09hMTdBdnprUXpMTGN4ZEVVZ0RSd2diSjVtcE1iWG9iNHQ2dWlIVWVqZzVkWHN3Zm1YZ3BIbE1TaXgwSnFGQWN4ZG1kcDhYSlZCcmR6NkFIWlNMNU5QbEZxZWhSWGFMeEZ4TjZ0M1lnNGlGVndEUlVlLW9sYmt5ak1STWlacXhVVW9HXzVDNWZ5UXNEQk5YMU9pMGVuNGVTLVhZ?oc=5",
+      "source": "Alô Alô Bahia",
+      "publishedAt": "2026-12-16T16:10:33.000Z",
+      "summary": "\"A Terra do Meu Pai\": filme premiado em Cannes e cotado ao Oscar 2027 ganha data de estreia no streaming Alô Alô Bahia",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 7.88,
+      "relevance": 8
+    },
+    {
+      "title": "Governo sanciona taxação sobre big techs: entenda o que pode mudar para usuários e consumidores",
+      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/16/governo-sanciona-imposto-sobre-big-techs-entenda-o-que-pode-mudar-para-usuarios-e-consumidores.ghtml",
+      "source": "G1 Economia",
+      "publishedAt": "2026-12-16T13:18:55.000Z",
+      "summary": "Entenda como vai funcionar o imposto sobre as big techs O governo federal sancionou a lei que cria um tributo sobre grandes empresas de tecnologia, conhecidas como big techs. A medida pode afetar os preços de produtos e serviços oferecidos ",
+      "image": "https://s2-g1.glbimg.com/Djb8YU5lPdYlFreQypzwnK3p1nU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/u/BX8UdtTtAlJKU3ABz8Kg/globo-canal-4-20260914-2000-frame-166990.jpeg",
+      "topics": [
+        "negocios",
+        "geopolitica"
+      ],
+      "score": 7.59,
       "relevance": 8.6
     },
     {
-      "title": "Trump diz que amizade com Putin é 'positiva' e sugere que evitou '3ª guerra mundial'",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/15/trump-diz-que-amizade-com-putin-e-positiva-e-sugere-que-ela-evitou-3a-guerra-mundial.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-15T22:35:57.000Z",
-      "summary": "O presidente da Rússia, Vladimir Putin, e o presidente dos EUA, Donald Trump, participam de uma reunião à margem da Cúpula de Líderes da Cooperação Econômica Ásia-Pacífico (APEC) em Shenzhen, província de Guangdong, China, em 19 de novembro",
-      "image": "https://s2-g1.glbimg.com/L_pJQ0rHjA0t4bMXTcoyk86zVgk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/Z/3pdzfLSLmIeOFpcQZqKQ/2026-11-19t063335z-716716344-rc2uqoaw5dg3-rtrmadp-3-apec-summit-usa-russia.jpg",
+      "title": "Primeira-ministra italiana entrega desenho da filha, fã de K-pop, a líderes da Coreia do Sul e do Japão no G20",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/16/primeira-ministra-italiana-entrega-desenho-da-filha-fa-de-k-pop-a-lideres-da-coreia-do-sul-e-do-japao.ghtml",
+      "source": "G1",
+      "publishedAt": "2026-12-16T15:18:11.000Z",
+      "summary": "Giorgia Meloni entrega desenho da filha fã de K-pop a líderes da Coreia e Japão A primeira-ministra da Itália, Giorgia Meloni, entregou desenhos feitos pela filha ao presidente da Coreia do Sul, Lee Jae-myung, e à primeira-ministra do Japão",
+      "image": "https://s2-g1.glbimg.com/SsoMW1J1spYzxUzde7cXpHptk_c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/V/jFOhQSQyAno0Bpc5By1w/bombou-no-g1-2024-3-.png",
       "topics": [
-        "geopolitica",
-        "historia"
+        "geopolitica"
       ],
-      "score": 8.29,
-      "relevance": 10.8
+      "score": 6.86,
+      "relevance": 7.2
     },
     {
-      "title": "Novas contratações, mais custos e funcionários mais satisfeitos: as experiências de empresas que já adotaram a 5x2",
-      "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/16/novas-contratacoes-mais-custos-e-funcionarios-mais-satisfeitos-as-experiencias-de-empresas-que-ja-adotaram-a-5x2.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-16T03:00:00.000Z",
-      "summary": "STF forma maioria para manter início da escala 5x2 nesta quarta-feira (16) No Palácio Tangará, hotel de luxo em São Paulo, uma experiência que ainda gera desconfiança em boa parte do empresariado já é realidade há mais de um ano. Desde sete",
-      "image": "https://s2-g1.glbimg.com/U2i-ZGXggppSv5B8OR_2ActFtHg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/U/PrTEmEQ4S6UoFPcBevZQ/palacio-tangara-hero-image.jpg",
+      "title": "Seria 'mesquinharia' mexer em vale-refeição com fim da escala 6x1, diz ministro do Trabalho",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOWtBUm1LakIzSmlaWGJkMTJ2ejlJcVZzalVGZ1I1ZU9Zb2pWdlNSdXNtbWlIRGNud2k3QWxpRV8zZEJDV0RTb2VwVnBkT1lmUElMOGJGM3RsZHBKMmZzZFVBUUNHRTZWZVRFcVd3M0xucHRFVC1GRTk1UnlIdXFFWkJ2SC00eWNNUkV2VXVfaEFpVk5VVGE5X3ZsRk9GQm8yd2t5ZTFSX3NQNzdCVFpoZG5PZmZMVG9TUnZoUkxpc0hPUnBqOTRWUzZNejZRT3Y4YmNPZVMwbw?oc=5",
+      "source": "Folha de S.Paulo",
+      "publishedAt": "2026-12-16T14:35:00.000Z",
+      "summary": "Seria 'mesquinharia' mexer em vale-refeição com fim da escala 6x1, diz ministro do Trabalho Folha de S.Paulo",
+      "image": "https://s2-g1.glbimg.com/uT-w_OVKHKMqiTqk_yhO-ZmWSDQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/4/yoJqeUQae4kwmAa6tkzA/fotojet-32-.jpg",
       "topics": [
         "negocios"
       ],
-      "score": 7.64,
-      "relevance": 8.4
-    },
-    {
-      "title": "Governo Lula diz não reconhecer declaração do G20 e afirma que gestão Trump omitiu 'temas relevantes'",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQY1JBSnRQZTVmM29sVHdYMmhwZi1vZUtqc2FRSkhzYlZnM2VvdW42UWN3QjVmY18wRjNLOGItU0Vaa1YtWHFQa04tYVJLZVpRSGlWY2Fab0x3RE55Und1c0x2UGNtejc2bktwRktXNjY1NGZyT01Qb3VnZklNR0t2dXZvWko2TlljWE03S0N6b2tFTlJxQ1M0WFRkX3ZsVnEwajhIYVZta0FQdmE2YVJNNkdfLVlwVVNuX3JQcGs3MU1uaUFBVnV1RkR4RVJWNFhWaFp2OUJEWmpJQXl6NjRLMzdVZDJzSVNpMzhVVU0wa9IB_gFBVV95cUxQempSS2NQOUJYbE4yTmFwWUw0X0FtZzV4UDc0ZXE0ams5R1pzMG40ZWdQMmI0amZkYzBJVnJfVmt3SzNRWDZBY2ZtNUUxQ3pXZXZfRGptNk56LVRaLVROS3NYa0lvLWZHYW9HSUlCVTJKVDZJeWhScmNmQzVMb1RjSE5sTkFRZnNCaC1oeGVnX09iU0tUV3piMHRqc3pfdzFjMnNuNEhoWGpVeFBaa0FBd2NJWkxoaVpVUWhLWUNFbENPZ0FfTDRWY1hlYng1Y1pJVjJqQkthQV95Ml8wZkhmSzE3a2gxY0ZxUW8zMW1QOEV1RjJac0lIZzNjenBxZw?oc=5",
-      "source": "O GLOBO",
-      "publishedAt": "2026-12-15T23:48:11.000Z",
-      "summary": "Governo Lula diz não reconhecer declaração do G20 e afirma que gestão Trump omitiu 'temas relevantes' O GLOBO",
-      "image": "https://s2-g1.glbimg.com/6hnH_kpv85lXI70v8ZFIVsVxyqM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/J/wyUssoTLqorfaApg2gRA/2026-12-14t160153z-1886106339-rc2r7pa9swbt-rtrmadp-3-g20-summit.jpg",
-      "topics": [
-        "negocios",
-        "geopolitica"
-      ],
-      "score": 7.56,
-      "relevance": 9.4
-    },
-    {
-      "title": "Fotos de Elon Musk, Marco Rubio e vice de Trump em conversa descontraída com ministro de Putin durante G20 viralizam",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/16/fotos-de-elon-musk-marco-rubio-e-vice-de-trump-em-conversa-descontraida-com-ministro-de-putin-durante-g20-viralizam.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-16T04:00:00.000Z",
-      "summary": "Ministro das Relações Exteriores da Rússia, Serguei Lavrov (à esquerda) em conversa informal com o secretário de Estado dos EUA, Marco Rubio (centro) e o vice-presidente dos EUA, JD Vance (à direita) Maria Zakharova/Ministério das Relações ",
-      "image": "https://s2-g1.glbimg.com/TDoE7xYHUn20-Ng1v9gIPMuj8T8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/0/aSnbooRBC1ZFBIS9yOBg/lavrov-1.jpg",
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 7,
+      "score": 6.86,
       "relevance": 7.4
-    },
-    {
-      "title": "Empresas ampliam atuação institucional com apoio da inteligência artificial",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSnZIdnZvWTBrd2VtZlZmclA4VXkzUkp0clJ5cFVkN21yQ3NSNEpfZ1dySkYxSEN0ZncxVmFMZTJSeHZvYkZhVUJaUEdQRE16b3ViYUF3Q1hyRDk3VFRjNzNCUXNlRFhpWVU4TVhybm14SEdNdkw0dkJMOWZPTk9JTVNheFpUekdrS3JjYzFQVzgzMlR6X0hPLUZ3RnUxS2pwUHBQQmtEUTZianNla200dG9FMHRrNkRoX0JIVA?oc=5",
-      "source": "Portal Revista Kdea 360",
-      "publishedAt": "2026-12-16T05:07:09.000Z",
-      "summary": "Empresas ampliam atuação institucional com apoio da inteligência artificial Portal Revista Kdea 360",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 6.91,
-      "relevance": 7
-    },
-    {
-      "title": "Acabou a química? Os sinais que mostram o distanciamento entre Lula e Trump na cúpula do G20",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/16/os-sinais-que-mostram-o-distanciamento-entre-lula-e-trump-na-cupula-do-g20.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-16T03:00:01.000Z",
-      "summary": "G20 termina sem consenso sobre declaração final; Brasil não assinou dos EUA A cúpula do G20 terminou nesta terça-feira (15), nos Estados Unidos, com o Brasil como único país que não assinou a declaração divulgada pela Casa Branca. O encontr",
-      "image": "https://s2-g1.glbimg.com/aiCvP8PBmx871Ecp8J_qKuF2MAU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/x/AopKftRvueEZPhFJNokw/afp-20261214-e2gy842-v1-midres-776603215.jpg",
-      "topics": [
-        "geopolitica",
-        "negocios"
-      ],
-      "score": 6.91,
-      "relevance": 7.6
     }
   ],
   "items": [
     {
-      "title": "Dólar tem leve queda e fecha a R$ 5,77 com foco em ata do Copom, G20 e novos dados dos EUA; Ibovespa recua",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/15/dolar-ibovespa.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-15T12:00:11.000Z",
-      "summary": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força ",
-      "image": "https://s2-g1.glbimg.com/en-e3pXXYmmv5grpZimBQ0X1DaM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/R/L/9pGXOhQjWMbLFeAbXt6w/2025-01-22t173936z-1-lynxnpel0l0qj-rtroptp-4-fluxo-cambial-semanal.jpg",
+      "title": "Dólar oscila, de olho em dados econômicos e quadro fiscal; Ibovespa sobe",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ucjZtQ2hHWkJpYTM4QWNCVWpGQjlmOFZISURtWUxKUzg4MUJ4QXJyMG9vZG1LMEY3VUNuTDdBdXlsb252Y0FhSWFVTUIwa3duTUotVWVNUG1HY3BwVi0yZ0xuNlNmaWc2TUVTcEpXUGlYcEZma3dUcNIBhwFBVV95cUxQblMwNXNFWVhvQjFBWmlvNUpIUE9DN2pOelJpVnFTRkk2R0VsMlpSNmFqV1VZNVU2eDBFNGZNeE4yQlRIbDl6M3hMVU16SnBhZXNNSVVjMkRReFRCTU9lS2lPV3hPRFFyTWptWC1PY3VkREpuYnNnWkt4ZnNyREtwRkcyVGpZbjQ?oc=5",
+      "source": "G1",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "summary": "Dólar oscila, de olho em dados econômicos e quadro fiscal; Ibovespa sobe G1",
+      "image": "https://s2-g1.glbimg.com/WWDRGDMxGNQZCy9ypuF1ackcQ90=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/a/S/u3TO0vRgyBsplTZYCmeA/2025-02-04t203004z-2-lynxmpel130tf-rtroptp-4-usa-trump-migration-colombia.jpg",
       "topics": [
         "negocios",
         "geopolitica"
       ],
-      "score": 8.58,
-      "relevance": 16.8
+      "score": 12.76,
+      "relevance": 15.2
+    },
+    {
+      "title": "Governo sanciona lei que taxa big techs, aumenta imposto sobre bancos e acaba com isenção de investimentos",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/16/governo-sanciona-lei-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-acaba-com-isencao-de-investimentos.ghtml",
+      "source": "G1 Economia",
+      "publishedAt": "2026-12-16T12:15:45.000Z",
+      "summary": "Entenda como vai funcionar o imposto sobre as big techs O governo federal sancionou, sem vetos, a lei que cria uma tributação para grandes empresas de tecnologia, as chamadas big techs, aumenta a contribuição de bancos e estabelece novas re",
+      "image": "https://s2-g1.glbimg.com/RMYHYQecnvmJGjuklpx8e0_hbPc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/Y/FH1J3kT6issrgIU6S8uQ/globo-canal-4-20261203-2000-frame-83861.jpeg",
+      "topics": [
+        "negocios"
+      ],
+      "score": 8.99,
+      "relevance": 10.6
+    },
+    {
+      "title": "Economia do ES deve crescer 4,1% em 2026, impulsionada pela indústria, mas ritmo deve desacelerar em 2027",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPLWFVLTJQLWdFaE5hT2NHWVRLZ1kwTXl4N1JPaC1EMDJMNnVkbThNNlcxN2VJcU9BSzZJaVNyekFIbm1hZG9IOG9UcnhfUDFoNU5jdkU0RnRvdUtTcEh0eHFER3d5ZmlMNThoeEhVQ0dIVjcyY2xMMmJrUVlIaFhhR3p1bWozaFlHU3JsWVNIaDR4Q0I2RGtOWHBnN0ZVSXJGNVRkMHpDM2NQbkd1ODFtTWdaN29BczRQSUxnZmM0bW9GY3JIdm9nS2xyYU9lbUNmc250UjNZX1JKX1VSYl9RSkotcUs0Z1BMUmxYcXE3a2JUTGRVYmh6eGJ2Y0VPY0N1RGfSAZACQVVfeXFMTVo1RHpMRDJlNVhhWk4zbVk1b1Rpakhrb2NzbEEySnZKYWNWUEl2UE5oWm1fcDlVai1samE5SlZKTHRNaG9heWJVM2RvbU5SZmt5VEVwcmJJcVlVZEdUMmtPUkpNVGVIVmJrQ3RweGY0WXlwSnNKNzlvUE9zTjBiYnF2ZmFVMG1qd3hfQkVzTTgwUDYwbFZMdjUtN29qRmt0VGRIZEltRjdkSGstYndNdW16WVE1MnJmUzJnWTBDYUl6Nm12R1N5elNmS0RVdTM2UERHellVS1VlZ1hQaWt0VmlZaTVxODZJa2c4RHdoVzBpR2FIYjFVaTAzU1o0cE54QlZrV0xjRW5zUmlMS2dIblE?oc=5",
+      "source": "G1",
+      "publishedAt": "2026-12-16T13:15:53.000Z",
+      "summary": "Economia do ES deve crescer 4,1% em 2026, impulsionada pela indústria, mas ritmo deve desacelerar em 2027 G1",
+      "image": "https://s2-g1.glbimg.com/8N-cJN_UjBiHEyv_9_Xyz8VsTZ0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/1/KNEfcHQs6XmtSMRM86dw/thumb-videos-g1-3-.jpg",
+      "topics": [
+        "negocios"
+      ],
+      "score": 8.81,
+      "relevance": 10
+    },
+    {
+      "title": "Zelensky diz que renunciaria se Rússia acabar com a guerra e que EUA estão ajudando Putin a se salvar politicamente",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/16/zelensky-renunciaria-se-russia-acabar-com-guerra-eua-estao-ajudando-putin-a-se-salvar.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2026-12-16T12:49:19.000Z",
+      "summary": "G20: Daniel Sousa diz que Trump tenta 'pressionar' presidente ucraniano O presidente da Ucrânia, Volodymyr Zelensky, disse que estaria disposto a renunciar ao cargo e não disputar a reeleição se isso significasse que a Rússia encerraria a g",
+      "image": "https://s2-g1.glbimg.com/XsFqBYkMYLxWDnc-seviHxULVUo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/B/wrjuAHSpydjL1GltFVhA/2026-12-15t191705z-2000227003-rc2g8pa2srmo-rtrmadp-3-ukraine-crisis-zelenskiy.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 8.66,
+      "relevance": 10
+    },
+    {
+      "title": "\"A Terra do Meu Pai\": filme premiado em Cannes e cotado ao Oscar 2027 ganha data de estreia no streaming",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZUhDYUFZZVRqN3liZk5QUmhxS3B2a1FwY09NaEtLcDBJQ1ZSSllRYzRwUUtESk5FcEplNFNqOG94UGlES09hMTdBdnprUXpMTGN4ZEVVZ0RSd2diSjVtcE1iWG9iNHQ2dWlIVWVqZzVkWHN3Zm1YZ3BIbE1TaXgwSnFGQWN4ZG1kcDhYSlZCcmR6NkFIWlNMNU5QbEZxZWhSWGFMeEZ4TjZ0M1lnNGlGVndEUlVlLW9sYmt5ak1STWlacXhVVW9HXzVDNWZ5UXNEQk5YMU9pMGVuNGVTLVhZ?oc=5",
+      "source": "Alô Alô Bahia",
+      "publishedAt": "2026-12-16T16:10:33.000Z",
+      "summary": "\"A Terra do Meu Pai\": filme premiado em Cannes e cotado ao Oscar 2027 ganha data de estreia no streaming Alô Alô Bahia",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 7.88,
+      "relevance": 8
+    },
+    {
+      "title": "Governo sanciona taxação sobre big techs: entenda o que pode mudar para usuários e consumidores",
+      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/16/governo-sanciona-imposto-sobre-big-techs-entenda-o-que-pode-mudar-para-usuarios-e-consumidores.ghtml",
+      "source": "G1 Economia",
+      "publishedAt": "2026-12-16T13:18:55.000Z",
+      "summary": "Entenda como vai funcionar o imposto sobre as big techs O governo federal sancionou a lei que cria um tributo sobre grandes empresas de tecnologia, conhecidas como big techs. A medida pode afetar os preços de produtos e serviços oferecidos ",
+      "image": "https://s2-g1.glbimg.com/Djb8YU5lPdYlFreQypzwnK3p1nU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/u/BX8UdtTtAlJKU3ABz8Kg/globo-canal-4-20260914-2000-frame-166990.jpeg",
+      "topics": [
+        "negocios",
+        "geopolitica"
+      ],
+      "score": 7.59,
+      "relevance": 8.6
+    },
+    {
+      "title": "Primeira-ministra italiana entrega desenho da filha, fã de K-pop, a líderes da Coreia do Sul e do Japão no G20",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/16/primeira-ministra-italiana-entrega-desenho-da-filha-fa-de-k-pop-a-lideres-da-coreia-do-sul-e-do-japao.ghtml",
+      "source": "G1",
+      "publishedAt": "2026-12-16T15:18:11.000Z",
+      "summary": "Giorgia Meloni entrega desenho da filha fã de K-pop a líderes da Coreia e Japão A primeira-ministra da Itália, Giorgia Meloni, entregou desenhos feitos pela filha ao presidente da Coreia do Sul, Lee Jae-myung, e à primeira-ministra do Japão",
+      "image": "https://s2-g1.glbimg.com/SsoMW1J1spYzxUzde7cXpHptk_c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/V/jFOhQSQyAno0Bpc5By1w/bombou-no-g1-2024-3-.png",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 6.86,
+      "relevance": 7.2
+    },
+    {
+      "title": "Seria 'mesquinharia' mexer em vale-refeição com fim da escala 6x1, diz ministro do Trabalho",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOWtBUm1LakIzSmlaWGJkMTJ2ejlJcVZzalVGZ1I1ZU9Zb2pWdlNSdXNtbWlIRGNud2k3QWxpRV8zZEJDV0RTb2VwVnBkT1lmUElMOGJGM3RsZHBKMmZzZFVBUUNHRTZWZVRFcVd3M0xucHRFVC1GRTk1UnlIdXFFWkJ2SC00eWNNUkV2VXVfaEFpVk5VVGE5X3ZsRk9GQm8yd2t5ZTFSX3NQNzdCVFpoZG5PZmZMVG9TUnZoUkxpc0hPUnBqOTRWUzZNejZRT3Y4YmNPZVMwbw?oc=5",
+      "source": "Folha de S.Paulo",
+      "publishedAt": "2026-12-16T14:35:00.000Z",
+      "summary": "Seria 'mesquinharia' mexer em vale-refeição com fim da escala 6x1, diz ministro do Trabalho Folha de S.Paulo",
+      "image": "https://s2-g1.glbimg.com/uT-w_OVKHKMqiTqk_yhO-ZmWSDQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/4/yoJqeUQae4kwmAa6tkzA/fotojet-32-.jpg",
+      "topics": [
+        "negocios"
+      ],
+      "score": 6.86,
+      "relevance": 7.4
+    },
+    {
+      "title": "Como a trilha sonora de 'Harry Potter' marcou a história do cinema e o que esperar da série da HBO",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPQ1NzLTdTWkRRd09GWElOd1FHNUxFZEFXZkwwemw0RlN1bWV0ZXBBRzk1OGFqaldUU3g2cURTMUhCa3N6NktVQ0EzNmJpOEM1U3ZkTEF1T0x1OHFpR2c0emliQ2RSLXlXTDh2aVhyeEpjeUdJQWVLeWU1S0owMlhkSnIxd3pwS2I2SU1qTy04TUlWbzR6MlRtQlp4bzd6V0Q3Y3psa1J4RHlGRFM0VWs3MS0yVTI2cVZjeUZSNW1CTjU3Nk1FZ3B4WWRPbnNUVFRYMGxnM3BlQTg0ZjM5bkdkcjlZS1NkdDJHLWVlUTlsWkJUa25va3dtV09wbXREUWFQdm1paU1iRQ?oc=5",
+      "source": "Terra",
+      "publishedAt": "2026-12-16T15:56:00.000Z",
+      "summary": "Como a trilha sonora de 'Harry Potter' marcou a história do cinema e o que esperar da série da HBO Terra",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 6.84,
+      "relevance": 7
+    },
+    {
+      "title": "Projeto propõe incentivos para startups e empresas de tecnologia na Paraíba",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNUxOcm5MU2lVWG5UQkVaYVl3Z01WZ216eGc1Z2RvNTJKUUliUjlyZFl5NFhBVjlBVENKTHl3Tk54c1d3VFFKdHdUNEZiUlNfUGJONy1JZngzY0JGdFUza3FTWkVMV0JkZko5OWQ4ZUVZZmRadWJldEVwRWkxdVZDd3VoYWwzN0NRbXRuSzJlemptQkhpSVlvSUoxM3pCSXRD?oc=5",
+      "source": "83 Agora",
+      "publishedAt": "2026-12-16T15:54:09.000Z",
+      "summary": "Projeto propõe incentivos para startups e empresas de tecnologia na Paraíba 83 Agora",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 6.83,
+      "relevance": 7
+    },
+    {
+      "title": "Governo Trump planeja enviar centenas de tropas a Cuba para exercícios militares, diz imprensa dos EUA",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/16/governo-trump-planeja-enviar-tropas-cuba-exercicios-militares-diz-imprensa-eua.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2026-12-16T11:05:40.000Z",
+      "summary": "Tropas do Exército dos Estados Unidos da força permanente da Baía de Guantánamo, em Cuba, realizam exercícios de combate na base naval de Guantánamo em novembro de 2026. Jaimee Perez/Exército dos EUA O governo Trump está planejando enviar c",
+      "image": "https://s2-g1.glbimg.com/X_DJW8CE0fXDSOz8mgnAaPjD5lE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/G/mqiPQ2Q9umFV1J22qgqA/design-sem-nome-2026-12-16t075822.536.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 6.65,
+      "relevance": 8.2
+    },
+    {
+      "title": "Festival de cinema sobre futebol terá oito filmes e entrada gratuita em Salvador",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbjhNcUJmYVgzWlh1Wm1UTVRnN0NSVnNJT0VHV1dZZVFmN3lfQVZKWEc3dHYwR196WHA2d3B3QkRJb3gydGVYTktCZEw0UHRPWVhLbWhPMnJKRl9oMkdHei1pSVRMU1R0OEhhaGo5MUxRNUZsX2dralBqc2Rhc19STjdweERtRG5uMnFYVE1EUDVHWmcxczBaRDQ2T2NSYjhsdmZpS0xkYTdpZllYeS02bEl1dVYzWnFKYXJsRFJ6ai0zcHN4cW5Z?oc=5",
+      "source": "Jornal Correio",
+      "publishedAt": "2026-12-16T11:33:10.000Z",
+      "summary": "Festival de cinema sobre futebol terá oito filmes e entrada gratuita em Salvador Jornal Correio",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 6.6,
+      "relevance": 8
+    },
+    {
+      "title": "Séries e filmes da Netflix mais assistidos em 2026; confira",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQjBYSXVKdURpcmRLVDlmTkpxT1BaOVBYVEdhZDA3OWNUZHV2THQwamZ3eWhqOVMtQWVxUFZYaGVXSGJwUDdfNlpMWElCMHhnbnhnTEU3dWpYZThSNlluYXZOYnlYZVFBdGxjZUgzQ2JDczBDZF80TjREVXcyQXJYd0R5VW9RNmppYTJEdXptWmlJWlVXUEdNZVQ4Z0JyTDBNbF9law?oc=5",
+      "source": "CNN Brasil",
+      "publishedAt": "2026-12-16T13:53:13.000Z",
+      "summary": "Séries e filmes da Netflix mais assistidos em 2026; confira CNN Brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/a-empregada-off-campus.jpg?w=200",
+      "topics": [
+        "cinema"
+      ],
+      "score": 6.32,
+      "relevance": 7
+    },
+    {
+      "title": "Estreias da semana nos cinemas: Malu Tatu e mais 2 filmes (17/12)",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeWY3REtfSzVBaTEyRXFwZ3NpNnRlUVRIb1FqY3UzdnExZXh3M01LUVoyeE10TVR0bXVGMTY3NU5tOGlYVTdFQTBWRVQ0T3Juc1pUX01ReUtuUlZLQzVXckFqSmlZcjFUQWhzVnI1VjluS2EybWNWWmdNa25ONWRHTkZ1bFpJVDE1YWdpa056RXg0MnNyc09Uc1RLMXVfUQ?oc=5",
+      "source": "Paranashop",
+      "publishedAt": "2026-12-16T13:52:58.000Z",
+      "summary": "Estreias da semana nos cinemas: Malu Tatu e mais 2 filmes (17/12) Paranashop",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 6.32,
+      "relevance": 7
+    },
+    {
+      "title": "Bolsas hoje: varejo e indústria dos EUA no radar",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPY1RSbFNLdGF0TnliOUdObXQtN1ZlSHNzV2xHRkdDU2xxN05OQ2ZuTWZDdHBTX1VkSGlqVTdaZkE5RWRjTC14bUVwUVFLejQwNjhtOWZyaWpwNE1RMG1CT1NSVUxxZTVERWttb1VsdDN2cTdCelVoa1VYUDRSSmF3aklVeWdlUk9BdmRSYURuUHVFRU04?oc=5",
+      "source": "XP Investimentos",
+      "publishedAt": "2026-12-16T11:39:52.000Z",
+      "summary": "Bolsas hoje: varejo e indústria dos EUA no radar XP Investimentos",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 6.13,
+      "relevance": 7.4
+    },
+    {
+      "title": "Economia do Espírito Santo deve crescer 4,1% em 2026 com foco na indústria",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRHpfUEoxVzlpVVFCRld5eXZJM2wwQUgxcG1WblRNeHhTMzlGSTFLazRUZGhPM3FaTnlTclYwek40Zk5nSHpZWmViWnBLSXVVYVltTWxfQUQybWdXMVU3d0t3ZERlMEJ6T0ZTTnVueTBLSnBiZ0VIaDM5dkhHdkJYT1Vic2Roa1haTWN2RmRWMWFQUHpwOFZkNWdEaEVwaEhQeXZ5OWt1SkZ1MW9CUjVrMlByMEJjLVBUOWdXSDBYUVktbndMUFNjUk5WemtDcDZtWlhSZmYzYTY?oc=5",
+      "source": "cadernomercado.com.br",
+      "publishedAt": "2026-12-16T15:15:12.000Z",
+      "summary": "Economia do Espírito Santo deve crescer 4,1% em 2026 com foco na indústria cadernomercado.com.br",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 6.09,
+      "relevance": 6.4
+    },
+    {
+      "title": "Coreia do Norte dispara mísseis balísticos pela 3ª vez em uma semana, diz Coreia do Sul",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/16/coreia-do-norte-dispara-misseis-balisticos-3a-vez-em-uma-semana.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2026-12-16T09:15:26.000Z",
+      "summary": "Presidente da Coreia do Norte, Kim Jong-un, visita instalação de enriquecimento de urânio e pesquisa nuclear em imagem publicada pela mídia norte-coreana em 26 de novembro de 2026. KCNA via REUTERS A Coreia do Norte lançou vários projéteis ",
+      "image": "https://s2-g1.glbimg.com/Cml3olskj6kSoG3v6I3CfS1_V5c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/B/A1MpLfRpafDpZWFgn5JQ/captura-de-tela-2026-11-26-082157.png",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 6.04,
+      "relevance": 8
+    },
+    {
+      "title": "Embaixador da Palestina defende diálogo e cobra solução duradoura para o conflito no Oriente Médio",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeWVZeXJlYlFDd2o3RG5QOFNCMzh6cmRWQUpsdFdiWDJrYU91NmRrWWZmRExMOElna0VvMlFBWW5kRVFxM1kwVDMtMFk4MFpiQTV5MUxFaG14WDNvQmhyV1NFOS1CUFBTZVlkNXdxbW13OEdHMFdHX0IxX0drWWFEMEg5Zi0xZ2RpaXNaNzNRVjNEVXRHTTlfejc4Q0dVWV92V1lfNWU1dE1FeDFMUjBUeWxDa2pITl9DUTZJcm10aklmYS1jdXhWYnIxWDNGWjN6MnZmU3Bsb1k?oc=5",
+      "source": "Diplomacia Business",
+      "publishedAt": "2026-12-16T08:00:19.000Z",
+      "summary": "Embaixador da Palestina defende diálogo e cobra solução duradoura para o conflito no Oriente Médio Diplomacia Business",
+      "image": null,
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 6.04,
+      "relevance": 8.4
+    },
+    {
+      "title": "Empresas recorrem à tecnologia e mudanças nas escalas para se adaptar ao fim da 6x1",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSEFMMlpUdHRuU1N3cS1TV2ZuUVRLOXN5LURDOWswWGd4b1lBNmEyZFppNkdkcS1hQkZsYXREdlRJUTlLNkdjZXNJamF1UE9ONUlHN1hPRHZJYXo5N09sakxVZ2ktVUcyWkdaMGxEeFhjSG5QdEVlRmJRUUUxTFJ0Uk9PSGhKMEFwaG1MaEZ2VldVQzZlOEU5dWd1UEZRQ2tBYUFsbzZpX05OVldjdG1NQV9semZxemV6dmVhWURlbTlsTlU?oc=5",
+      "source": "DComercio",
+      "publishedAt": "2026-12-16T15:00:00.000Z",
+      "summary": "Empresas recorrem à tecnologia e mudanças nas escalas para se adaptar ao fim da 6x1 DComercio",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 6.03,
+      "relevance": 6.4
+    },
+    {
+      "title": "Sicredi Rio Paraná fortalece a economia e transforma vidas ao longo de 2026",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPZ3ppa25HXzkwbTRxZDFGc2lOZnEzVGJ3Y0pnZVdjNGdjMjlZLTVsYW1na3BFbXZmQmpiWnQyY3c3RkFxTDljXzNyU2FHR2ZQVzVKajV3ZGo3Uk9GQUg0ZGJTeWFOV1J2RE10UVpkaGRVQ1R6M2x4RFpkZ3BCVFZuZDhOYXF6N2tkS3hIb0p6Wks2dDN0NXNMd2JiTmNYTDMwSHBDbV81b2RkQ3M5cWp1S0NPMmJCQmx0U0p6WnItS3dmRTV2SHhmblBSTTFMZ0Q4emFldWItNHA4M0NPWkFIM2xWTkJxMXdtLXg2ZWp2R25Fb3lVWENBVmo0SVJlMzE5dExjME84Y2xNYjl0WHZuZdIBnwJBVV95cUxNZEh6UDRVRTM1dnJaa3BPOWRpOGVyYmVtb0Y1MzctSHRHYTZKUU1tYVlyNmJiM1Y0aTV4eEIyb05ucFBYWnRQWFpJdUc4RDZveWJYeEpMVk5pczU2SWIzODdEV0tGakN0SUZOSXZJdXVHQk5OVFRSYTdWYndUSGRDY0hvVENuUVZIMlEwQmdXZnc5MklxUFFsV3lSTjU1bjlwU2VCT2s1cHFJRXVzOGpnS3NXR2hnYzllMHJPcnJpS1hjWUQtNXp1b2JPQlZ0R002OHpIVi1BdEJWX05sUkYxM21HSVFxR2tva1pCdnlKTU94RkFpMU1tY3NyalQwc19TTTBSSXZ6Q2E4emZuY1dLQlc1bU1VZTFkdnJXcUU5aw?oc=5",
+      "source": "G1",
+      "publishedAt": "2026-12-16T14:58:25.000Z",
+      "summary": "Sicredi Rio Paraná fortalece a economia e transforma vidas ao longo de 2026 G1",
+      "image": "https://s2-g1.glbimg.com/wXEcUVOvIvhIDaMnuyuzEgiTtyo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/o/vfPRIkSjAFHBNzCX9tQQ/entidades.jpg",
+      "topics": [
+        "negocios"
+      ],
+      "score": 6.02,
+      "relevance": 6.4
+    },
+    {
+      "title": "O que a Rússia alega contra os brasileiros presos envolvidos em disputa diplomática por suposto espião",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/16/o-que-a-russia-alega-contra-os-brasileiros-presos-envolvidos-em-disputa-diplomatica-por-suposto-espiao.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2026-12-16T11:52:29.000Z",
+      "summary": "Sergey Cherkasov é apontado pelo FBI e pela Polícia Federal como um suposto agente de inteligência russo que usava identidade brasileira para se disfarçar Reprodução Além da jogadora de futebol de areia Letícia Villar, cujo apelo ao preside",
+      "image": "https://s2-g1.glbimg.com/bXRryGLEhvEfQUboyITg4759Mps=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/X/O0B8ppR4SBA6B7MATYmg/novo-projeto-8-.jpg",
+      "topics": [
+        "geopolitica",
+        "medicina"
+      ],
+      "score": 6.01,
+      "relevance": 7.2
+    },
+    {
+      "title": "Cinema do Dragão estreia romance histórico premiado em Cannes e documentário sobre o xamã yanomami Davi Kopenawa",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObjVHa1FWRE5XbmRpcUhpLWNCemVSSmxZTHpGN2tBT0dQYVlJUFVfenowemVpSmxHYjg1NmZackZvbmNKQmV0cWRpbk1yVUJaaFJxaXlYdUs3TnBSYS03T2YtZnhmbkQ4bFZEUDBTY1ZUeEFFVG9fNXJ2VkcyLUE4cWV3Z1YxTzdsM2VHX0lkb0t2VkFiSXUtRmVaQmEzWXF1a01TTmExN0lGYUFJRWE2b0hkYXByTlctSmxoN3RodlN0UWNEa2N0ZHBRQWFLTXdCNDZOM0g4UFQ2UlRuYVkyVF9GbzdSbWhW?oc=5",
+      "source": "Governo do Estado do Ceará",
+      "publishedAt": "2026-12-16T12:32:57.000Z",
+      "summary": "Cinema do Dragão estreia romance histórico premiado em Cannes e documentário sobre o xamã yanomami Davi Kopenawa Governo do Estado do Ceará",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 6,
+      "relevance": 7
+    },
+    {
+      "title": "O Banco de Brasília (BRB) teria vendido cerca de 20 milhões de ações da Oncoclínicas nos últimos meses, contrariando uma decisão judicial do TJSP que vedava transações com os papéis, conforme fontes com conhecimento do assunto. Link para a matéri",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zQUJFS2s0eEVxN25FZG9fY0VIaXhmTlpIZzNBbmlrTURtLTdldDdFZDdlNjIyOElwX19Bc1VKTFpvRXk1NHlVMVN3ZENYcmllRWc?oc=5",
+      "source": "Instagram",
+      "publishedAt": "2026-12-16T16:23:43.000Z",
+      "summary": "O Banco de Brasília (BRB) teria vendido cerca de 20 milhões de ações da Oncoclínicas nos últimos meses, contrariando uma decisão judicial do TJSP que vedava transações com os papéis, conforme fontes com conhecimento do assunto. Link para a ",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.96,
+      "relevance": 6
+    },
+    {
+      "title": "Juros globais e dados da economia americana pautam os mercados",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMjJXc1J6RmZqWExSWDFoOW5FUXlQaklsQzVOOVRjS0x3OXN3aXpJSVNIRlpTWVQ2S0plRm1vaUZpLU03ajlVWEQybEdWWExQT21VS1k1V0F5OVlFTVg2WFVNYzlRNEQxWWdaM3BtaUlhWC00N1R6d0VncmNTWGpBY3FxTjh3SF9xQ25FVW5LN2luODlzZnFTUDd4MEF0SGR4OFZOMXVVamFabjliNEV3b2xiczdmUQ?oc=5",
+      "source": "VEJA",
+      "publishedAt": "2026-12-16T12:17:20.000Z",
+      "summary": "Juros globais e dados da economia americana pautam os mercados VEJA",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.94,
+      "relevance": 7
     },
     {
       "title": "Senado aprova projeto que endurece regras para empresas de criptomoedas no Brasil",
@@ -163,138 +462,29 @@
       "topics": [
         "negocios"
       ],
-      "score": 8.32,
-      "relevance": 8.6
-    },
-    {
-      "title": "Trump diz que amizade com Putin é 'positiva' e sugere que evitou '3ª guerra mundial'",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/15/trump-diz-que-amizade-com-putin-e-positiva-e-sugere-que-ela-evitou-3a-guerra-mundial.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-15T22:35:57.000Z",
-      "summary": "O presidente da Rússia, Vladimir Putin, e o presidente dos EUA, Donald Trump, participam de uma reunião à margem da Cúpula de Líderes da Cooperação Econômica Ásia-Pacífico (APEC) em Shenzhen, província de Guangdong, China, em 19 de novembro",
-      "image": "https://s2-g1.glbimg.com/L_pJQ0rHjA0t4bMXTcoyk86zVgk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/Z/3pdzfLSLmIeOFpcQZqKQ/2026-11-19t063335z-716716344-rc2uqoaw5dg3-rtrmadp-3-apec-summit-usa-russia.jpg",
-      "topics": [
-        "geopolitica",
-        "historia"
-      ],
-      "score": 8.29,
-      "relevance": 10.8
-    },
-    {
-      "title": "Novas contratações, mais custos e funcionários mais satisfeitos: as experiências de empresas que já adotaram a 5x2",
-      "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/16/novas-contratacoes-mais-custos-e-funcionarios-mais-satisfeitos-as-experiencias-de-empresas-que-ja-adotaram-a-5x2.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-16T03:00:00.000Z",
-      "summary": "STF forma maioria para manter início da escala 5x2 nesta quarta-feira (16) No Palácio Tangará, hotel de luxo em São Paulo, uma experiência que ainda gera desconfiança em boa parte do empresariado já é realidade há mais de um ano. Desde sete",
-      "image": "https://s2-g1.glbimg.com/U2i-ZGXggppSv5B8OR_2ActFtHg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/U/PrTEmEQ4S6UoFPcBevZQ/palacio-tangara-hero-image.jpg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 7.64,
-      "relevance": 8.4
-    },
-    {
-      "title": "Governo Lula diz não reconhecer declaração do G20 e afirma que gestão Trump omitiu 'temas relevantes'",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQY1JBSnRQZTVmM29sVHdYMmhwZi1vZUtqc2FRSkhzYlZnM2VvdW42UWN3QjVmY18wRjNLOGItU0Vaa1YtWHFQa04tYVJLZVpRSGlWY2Fab0x3RE55Und1c0x2UGNtejc2bktwRktXNjY1NGZyT01Qb3VnZklNR0t2dXZvWko2TlljWE03S0N6b2tFTlJxQ1M0WFRkX3ZsVnEwajhIYVZta0FQdmE2YVJNNkdfLVlwVVNuX3JQcGs3MU1uaUFBVnV1RkR4RVJWNFhWaFp2OUJEWmpJQXl6NjRLMzdVZDJzSVNpMzhVVU0wa9IB_gFBVV95cUxQempSS2NQOUJYbE4yTmFwWUw0X0FtZzV4UDc0ZXE0ams5R1pzMG40ZWdQMmI0amZkYzBJVnJfVmt3SzNRWDZBY2ZtNUUxQ3pXZXZfRGptNk56LVRaLVROS3NYa0lvLWZHYW9HSUlCVTJKVDZJeWhScmNmQzVMb1RjSE5sTkFRZnNCaC1oeGVnX09iU0tUV3piMHRqc3pfdzFjMnNuNEhoWGpVeFBaa0FBd2NJWkxoaVpVUWhLWUNFbENPZ0FfTDRWY1hlYng1Y1pJVjJqQkthQV95Ml8wZkhmSzE3a2gxY0ZxUW8zMW1QOEV1RjJac0lIZzNjenBxZw?oc=5",
-      "source": "O GLOBO",
-      "publishedAt": "2026-12-15T23:48:11.000Z",
-      "summary": "Governo Lula diz não reconhecer declaração do G20 e afirma que gestão Trump omitiu 'temas relevantes' O GLOBO",
-      "image": "https://s2-g1.glbimg.com/6hnH_kpv85lXI70v8ZFIVsVxyqM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/J/wyUssoTLqorfaApg2gRA/2026-12-14t160153z-1886106339-rc2r7pa9swbt-rtrmadp-3-g20-summit.jpg",
-      "topics": [
-        "negocios",
-        "geopolitica"
-      ],
-      "score": 7.56,
+      "score": 5.94,
       "relevance": 9.4
     },
     {
-      "title": "Fotos de Elon Musk, Marco Rubio e vice de Trump em conversa descontraída com ministro de Putin durante G20 viralizam",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/16/fotos-de-elon-musk-marco-rubio-e-vice-de-trump-em-conversa-descontraida-com-ministro-de-putin-durante-g20-viralizam.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-16T04:00:00.000Z",
-      "summary": "Ministro das Relações Exteriores da Rússia, Serguei Lavrov (à esquerda) em conversa informal com o secretário de Estado dos EUA, Marco Rubio (centro) e o vice-presidente dos EUA, JD Vance (à direita) Maria Zakharova/Ministério das Relações ",
-      "image": "https://s2-g1.glbimg.com/TDoE7xYHUn20-Ng1v9gIPMuj8T8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/0/aSnbooRBC1ZFBIS9yOBg/lavrov-1.jpg",
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 7,
-      "relevance": 7.4
-    },
-    {
-      "title": "Empresas ampliam atuação institucional com apoio da inteligência artificial",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSnZIdnZvWTBrd2VtZlZmclA4VXkzUkp0clJ5cFVkN21yQ3NSNEpfZ1dySkYxSEN0ZncxVmFMZTJSeHZvYkZhVUJaUEdQRE16b3ViYUF3Q1hyRDk3VFRjNzNCUXNlRFhpWVU4TVhybm14SEdNdkw0dkJMOWZPTk9JTVNheFpUekdrS3JjYzFQVzgzMlR6X0hPLUZ3RnUxS2pwUHBQQmtEUTZianNla200dG9FMHRrNkRoX0JIVA?oc=5",
-      "source": "Portal Revista Kdea 360",
-      "publishedAt": "2026-12-16T05:07:09.000Z",
-      "summary": "Empresas ampliam atuação institucional com apoio da inteligência artificial Portal Revista Kdea 360",
+      "title": "Globo adapta filme Antártida para série e define estreia em 2027",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRDVVMW5STEJzQ3dSRGtmZlFnb2V0QkFXRTdNNUl3Z1VOcVdnenZCYmcwdTA1TWZVV0lSZ3FwanRDUkhCeHRnWHh3MU9EYW9lNzlNeFY3cVcxU20wbVZkZUdwQ25PVFA4bGdqLWtqV18xYUlhRnE5bFpHUU51ZWdYVHRTMXV3T0pNNklUUC1NOGJ2b1JLZnh1aHVfTTRGYTBjOGgxNm9rTXk?oc=5",
+      "source": "Observatório da TV",
+      "publishedAt": "2026-12-16T14:22:07.000Z",
+      "summary": "Globo adapta filme Antártida para série e define estreia em 2027 Observatório da TV",
       "image": null,
       "topics": [
-        "negocios"
+        "cinema"
       ],
-      "score": 6.91,
-      "relevance": 7
+      "score": 5.88,
+      "relevance": 6.4
     },
     {
-      "title": "Acabou a química? Os sinais que mostram o distanciamento entre Lula e Trump na cúpula do G20",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/16/os-sinais-que-mostram-o-distanciamento-entre-lula-e-trump-na-cupula-do-g20.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-16T03:00:01.000Z",
-      "summary": "G20 termina sem consenso sobre declaração final; Brasil não assinou dos EUA A cúpula do G20 terminou nesta terça-feira (15), nos Estados Unidos, com o Brasil como único país que não assinou a declaração divulgada pela Casa Branca. O encontr",
-      "image": "https://s2-g1.glbimg.com/aiCvP8PBmx871Ecp8J_qKuF2MAU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/x/AopKftRvueEZPhFJNokw/afp-20261214-e2gy842-v1-midres-776603215.jpg",
-      "topics": [
-        "geopolitica",
-        "negocios"
-      ],
-      "score": 6.91,
-      "relevance": 7.6
-    },
-    {
-      "title": "Declaração do G20 não menciona guerra entre Ucrânia e Rússia; cúpula teve embate entre Putin e europeus",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/15/declaracao-final-do-g20-nao-menciona-guerra-entre-ucrania-e-russia.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-15T20:18:55.000Z",
-      "summary": "Brasil não assina declaração final do G20 A declaração do G20, divulgada pelos EUA após o final da cúpula nesta terça-feira (15), não menciona a guerra entre a Rússia e a Ucrânia. Ainda assim, o conflito, que já dura quase cinco anos, ocupo",
-      "image": "https://s2-g1.glbimg.com/FfqJpd0ZKcy9hpJFOrRMzJ-tfT0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/e/nRdHLRTIqgvw94BYGN7g/2026-12-14t160649z-1407493055-rc2r7pakrzyf-rtrmadp-3-g20-summit-1-.jpg",
-      "topics": [
-        "geopolitica",
-        "negocios"
-      ],
-      "score": 6.89,
-      "relevance": 9.8
-    },
-    {
-      "title": "Escala 5x2 começa a valer nesta quarta-feira (16); veja o que muda para trabalhadores e empregadores",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY1E0NkhrQVQzOG01ZXgzSzAtS0J0RU9uTWZQek1qNjNQT1hGNUVjdGtIT1p6NnpqUmVjUm00SE9yMVNLb0JOQ1F0eGlQSHRQOTVScUNUNTRVaVRuRm1LU240QjU2blZCcmpkTWlISWo3a0JDaGxwQ0ttTm5yZXhtZmxFLTAxRE5TN1ZTanBMZ2tmZmd4a25qa2VVVHZWb3VzVUFvSkpHRGxweVZ2c1ZpejVHSGY5ajJwNDA0dWQ3Yk5HSzg?oc=5",
-      "source": "Folha de S.Paulo",
-      "publishedAt": "2026-12-16T02:11:00.000Z",
-      "summary": "Escala 5x2 começa a valer nesta quarta-feira (16); veja o que muda para trabalhadores e empregadores Folha de S.Paulo",
-      "image": "https://s2-g1.glbimg.com/Bnyow52Z0dfzNo8M1IaOPTsrhyg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/V/Fwjfm0T9OvR0HxrnDBfA/whatsapp-image-2026-12-08-at-17.23.25-1-.jpeg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 6.52,
-      "relevance": 7.4
-    },
-    {
-      "title": "Bolsa volta a cair e fecha no menor nível desde janeiro",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbUlONFItemJ2VmcxZzZ6c2Y4ZzlVNElXeGhzVDJoQTE5d2MtZDVLNlhCNnRZTmlKUXBDMlRyeThjY1dEQjROWFFqNk9UcGRmNE5WXzNjRm9rY3lBUjNNSXh5M3VJQ2s2RktWU0xORGVlNUJleHZuZzJnZE9zUmJkUnNzckJwQ0xfOE5kYjJmTFJhQ1BseXI5ZlJmaFJhM0NiRGNsQS1yZFpEQXFuS0xFcw?oc=5",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-15T22:28:00.000Z",
-      "summary": "Bolsa volta a cair e fecha no menor nível desde janeiro Agência Brasil",
-      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-      "topics": [
-        "negocios",
-        "geopolitica"
-      ],
-      "score": 6.26,
-      "relevance": 8.2
-    },
-    {
-      "title": "Senado aprova projeto que amplia formas de retaliação a países que adotarem medidas contra o Brasil",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/15/senado-aprova-projeto-que-amplia-formas-de-retaliacao-a-paises-que-adotarem-medidas-contra-o-brasil.ghtml",
+      "title": "CEO da Nvidia admite outros casos com estrangeiras, diz agência",
+      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/16/ceo-da-nvidia-admite-outros-casos-com-estrangeiras-diz-agencia.ghtml",
       "source": "G1 Economia",
-      "publishedAt": "2026-12-15T22:47:21.000Z",
-      "summary": "O Senado Federal aprovou nesta terça-feira (15) um que amplia a Lei da Reciprocidade Econômica e permite que o governo responda a tarifaços também com restrições a capitais, contratos públicos e concessões de empresas do país ou bloco respo",
-      "image": "https://s2-g1.glbimg.com/lVa7kPbFel9kkoSVwj9CpE4spfY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/r/kcH5qsQVuSwOClfVtx3A/neymar-2012-78-.jpg",
+      "publishedAt": "2026-12-16T09:53:57.000Z",
+      "summary": "CEO da Nvidia Jensen Huang depõe no Senado dos EUA Kevin Lamarque / Reuters O CEO da Nvidia, Jensen Huang, admitiu ter mantido relacionamentos extraconjugais com várias mulheres estrangeiras durante uma audiência secreta no Congresso dos Es",
+      "image": "https://s2-g1.glbimg.com/jwR05MirddZvHRoULVuxRjrLmXM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/R/wkN0NxTzOt1aa7WLk76g/2026-12-03t162030z-1078411527-rc2f0pahr3kg-rtrmadp-3-nvidia-ceo-congress.jpg",
       "topics": [
         "negocios",
         "geopolitica"
@@ -303,636 +493,474 @@
       "relevance": 7.6
     },
     {
-      "title": "Trump ignora Brasil ao comentar parceria brasileira com México e Canadá e critica países vizinhos",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/15/trump-fala-apos-encerramento-da-cupula-o-g20.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-15T22:05:58.000Z",
-      "summary": "Guga Chacra: Brasil busca atrito com os EUA ao ficar de fora de declaração do G20 O presidente dos Estados Unidos, Donald Trump, não comentou a participação do Brasil na nova parceria comercial e de combate ao crime anunciada com México e C",
-      "image": "https://s2-g1.glbimg.com/TR-lPr5yAZQlrASglniXe_PMagY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/B/rmBXTeS2WzvxqA63u08A/2026-12-14t162633z-224937782-rc2s7pagmheq-rtrmadp-3-g20-summit.jpg",
+      "title": "Israel diz que atacou posto da ONU na Síria por engano; imprensa fala em 2 mortos",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/16/exercito-de-israel-diz-que-atacou-posto-da-onu-na-siria-por-engano-imprensa-fala-em-2-mortos.ghtml",
+      "source": "G1",
+      "publishedAt": "2026-12-16T15:07:38.000Z",
+      "summary": "Posto da ONU na fronteira entre Israel e Síria Jalaa Marey/AFP Israel afirmou, nesta quarta-feira (16), que atacou por engano um posto da ONU no sul da Síria. Em um comunicado oficial, o Exército afirmou que lamenta o incidente e que ele es",
+      "image": "https://s2-g1.glbimg.com/fNwFulNsqcoRSw8tTdCyxGf5XF4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/y/Uur0SHTnyDmmo2VCgo7w/fotojet-2026-12-16t123944.835.jpg",
       "topics": [
-        "geopolitica",
-        "negocios"
+        "geopolitica"
       ],
       "score": 5.87,
-      "relevance": 7.8
-    },
-    {
-      "title": "BC aponta crescimento nas estimativas de inflação e percepção de desaceleração mais rápida da atividade",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcGo0TXlYcVBYMU5vVHFpSDZDajRaR0pZSFdZaE5mUmhhX0NCekMyMjBDS0ZfRmwtbjZYYjdIRXVNQTF3VzJDdmJWNFBjcjNkWnRmVk40R3FlbnVZN0pzT1Y4aWU4VXdvV09LNDc3Skhsd2hjbUtIUW4tQVRvMUtJUXJ1cVJ4OXE2bi1KWkQzMTNiOTEzVG9jbDlxbHY5MG1Ga214M0xvRWNubjZDcks2NXludzBvYzJIQ09Dc2FpWUxkVUpaSWVkLUZLMXpxdjZhZlh3dktubmhucnVZN1RlZG5EcHdXUDZRQUNLRnZDaVhmLTFMNjA40gGGAkFVX3lxTE01VlptODJPWVhBOHFkVHdpVXU5VmdoRldfVFBka3FvNkEtYU5PX1YwNkNuQkM2U1R1SWpuWml3ZTFjeUtvQk93QjlEeDhGS0o3VjVTdWJDLTh3TXNLSFpYdE5PNnJ1OG5NWGM2WUJyRmlhU20weFV4emNVLTRZc0kwdDNkR082TFctLWltdFVFbFhEdkxrUWo1R25UajBNZTg3X0dQM1NaT2xzU0NFYzJ6UWZFYUpyZ3V4R19zSjJGSTRQMWVqNm5SckQ0SkRhRi1IY05OVHRrdnoyRGdMeGQ0QVI0ODlJbzRWVVNOM0t0cWVKTGc0a0VMWTZSZXM4SE5IU1ZSYVE?oc=5",
-      "source": "G1",
-      "publishedAt": "2026-12-15T11:08:32.000Z",
-      "summary": "BC aponta crescimento nas estimativas de inflação e percepção de desaceleração mais rápida da atividade G1",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.83,
-      "relevance": 11.8
-    },
-    {
-      "title": "Inteligência artificial acelera ataques de hackers contra empresas e governos",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPanRRNGdWSE40cllXbl8zOTRZc1IyQWlzUk5ORVp4OXBzUG9zdkxPa3ozU2EyMDZuQ3I5YjV1a083WGJOZmtxQUJrVkZqdFRfUnRvV1BGNDJYa3hsQ1MxOFphdEk5ZjRWZmw1Ui1KZmpGN1UtalZvdjBWbjZMb2Ntck9fVEFUQUNzS3dETmpLQTU4aG9LOTFGcjRDRVlmN2Y0YjlsMdIBqgFBVV95cUxNTTBrSU5DbWd5UjFsQW1tQ2JEaVdQb0RhR29DRHNpclQxVjZPU2tXcHg0SE56T08xQ2txOUE3UVBoT1BseWF0aFJtTVJKWVBEdnlUMC13WDlaTk45akZHRHFtMklCUjhLVUxJdEtTOGxYZWFneXQtaVV1VHI5WDZ6OTBoWjJTVnFEUTd4UWpwOTNLVm4tTHk4TlNRc21ERngxZ3Uwbnk0ZmFxZw?oc=5",
-      "source": "Jornal O Sul",
-      "publishedAt": "2026-12-15T23:50:48.000Z",
-      "summary": "Inteligência artificial acelera ataques de hackers contra empresas e governos Jornal O Sul",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.64,
-      "relevance": 7
-    },
-    {
-      "title": "Bolsa de Tóquio cai 2,3% após Wall Street zerar ganhos de 2026",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbnNSTmt1Tk5WakxBTFljVUt6OVpSNjdLanNBcVYzc3BtRkJvQU9BcWR4cTFUWkt6ZDl1ZEY5eFNuZDNwRllneDQ4YTRmVkNwYlR2ZFhhTy1VRjVKTVQteWFreTZ0TXdsa1l3X0NrMGVNQll0VUpuQXlSUURqZVJsVlBEVjRmNTZ0UTRhbkY2aXJYYndScWx2UXNLSVItbE5aQ3M3b1RJS3k4X3dF0gGyAUFVX3lxTE5VV3g5TzRIS2QyTV9ZSW94aU8xRmNfN2duSWtfWjgtVzhhb1VGRUxfZGpPX1I0ZkJhY2Z5U0dhcWxNeElBNFlacFFVQ2VVZTNUblRIeVJtUk9QLXdpZEtxTEVhQnlJQmVIMDEwMUwwc0pxeFlzeDNBWEhZNzViY0J1Y01kX3JmdzJTcHFJVWhWOERweUwzTXczN1FqRVJSTkNqUWthczJRaFNyS0MyYUJNdXc?oc=5",
-      "source": "Tribuna do Paraná",
-      "publishedAt": "2026-12-16T03:06:00.000Z",
-      "summary": "Bolsa de Tóquio cai 2,3% após Wall Street zerar ganhos de 2026 Tribuna do Paraná",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.48,
-      "relevance": 6
-    },
-    {
-      "title": "CNI estima queda de 1,7% na indústria de transformação em 2027, o segundo tombo seguido",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQa2s4RjRCQUxlbWxtVjI1ZDNDYk1Ja01DeUhyb0RiSHRGXzduZm15X2pmLWZ0cHNhRTJZZE4xYkJDdkdaemxWMElRdDV0MF9Ga2VPbDZxZjlFX0xNN01na0lDLXV0d2pvT1pDcE1xVGhoVEFPZ1dtTUJXc21nXzEwWFgtdFFGTE1mUFM4ZmZpei1nMWdFS1FyMDFoLXBuVDQxTFpyNUtTcnVlODk3bkpVUUdFVFA4UUNVTHNGLVlUN0RoZFE5WXk2bmFsa0VZejEyOUpSdVVqV1BNbzVJUW1B0gHuAUFVX3lxTE9QNDdORDJ5aXZiNTVHZ094dW9pYVZDQXhRcWVKZkNvVDFVaFhkOGhfMGlaYThYbkNtUFhSdi1DZThOejJrT0MzcGZxamVTUzlURmZsek5uYy1IYjlUd2pOTTk5NnRlRkdaVkk2Z2p2WGxxeHlOSDR4X3FDTHFyUEVGcV85SDZBNWtkd0FVU3FSSm1mR2hKanRWRk9RZ1I0eG14WFFtRExBWHRPekdYLU5JVTRhUEVraVFiMXZsNTg3SnkyVk4xQlJCSE5LVGVDN2lKdlpLdGpRRDhDeGtRVjIyaUp0Q0czaDRlcUJYdXc?oc=5",
-      "source": "G1",
-      "publishedAt": "2026-12-15T13:42:38.000Z",
-      "summary": "CNI estima queda de 1,7% na indústria de transformação em 2027, o segundo tombo seguido G1",
-      "image": "https://s2-g1.glbimg.com/V2nAAYv61n_Uf65_eUCU75o-wBs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/z/5/rjB8orTGm7GFFTMqP9Dw/design-sem-nome-2022-12-09t211337.634.png",
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.34,
-      "relevance": 9.8
-    },
-    {
-      "title": "Geopolítica, economia e investimentos mobilizam especialistas durante encontro da Funcex no Rio de Janeiro",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQa0hzcnUzVC1VeVBldmVaQ0JFUFR5cFRuZW9ZNWMwVURjekhaLUFhclpmZEpxbG1QaEdVS3ZyRzU3VUpXUWhrei0wT1NUc3Jad0JqdmNxc1VyTE41TjdFVEJlOEc3U2dUeElRY0dKZ09LcDNtQ0oxSUNXcktFaHBhRXhtd1MwNWtadTRHZ0lxUHpTUzl5UHhrRFRhakVSREFIdHhmeGRlUjY2SWM1SkR2Y0RtVEhuWFFlVnVHelluQmdrQUF3TG9FM0lELTRjeVRicVptY1cwcTZDYm8?oc=5",
-      "source": "Agência Incomparáveis",
-      "publishedAt": "2026-12-16T02:19:48.000Z",
-      "summary": "Geopolítica, economia e investimentos mobilizam especialistas durante encontro da Funcex no Rio de Janeiro Agência Incomparáveis",
-      "image": null,
-      "topics": [
-        "geopolitica",
-        "negocios"
-      ],
-      "score": 5.32,
-      "relevance": 6
-    },
-    {
-      "title": "Escala 5x2: hora extra fica mais cara a partir desta quarta; calculadora do g1 mostra como fica",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/hora-extra-calculadora-5x2.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-16T03:00:01.000Z",
-      "summary": "STF forma maioria para manter início da escala 5x2 nesta quarta-feira (16) A escala 5x2 começa a valer nesta quarta-feira (16) e promete mudar não apenas a rotina de trabalho, mas também o bolso dos brasileiros. Com a redução da jornada sem",
-      "image": "https://s2-g1.glbimg.com/_v9ox5JvzDtvQmlWywmSdXxdbgI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/Q/F/1B04VxTPKMhi2yHWkJFQ/carteira-de-trabalho-digital-mcamgo-abr-240620211818-2.jpg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.28,
-      "relevance": 5.8
-    },
-    {
-      "title": "Fim da escala 6x1: veja como denunciar empresas que descumprem a nova jornada",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-veja-como-denunciar.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-16T03:00:00.000Z",
-      "summary": "STF forma maioria para manter início da escala 5x2 nesta quarta-feira (16) A partir desta quarta-feira (16), quase 15 milhões de trabalhadores brasileiros terão uma nova rotina com o fim da escala 6x1, que dará lugar ao modelo 5x2, com cinc",
-      "image": "https://s2-g1.glbimg.com/iDgMky_sAG7Tjfr2XFEUgOwt1O8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/M/M1g0FkRfy9pBkWjxIT4Q/2.png",
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.28,
-      "relevance": 5.8
-    },
-    {
-      "title": "Conheça a iNNova TV: plataforma gratuita reúne mais de 40 canais ao vivo e catálogo de filmes e séries",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY2JkTmdiWHBvNjZYRDlSZFd2QTNuWWJJYkctVlNSbFlZUW9VaHE2dFk1RmdZakhvVGVvd0wzenk5OFh1WHd2ejBXcnpFVUpDM3FmNFU4RXJtbEJENWdSR0FyaHJqMUVCOEJxTXpqcHNMc2VKckNPOHljV2ZrQUhuaUhobUNabWc?oc=5",
-      "source": "O Universo da TV",
-      "publishedAt": "2026-12-16T01:52:00.000Z",
-      "summary": "Conheça a iNNova TV: plataforma gratuita reúne mais de 40 canais ao vivo e catálogo de filmes e séries O Universo da TV",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 5.22,
-      "relevance": 6
-    },
-    {
-      "title": "Após G20, Lula critica Trump por 'dar guarida a milicianos que perderam eleições no Brasil'",
-      "link": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-16T00:35:22.000Z",
-      "summary": "Após G20, Lula critica Trump por 'dar guarida a milicianos que perderam eleições no Brasil' Declaração divulgada pelos EUA após o fim da reunião de cúpula não foi assinada pelo Brasil. Documento aborda economia, energia, comércio e inteligê",
-      "image": "https://s2-g1.glbimg.com/6hnH_kpv85lXI70v8ZFIVsVxyqM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/J/wyUssoTLqorfaApg2gRA/2026-12-14t160153z-1886106339-rc2r7pa9swbt-rtrmadp-3-g20-summit.jpg",
-      "topics": [
-        "geopolitica",
-        "negocios"
-      ],
-      "score": 5.14,
       "relevance": 6.2
     },
     {
-      "title": "Filhas da Noite | Documentário sobre artistas trans estreia nos cinemas com campanha de meia-entrada",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOFF1WHVnb0RYaDhudF95S2RzTmxZTzZadVAxWE5LekxkRFJSV0E0S2h6Um1lU1psaEV1OW5sVmhKa0RZRzVaZV9GenVBeHJBOWN3RFpMaFJueHAtejhaQkhfMHhBRGRiRUxlbERHVWl3RDZNci1ISlN6XzlZT21FTzY2dFZjVjJybFZnOXZhVk9Cc051MlVHa2FxZlAtaFlnNVF1MWJlVkdNRFkxR2xFcFhoNmlGUHltdU4zOXRDZFhRc28zZ3VkVXNSVWU?oc=5",
-      "source": "jwave.com.br",
-      "publishedAt": "2026-12-16T01:21:22.000Z",
-      "summary": "Filhas da Noite | Documentário sobre artistas trans estreia nos cinemas com campanha de meia-entrada jwave.com.br",
+      "title": "Diretor garante que Vingadores: Doutor Destino supera todos os filmes anteriores em matéria de surpresas: \"É implacável\"",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HMkY1dWtwSGtLRVpGN1o0LWRxcW9uLU93YUZOWXJ4eEcxQ0NseWZ3UWtDRHpab3JzdmlNdkkwTkxRSjlacjlWWFk1NnNqbXVqUE5tY0N2ZW9remRrNnNqOEQ1bzQ1XzFEMGxuUjZQenDSAXZBVV95cUxNNTY3N3RMQ0dGOG5wcFR6NGQ3bGw1RGFFcEt4eDlzOFNRek5ZdllHNlkzbkoyMElEUTdPXzVhUUk5ZVJkcGZfWFRENFVOM3RhYkMwdjNhdjY5SWNIeVB4bnhUV3JGZmdMUGRPYTdWUEFaRVRYWEh3?oc=5",
+      "source": "AdoroCinema",
+      "publishedAt": "2026-12-16T13:54:15.000Z",
+      "summary": "Diretor garante que Vingadores: Doutor Destino supera todos os filmes anteriores em matéria de surpresas: \"É implacável\" AdoroCinema",
       "image": null,
       "topics": [
         "cinema"
       ],
-      "score": 5.12,
-      "relevance": 6
-    },
-    {
-      "title": "TD Synnex firma parceria com o Cnex para acelerar projetos de inteligência artificial em empresas - IT Forum",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNkZNT0h4V3h4TEtvZDdyMk55T3k3a2x6TU1zN1lpM3BXLXlqY1RvTGRMRUZ1Y0M1bU9jUFlLMDhSUXUyVW0wSWdQVGd1aDJLZUZndkRrUlVRZUhqWk9RWGpLbEtqNmw5N3ZJXzRwczh4aFotWktxeUIxVmc4cDBOODdsZGRleU3SAYwBQVVfeXFMUFpnUDF2Vng3Z1NMejEyVjU1NGlzQUpQRkhLX0VlWTJzeDZkWVNPVkFYU3RucDQ1VkdQVHVJVExpa09ZUk15dWtoZ0p6WUpoZ2N4Z3kxUUg0RHBjWHZJeWkyeXFaclprQ1ZTM2ZqRVRZa3NqdHljT3hMdjJ4SWVOd1VMaWt3ODNoWTdudk8?oc=5",
-      "source": "IT Forum",
-      "publishedAt": "2026-12-15T21:10:40.000Z",
-      "summary": "TD Synnex firma parceria com o Cnex para acelerar projetos de inteligência artificial em empresas - IT Forum IT Forum",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.09,
-      "relevance": 7
-    },
-    {
-      "title": "SAP investe em inteligência artificial para construir a empresa autônoma",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWXlVWUkxbGtrM2MwRV95RDFvNU5BNktUODlRRWNobjlnb0lVUy1nSExBUm4wZWdNVDJIemRlcWhyODdudUZhS0ZhbmpXbTdRRHlUVTBNRVdaWHZGemdaeExndzMwR0lWSk9rSWZpMEFxRVRNek9tcUtMcjlpSHhKdG94SE5fVE9EYklFYmh1Um9JaG80SndZMA?oc=5",
-      "source": "Acia Araçatuba",
-      "publishedAt": "2026-12-15T21:10:10.000Z",
-      "summary": "SAP investe em inteligência artificial para construir a empresa autônoma Acia Araçatuba",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.09,
-      "relevance": 7
-    },
-    {
-      "title": "Biossimilares ampliam alternativas de tratamento para doenças complexas e avançam na medicina",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZFo4WEtuWm1iR19BUTVKZ1FpaHhGdURyNHlqYTdKTVhhMFBiUnZtNFN6dnRvSjBIVHY2a3dadnczQ3VITTZ4SU9jeXhES2NDa3FWaWZRZ0xObGhDa0FqQUJVRFN0c3RlTXZUdFhEdzB4S0NZcDRhUkNWNE5uMVQxak1ONDB5OWR1SlN6WHpiSzE0UU9zbGpnOXBndXV3REY5bHQ2aWlXdXpVRDFaLUxVYnF3cmdPSnJqZVRianAtYzhZWFBVOG11eFd4ZUtOYUZvTEFSUA?oc=5",
-      "source": "Portal Revista Kdea 360",
-      "publishedAt": "2026-12-16T01:09:12.000Z",
-      "summary": "Biossimilares ampliam alternativas de tratamento para doenças complexas e avançam na medicina Portal Revista Kdea 360",
-      "image": null,
-      "topics": [
-        "medicina"
-      ],
-      "score": 5.08,
-      "relevance": 6
-    },
-    {
-      "title": "Escala 5x2 começa a valer amanhã: veja perguntas e respostas sobre as novas regras",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/escala-5x2-duvidas.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-15T19:24:50.000Z",
-      "summary": "Agora no g1 A contagem regressiva chegou ao fim. Com o aval do Supremo Tribunal Federal (STF), que formou maioria nesta terça-feira (15) para manter as regras e prazos aprovados pelo Congresso, a primeira etapa da escala 5x2 entra em vigor ",
-      "image": "https://s2-g1.glbimg.com/Bnyow52Z0dfzNo8M1IaOPTsrhyg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/V/Fwjfm0T9OvR0HxrnDBfA/whatsapp-image-2026-12-08-at-17.23.25-1-.jpeg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.03,
-      "relevance": 7.4
-    },
-    {
-      "title": "Ata do Copom vê inflação pressionada pela demanda e reforça necessidade de juros restritivos",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSTZDSkJZQjQweUFKUG9EdmdRVEw5OFRpTHhFeWFvWjFHbzFrc3lWLWxxQlo5ZU5zSW9FeWU1OFgwblQ0dkNTa19GVy0tX1NOWDZfdkdRZEw3SlFESWRGVS1jT3p2MWZEVldEdU12ZlFQNmUzTDNMQTRUclZlSTJjT1cxNEVDTmV6Vm5WTlF1ai1TTnotYkZqMEJiMXdrekY5enNIRklyMzc5UGxRVDFyYmxTSVJGakpzcnJWWnlKT1pCdG5ETzNyRm9ULVZWVVdGTUF1dWx0aWlQTXhFc0JWODNQWXgwN3VCZjFuQklSdVNLODByMXVvR25hTGs?oc=5",
-      "source": "Portal do Agronegócio",
-      "publishedAt": "2026-12-15T21:30:00.000Z",
-      "summary": "Ata do Copom vê inflação pressionada pela demanda e reforça necessidade de juros restritivos Portal do Agronegócio",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5,
-      "relevance": 6.8
-    },
-    {
-      "title": "Como Lula negocia com vizinhos de Trump para 'driblar' efeitos do tarifaço dos EUA",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/15/como-lula-negocia-com-vizinhos-de-trump-para-driblar-efeitos-do-tarifaco-dos-eua.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-15T10:24:30.000Z",
-      "summary": "No G20, Trump exalta tarifas e ouve críticas indiretas de Lula e Xi Jinping contra o protecionismo Enquanto boa parte dos holofotes durante a cúpula do G20, na Flórida, estará voltada para o anfitrião, o presidente Donald Trump, um encontro",
-      "image": "https://s2-g1.glbimg.com/ATL7X4wylS1XAdp18F8nTr1_EOA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/9/obnrMAS2AfFUF8r3DS8g/55707203992-4e2a7f3574-k.jpg",
-      "topics": [
-        "negocios",
-        "geopolitica"
-      ],
-      "score": 4.99,
-      "relevance": 10.4
-    },
-    {
-      "title": "Lula se encontra com Xi Jinping no G20 e reforça parceria comercial entre Brasil e China",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/15/lula-se-encontra-com-xi-jinping-nos-estados-unidos.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-15T21:12:16.000Z",
-      "summary": "O presidente Luiz Inácio Lula da Silva (PT) se encontrando com o presidente da China, Xi Jinping. Ricardo Stuckert / PR O presidente Luiz Inácio Lula da Silva (PT) se encontrou nesta terça-feira (15) com o presidente da China, Xi Jinping, à",
-      "image": "https://s2-g1.glbimg.com/7cGzY8ruMYPfutiUFr71n3QXILo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/u/VhPgtXTXCESIARBAqEyg/lula-com-o-presidente-da-china-xi-jinping.jpg",
-      "topics": [
-        "geopolitica",
-        "negocios"
-      ],
-      "score": 4.95,
-      "relevance": 6.8
-    },
-    {
-      "title": "Série brasileira Rauls lidera ranking global de produções de língua não inglesa na Netflix",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcmhOQnItSl9LV2RNSHJxbDUwd3Y2VFROWWRBTG4xeG03enpyYThfMWhUN1Z5ZkJrd04zQWlfMW9ZUFgxZl8zOEhPMUE0Tmp4Mjh5RmJ5YWRXTTNSQWdvTGszeF9WSnM1Tkk5UU9wYnpjOTIxX284YWVjTkx6TDR6MWVabFRvUG5Ob042dE1xVVh5RkpYN3pxX0Y4RHpUNlJYQ21SeC1qLTBDbENDclNBcGFRUHBEZlVqUXU3Sm50YVo3YVZMLUJzNWFzbDctM21Fc2FpY3M1MUU3Yk1YSGNxVURfOHpqaGtkSENFbg?oc=5",
-      "source": "Tribuna do Sertão",
-      "publishedAt": "2026-12-16T05:04:30.000Z",
-      "summary": "Série brasileira Rauls lidera ranking global de produções de língua não inglesa na Netflix Tribuna do Sertão",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 4.93,
-      "relevance": 5
-    },
-    {
-      "title": "Leia a íntegra da declaração do G20 nos Estados Unidos",
-      "link": "https://www.poder360.com.br/poder-integras/leia-a-integra-da-declaracao-do-g20-nos-estados-unidos/",
-      "source": "\n\t\t\t\t\tPoder360 · PODER360\n\t\t\t\t",
-      "publishedAt": "2026-12-16T03:00:22.000Z",
-      "summary": "Presidente Lula participou da cúpula, mas foi o único chefe de Estado presente a não assinar o documento",
-      "image": null,
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 4.91,
-      "relevance": 5.4
-    },
-    {
-      "title": "De mudanças nos horários à inteligência artificial: como empresas se preparam para o fim da escala 6x1",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVVp3dEw5OXJtOG9VNXRNbU5CTFlQVXdzTi00RmtxczdzSUE0TWpYLUZ3ajFkXzBISHBrTDBQcmd3RGRlXzRxaWk1dUNhWXFfaUdoeHhZR1BBRXJORGlOSVNza2xJSDVtQ19pUTNrVU9QbXp5NlctYWpKV2dOOGxXUGRzTm1lRjhHXy1qeDdOTldGZ0xsTTdOMWZQVDBwNl9STl85aWN1WDJMdlZUQ0ZpdVBkR25BTV9vdlhONVRjWl9FeHQ0bHMzV1hJZmNfQUUxZG13XzFyOHMzYjdpZm9JR01TQUszUmxnSW9TYWhoLUpCQjVsSHNCNdIBhwJBVV95cUxNeVZBSmJXQjNncmlSRUw4bXNOamxYQkpkOXBEbkJTbnZhZG1YZE9uNzJUTGtwSjl2TE90Q3Y4RktRdUNBNG96Mmd6OEtnU3BIanJpaHNkaVVKNjFzUkxxOFRZVmdJckhWX0YtUFZTSmZyYUE2STB5ZzJtZzVQMHhwRWtJeFdTT3BwbGYtamRDZWFaeUlXdkRvZ1FZbGZCUVRlR2VERWVERUEwLWktQmhZdW0yQ3dBazJ6NVBIcHlvQU5RUEdWQ0ZMdEFnaWdlVURzOGUtYmdORkp3VHNYTTN4RTFLQjVKaHpDMzhCdFlPcmh6QzM2ZFpDV1dWZXg5WWVtUmltcEd0OA?oc=5",
-      "source": "O GLOBO",
-      "publishedAt": "2026-12-15T20:14:17.000Z",
-      "summary": "De mudanças nos horários à inteligência artificial: como empresas se preparam para o fim da escala 6x1 O GLOBO",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 4.91,
-      "relevance": 7
-    },
-    {
-      "title": "União Europeia quer proibir demissões decididas por inteligência artificial",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/uniao-europeia-quer-proibir-demissoes-decididas-por-inteligencia-artificial.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-15T18:04:59.000Z",
-      "summary": "Trabalhador Freepik A União Europeia (UE) propôs nesta terça-feira (15) proibir que sistemas de inteligência artificial decidam sobre a demissão de trabalhadores. A medida faz parte de um conjunto de novas regras para ampliar a proteção dos",
-      "image": "https://s2-g1.glbimg.com/J_sldLVRisaRehk4afxxC_QaycM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/s/h/EfzThiRJyyeuHRSgOBDg/trabalhador-de-vista-lateral-digitando-no-laptop.jpg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 4.9,
-      "relevance": 7.6
-    },
-    {
-      "title": "MTE apresenta avanços da economia solidária e lança nova versão do Cadsol — Ministério do Trabalho e Emprego",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNmktVjRFQXI1TjhyVVZzRjY1RXBVZ09iV0FkbjFibzFzLVFuVnk3X0VFd05YWXdydVNTZzJtQXJjYVk4YnBhd1VUdnBuR1BjbkcwcldDMHk0a193a0M0bTlTR1hLTTlfenRSWWRGSC1pV0JWQmxyV3VlWEx1T1d3dFZ3Z0JHYmZLeDA5a1p1QU1TQkZydEM4dFphRzY2YUtUeVY3eFdQdkhhb3JEOFlRU3Etak5LOGxzX3FSSnpUUlg4dFdZYjYxNzdnNlV5bVA3bFhyMXpPZGFEVk1UNVVFOE5qZmFfdw?oc=5",
-      "source": "Governo Federal",
-      "publishedAt": "2026-12-15T22:24:58.000Z",
-      "summary": "MTE apresenta avanços da economia solidária e lança nova versão do Cadsol — Ministério do Trabalho e Emprego Governo Federal",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 4.88,
+      "score": 5.78,
       "relevance": 6.4
     },
     {
-      "title": "Eletrolar Show 2027 | Feira amplia espaço para inteligência artificial, comércio eletrônico e tecnologia no varejo",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVzYzT1V6STJ6NzRsNEVIQ2s5dVQ1UWdqaUdtZHJhWWdQUXRJSnAzSVIyM2NIWUpnYTRueklWaDNzdkNhN3czcGs1Y01RSC1Rc1JWQnhpRmNfSTJURFhhbW11T3k5cW4tc24tSEF0dmNYY1hObFNVTnVmMnk5WHYtdy1PS0RFakFLN25CNTQ3R1lxWm12bVJjd256TzZLWDFhb0hGVXFfOWR6WHk0WUZaVnR4c2N0cWNGdFZUYUE3M2ljUnlsZVpWU004QUZUTmp1Vm9TSWp4TDhhYUh1NUE?oc=5",
-      "source": "jwave.com.br",
-      "publishedAt": "2026-12-15T13:24:51.000Z",
-      "summary": "Eletrolar Show 2027 | Feira amplia espaço para inteligência artificial, comércio eletrônico e tecnologia no varejo jwave.com.br",
+      "title": "Azul fecha acordo com Air France e KLM para ampliar conexões no Brasil",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/16/azul-acordo-air-france-klm.ghtml",
+      "source": "G1",
+      "publishedAt": "2026-12-16T14:50:16.000Z",
+      "summary": "Logotipo da Azul Linhas Aéreas REUTERS/Rahel Patrasso A Azul firmou um acordo de interline com Air France e KLM, informou a companhia aérea brasileira à Reuters nesta quarta-feira (16), em mais um movimento para estreitar laços com parceiro",
+      "image": "https://s2-g1.glbimg.com/L0WfHBRLYF8m8nlAyKFsThObdng=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/p/fZJvpQSySFtwzxFPD8dw/2026-12-16t142855z-1-lynxnpembf1f9-rtroptp-4-health-coronavirus-brazil-azul.jpg",
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.62,
+      "relevance": 6
+    },
+    {
+      "title": "Análise: Mercado vê economia mais fraca, mas ociosidade aumenta pouco",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNXzdYRk1SeHJ1U3dYWmMxSjJlVW1lZGwzMTVHcTJuY2YtaDgyZVVkTk5fYVlocnVHTUw1QS1HMU1DdGczNmQyTG9fWE9IZ2NBN2lqMnNOUHhfamdFSkFkV041WWw4U2JKU001eUNvNUNsSXkyeE90RmlQYnpEd0ZRak5Ha2NnY0llRjRUUUpWT2g1dlVfQ3Fsb1VIT3M2SGNOY2xQd2dzWW1zVzk4YWItbFBaYlJCQU5IN05PbTNmTXp2R03SAdIBQVVfeXFMTlJRRWt0cFRjQ3JDVzl2YWJ6NXozNFFESGE5RnAydmUyTzdkWGxabnJqMWtlbTNtT0xWbGpDNGtTMThLVWNmUS1id3pYZzN4RDRGc0xqRi10S1dvci1fRjEzaTV2SEpOZVA3cjBzY01HOEZCVGtaVG9PVFNHYnlBU3dWWHRHQlBGZzlpV3VvekdMbUpLczVCX0dyU3lqWHVKVklBQUFwOUM5bklnN3RzRl9fV2R6dnV5RlVseEpid1BJRExlTnUwbm1UaExIU2o5QXZ3?oc=5",
+      "source": "Valor Econômico",
+      "publishedAt": "2026-12-16T13:11:25.000Z",
+      "summary": "Análise: Mercado vê economia mais fraca, mas ociosidade aumenta pouco Valor Econômico",
       "image": null,
       "topics": [
         "negocios"
       ],
-      "score": 4.85,
-      "relevance": 9
+      "score": 5.62,
+      "relevance": 6.4
     },
     {
-      "title": "Empresa russa usou IA para recrutar estrangeiros para guerra na Ucrânia, dizem OpenAI, Meta e Anthropic",
-      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/15/empresa-russa-usou-ia-para-recrutar-estrangeiros-para-guerra-na-ucrania-dizem-openai-e-anthropic.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-15T18:20:02.000Z",
-      "summary": "Rússia teria milhares de militares na zona de guerra com a Ucrânia. Alexander Zemlianichenko/AFP Uma empresa russa de software utilizou indevidamente ferramentas de inteligência artificial e outros serviços tecnológicos da Anthropic, da Ope",
-      "image": "https://s2-g1.glbimg.com/Ix1n8pSPl20jgAtVw8sm6InpdcQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/B/3BYv48TLKm31F4xR0q3g/77104309-1004.webp",
-      "topics": [
-        "negocios",
-        "geopolitica"
-      ],
-      "score": 4.82,
-      "relevance": 7.4
-    },
-    {
-      "title": "Hospital Moinhos de Vento pesquisa vacina personalizada para reduzir risco de retorno do câncer de pulmão",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PbGx6ZE8tNjkxeDJ3YlcybndtSlZBNGJlRFpKOUE3UEc5SHBOVkN4NWZBcnhWUV9iSkZvZ2lKdjdaaWFDNjBFY3RsWmQ2S3l1Sl9OZDJEZThUZFVYWDVFWTh0bzZSZ3Rxby1yR2Jn?oc=5",
-      "source": "Consumidor RS",
-      "publishedAt": "2026-12-15T23:43:21.000Z",
-      "summary": "Hospital Moinhos de Vento pesquisa vacina personalizada para reduzir risco de retorno do câncer de pulmão Consumidor RS",
-      "image": null,
-      "topics": [
-        "medicina"
-      ],
-      "score": 4.81,
-      "relevance": 6
-    },
-    {
-      "title": "Oscar 2027 | 18 Months, de Paulo Garcia e Natália Gouvea, entra na pré-lista de Melhor Curta-Metragem de Animação",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSlVtRU82LUdfTl9EUWFYWlFoZVlKd25wRlVvZVF4MXFCS1VSRXM2ck5tTUROcGtZXzhDdkMzT01CYm13blVTQVk2Q1VlbGVHZHMwWkxYOGZvdWtRUlc5TFhMM3FCa0Z5akhoTVpvTGZJUGV2SGNMTXo1RzRhdW1kU2JlcUxjaGlsNFpSa2NXQ3kyNlI0Vng2N3RiZDY3eDBaWjBOUzF1bk1Ga2x6OEpBcnY3c3BZSXFDMnc3RzNma2c4dw?oc=5",
-      "source": "Omelete",
-      "publishedAt": "2026-12-15T23:27:00.000Z",
-      "summary": "Oscar 2027 | 18 Months, de Paulo Garcia e Natália Gouvea, entra na pré-lista de Melhor Curta-Metragem de Animação Omelete",
+      "title": "Cine Metrópolis estreia dois filmes capixabas em sessão especial e gratuita nesta quarta-feira, 16",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORVB3Unpwa1h6QllfMzQtTkJOMjJmWFc4cnctMzA2SWNkdUU1WUQ4X2h4aU1TZXoyMmdIdU1ka1JTaGN1OThfTWxPc3JSUTJTRElocXRrQ054ckE5Tmtfejl1VWxUNmZRUkpUWExwTlNDM2hOVG5aY01ialQ4TWdPbmtlRkhoNXVIT1dLeFY2QnpBRlFESzlkUFNtT0JQTWlNaFpSYXB4anlHRzMtVG1kdjk3ckU1NFI5?oc=5",
+      "source": "Universidade Federal do Espírito Santo",
+      "publishedAt": "2026-12-16T14:48:00.000Z",
+      "summary": "Cine Metrópolis estreia dois filmes capixabas em sessão especial e gratuita nesta quarta-feira, 16 Universidade Federal do Espírito Santo",
       "image": null,
       "topics": [
         "cinema"
       ],
-      "score": 4.76,
+      "score": 5.61,
       "relevance": 6
     },
     {
-      "title": "EUA demitem controladores que deixaram torre antes de acidente aéreo fatal em NY",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/16/eua-demitem-controladores-que-deixaram-torre-antes-de-acidente-aereo-fatal-em-ny.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-16T05:10:30.000Z",
-      "summary": "Equipes de emergência trabalham no Aeroporto LaGuardia, no Queens, em Nova York, nos Estados Unidos, após um jato da Air Canada Express colidir com um caminhão dos bombeiros no dia 23 de março de 2026. Shannon Stapleton/Reuters Dois control",
-      "image": "https://s2-g1.glbimg.com/YYhBY7P7FqrbscPg0RuEHC-vePc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/9/M70uJvTMKDAygMYAEjpw/2026-03-23t122623z-1162148051-rc2aakaz6p6m-rtrmadp-3-usa-crash-air-canada.avif",
+      "title": "Dólar tem leve queda e fecha a R$ 5,77 com foco em ata do Copom, G20 e novos dados dos EUA; Ibovespa recua",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/15/dolar-ibovespa.ghtml",
+      "source": "G1 Economia",
+      "publishedAt": "2026-12-15T12:00:11.000Z",
+      "summary": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força ",
+      "image": "https://s2-g1.glbimg.com/en-e3pXXYmmv5grpZimBQ0X1DaM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/R/L/9pGXOhQjWMbLFeAbXt6w/2025-01-22t173936z-1-lynxnpel0l0qj-rtroptp-4-fluxo-cambial-semanal.jpg",
+      "topics": [
+        "negocios",
+        "geopolitica"
+      ],
+      "score": 5.6,
+      "relevance": 16.8
+    },
+    {
+      "title": "Reino Unido anuncia taxa de 150 libras por ano a todas as famílias para financiar a BBC",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/16/reino-unido-vai-obrigar-todas-as-familias-a-pagar-150-libras-por-ano-pela-bbc.ghtml",
+      "source": "G1",
+      "publishedAt": "2026-12-16T16:07:10.000Z",
+      "summary": "Fachada da emissora britânica BBC Reuters O primeiro-ministro britânico, Andy Burnham, afirmou que tomará a \"decisão difícil\" de substituir a taxa de licença da BBC, paga pelos telespectadores, por uma taxa obrigatória por família — uma med",
+      "image": "https://s2-g1.glbimg.com/M1a76d8AG6zd1baJ3ycJJr25POY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/1/H/4h7567QOeuacKJjoALaw/2022-01-17t144558z-2-lynxmpei0g0i3-rtroptp-4-britain-bbc.jpg",
+      "topics": [
+        "negocios",
+        "geopolitica"
+      ],
+      "score": 5.51,
+      "relevance": 5.6
+    },
+    {
+      "title": "‘18 Months’, de Paulo Garcia e Natália Gouvea, está entre os pré-selecionados ao Oscar 2027 de curta de animação",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQWpfWV9Dc3hMQUNleTFJVFdkYjlDY011NU5URVlzOVh5Rkd1WmZKMGloMkhKQndWRU4xa2lVR1lEcG96VGN4QXdhMTZtX0FEZ2FCZVJDTEJwZXpEQ3NnNGswbWtxa3o2SVRHaGprSk5mc1QtWVpGdmRGQlVyY1B2N1RPampDbTU2c014bmxkbHg0T2UxZHF0cnBaN3RjdlRoVHhwMEUzVlAxSzdiUTdsZzhVUmJSZXRwUF9wblJpLVFNcDhyVkNhbDV1RC0xZmJ4RkJ0UVdZOUEzdjVObkItc3Z4cnlmbzc2RUw0Vzg5Y1lvS3FSY0ljS3ZrRzFVc0E?oc=5",
+      "source": "Jornal do Comércio",
+      "publishedAt": "2026-12-16T14:07:49.000Z",
+      "summary": "‘18 Months’, de Paulo Garcia e Natália Gouvea, está entre os pré-selecionados ao Oscar 2027 de curta de animação Jornal do Comércio",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 5.47,
+      "relevance": 6
+    },
+    {
+      "title": "Carros terão etiqueta com origem das peças e só alguns poderão dizer 'feito no Brasil', entenda",
+      "link": "https://g1.globo.com/carros/noticia/2026/12/16/carros-etiqueta-com-origem-das-pecas.ghtml",
+      "source": "G1 Economia",
+      "publishedAt": "2026-12-16T13:19:18.000Z",
+      "summary": "Fiat Toro passa pela linha de produção da Stellantis em Goiana, Pernambuco Divulgação / Stellantis Carros novos vendidos no Brasil terão, a partir de janeiro de 2028, uma etiqueta que mostra a origem das peças usadas no veículo. A exigência",
+      "image": "https://s2-g1.glbimg.com/jDiS09-nfOWiQo_kBAcUovoz4cY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/i/2uxa9WQX2WXsFbH5r35g/linhadeproduo-fiattoro-goianape3.jpg",
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.47,
+      "relevance": 6.2
+    },
+    {
+      "title": "Agência de Comunicação - Política de uso de inteligência artificial: a regra que vem antes da ferramenta",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPT2dXXzZUQ25OaEtGTjhPVk82VDBRVVBPd3VqSEtfNWRWbUxRb1BhdzVMR2x3blFiR0hlS1huMGFCX2ZWRWgxOUktUzlNelo1VV9DczI3bTR1di04ckVza1NPQnc0UnFjY2hDOU1KcFlVRXBaTmFWb3hMWnVjbDlzeE5iYjFyei1adzJsTUxxYzRObFZsSEdQbGpGLTlJVXdfMWd5eG4zQWtWOHlvblh1RzNXU052UzlCNV9QQW9lNERISVZuSHNyTHNWLVctdUJkc2JseXI3eDRWMWlZOF9Hdw?oc=5",
+      "source": "Estadão Blue Studio",
+      "publishedAt": "2026-12-16T13:59:35.000Z",
+      "summary": "Agência de Comunicação - Política de uso de inteligência artificial: a regra que vem antes da ferramenta Estadão Blue Studio",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.44,
+      "relevance": 6
+    },
+    {
+      "title": "Polícia encontra 15 corpos dentro de caminhão roubado nos Estados Unidos",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/16/policia-encontra-15-corpos-dentro-de-caminhao-roubado-nos-estados-unidos.ghtml",
+      "source": "G1",
+      "publishedAt": "2026-12-16T14:47:24.000Z",
+      "summary": "A polícia local está investigando a origem dos cadáveres Reprodução: X (@CollinRugg) A polícia encontrou 15 corpos dentro de um caminhão roubado em Torrance, na Califórnia, nos Estados Unidos, na última sexta-feira (11). O veículo estava es",
+      "image": "https://s2-g1.glbimg.com/Mr5uacQtnKGErk6gr4KRBlfvwQE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/B/HCwAInT66EUBn5tVoAAw/caminhao-.png",
       "topics": [
         "geopolitica"
       ],
-      "score": 4.75,
-      "relevance": 4.8
+      "score": 5.42,
+      "relevance": 5.8
+    },
+    {
+      "title": "AppLovin oferece cerca de US$ 1,5 bilhão pela empresa francesa de tecnologia de publicidade Criteo",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83MVJBLThORXJjSGhEYnBDX2YteHl2UEY5b2hKMjRLblV5cm01UnFjQkd3R1VwV0I0dl9GMHFmSjhQakU0aC1IWS10aEhOcDRCTkJGSlZPZVNZYUFuUF82cTEzb1FlY19EYlV0Rld2R3c0Mm5Cdk5R?oc=5",
+      "source": "TradingView",
+      "publishedAt": "2026-12-16T13:50:43.000Z",
+      "summary": "AppLovin oferece cerca de US$ 1,5 bilhão pela empresa francesa de tecnologia de publicidade Criteo TradingView",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.41,
+      "relevance": 6
+    },
+    {
+      "title": "Trump diz que amizade com Putin é 'positiva' e sugere que evitou '3ª guerra mundial'",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/15/trump-diz-que-amizade-com-putin-e-positiva-e-sugere-que-ela-evitou-3a-guerra-mundial.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2026-12-15T22:35:57.000Z",
+      "summary": "O presidente da Rússia, Vladimir Putin, e o presidente dos EUA, Donald Trump, participam de uma reunião à margem da Cúpula de Líderes da Cooperação Econômica Ásia-Pacífico (APEC) em Shenzhen, província de Guangdong, China, em 19 de novembro",
+      "image": "https://s2-g1.glbimg.com/L_pJQ0rHjA0t4bMXTcoyk86zVgk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/Z/3pdzfLSLmIeOFpcQZqKQ/2026-11-19t063335z-716716344-rc2uqoaw5dg3-rtrmadp-3-apec-summit-usa-russia.jpg",
+      "topics": [
+        "geopolitica",
+        "historia"
+      ],
+      "score": 5.41,
+      "relevance": 10.8
     }
   ],
   "byTopic": {
     "historia": [
       {
-        "title": "Museu de História Natural terá feira noturna com música ao vivo e entrada gratuita em MT - HiperNotícias",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUkUzZEVYQlZDVUQxWWVYeG5DbXdRWVVFQ1ZaRzlXanF6dHVGZU1BOUZBdktlOUd0bHNfaDBZM0VJREtELXRDVWx3VFJkOUFvRktkeGd1OW13UXNIYWtITy10ajEyZi1FTGpMSWg1WHgwSFJRWUk1cHpveGtCNExENUd5NzhJUlAzNEdvTXRMQWFTRFVYeTJRN2hrTHZzWC1HdW9WSmYxcEZYNVgxcWsyUThnM3Z1b3VTRlpYZ0ZBN3JCM1dl?oc=5",
-        "source": "Você bem informado",
-        "publishedAt": "2026-12-16T01:43:00.000Z",
-        "summary": "Museu de História Natural terá feira noturna com música ao vivo e entrada gratuita em MT HiperNotícias - Você bem informado",
+        "title": "Arqueólogos descobrem comunidade medieval escondida fora de mosteiro na Noruega",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPV2hmck1WQWFzNDBwQWI1YUlOTU5HbnBtTGg4TkNQTEFRbjExUWxSN2YxR3BzNjZWX2tJbEVyMG5hMDljVmlIOXpNNFV0cWRyMG1QRFhOdHlxYXVTWUg0amFhcXMzVDF4Wm44bGFRVE5qaUJINDRkQlIxbnhxRUlzNmp6Z2JPT2tLZHNCY0tOanF5blFxN0RyNmROZ3VuM0NpdWRrOHQxWVhQc1VUTlhlTVNPOHUtdmdyRnVZUUZwZzFmT1ROdXROTTFCYjBucEhaRzJIZGtUa0I?oc=5",
+        "source": "Aventuras na História",
+        "publishedAt": "2026-12-16T13:30:14.000Z",
+        "summary": "Arqueólogos descobrem comunidade medieval escondida fora de mosteiro na Noruega Aventuras na História",
         "image": null,
         "topics": [
           "historia"
         ],
-        "score": 4.33,
+        "score": 4.8,
+        "relevance": 5.4
+      },
+      {
+        "title": "Arqueologia bíblica: as 7 principais descobertas de 2026",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR3hVc0phTGw0bHhhOHVMZEU5c1A3OUhsLTgyY0tNZm5JOG9ZNGpfeFh0MGZHbVoxWTJUZU5jZHRpWk1rbUczYkFZQXhpTmdRbDVXSUo3cms4dHdoa0FlUUZEUmFoYWZjbGxRaEY5SmVzbVM2UVhxaXlibkpwZF90NWtmVmdfbDl3LXQw?oc=5",
+        "source": "Gazeta do Povo",
+        "publishedAt": "2026-12-16T13:39:00.000Z",
+        "summary": "Arqueologia bíblica: as 7 principais descobertas de 2026 Gazeta do Povo",
+        "image": null,
+        "topics": [
+          "historia"
+        ],
+        "score": 4.47,
         "relevance": 5
       },
       {
-        "title": "Ibira faz história, segura o Atlântico em Erechim e é campeão do Gauchão de Futsal pela primeira vez",
-        "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPXzBzTzAzSHpRbDlOSk5Oc0t5LXY4eWlvSTNFS0lnTnZfY3YwRUxTSEV1TU1FbkZxWG90WFA0dGZrOUxFVENMWUNrel9UblliVm5Tb0VJYjlDY3gwRXl3dS1QNEY3OHdrdmxmdEF5a1owMlZSVzJReUFUMElsMUR2d3hXbnlVZ1pZMFpPQ2VSZHA4UE1ZUWJheXJmNEhXXzVqa2NOaThNSEdBVlM3ejBuS2tuMlFodUV6eEN6TS02VkRDMjhFTVE1LVE2ME9zYUJWVzkxZklsejNpSGZjSVJsTEtOeXljRTNhTFhPOWNERHdON1YyTVN2WUVzdjktVFgwaEVaTlhiakt2UzI3UXY0M29mNkhlTmpXS3E4V05Tdw?oc=5",
-        "source": "GZH",
-        "publishedAt": "2026-12-16T03:47:39.000Z",
-        "summary": "Ibira faz história, segura o Atlântico em Erechim e é campeão do Gauchão de Futsal pela primeira vez GZH",
+        "title": "Museu de História Natural terá feira noturna de Natal com shows gratuitos em Cuiabá",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWEtZVFFzdkg3eVlkVXFIV0pRRHVtbmNVZFlKV0RZWE04QjF2ZTJjUTdVR1lrZGM0ZDdaT2V6ejh6bUFpQy1BakpTZFdUQm14eUgtOVYtV01XTUpUSDJpUGRrRVVZS1NnaXV4U00yZ053eGI5T25qMk5RN3hUbWs5cU95SjQxZXpRVlE4RUZESGU1a3JKUmJiUlpHOVBWazZjN0IxQ2lUS2l3Qk1nQm93NzVvX1BMbmV3YmJTQk9YZw?oc=5",
+        "source": "Primeira Página",
+        "publishedAt": "2026-12-16T12:38:39.000Z",
+        "summary": "Museu de História Natural terá feira noturna de Natal com shows gratuitos em Cuiabá Primeira Página",
         "image": null,
         "topics": [
           "historia"
         ],
-        "score": 3.75,
-        "relevance": 4
-      },
-      {
-        "title": "Quatro décadas de história - Folha de Londrina",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeU82dWJHd2UzUFdBZnU3Z1IxOTVkZFJrQkY0VWlTOFdlRVhwSTFaYnVvMGVMYXVvQnpuR1pXU3QwcWJ5V3dCUHBBSGlrZVRNbXMtOVhfMlVESnIzQlBacThBdjBRVWVNdVVuR1ZPRnRUV3IyVzlmd0QwSlc5RDR6WFM3cVREMkpfSElreDZaYzNFZzliZm0ycm1EajYxWl9mVGfSAaoBQVVfeXFMTWptdnpndU1kdTB4TTdQcm5lcjVfU3k2NW1CSHZKUjNaN0lqQUR3U0RSV09lWEFpM3JyQll1UjhIVFZNUGVHTW9WX0UyQU5xQTdTMElkR2FOVU5hR01zWFVwN1M4dndaeWIwbzJFUTBLU09VY2dWQ183Q3hvM0hGZU5vRzl0cGJCZ291OTFzaUhuSTNzczMxaHZDVE9JZTlOVVhnUW5RTDI0a1E?oc=5",
-        "source": "Folha de Londrina",
-        "publishedAt": "2026-12-16T03:47:05.000Z",
-        "summary": "Quatro décadas de história - Folha de Londrina Folha de Londrina",
-        "image": null,
-        "topics": [
-          "historia"
-        ],
-        "score": 3.75,
-        "relevance": 4
-      },
-      {
-        "title": "Quais foram as maiores viradas de jogo da história do BBB?",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLU1fTHhOSThqLTNZeE04RG1HdzgwUlBlUGNhZkc5VEhtZUZJSVV3TnE4MGhyUDNxUGJ5SXFMQmtGdEJkNHMxWjNKeGphcW1yQnhvTDhzLWxodUxNTjFEc3VWOWU2Vm8tUGlXMFZmMGp3MUtLTHJ2bnQ0eTItbGpqbXBBeTRtUzZiaDBPQXNVVExublpFUTdwellUVW1UaUZQeFNQQ2ZEZWtxQQ?oc=5",
-        "source": "Band",
-        "publishedAt": "2026-12-16T02:17:00.000Z",
-        "summary": "Quais foram as maiores viradas de jogo da história do BBB? Band",
-        "image": null,
-        "topics": [
-          "historia"
-        ],
-        "score": 3.54,
-        "relevance": 4
-      },
-      {
-        "title": "Cemitério Santo Antônio é declarado patrimônio histórico e cultural",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPamY0dUxyclluMnFhTTludnRNblI0NUplbG5EdXdsOE52dS1oSTZBTnlnbXFJMVE5ZGw0dmViNTUyc1ZTT3g2ZWJqa0I2VGRZa0FPWGFtRWZNZzFCZU9Kb3NSdlA1bTgwc19uMjVyVVo1UWk5T081OEo4dUhlbVB1X3dwTFhhT3lRMFY0RTBfUU5ldnplYnlFbUpxWkxCZF95NGowXzhwNEZhUHlRUGxROXBnYzNWZmxiNS15VDNpSVBnNDRpQ2hjV0hSVXY?oc=5",
-        "source": "Capital News",
-        "publishedAt": "2026-12-15T20:00:00.000Z",
-        "summary": "Cemitério Santo Antônio é declarado patrimônio histórico e cultural Capital News",
-        "image": null,
-        "topics": [
-          "historia"
-        ],
-        "score": 3.47,
+        "score": 4.3,
         "relevance": 5
       },
       {
-        "title": "Quando Deus Pinta Estrelas no Céu da Escuridão: uma história de fé, amor e esperança",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX1ZGb2FXX0JYcDNPUXgzYXltLS1xTW5NWmRBTXlxeHRIMmFoWXBmY0hNRE1wcHJjalNkZjkyTTBtOVNyWWJTc0dDN0s1bmllaExwZEh1UlVSQkhNZFlWYlJmX0p0TV90ZUN3dF9RemdRemNQVl8zeC1JX3ZodmRzLV9Ia0cwbWJlaTdwZ0ZlZkZhOVZidkh4OUFaTEYtVmNvUThkMzEtQlZycFVOeUZMVVpfVW0taGd2S1E?oc=5",
-        "source": "Brazilian Times",
-        "publishedAt": "2026-12-16T00:41:06.000Z",
-        "summary": "Quando Deus Pinta Estrelas no Céu da Escuridão: uma história de fé, amor e esperança Brazilian Times",
+        "title": "Prefeitura homologa empresa vencedora para reforma do Museu de História do Pantanal",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaG1KdHBtVEtkR3ZfdHF0eEg2R093SGRJYWpycDRsSzNidFhJRDh5QUYtNXRGV3U1am1OZkVqbS1uVXhBakloS3ktM28yNFpReFZZQmxTOWFWYTIyWEtnSnhUU2xoYnNtNnlzNjEwMnZDYUgtZWxNWU5yOXppX0xKUEE4OUxkbm00aUFxRUw3SXN5TWozSGV4aFgtdl9qT2tkV1p4dDN0RUprdmxrR2R3ZTYyeno2dHFzU2c?oc=5",
+        "source": "Município de Corumbá",
+        "publishedAt": "2026-12-16T11:57:00.000Z",
+        "summary": "Prefeitura homologa empresa vencedora para reforma do Museu de História do Pantanal Município de Corumbá",
+        "image": null,
+        "topics": [
+          "historia",
+          "negocios"
+        ],
+        "score": 4.19,
+        "relevance": 5
+      },
+      {
+        "title": "Obras-primas europeias do Museu de História da Arte de Viena ganham vida nas Art TVs da Samsung",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTHVSckFfZGwxeWYwX0xod2t0T2liNUMtaEFaMjc4c1FyVnNVXy1ESDdhaVlqMmh1ZlZ1YTFPN1FXUFFQRUtxNGRpMVpXbkMyUmc1MC1ldmRaY2o3bmZUMWRUR2Z4ZDYwaGUwZmlYNG1ESGoxVWw2Rl93d3ZfQnJYR3BxZ3RGcDVzaWllZUhhNVg2T1puVnA1bzktYlBMZThjOWFJbS1mSkFWaU5WQWhTa0t5MklBaGpPZ2dmZDdjRi1SMXRmYm5HcEs4MA?oc=5",
+        "source": "Rádio Tropical FM 99.1",
+        "publishedAt": "2026-12-16T10:52:00.000Z",
+        "summary": "Obras-primas europeias do Museu de História da Arte de Viena ganham vida nas Art TVs da Samsung Rádio Tropical FM 99.1",
         "image": null,
         "topics": [
           "historia"
         ],
-        "score": 3.33,
+        "score": 4.02,
+        "relevance": 5
+      },
+      {
+        "title": "Enredo e Samba: Unidos da Tijuca leva história do sertão nordestino para a Sapucaí",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbXI2U3M0MzRSQzFxd2s5T3VocUNmRDk0UmVFeGhhck9Sd2FtN3NORWltUzVJRzVPT1FhdFJQZGlqSHFkdHBjSC1kX3RyMnBWSEp1M2ROYnBYOWcybmxLLXVvZXk0WDZEZUlFNEdIbk01b3RTbEo4cFZPYVlzYmxJSTlvSm9wNUF6SUkwS2w4ZC1yS2tlLTRWcER2Ujd2MnlLTF9PMkh3U1NYOGJhQ2lqN0lQU241YmxqV2M2UWtteE0zUENaekNqendUVXN5Mk1YWGdnMGdid2JJcXhzVmfSAewBQVVfeXFMTmx4dkUwV3VLNGpxeWFid25vdVIwQlRCY2xwX1ZDZHFzdXlNaDh4SmJRdkFLSVF6eVlUQUwyckR3WnBQaWJUMnBwX2pwRk56MHhnV3JjaGhoT0tSd3lZcHl6dE1ybWMyRkQwLVBOcHlZZlg0ZHA1VWhzNTZlRk5ZTHd6OF9tRi1mNWZTN1dVUXBUTDdHVFJNckdGcm5UTExRS3ltaml3MU9IV0ZGeC12RFJjLTltVWpOU0h4alVQNncxNFdiZHNGWXFTTXZoVGt1NDdVLW5TNHNKYWRKRS1ETmE3cmNOQ1I3NldTNVY?oc=5",
+        "source": "G1",
+        "publishedAt": "2026-12-16T16:06:31.000Z",
+        "summary": "Enredo e Samba: Unidos da Tijuca leva história do sertão nordestino para a Sapucaí G1",
+        "image": null,
+        "topics": [
+          "historia"
+        ],
+        "score": 3.93,
         "relevance": 4
       }
     ],
     "geopolitica": [
       {
-        "title": "Trump diz que amizade com Putin é 'positiva' e sugere que evitou '3ª guerra mundial'",
-        "link": "https://g1.globo.com/mundo/noticia/2026/12/15/trump-diz-que-amizade-com-putin-e-positiva-e-sugere-que-ela-evitou-3a-guerra-mundial.ghtml",
+        "title": "Zelensky diz que renunciaria se Rússia acabar com a guerra e que EUA estão ajudando Putin a se salvar politicamente",
+        "link": "https://g1.globo.com/mundo/noticia/2026/12/16/zelensky-renunciaria-se-russia-acabar-com-guerra-eua-estao-ajudando-putin-a-se-salvar.ghtml",
         "source": "G1 Mundo",
-        "publishedAt": "2026-12-15T22:35:57.000Z",
-        "summary": "O presidente da Rússia, Vladimir Putin, e o presidente dos EUA, Donald Trump, participam de uma reunião à margem da Cúpula de Líderes da Cooperação Econômica Ásia-Pacífico (APEC) em Shenzhen, província de Guangdong, China, em 19 de novembro",
-        "image": "https://s2-g1.glbimg.com/L_pJQ0rHjA0t4bMXTcoyk86zVgk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/Z/3pdzfLSLmIeOFpcQZqKQ/2026-11-19t063335z-716716344-rc2uqoaw5dg3-rtrmadp-3-apec-summit-usa-russia.jpg",
-        "topics": [
-          "geopolitica",
-          "historia"
-        ],
-        "score": 8.29,
-        "relevance": 10.8
-      },
-      {
-        "title": "Governo Lula diz não reconhecer declaração do G20 e afirma que gestão Trump omitiu 'temas relevantes'",
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQY1JBSnRQZTVmM29sVHdYMmhwZi1vZUtqc2FRSkhzYlZnM2VvdW42UWN3QjVmY18wRjNLOGItU0Vaa1YtWHFQa04tYVJLZVpRSGlWY2Fab0x3RE55Und1c0x2UGNtejc2bktwRktXNjY1NGZyT01Qb3VnZklNR0t2dXZvWko2TlljWE03S0N6b2tFTlJxQ1M0WFRkX3ZsVnEwajhIYVZta0FQdmE2YVJNNkdfLVlwVVNuX3JQcGs3MU1uaUFBVnV1RkR4RVJWNFhWaFp2OUJEWmpJQXl6NjRLMzdVZDJzSVNpMzhVVU0wa9IB_gFBVV95cUxQempSS2NQOUJYbE4yTmFwWUw0X0FtZzV4UDc0ZXE0ams5R1pzMG40ZWdQMmI0amZkYzBJVnJfVmt3SzNRWDZBY2ZtNUUxQ3pXZXZfRGptNk56LVRaLVROS3NYa0lvLWZHYW9HSUlCVTJKVDZJeWhScmNmQzVMb1RjSE5sTkFRZnNCaC1oeGVnX09iU0tUV3piMHRqc3pfdzFjMnNuNEhoWGpVeFBaa0FBd2NJWkxoaVpVUWhLWUNFbENPZ0FfTDRWY1hlYng1Y1pJVjJqQkthQV95Ml8wZkhmSzE3a2gxY0ZxUW8zMW1QOEV1RjJac0lIZzNjenBxZw?oc=5",
-        "source": "O GLOBO",
-        "publishedAt": "2026-12-15T23:48:11.000Z",
-        "summary": "Governo Lula diz não reconhecer declaração do G20 e afirma que gestão Trump omitiu 'temas relevantes' O GLOBO",
-        "image": "https://s2-g1.glbimg.com/6hnH_kpv85lXI70v8ZFIVsVxyqM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/J/wyUssoTLqorfaApg2gRA/2026-12-14t160153z-1886106339-rc2r7pa9swbt-rtrmadp-3-g20-summit.jpg",
-        "topics": [
-          "negocios",
-          "geopolitica"
-        ],
-        "score": 7.56,
-        "relevance": 9.4
-      },
-      {
-        "title": "Fotos de Elon Musk, Marco Rubio e vice de Trump em conversa descontraída com ministro de Putin durante G20 viralizam",
-        "link": "https://g1.globo.com/mundo/noticia/2026/12/16/fotos-de-elon-musk-marco-rubio-e-vice-de-trump-em-conversa-descontraida-com-ministro-de-putin-durante-g20-viralizam.ghtml",
-        "source": "G1 Mundo",
-        "publishedAt": "2026-12-16T04:00:00.000Z",
-        "summary": "Ministro das Relações Exteriores da Rússia, Serguei Lavrov (à esquerda) em conversa informal com o secretário de Estado dos EUA, Marco Rubio (centro) e o vice-presidente dos EUA, JD Vance (à direita) Maria Zakharova/Ministério das Relações ",
-        "image": "https://s2-g1.glbimg.com/TDoE7xYHUn20-Ng1v9gIPMuj8T8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/0/aSnbooRBC1ZFBIS9yOBg/lavrov-1.jpg",
+        "publishedAt": "2026-12-16T12:49:19.000Z",
+        "summary": "G20: Daniel Sousa diz que Trump tenta 'pressionar' presidente ucraniano O presidente da Ucrânia, Volodymyr Zelensky, disse que estaria disposto a renunciar ao cargo e não disputar a reeleição se isso significasse que a Rússia encerraria a g",
+        "image": "https://s2-g1.glbimg.com/XsFqBYkMYLxWDnc-seviHxULVUo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/B/wrjuAHSpydjL1GltFVhA/2026-12-15t191705z-2000227003-rc2g8pa2srmo-rtrmadp-3-ukraine-crisis-zelenskiy.jpg",
         "topics": [
           "geopolitica"
         ],
-        "score": 7,
-        "relevance": 7.4
+        "score": 8.66,
+        "relevance": 10
       },
       {
-        "title": "Acabou a química? Os sinais que mostram o distanciamento entre Lula e Trump na cúpula do G20",
-        "link": "https://g1.globo.com/mundo/noticia/2026/12/16/os-sinais-que-mostram-o-distanciamento-entre-lula-e-trump-na-cupula-do-g20.ghtml",
-        "source": "G1 Mundo",
-        "publishedAt": "2026-12-16T03:00:01.000Z",
-        "summary": "G20 termina sem consenso sobre declaração final; Brasil não assinou dos EUA A cúpula do G20 terminou nesta terça-feira (15), nos Estados Unidos, com o Brasil como único país que não assinou a declaração divulgada pela Casa Branca. O encontr",
-        "image": "https://s2-g1.glbimg.com/aiCvP8PBmx871Ecp8J_qKuF2MAU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/x/AopKftRvueEZPhFJNokw/afp-20261214-e2gy842-v1-midres-776603215.jpg",
+        "title": "Primeira-ministra italiana entrega desenho da filha, fã de K-pop, a líderes da Coreia do Sul e do Japão no G20",
+        "link": "https://g1.globo.com/mundo/noticia/2026/12/16/primeira-ministra-italiana-entrega-desenho-da-filha-fa-de-k-pop-a-lideres-da-coreia-do-sul-e-do-japao.ghtml",
+        "source": "G1",
+        "publishedAt": "2026-12-16T15:18:11.000Z",
+        "summary": "Giorgia Meloni entrega desenho da filha fã de K-pop a líderes da Coreia e Japão A primeira-ministra da Itália, Giorgia Meloni, entregou desenhos feitos pela filha ao presidente da Coreia do Sul, Lee Jae-myung, e à primeira-ministra do Japão",
+        "image": "https://s2-g1.glbimg.com/SsoMW1J1spYzxUzde7cXpHptk_c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/V/jFOhQSQyAno0Bpc5By1w/bombou-no-g1-2024-3-.png",
         "topics": [
-          "geopolitica",
-          "negocios"
+          "geopolitica"
         ],
-        "score": 6.91,
-        "relevance": 7.6
+        "score": 6.86,
+        "relevance": 7.2
       },
       {
-        "title": "Declaração do G20 não menciona guerra entre Ucrânia e Rússia; cúpula teve embate entre Putin e europeus",
-        "link": "https://g1.globo.com/mundo/noticia/2026/12/15/declaracao-final-do-g20-nao-menciona-guerra-entre-ucrania-e-russia.ghtml",
+        "title": "Governo Trump planeja enviar centenas de tropas a Cuba para exercícios militares, diz imprensa dos EUA",
+        "link": "https://g1.globo.com/mundo/noticia/2026/12/16/governo-trump-planeja-enviar-tropas-cuba-exercicios-militares-diz-imprensa-eua.ghtml",
         "source": "G1 Mundo",
-        "publishedAt": "2026-12-15T20:18:55.000Z",
-        "summary": "Brasil não assina declaração final do G20 A declaração do G20, divulgada pelos EUA após o final da cúpula nesta terça-feira (15), não menciona a guerra entre a Rússia e a Ucrânia. Ainda assim, o conflito, que já dura quase cinco anos, ocupo",
-        "image": "https://s2-g1.glbimg.com/FfqJpd0ZKcy9hpJFOrRMzJ-tfT0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/e/nRdHLRTIqgvw94BYGN7g/2026-12-14t160649z-1407493055-rc2r7pakrzyf-rtrmadp-3-g20-summit-1-.jpg",
+        "publishedAt": "2026-12-16T11:05:40.000Z",
+        "summary": "Tropas do Exército dos Estados Unidos da força permanente da Baía de Guantánamo, em Cuba, realizam exercícios de combate na base naval de Guantánamo em novembro de 2026. Jaimee Perez/Exército dos EUA O governo Trump está planejando enviar c",
+        "image": "https://s2-g1.glbimg.com/X_DJW8CE0fXDSOz8mgnAaPjD5lE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/G/mqiPQ2Q9umFV1J22qgqA/design-sem-nome-2026-12-16t075822.536.jpg",
         "topics": [
-          "geopolitica",
-          "negocios"
+          "geopolitica"
         ],
-        "score": 6.89,
-        "relevance": 9.8
+        "score": 6.65,
+        "relevance": 8.2
       },
       {
-        "title": "Trump ignora Brasil ao comentar parceria brasileira com México e Canadá e critica países vizinhos",
-        "link": "https://g1.globo.com/mundo/noticia/2026/12/15/trump-fala-apos-encerramento-da-cupula-o-g20.ghtml",
+        "title": "Embaixador da Palestina defende diálogo e cobra solução duradoura para o conflito no Oriente Médio",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeWVZeXJlYlFDd2o3RG5QOFNCMzh6cmRWQUpsdFdiWDJrYU91NmRrWWZmRExMOElna0VvMlFBWW5kRVFxM1kwVDMtMFk4MFpiQTV5MUxFaG14WDNvQmhyV1NFOS1CUFBTZVlkNXdxbW13OEdHMFdHX0IxX0drWWFEMEg5Zi0xZ2RpaXNaNzNRVjNEVXRHTTlfejc4Q0dVWV92V1lfNWU1dE1FeDFMUjBUeWxDa2pITl9DUTZJcm10aklmYS1jdXhWYnIxWDNGWjN6MnZmU3Bsb1k?oc=5",
+        "source": "Diplomacia Business",
+        "publishedAt": "2026-12-16T08:00:19.000Z",
+        "summary": "Embaixador da Palestina defende diálogo e cobra solução duradoura para o conflito no Oriente Médio Diplomacia Business",
+        "image": null,
+        "topics": [
+          "geopolitica"
+        ],
+        "score": 6.04,
+        "relevance": 8.4
+      },
+      {
+        "title": "Coreia do Norte dispara mísseis balísticos pela 3ª vez em uma semana, diz Coreia do Sul",
+        "link": "https://g1.globo.com/mundo/noticia/2026/12/16/coreia-do-norte-dispara-misseis-balisticos-3a-vez-em-uma-semana.ghtml",
         "source": "G1 Mundo",
-        "publishedAt": "2026-12-15T22:05:58.000Z",
-        "summary": "Guga Chacra: Brasil busca atrito com os EUA ao ficar de fora de declaração do G20 O presidente dos Estados Unidos, Donald Trump, não comentou a participação do Brasil na nova parceria comercial e de combate ao crime anunciada com México e C",
-        "image": "https://s2-g1.glbimg.com/TR-lPr5yAZQlrASglniXe_PMagY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/B/rmBXTeS2WzvxqA63u08A/2026-12-14t162633z-224937782-rc2s7pagmheq-rtrmadp-3-g20-summit.jpg",
+        "publishedAt": "2026-12-16T09:15:26.000Z",
+        "summary": "Presidente da Coreia do Norte, Kim Jong-un, visita instalação de enriquecimento de urânio e pesquisa nuclear em imagem publicada pela mídia norte-coreana em 26 de novembro de 2026. KCNA via REUTERS A Coreia do Norte lançou vários projéteis ",
+        "image": "https://s2-g1.glbimg.com/Cml3olskj6kSoG3v6I3CfS1_V5c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/B/A1MpLfRpafDpZWFgn5JQ/captura-de-tela-2026-11-26-082157.png",
+        "topics": [
+          "geopolitica"
+        ],
+        "score": 6.04,
+        "relevance": 8
+      },
+      {
+        "title": "O que a Rússia alega contra os brasileiros presos envolvidos em disputa diplomática por suposto espião",
+        "link": "https://g1.globo.com/mundo/noticia/2026/12/16/o-que-a-russia-alega-contra-os-brasileiros-presos-envolvidos-em-disputa-diplomatica-por-suposto-espiao.ghtml",
+        "source": "G1 Mundo",
+        "publishedAt": "2026-12-16T11:52:29.000Z",
+        "summary": "Sergey Cherkasov é apontado pelo FBI e pela Polícia Federal como um suposto agente de inteligência russo que usava identidade brasileira para se disfarçar Reprodução Além da jogadora de futebol de areia Letícia Villar, cujo apelo ao preside",
+        "image": "https://s2-g1.glbimg.com/bXRryGLEhvEfQUboyITg4759Mps=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/X/O0B8ppR4SBA6B7MATYmg/novo-projeto-8-.jpg",
         "topics": [
           "geopolitica",
-          "negocios"
+          "medicina"
         ],
-        "score": 5.87,
-        "relevance": 7.8
+        "score": 6.01,
+        "relevance": 7.2
       }
     ],
     "negocios": [
       {
-        "title": "Dólar tem leve queda e fecha a R$ 5,77 com foco em ata do Copom, G20 e novos dados dos EUA; Ibovespa recua",
-        "link": "https://g1.globo.com/economia/noticia/2026/12/15/dolar-ibovespa.ghtml",
-        "source": "G1 Economia",
-        "publishedAt": "2026-12-15T12:00:11.000Z",
-        "summary": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força ",
-        "image": "https://s2-g1.glbimg.com/en-e3pXXYmmv5grpZimBQ0X1DaM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/R/L/9pGXOhQjWMbLFeAbXt6w/2025-01-22t173936z-1-lynxnpel0l0qj-rtroptp-4-fluxo-cambial-semanal.jpg",
+        "title": "Dólar oscila, de olho em dados econômicos e quadro fiscal; Ibovespa sobe",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ucjZtQ2hHWkJpYTM4QWNCVWpGQjlmOFZISURtWUxKUzg4MUJ4QXJyMG9vZG1LMEY3VUNuTDdBdXlsb252Y0FhSWFVTUIwa3duTUotVWVNUG1HY3BwVi0yZ0xuNlNmaWc2TUVTcEpXUGlYcEZma3dUcNIBhwFBVV95cUxQblMwNXNFWVhvQjFBWmlvNUpIUE9DN2pOelJpVnFTRkk2R0VsMlpSNmFqV1VZNVU2eDBFNGZNeE4yQlRIbDl6M3hMVU16SnBhZXNNSVVjMkRReFRCTU9lS2lPV3hPRFFyTWptWC1PY3VkREpuYnNnWkt4ZnNyREtwRkcyVGpZbjQ?oc=5",
+        "source": "G1",
+        "publishedAt": "2026-12-16T12:00:00.000Z",
+        "summary": "Dólar oscila, de olho em dados econômicos e quadro fiscal; Ibovespa sobe G1",
+        "image": "https://s2-g1.glbimg.com/WWDRGDMxGNQZCy9ypuF1ackcQ90=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/a/S/u3TO0vRgyBsplTZYCmeA/2025-02-04t203004z-2-lynxmpel130tf-rtroptp-4-usa-trump-migration-colombia.jpg",
         "topics": [
           "negocios",
           "geopolitica"
         ],
-        "score": 8.58,
-        "relevance": 16.8
+        "score": 12.76,
+        "relevance": 15.2
       },
       {
-        "title": "Senado aprova projeto que endurece regras para empresas de criptomoedas no Brasil",
-        "link": "https://g1.globo.com/politica/noticia/2026/12/16/senado-aprova-projeto-que-endurece-regras-para-empresas-de-criptomoedas-no-brasil.ghtml",
+        "title": "Governo sanciona lei que taxa big techs, aumenta imposto sobre bancos e acaba com isenção de investimentos",
+        "link": "https://g1.globo.com/politica/noticia/2026/12/16/governo-sanciona-lei-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-acaba-com-isencao-de-investimentos.ghtml",
         "source": "G1 Economia",
-        "publishedAt": "2026-12-16T04:36:56.000Z",
-        "summary": "Fachada do Congresso Nacional Saulo Cruz/Agência Senado O Senado aprovou nesta terça-feira (15) um projeto com regras mais rígidas para corretoras e plataformas que negociam criptomoedas, como o bitcoin, no Brasil. O texto seguirá para sanç",
-        "image": "https://s2-g1.glbimg.com/30ozbkRyRhoJjbg5NDU-vQnjq-o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/w/yyaOkAQW25DRCNEHnA6Q/55151361284-ed773cbdf3-k.jpg",
+        "publishedAt": "2026-12-16T12:15:45.000Z",
+        "summary": "Entenda como vai funcionar o imposto sobre as big techs O governo federal sancionou, sem vetos, a lei que cria uma tributação para grandes empresas de tecnologia, as chamadas big techs, aumenta a contribuição de bancos e estabelece novas re",
+        "image": "https://s2-g1.glbimg.com/RMYHYQecnvmJGjuklpx8e0_hbPc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/Y/FH1J3kT6issrgIU6S8uQ/globo-canal-4-20261203-2000-frame-83861.jpeg",
         "topics": [
           "negocios"
         ],
-        "score": 8.32,
+        "score": 8.99,
+        "relevance": 10.6
+      },
+      {
+        "title": "Economia do ES deve crescer 4,1% em 2026, impulsionada pela indústria, mas ritmo deve desacelerar em 2027",
+        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPLWFVLTJQLWdFaE5hT2NHWVRLZ1kwTXl4N1JPaC1EMDJMNnVkbThNNlcxN2VJcU9BSzZJaVNyekFIbm1hZG9IOG9UcnhfUDFoNU5jdkU0RnRvdUtTcEh0eHFER3d5ZmlMNThoeEhVQ0dIVjcyY2xMMmJrUVlIaFhhR3p1bWozaFlHU3JsWVNIaDR4Q0I2RGtOWHBnN0ZVSXJGNVRkMHpDM2NQbkd1ODFtTWdaN29BczRQSUxnZmM0bW9GY3JIdm9nS2xyYU9lbUNmc250UjNZX1JKX1VSYl9RSkotcUs0Z1BMUmxYcXE3a2JUTGRVYmh6eGJ2Y0VPY0N1RGfSAZACQVVfeXFMTVo1RHpMRDJlNVhhWk4zbVk1b1Rpakhrb2NzbEEySnZKYWNWUEl2UE5oWm1fcDlVai1samE5SlZKTHRNaG9heWJVM2RvbU5SZmt5VEVwcmJJcVlVZEdUMmtPUkpNVGVIVmJrQ3RweGY0WXlwSnNKNzlvUE9zTjBiYnF2ZmFVMG1qd3hfQkVzTTgwUDYwbFZMdjUtN29qRmt0VGRIZEltRjdkSGstYndNdW16WVE1MnJmUzJnWTBDYUl6Nm12R1N5elNmS0RVdTM2UERHellVS1VlZ1hQaWt0VmlZaTVxODZJa2c4RHdoVzBpR2FIYjFVaTAzU1o0cE54QlZrV0xjRW5zUmlMS2dIblE?oc=5",
+        "source": "G1",
+        "publishedAt": "2026-12-16T13:15:53.000Z",
+        "summary": "Economia do ES deve crescer 4,1% em 2026, impulsionada pela indústria, mas ritmo deve desacelerar em 2027 G1",
+        "image": "https://s2-g1.glbimg.com/8N-cJN_UjBiHEyv_9_Xyz8VsTZ0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/1/KNEfcHQs6XmtSMRM86dw/thumb-videos-g1-3-.jpg",
+        "topics": [
+          "negocios"
+        ],
+        "score": 8.81,
+        "relevance": 10
+      },
+      {
+        "title": "Governo sanciona taxação sobre big techs: entenda o que pode mudar para usuários e consumidores",
+        "link": "https://g1.globo.com/tecnologia/noticia/2026/12/16/governo-sanciona-imposto-sobre-big-techs-entenda-o-que-pode-mudar-para-usuarios-e-consumidores.ghtml",
+        "source": "G1 Economia",
+        "publishedAt": "2026-12-16T13:18:55.000Z",
+        "summary": "Entenda como vai funcionar o imposto sobre as big techs O governo federal sancionou a lei que cria um tributo sobre grandes empresas de tecnologia, conhecidas como big techs. A medida pode afetar os preços de produtos e serviços oferecidos ",
+        "image": "https://s2-g1.glbimg.com/Djb8YU5lPdYlFreQypzwnK3p1nU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/u/BX8UdtTtAlJKU3ABz8Kg/globo-canal-4-20260914-2000-frame-166990.jpeg",
+        "topics": [
+          "negocios",
+          "geopolitica"
+        ],
+        "score": 7.59,
         "relevance": 8.6
       },
       {
-        "title": "Novas contratações, mais custos e funcionários mais satisfeitos: as experiências de empresas que já adotaram a 5x2",
-        "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/16/novas-contratacoes-mais-custos-e-funcionarios-mais-satisfeitos-as-experiencias-de-empresas-que-ja-adotaram-a-5x2.ghtml",
-        "source": "G1 Economia",
-        "publishedAt": "2026-12-16T03:00:00.000Z",
-        "summary": "STF forma maioria para manter início da escala 5x2 nesta quarta-feira (16) No Palácio Tangará, hotel de luxo em São Paulo, uma experiência que ainda gera desconfiança em boa parte do empresariado já é realidade há mais de um ano. Desde sete",
-        "image": "https://s2-g1.glbimg.com/U2i-ZGXggppSv5B8OR_2ActFtHg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/U/PrTEmEQ4S6UoFPcBevZQ/palacio-tangara-hero-image.jpg",
+        "title": "Seria 'mesquinharia' mexer em vale-refeição com fim da escala 6x1, diz ministro do Trabalho",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOWtBUm1LakIzSmlaWGJkMTJ2ejlJcVZzalVGZ1I1ZU9Zb2pWdlNSdXNtbWlIRGNud2k3QWxpRV8zZEJDV0RTb2VwVnBkT1lmUElMOGJGM3RsZHBKMmZzZFVBUUNHRTZWZVRFcVd3M0xucHRFVC1GRTk1UnlIdXFFWkJ2SC00eWNNUkV2VXVfaEFpVk5VVGE5X3ZsRk9GQm8yd2t5ZTFSX3NQNzdCVFpoZG5PZmZMVG9TUnZoUkxpc0hPUnBqOTRWUzZNejZRT3Y4YmNPZVMwbw?oc=5",
+        "source": "Folha de S.Paulo",
+        "publishedAt": "2026-12-16T14:35:00.000Z",
+        "summary": "Seria 'mesquinharia' mexer em vale-refeição com fim da escala 6x1, diz ministro do Trabalho Folha de S.Paulo",
+        "image": "https://s2-g1.glbimg.com/uT-w_OVKHKMqiTqk_yhO-ZmWSDQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/4/yoJqeUQae4kwmAa6tkzA/fotojet-32-.jpg",
         "topics": [
           "negocios"
         ],
-        "score": 7.64,
-        "relevance": 8.4
+        "score": 6.86,
+        "relevance": 7.4
       },
       {
-        "title": "Governo Lula diz não reconhecer declaração do G20 e afirma que gestão Trump omitiu 'temas relevantes'",
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQY1JBSnRQZTVmM29sVHdYMmhwZi1vZUtqc2FRSkhzYlZnM2VvdW42UWN3QjVmY18wRjNLOGItU0Vaa1YtWHFQa04tYVJLZVpRSGlWY2Fab0x3RE55Und1c0x2UGNtejc2bktwRktXNjY1NGZyT01Qb3VnZklNR0t2dXZvWko2TlljWE03S0N6b2tFTlJxQ1M0WFRkX3ZsVnEwajhIYVZta0FQdmE2YVJNNkdfLVlwVVNuX3JQcGs3MU1uaUFBVnV1RkR4RVJWNFhWaFp2OUJEWmpJQXl6NjRLMzdVZDJzSVNpMzhVVU0wa9IB_gFBVV95cUxQempSS2NQOUJYbE4yTmFwWUw0X0FtZzV4UDc0ZXE0ams5R1pzMG40ZWdQMmI0amZkYzBJVnJfVmt3SzNRWDZBY2ZtNUUxQ3pXZXZfRGptNk56LVRaLVROS3NYa0lvLWZHYW9HSUlCVTJKVDZJeWhScmNmQzVMb1RjSE5sTkFRZnNCaC1oeGVnX09iU0tUV3piMHRqc3pfdzFjMnNuNEhoWGpVeFBaa0FBd2NJWkxoaVpVUWhLWUNFbENPZ0FfTDRWY1hlYng1Y1pJVjJqQkthQV95Ml8wZkhmSzE3a2gxY0ZxUW8zMW1QOEV1RjJac0lIZzNjenBxZw?oc=5",
-        "source": "O GLOBO",
-        "publishedAt": "2026-12-15T23:48:11.000Z",
-        "summary": "Governo Lula diz não reconhecer declaração do G20 e afirma que gestão Trump omitiu 'temas relevantes' O GLOBO",
-        "image": "https://s2-g1.glbimg.com/6hnH_kpv85lXI70v8ZFIVsVxyqM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/J/wyUssoTLqorfaApg2gRA/2026-12-14t160153z-1886106339-rc2r7pa9swbt-rtrmadp-3-g20-summit.jpg",
-        "topics": [
-          "negocios",
-          "geopolitica"
-        ],
-        "score": 7.56,
-        "relevance": 9.4
-      },
-      {
-        "title": "Empresas ampliam atuação institucional com apoio da inteligência artificial",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSnZIdnZvWTBrd2VtZlZmclA4VXkzUkp0clJ5cFVkN21yQ3NSNEpfZ1dySkYxSEN0ZncxVmFMZTJSeHZvYkZhVUJaUEdQRE16b3ViYUF3Q1hyRDk3VFRjNzNCUXNlRFhpWVU4TVhybm14SEdNdkw0dkJMOWZPTk9JTVNheFpUekdrS3JjYzFQVzgzMlR6X0hPLUZ3RnUxS2pwUHBQQmtEUTZianNla200dG9FMHRrNkRoX0JIVA?oc=5",
-        "source": "Portal Revista Kdea 360",
-        "publishedAt": "2026-12-16T05:07:09.000Z",
-        "summary": "Empresas ampliam atuação institucional com apoio da inteligência artificial Portal Revista Kdea 360",
+        "title": "Projeto propõe incentivos para startups e empresas de tecnologia na Paraíba",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNUxOcm5MU2lVWG5UQkVaYVl3Z01WZ216eGc1Z2RvNTJKUUliUjlyZFl5NFhBVjlBVENKTHl3Tk54c1d3VFFKdHdUNEZiUlNfUGJONy1JZngzY0JGdFUza3FTWkVMV0JkZko5OWQ4ZUVZZmRadWJldEVwRWkxdVZDd3VoYWwzN0NRbXRuSzJlemptQkhpSVlvSUoxM3pCSXRD?oc=5",
+        "source": "83 Agora",
+        "publishedAt": "2026-12-16T15:54:09.000Z",
+        "summary": "Projeto propõe incentivos para startups e empresas de tecnologia na Paraíba 83 Agora",
         "image": null,
         "topics": [
           "negocios"
         ],
-        "score": 6.91,
+        "score": 6.83,
         "relevance": 7
-      },
-      {
-        "title": "Escala 5x2 começa a valer nesta quarta-feira (16); veja o que muda para trabalhadores e empregadores",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY1E0NkhrQVQzOG01ZXgzSzAtS0J0RU9uTWZQek1qNjNQT1hGNUVjdGtIT1p6NnpqUmVjUm00SE9yMVNLb0JOQ1F0eGlQSHRQOTVScUNUNTRVaVRuRm1LU240QjU2blZCcmpkTWlISWo3a0JDaGxwQ0ttTm5yZXhtZmxFLTAxRE5TN1ZTanBMZ2tmZmd4a25qa2VVVHZWb3VzVUFvSkpHRGxweVZ2c1ZpejVHSGY5ajJwNDA0dWQ3Yk5HSzg?oc=5",
-        "source": "Folha de S.Paulo",
-        "publishedAt": "2026-12-16T02:11:00.000Z",
-        "summary": "Escala 5x2 começa a valer nesta quarta-feira (16); veja o que muda para trabalhadores e empregadores Folha de S.Paulo",
-        "image": "https://s2-g1.glbimg.com/Bnyow52Z0dfzNo8M1IaOPTsrhyg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/V/Fwjfm0T9OvR0HxrnDBfA/whatsapp-image-2026-12-08-at-17.23.25-1-.jpeg",
-        "topics": [
-          "negocios"
-        ],
-        "score": 6.52,
-        "relevance": 7.4
       }
     ],
     "filosofia": [
       {
-        "title": "Frase do dia do Estoicismo: 'Comparar a sua vida com a dos outros só faz você esquecer o que já conquistou' - reflexão inspirada em Marco Aurélio",
-        "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPdndSeVJHRHdMS1E3akVOR1ozY1IyTTRpS0h3QnNIbE90LVQ5YXFRb3l5RmhOdkY2U2NFeUpxbGFBQ1FNbFFJV1BINUdweVE5Y0dCQzRWQURYV3d5RTE4bG1OeWktRmZ2eEVNRmpURUNtVU5ublFzY3RuaWI2MksyZnR4azN3R0tRWmktbHlBY1ZKSHVMY3BpTnE3WmdmcTFuS1k3WkpfTUEyMHd3UlgzaFZ1X2NnU1M5UXJwcEwtQjJ3TjhQYmc3ZE0wb29ZQnNjN1VXVHlfSl9MNkdQUTBzdGExWXhsSmQxUWNDeC01aU5SdUVfZmU0LURGRzhYY3R3dWFMd0pXSlZMWVNnNGRhMXY1YTVVRzdL?oc=5",
-        "source": "Jornal Correio",
-        "publishedAt": "2026-12-16T04:00:00.000Z",
-        "summary": "Frase do dia do Estoicismo: 'Comparar a sua vida com a dos outros só faz você esquecer o que já conquistou' - reflexão inspirada em Marco Aurélio Jornal Correio",
+        "title": "O Comitê do Partido do Comitê Popular da cidade de Bac Ninh está implementando um programa temático para todo o mandato sobre o estudo e a prática dos pensamentos, da ética, dos métodos e do estilo de Ho Chi Minh.",
+        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWXRCLWVNdDVUVkJzLXd1WTV5S1drUU1hWWZSaVlfbU5sYlMtT2Rndmc3Uml5QjRiWEhCTFVlclN2UTFJTzgzdGJ1V0JPTlJHZ1dBWnFubGFUd1FTam50OWxVRnBKS2xGZUtjSnh6UmlZX05HSW9pYnYzNzM4Qm9TN0oyNmE0Nm5mNFhFWkFhRjJhSlFWXzc5WEFzMUdhcGloZ3NWaG5NLVQ5amVfV1lQSGpBWlU5NjhXcUdpOWlqOXdXMjFfclpxc2pZTFZXdm5idHYyYzZGa1F6YmlGdTZDMF9xUFlQdGR3UDFNaVJkUkw2bzA?oc=5",
+        "source": "Vietnam.vn",
+        "publishedAt": "2026-12-16T09:28:38.000Z",
+        "summary": "O Comitê do Partido do Comitê Popular da cidade de Bac Ninh está implementando um programa temático para todo o mandato sobre o estudo e a prática dos pensamentos, da ética, dos métodos e do estilo de Ho Chi Minh. Vietnam.vn",
         "image": null,
         "topics": [
           "filosofia"
         ],
-        "score": 3.78,
+        "score": 3.81,
+        "relevance": 5
+      },
+      {
+        "title": "Renato planeja mudança de filosofia na forma de jogar do Grêmio em 2027",
+        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQR18zdDQ1RmMzWWtveGliZHlJdlpCODQzQzJsY0pIcjE5Sl9yanY5bmFnU01nWDdxM3E3aW5kcnpsMmJDblptckxqbGVZRnVOMF8waEEzWXRpRmpwUzlET2xkM2VvdkxhX3lsME1hUF93NGo0NjhETzRoYkFPS3Y0WFF0ajBMU3lHblhFbncxN0kzUURZMHF3YVBEZ1VRZUZBWGZMTmVKc1VRMVZtX0pPUVdWdDdrZFhYWHN6dVJlRWlCVXZjX2hXd2dRVGdCMzc1YUZuZ3ctYVRnTDBLbVhKNGlQbXVYSlB0UWozV3l0WHU2RUlHWXVmY1pn?oc=5",
+        "source": "GZH",
+        "publishedAt": "2026-12-16T14:03:45.000Z",
+        "summary": "Renato planeja mudança de filosofia na forma de jogar do Grêmio em 2027 GZH",
+        "image": null,
+        "topics": [
+          "filosofia"
+        ],
+        "score": 3.63,
+        "relevance": 4
+      },
+      {
+        "title": "Faculdade Dom Luciano Mendes celebra a colação de grau da turma de Bacharelado em Filosofia 2026",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT3YwVzNxVEotRDhEcmhqdnZXZEk3M0VwM0IxeDFxNTNVNVhYTWFnWUJncEw3N3ZyQm93emFBbW8talZBSVVIMHZwOGtRTlJGbVJGbnVMdU1TVXEtR1NwYUVKWjlWWHhZWC1Ca1hPdFB4UUhwZUNnQzFJd0JTRWJqVzhMUGR3T3A4N1BKckpIMEdMZ0NVQkRKdEFCTE9XekFKVTVaazZJTXNGTHc2S2lPMTU4Zw?oc=5",
+        "source": "Arquidiocese de Mariana",
+        "publishedAt": "2026-12-16T13:06:58.000Z",
+        "summary": "Faculdade Dom Luciano Mendes celebra a colação de grau da turma de Bacharelado em Filosofia 2026 Arquidiocese de Mariana",
+        "image": null,
+        "topics": [
+          "filosofia"
+        ],
+        "score": 3.5,
+        "relevance": 4
+      },
+      {
+        "title": "A Faculdade de Filosofia e Ciências Sociais organiza uma conferência de demonstração de ensino que conecta teoria e prática.",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc1gtRjVES0lYTEdJdDdncVRqVnNvY2xjcTQtTl84RTBKRWNaT0RCSDZPSElIeGRTamJzQmR4QkloZTF2clBsVlludnN6UW5TYkd1aFFuX0h2Z29PQzZmaWtxbnk3bEg1b3JvUkpUQ09TLTBjLWxBZ0NSRUs4eTRSYV9vME9RTC1DcmNaNjZyeTU5RlhiSm5vUDVDM3dBcXNxRWljdW5raEJJRWhFSkY2UmFPZw?oc=5",
+        "source": "Vietnam.vn",
+        "publishedAt": "2026-12-16T10:43:46.000Z",
+        "summary": "A Faculdade de Filosofia e Ciências Sociais organiza uma conferência de demonstração de ensino que conecta teoria e prática. Vietnam.vn",
+        "image": null,
+        "topics": [
+          "filosofia"
+        ],
+        "score": 3.2,
         "relevance": 4
       },
       {
@@ -945,7 +973,7 @@
         "topics": [
           "filosofia"
         ],
-        "score": 3.71,
+        "score": 2.42,
         "relevance": 4
       },
       {
@@ -958,206 +986,167 @@
         "topics": [
           "filosofia"
         ],
-        "score": 3.08,
-        "relevance": 4
-      },
-      {
-        "title": "Muito além de \"estudos e práticas\": o que volta ao currículo quando filosofia e sociologia ganham nova carga horária",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wSTZ4ODhsZU10WVpIOGp5VEJhdmpURGtQaHhVaXA1dF82eFV2U28wODNqVnZiaHdHYUlCUTZaRVl5VkRXeXphM2tGd0tzdy1VR1dNVmpDSlZKNWlBYXRMQTQ5c202QWVWOHV1UFVNcGswQQ?oc=5",
-        "source": "PORVIR",
-        "publishedAt": "2026-12-15T21:10:50.000Z",
-        "summary": "Muito além de \"estudos e práticas\": o que volta ao currículo quando filosofia e sociologia ganham nova carga horária PORVIR",
-        "image": null,
-        "topics": [
-          "filosofia"
-        ],
-        "score": 2.91,
-        "relevance": 4
-      },
-      {
-        "title": "PUCPRESS conquista Prêmio ABEU 2026 com obra sobre filosofia moral",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSnFIeWM2VU1aQ1E5NXdSZmlWTUhGRDNNWW81ZVhFN1lTVG44TjUzVWptRVlBR2xqVTdjc1FxQ3ptSk5qbHcwSFhFa19XZFdvcno0eWZSeGt5MGRRelNTdjh0dldfLTNfNXF6VERLTDNMMU9BMXZKcFdKQzdyeUI3RzBHaDNJcHlBMktlNno3d0gzNTV3MFNHS3VEeG5mNTdXRTVkNVdGS2lsQzA?oc=5",
-        "source": "Jornal O candeeiro",
-        "publishedAt": "2026-12-15T13:46:45.000Z",
-        "summary": "PUCPRESS conquista Prêmio ABEU 2026 com obra sobre filosofia moral Jornal O candeeiro",
-        "image": null,
-        "topics": [
-          "filosofia"
-        ],
-        "score": 2.73,
-        "relevance": 5
-      },
-      {
-        "title": "Exposição na ALMT celebra 25 anos do curso de Filosofia da UFMT",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS3U4VjFKNjUzWVQzaXpCLXd0a1FGZ0Z1b1Y2SHMySWJ5T2N3cW1yQTNNVUFPSEFRY2VoY0tUeTVidUwzNmJTcm9qbjFMcG9mTFBTNF9ITlA1cGpiODUzREdfZUZQU04yZWRXNC00X3lpZDM0R2pCMXI4Mk1DR1g4TTNzcE5CM1drYllfb19xSS1ZSEk?oc=5",
-        "source": "PNBONLINE",
-        "publishedAt": "2026-12-15T19:28:00.000Z",
-        "summary": "Exposição na ALMT celebra 25 anos do curso de Filosofia da UFMT PNBONLINE",
-        "image": null,
-        "topics": [
-          "filosofia"
-        ],
-        "score": 2.72,
+        "score": 2.01,
         "relevance": 4
       }
     ],
     "cinema": [
       {
-        "title": "Conheça a iNNova TV: plataforma gratuita reúne mais de 40 canais ao vivo e catálogo de filmes e séries",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY2JkTmdiWHBvNjZYRDlSZFd2QTNuWWJJYkctVlNSbFlZUW9VaHE2dFk1RmdZakhvVGVvd0wzenk5OFh1WHd2ejBXcnpFVUpDM3FmNFU4RXJtbEJENWdSR0FyaHJqMUVCOEJxTXpqcHNMc2VKckNPOHljV2ZrQUhuaUhobUNabWc?oc=5",
-        "source": "O Universo da TV",
-        "publishedAt": "2026-12-16T01:52:00.000Z",
-        "summary": "Conheça a iNNova TV: plataforma gratuita reúne mais de 40 canais ao vivo e catálogo de filmes e séries O Universo da TV",
+        "title": "\"A Terra do Meu Pai\": filme premiado em Cannes e cotado ao Oscar 2027 ganha data de estreia no streaming",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZUhDYUFZZVRqN3liZk5QUmhxS3B2a1FwY09NaEtLcDBJQ1ZSSllRYzRwUUtESk5FcEplNFNqOG94UGlES09hMTdBdnprUXpMTGN4ZEVVZ0RSd2diSjVtcE1iWG9iNHQ2dWlIVWVqZzVkWHN3Zm1YZ3BIbE1TaXgwSnFGQWN4ZG1kcDhYSlZCcmR6NkFIWlNMNU5QbEZxZWhSWGFMeEZ4TjZ0M1lnNGlGVndEUlVlLW9sYmt5ak1STWlacXhVVW9HXzVDNWZ5UXNEQk5YMU9pMGVuNGVTLVhZ?oc=5",
+        "source": "Alô Alô Bahia",
+        "publishedAt": "2026-12-16T16:10:33.000Z",
+        "summary": "\"A Terra do Meu Pai\": filme premiado em Cannes e cotado ao Oscar 2027 ganha data de estreia no streaming Alô Alô Bahia",
         "image": null,
         "topics": [
           "cinema"
         ],
-        "score": 5.22,
-        "relevance": 6
+        "score": 7.88,
+        "relevance": 8
       },
       {
-        "title": "Filhas da Noite | Documentário sobre artistas trans estreia nos cinemas com campanha de meia-entrada",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOFF1WHVnb0RYaDhudF95S2RzTmxZTzZadVAxWE5LekxkRFJSV0E0S2h6Um1lU1psaEV1OW5sVmhKa0RZRzVaZV9GenVBeHJBOWN3RFpMaFJueHAtejhaQkhfMHhBRGRiRUxlbERHVWl3RDZNci1ISlN6XzlZT21FTzY2dFZjVjJybFZnOXZhVk9Cc051MlVHa2FxZlAtaFlnNVF1MWJlVkdNRFkxR2xFcFhoNmlGUHltdU4zOXRDZFhRc28zZ3VkVXNSVWU?oc=5",
-        "source": "jwave.com.br",
-        "publishedAt": "2026-12-16T01:21:22.000Z",
-        "summary": "Filhas da Noite | Documentário sobre artistas trans estreia nos cinemas com campanha de meia-entrada jwave.com.br",
+        "title": "Como a trilha sonora de 'Harry Potter' marcou a história do cinema e o que esperar da série da HBO",
+        "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPQ1NzLTdTWkRRd09GWElOd1FHNUxFZEFXZkwwemw0RlN1bWV0ZXBBRzk1OGFqaldUU3g2cURTMUhCa3N6NktVQ0EzNmJpOEM1U3ZkTEF1T0x1OHFpR2c0emliQ2RSLXlXTDh2aVhyeEpjeUdJQWVLeWU1S0owMlhkSnIxd3pwS2I2SU1qTy04TUlWbzR6MlRtQlp4bzd6V0Q3Y3psa1J4RHlGRFM0VWs3MS0yVTI2cVZjeUZSNW1CTjU3Nk1FZ3B4WWRPbnNUVFRYMGxnM3BlQTg0ZjM5bkdkcjlZS1NkdDJHLWVlUTlsWkJUa25va3dtV09wbXREUWFQdm1paU1iRQ?oc=5",
+        "source": "Terra",
+        "publishedAt": "2026-12-16T15:56:00.000Z",
+        "summary": "Como a trilha sonora de 'Harry Potter' marcou a história do cinema e o que esperar da série da HBO Terra",
         "image": null,
         "topics": [
           "cinema"
         ],
-        "score": 5.12,
-        "relevance": 6
-      },
-      {
-        "title": "Série brasileira Rauls lidera ranking global de produções de língua não inglesa na Netflix",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcmhOQnItSl9LV2RNSHJxbDUwd3Y2VFROWWRBTG4xeG03enpyYThfMWhUN1Z5ZkJrd04zQWlfMW9ZUFgxZl8zOEhPMUE0Tmp4Mjh5RmJ5YWRXTTNSQWdvTGszeF9WSnM1Tkk5UU9wYnpjOTIxX284YWVjTkx6TDR6MWVabFRvUG5Ob042dE1xVVh5RkpYN3pxX0Y4RHpUNlJYQ21SeC1qLTBDbENDclNBcGFRUHBEZlVqUXU3Sm50YVo3YVZMLUJzNWFzbDctM21Fc2FpY3M1MUU3Yk1YSGNxVURfOHpqaGtkSENFbg?oc=5",
-        "source": "Tribuna do Sertão",
-        "publishedAt": "2026-12-16T05:04:30.000Z",
-        "summary": "Série brasileira Rauls lidera ranking global de produções de língua não inglesa na Netflix Tribuna do Sertão",
-        "image": null,
-        "topics": [
-          "cinema"
-        ],
-        "score": 4.93,
-        "relevance": 5
-      },
-      {
-        "title": "Oscar 2027 | 18 Months, de Paulo Garcia e Natália Gouvea, entra na pré-lista de Melhor Curta-Metragem de Animação",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSlVtRU82LUdfTl9EUWFYWlFoZVlKd25wRlVvZVF4MXFCS1VSRXM2ck5tTUROcGtZXzhDdkMzT01CYm13blVTQVk2Q1VlbGVHZHMwWkxYOGZvdWtRUlc5TFhMM3FCa0Z5akhoTVpvTGZJUGV2SGNMTXo1RzRhdW1kU2JlcUxjaGlsNFpSa2NXQ3kyNlI0Vng2N3RiZDY3eDBaWjBOUzF1bk1Ga2x6OEpBcnY3c3BZSXFDMnc3RzNma2c4dw?oc=5",
-        "source": "Omelete",
-        "publishedAt": "2026-12-15T23:27:00.000Z",
-        "summary": "Oscar 2027 | 18 Months, de Paulo Garcia e Natália Gouvea, entra na pré-lista de Melhor Curta-Metragem de Animação Omelete",
-        "image": null,
-        "topics": [
-          "cinema"
-        ],
-        "score": 4.76,
-        "relevance": 6
-      },
-      {
-        "title": "‘Feito Pipa’ está fora da corrida ao Oscar 2027; confira lista de pré-indicados | Filmes e Séries - Por Mattheus Goto",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUE05andvNE5iTllpN05hX2JodWVsLVRYUVdQXy1KNGpyN1hCanlfc19zaUhLTHpJdjhOck1zQjJSMjRjX01idEVFNGRQRnR6Z3dkUnJrUzBqUDRMeDdnWU5WMFp6RkNiLWdkWm5iS1VSbl96QUN2NGwzY0dxeUdTbXdvWEV0Z1VNaTA0R2ZQWEdoMHkxZmpZS09haFlsOUxzZlp3R1cyUVJYY3Y0UFpTQmpiZlFTTXhTYjlGc3RCNExuTDg3b0FhaFFXRQ?oc=5",
-        "source": "VEJA SÃO PAULO",
-        "publishedAt": "2026-12-15T19:07:37.000Z",
-        "summary": "‘Feito Pipa’ está fora da corrida ao Oscar 2027; confira lista de pré-indicados | Filmes e Séries - Por Mattheus Goto VEJA SÃO PAULO",
-        "image": null,
-        "topics": [
-          "cinema"
-        ],
-        "score": 4.7,
+        "score": 6.84,
         "relevance": 7
       },
       {
-        "title": "Já vi Vingadores: Doutor Destino e te aconselho fortemente a relembrar este filme e esta série da Marvel antes de ir ao cinema",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wc2VYdHM2WlpTUzVrSE1HRS1jNXhuQ1RrV2dOOUxlaTljRTZtdTNVX2NKZlFGckxoMnAyekpMM2pPSmREX05nNF95RTJsS0FKYXRTb2JwTU95UnF5WDIxU2YtZTdDVVFWV3otaWk0MFnSAXZBVV95cUxOd1gtbncxTEJXRmdxU3BGRDJvTElRV09Zc3g2VlY3SVhHSENraVFGZ21nZTYxNXlKdVh5WThEdnhiQ01VOFZYMnY2elpZQkMxc0hGbzZUQ1VXQkpvSHN6N05kYmpneFhMMnJZclpJZHpXRUJQZzVR?oc=5",
-        "source": "AdoroCinema",
-        "publishedAt": "2026-12-15T23:01:00.000Z",
-        "summary": "Já vi Vingadores: Doutor Destino e te aconselho fortemente a relembrar este filme e esta série da Marvel antes de ir ao cinema AdoroCinema",
+        "title": "Festival de cinema sobre futebol terá oito filmes e entrada gratuita em Salvador",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbjhNcUJmYVgzWlh1Wm1UTVRnN0NSVnNJT0VHV1dZZVFmN3lfQVZKWEc3dHYwR196WHA2d3B3QkRJb3gydGVYTktCZEw0UHRPWVhLbWhPMnJKRl9oMkdHei1pSVRMU1R0OEhhaGo5MUxRNUZsX2dralBqc2Rhc19STjdweERtRG5uMnFYVE1EUDVHWmcxczBaRDQ2T2NSYjhsdmZpS0xkYTdpZllYeS02bEl1dVYzWnFKYXJsRFJ6ai0zcHN4cW5Z?oc=5",
+        "source": "Jornal Correio",
+        "publishedAt": "2026-12-16T11:33:10.000Z",
+        "summary": "Festival de cinema sobre futebol terá oito filmes e entrada gratuita em Salvador Jornal Correio",
         "image": null,
         "topics": [
           "cinema"
         ],
-        "score": 4.68,
-        "relevance": 6
+        "score": 6.6,
+        "relevance": 8
+      },
+      {
+        "title": "Séries e filmes da Netflix mais assistidos em 2026; confira",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQjBYSXVKdURpcmRLVDlmTkpxT1BaOVBYVEdhZDA3OWNUZHV2THQwamZ3eWhqOVMtQWVxUFZYaGVXSGJwUDdfNlpMWElCMHhnbnhnTEU3dWpYZThSNlluYXZOYnlYZVFBdGxjZUgzQ2JDczBDZF80TjREVXcyQXJYd0R5VW9RNmppYTJEdXptWmlJWlVXUEdNZVQ4Z0JyTDBNbF9law?oc=5",
+        "source": "CNN Brasil",
+        "publishedAt": "2026-12-16T13:53:13.000Z",
+        "summary": "Séries e filmes da Netflix mais assistidos em 2026; confira CNN Brasil",
+        "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/a-empregada-off-campus.jpg?w=200",
+        "topics": [
+          "cinema"
+        ],
+        "score": 6.32,
+        "relevance": 7
+      },
+      {
+        "title": "Estreias da semana nos cinemas: Malu Tatu e mais 2 filmes (17/12)",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeWY3REtfSzVBaTEyRXFwZ3NpNnRlUVRIb1FqY3UzdnExZXh3M01LUVoyeE10TVR0bXVGMTY3NU5tOGlYVTdFQTBWRVQ0T3Juc1pUX01ReUtuUlZLQzVXckFqSmlZcjFUQWhzVnI1VjluS2EybWNWWmdNa25ONWRHTkZ1bFpJVDE1YWdpa056RXg0MnNyc09Uc1RLMXVfUQ?oc=5",
+        "source": "Paranashop",
+        "publishedAt": "2026-12-16T13:52:58.000Z",
+        "summary": "Estreias da semana nos cinemas: Malu Tatu e mais 2 filmes (17/12) Paranashop",
+        "image": null,
+        "topics": [
+          "cinema"
+        ],
+        "score": 6.32,
+        "relevance": 7
+      },
+      {
+        "title": "Cinema do Dragão estreia romance histórico premiado em Cannes e documentário sobre o xamã yanomami Davi Kopenawa",
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObjVHa1FWRE5XbmRpcUhpLWNCemVSSmxZTHpGN2tBT0dQYVlJUFVfenowemVpSmxHYjg1NmZackZvbmNKQmV0cWRpbk1yVUJaaFJxaXlYdUs3TnBSYS03T2YtZnhmbkQ4bFZEUDBTY1ZUeEFFVG9fNXJ2VkcyLUE4cWV3Z1YxTzdsM2VHX0lkb0t2VkFiSXUtRmVaQmEzWXF1a01TTmExN0lGYUFJRWE2b0hkYXByTlctSmxoN3RodlN0UWNEa2N0ZHBRQWFLTXdCNDZOM0g4UFQ2UlRuYVkyVF9GbzdSbWhW?oc=5",
+        "source": "Governo do Estado do Ceará",
+        "publishedAt": "2026-12-16T12:32:57.000Z",
+        "summary": "Cinema do Dragão estreia romance histórico premiado em Cannes e documentário sobre o xamã yanomami Davi Kopenawa Governo do Estado do Ceará",
+        "image": null,
+        "topics": [
+          "cinema"
+        ],
+        "score": 6,
+        "relevance": 7
       }
     ],
     "medicina": [
       {
-        "title": "Biossimilares ampliam alternativas de tratamento para doenças complexas e avançam na medicina",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZFo4WEtuWm1iR19BUTVKZ1FpaHhGdURyNHlqYTdKTVhhMFBiUnZtNFN6dnRvSjBIVHY2a3dadnczQ3VITTZ4SU9jeXhES2NDa3FWaWZRZ0xObGhDa0FqQUJVRFN0c3RlTXZUdFhEdzB4S0NZcDRhUkNWNE5uMVQxak1ONDB5OWR1SlN6WHpiSzE0UU9zbGpnOXBndXV3REY5bHQ2aWlXdXpVRDFaLUxVYnF3cmdPSnJqZVRianAtYzhZWFBVOG11eFd4ZUtOYUZvTEFSUA?oc=5",
-        "source": "Portal Revista Kdea 360",
-        "publishedAt": "2026-12-16T01:09:12.000Z",
-        "summary": "Biossimilares ampliam alternativas de tratamento para doenças complexas e avançam na medicina Portal Revista Kdea 360",
-        "image": null,
+        "title": "Piauí registra 17 casos confirmados de Mpox em 2026, segundo Sesapi",
+        "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/16/piaui-casos-confirmados-mpox.ghtml",
+        "source": "G1",
+        "publishedAt": "2026-12-16T14:59:59.000Z",
+        "summary": "Mpox Reprodução O Piauí registrou 17 casos confirmados de mpox em 2026, segundo a Secretaria de Estado da Saúde do Piauí (Sesapi). Desse total, 14 foram notificados em Teresina, incluindo dois pacientes que moram em Timon, no Maranhão. Outr",
+        "image": "https://s2-g1.glbimg.com/hmT7rc6wUbMn6fyUZUOezrH_D4Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/6/96RjJpQBKy7HUpIGjGog/edicao-imagens-g1-65-.jpg",
         "topics": [
           "medicina"
         ],
-        "score": 5.08,
-        "relevance": 6
+        "score": 4.9,
+        "relevance": 5.2
       },
       {
-        "title": "Hospital Moinhos de Vento pesquisa vacina personalizada para reduzir risco de retorno do câncer de pulmão",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PbGx6ZE8tNjkxeDJ3YlcybndtSlZBNGJlRFpKOUE3UEc5SHBOVkN4NWZBcnhWUV9iSkZvZ2lKdjdaaWFDNjBFY3RsWmQ2S3l1Sl9OZDJEZThUZFVYWDVFWTh0bzZSZ3Rxby1yR2Jn?oc=5",
-        "source": "Consumidor RS",
-        "publishedAt": "2026-12-15T23:43:21.000Z",
-        "summary": "Hospital Moinhos de Vento pesquisa vacina personalizada para reduzir risco de retorno do câncer de pulmão Consumidor RS",
+        "title": "UniDomBosco inaugura curso de Medicina em Curitiba com parceria do Hospital Angelina Caron",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQT2lCb1o1Njl4S0NzZDNhQXJPbXFucWNoYk1sYjI4T2djaV9TcTltMGw2MkVSYWZMWVI1U09CNEZrOWN2bmtJdkdmLUVRbTZvRnFoOGpRdVFsWkkyZmVhMy11eEUwTm4wNUxpOTEwTDNWb3E1dlFjRk9VUEJZNmJ0dEJVbmxidW9WcnRRNXJqbVNxcjlLRVZFUGFSYXMtVktpTnd0SUhrQVVFV0pteXBBN19EWG9lUWE3amVhQ3Z1eHczdkRt0gHKAUFVX3lxTFBWRW8yOFRzWTB6VFlvcmJMNFd6X2IzQk1XYWtRcHRLVjVKdW5Lc3hHOWRhTG1UM2pacjJQeE92Z3NuN3RCaGE3d0xlM2F0SDhOVUVTY1lJTXN6REFaUkptX1VUWGdXSjVDS0R5Z3NaWlVFRHNDbEJEYmtMb0xJVjRCeG9yRW82bm0zcFpSOFVSY0s2NHYyYXV5Qmo1M05xcGx1cU8zXzRPSXluOGMteXEwRV9lcm5NdHpyVnc1SjVXMTl4ak1iTC1PbGc?oc=5",
+        "source": "Banda B",
+        "publishedAt": "2026-12-16T14:37:00.000Z",
+        "summary": "UniDomBosco inaugura curso de Medicina em Curitiba com parceria do Hospital Angelina Caron Banda B",
         "image": null,
         "topics": [
           "medicina"
         ],
-        "score": 4.81,
-        "relevance": 6
-      },
-      {
-        "title": "Medicina preventiva ganha espaço em São Paulo com foco em mapeamento genético e saúde integrada",
-        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV3lUcFpCOW4zcDcxUlJhNVdlejRtQlJQQ3RObDZ2Y09DUHZMNDZYeHhiWkpEdFE4QmVjWmZjOENNcXNYakRPM1VWenBhNmJDTjNfMFFPRm16ZkNFaGhBX3Rvc2ctbGc4TEdYZEpxaExjaElOTFl0eUU1bFhvRWV0U1FMNllRaWVqU3VzTkhTaGhWYjBvTVl4TERXUjRnLXBJNS1MR0hSQlRBX1lGZF9FbnU3UGpKb0poTmpRMGsxTmNwVVpXRDMzREtNWm1nNDljM0xLRkZkcFdNUlk0SkJ2Y2VQWQ?oc=5",
-        "source": "R7",
-        "publishedAt": "2026-12-15T20:32:19.000Z",
-        "summary": "Medicina preventiva ganha espaço em São Paulo com foco em mapeamento genético e saúde integrada R7",
-        "image": null,
-        "topics": [
-          "medicina"
-        ],
-        "score": 4.26,
-        "relevance": 6
-      },
-      {
-        "title": "Hospital Regional Santa Rosa recebe acadêmicos de Medicina para visita técnica antes do início do internato",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaTFTck9nYWZ5b3lRRzZzX2lXdUltN09jV0ttajN4dUJkOFZPQ0dvY2o1dWJ2cnh2alUzazUtLWdnNWtTVjV0MkdKWldlckJELThDUGFOU1JNdHlHaVg5cy1wcnh5eVBCTzVOM2tIZnJRdGp2dWJ1NlV0amVJYTctbmp5c3ZxcUNQZEZoNnNRZVlXenpieHZucGZ5MnRTQU1zWEZmWnNDU284US1GZWJyS0FJcWxfemJwTmttR29waXhveVlMZmhjQTBhQnR6RzJ6d05CcXZzT21TdFNQSm5PYWR1SF8?oc=5",
-        "source": "vamos adiante",
-        "publishedAt": "2026-12-15T22:57:23.000Z",
-        "summary": "Hospital Regional Santa Rosa recebe acadêmicos de Medicina para visita técnica antes do início do internato vamos adiante",
-        "image": null,
-        "topics": [
-          "medicina"
-        ],
-        "score": 3.89,
+        "score": 4.64,
         "relevance": 5
       },
       {
-        "title": "Rafinha diz que médicos deram aval para contratação de Buta: 'O que eu entendo de medicina?'",
-        "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxORmVHWVZ6X1dwcm5yNnZOT3J5bDBaOUhuYUJ1ZEFWeFY5TVlRTGR4TU9jZ0E1T0hBRHhsSlZWMGtOeHlIT0dzNU9HSUIwOVpNd21xU2JRUWdHSUJKbFZXU1Q1MFEyNEFQbkgyampoR194X0Y4ZXhzc1FxWGdNOGpReXRPMkVJMHYtRS1uMWE3SWc5eHZlSDlwQ0J3a244N0ZGbWJTdVVLRVJMWUdNY21ob1YzLWRscFd0c0F0WnVwb0VDQ3NwcVRwQlVTWVY3UXdDMm40Nk1HTHU2bXFIOUhyeUJQNkl3ZWJVYXVpS1A1ZHVzQVhlZ09oRHNoN0RTS2ppMTJZYmlR?oc=5",
-        "source": "ESPN Brasil",
-        "publishedAt": "2026-12-15T22:01:00.000Z",
-        "summary": "Rafinha diz que médicos deram aval para contratação de Buta: 'O que eu entendo de medicina?' ESPN Brasil",
+        "title": "Mesmo preso, OAB devolve registro a procurador suspeito de planejar assassinato de médica no Acre",
+        "link": "https://g1.globo.com/ac/acre/noticia/2026/12/16/mesmo-preso-oab-devolve-registro-a-procurador-suspeito-de-planejar-assassinato-de-medica-no-acre.ghtml",
+        "source": "G1",
+        "publishedAt": "2026-12-16T15:07:40.000Z",
+        "summary": "Francisco Valadares Neto teve registro reativado por conselho nacional da OAB Reprodução O Conselho Federal da Ordem dos Advogados do Brasil (OAB) suspendeu a decisão que determinou o afastamento cautelar do advogado e procurador municipal ",
+        "image": "https://s2-g1.glbimg.com/rCcpOb3lnSQOkN73eWgz_pZ-jb4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/Q/iA0kriTLu5Mhu21BWNjA/nao-apagar-montagem-estadual-25-.png",
+        "topics": [
+          "medicina"
+        ],
+        "score": 4.35,
+        "relevance": 4.6
+      },
+      {
+        "title": "Pesquisa aponta variação de até 415% no preço de medicamentos",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONlp3QTExd1Y1QlRVT25GVjJpTlIxWUFKcXE5V2pVaFZzWkhuRlBjR3l4T05FanluR1drdEtnN2dFcm9wWWdTaU9iZ2FoS19XQURES3RZRHZ6UjBYZzJnWFRyZ0lMVXJXd1RXamV5QW1OOG0tRDAxMzFIMWZwXzVKN3dLaTVOV1JwWTJuMHNn?oc=5",
+        "source": "GO In Foco",
+        "publishedAt": "2026-12-16T11:35:00.000Z",
+        "summary": "Pesquisa aponta variação de até 415% no preço de medicamentos GO In Foco",
         "image": null,
         "topics": [
           "medicina"
         ],
-        "score": 3.75,
+        "score": 4.13,
         "relevance": 5
       },
       {
-        "title": "10 avanços da pesquisa da Mayo Clinic que estão mudando a forma como as doenças são detectadas e tratadas | Newswise",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNelNjZDRTWkRSNVBhYS00NlQ5dVJCOUg5YlpRT3BUY1VFempGelFSV2o4cTd3bE1jZDJmZHAxZUZ2ZzhHWkdid0xvNURNdjNpZWJXbDdBeURNWGZsMnl5STBHTFNEaVZieFowMVp3cGx6d2pDVXN3bXc2ZkxLUnJzZHYxWXh0cUZXX2Y0VjR1NDlYa2F2RjRCQ3kwdk5WeVJjT1FlQmM1RGFDeEVqMk1BbklCOEFaWkFoM1BhTmh3UXdqV1RwenRxRWtpZ3pCUWItQ1NVNFB30gHWAUFVX3lxTE16U2NkNFNaRFI1UGFhLTQ2VDl1UkI5SDliWlFPcFRjVUV6akZ6UVJXajhxN3dsTWNkMmZkcDFlRnZnOEdaR2J3TG81RE12M2llYldsN0F5RE1YZmwyeXlJMEdMU0RpVmJ4WjAxWndwbHp3akNVc3dtdzZmTEtScnNkdjFZeHRxRldfZjRWNHU0OVhrYXZGNEJDeTB2TlZ5UmNPUWVCYzVEYUN4RWoyTUFuSUI4QVpaQWgzUGFOaHdRd2pXVHB6dHFFa2lnekJRYi1DU1U0UHc?oc=5",
-        "source": "Newswise",
-        "publishedAt": "2026-12-16T02:20:00.000Z",
-        "summary": "10 avanços da pesquisa da Mayo Clinic que estão mudando a forma como as doenças são detectadas e tratadas | Newswise Newswise",
+        "title": "Medicina da UFG recebe nota máxima em avaliação do MEC",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObXM4ZnlMbGxDYm90MjlhTG5BTlpxa2ZTQlp4eGNOYVdVNTY0OGpFWmhYR0w2ZGdmT3JYRkFILWZpbnhoazFpMy1PcVAtbHZRM1pHcFRURjh4V0g2UmpIV1k5T214MXE3al90bjEyY3dFQ3dvYjVfbHB3Wk5rYmNTeHFXaTF1T29qZjFPVk0wSjBaQXU0Zy1KQlQ3dGVEcHV6NFZBZklQa3djalNmZC1R?oc=5",
+        "source": "Jornal Opção",
+        "publishedAt": "2026-12-16T16:11:00.000Z",
+        "summary": "Medicina da UFG recebe nota máxima em avaliação do MEC Jornal Opção",
         "image": null,
         "topics": [
           "medicina"
         ],
-        "score": 3.55,
+        "score": 3.94,
+        "relevance": 4
+      },
+      {
+        "title": "O Amazonas se mantém como um dos estados brasileiros com menor índice de médicos por habitantes: 1,40 por mil, aponta pesquisa do CFM",
+        "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxONTRLdDJHTWZwWVZVaWRZQXF4Tk9rNi1pVGk1dk5lajhid2JhazFVU2ctVDRiTUUwZjZwS0FzbzIzY2U0MWxyY1I0SlhxUHV3SFRZTG15bkFUMnc4OTE2VW1fcFVTY3l1OFFRZ1owN0tvSG1laDJhX0FOQTJHWC1MYmRqTHpaM0dlR050Nk1kSUdsSEpyVW9rNVRwTXpLVzZ4TE9MTVhvUVFDWjZ6SFFCV0ZmUFZJZTVGblQ0VWk2VGgxWFIzbUthNUFPOTF5UmFZbE9lR0pTeE1lN25neWxQUEVuMDZlV2tlNFdicGNGZmYyMXhwY1N3SHBpcHM?oc=5",
+        "source": "18 Horas | Rádio Mix Manaus",
+        "publishedAt": "2026-12-16T16:10:57.000Z",
+        "summary": "O Amazonas se mantém como um dos estados brasileiros com menor índice de médicos por habitantes: 1,40 por mil, aponta pesquisa do CFM 18 Horas | Rádio Mix Manaus",
+        "image": null,
+        "topics": [
+          "medicina"
+        ],
+        "score": 3.94,
         "relevance": 4
       }
     ]
