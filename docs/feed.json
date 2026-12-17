@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T04:07:48.961Z",
+  "generatedAt": "2026-12-17T12:11:10.576Z",
   "site": "TSP.MMIII — tspmmiii.com",
   "count": 40,
   "topics": [
@@ -30,115 +30,233 @@
   ],
   "highlights": [
     {
-      "title": "Argentina em recessão: Como país de Milei foi do 'crescimento sem emprego' à recessão sem emprego",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52QW9oYmhWMm9DbXRRYlhIQmRDemFIUDVSdEoxS0tROFJsU0tHS1F5YmNId3NaaURIWXlLMG5QLVVzRml6U1o3b05yMUMxYVV3WWFScjJ2cHF2U3U0UXh6LWhCWdIBaEFVX3lxTE9id1RxTG1kb00xYmZYQ19CNnZ3TWF0Y2E5T1lXa0l3bk5qZHEyQm5rUEtIMGNYU011RGdMZW56YzJXSlJHTTFJaklfa1RZakdTLTF5VkNlOWFJaWl6MGdKaExKaFIxUVBB?oc=5",
-      "source": "BBC",
-      "publishedAt": "2026-12-16T19:23:27.000Z",
-      "summary": "Argentina em recessão: Como país de Milei foi do 'crescimento sem emprego' à recessão sem emprego BBC",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9520/live/3783f440-f95f-11f1-9ec6-e95abe20823b.jpg",
+      "title": "Dólar abre em queda, de olho na alta do petróleo e quadro fiscal brasileiro",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/17/dolar-ibovespa.ghtml",
+      "source": "G1",
+      "publishedAt": "2026-12-17T12:00:23.000Z",
+      "summary": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força ",
+      "image": "https://s2-g1.glbimg.com/97CB5zNPaB2JuScWgLBhASUgy4A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/8/w/SC7F9ETieI2CPsUDnQMw/2024-12-26t121802z-1-lynxmpekbp07d-rtroptp-4-turkey-money-counterfeit-dollars.jpg",
       "topics": [
         "negocios",
         "geopolitica"
       ],
-      "score": 8.86,
+      "score": 12.31,
       "relevance": 12.4
     },
     {
-      "title": "Dólar sobe e fecha a R$ 5,77, de olho em dados econômicos e quadro fiscal; Ibovespa avança",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/16/dolar-ibovespa.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-16T12:00:00.000Z",
-      "summary": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força ",
-      "image": "https://s2-g1.glbimg.com/WWDRGDMxGNQZCy9ypuF1ackcQ90=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/a/S/u3TO0vRgyBsplTZYCmeA/2025-02-04t203004z-2-lynxmpel130tf-rtroptp-4-usa-trump-migration-colombia.jpg",
+      "title": "BC corta projeção de crescimento do PIB para 0,7% em 2027, pior resultado em 7 anos, e prevê mais inflação",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-corta-projecao-de-crescimento-do-pib-para-07percent-em-2027-pior-resultado-em-sete-anos-e-preve-mais-inflacao.ghtml",
+      "source": "G1",
+      "publishedAt": "2026-12-17T11:01:58.000Z",
+      "summary": "O Banco Central (BC) reduziu sua estimativa para o crescimento do Produto Interno Bruto (PIB) neste ano de 1,8% para 1,7%. Para 2027, o primeiro da nova gestão do presidente Luiz Inácio Lula da Silva, a autoridade monetária baixou a projeçã",
+      "image": "https://s2-g1.glbimg.com/vxsOnwpo8ssy1JGMi4Tlx6vXaH0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/y/WiBDy1SpqYHc85vyiGnA/54040227534-0491894320-k.jpg",
+      "topics": [
+        "negocios"
+      ],
+      "score": 11.86,
+      "relevance": 12.4
+    },
+    {
+      "title": "Banco Central decreta liquidação do BK Bank, fintech investigada por suspeita de lavagem de dinheiro para o PCC",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-liquidacao-extrajudicial-instituicao-de-pagamento.ghtml",
+      "source": "G1",
+      "publishedAt": "2026-12-17T11:43:04.000Z",
+      "summary": "Brasília, 10/07/2024 - Prédio do Banco Central do Brasil. Raphael Ribeiro/BCB O Banco Central do Brasil (BC) decretou, nesta quinta-feira (17), a liquidação extrajudicial da BK Instituição de Pagamento S.A, conhecida como BK Bank. Segundo o",
+      "image": "https://s2-g1.glbimg.com/vxsOnwpo8ssy1JGMi4Tlx6vXaH0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/y/WiBDy1SpqYHc85vyiGnA/54040227534-0491894320-k.jpg",
+      "topics": [
+        "negocios"
+      ],
+      "score": 10.02,
+      "relevance": 10.2
+    },
+    {
+      "title": "Banco Central corta pela metade previsão de crescimento do PIB em 2027",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVGhJRi1LbUFMQkU5SlRWTVROODVzZXJjVXd5R1BXVjJBZUxjMzBROWd4SHVsYUduNXU5Z0IxbGs0UW8zOG5xV2VXcmF3Y2Q2QXhoMnRMM0V0YlhtUU9wblFjMEMwNkVyaXNRZ2JpQ0s3SG1XSGUyUTNuVEpSaGNIWlNuVlBGNm1PUC1kNW5ockVsLXVGb0d6TVExUk54dw?oc=5",
+      "source": "UOL Economia",
+      "publishedAt": "2026-12-17T11:21:01.000Z",
+      "summary": "Banco Central corta pela metade previsão de crescimento do PIB em 2027 UOL Economia",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2025binary_LYNXMPELB311X-BASEIMAGE.jpg?w=200",
       "topics": [
         "negocios",
         "geopolitica"
       ],
-      "score": 8.81,
-      "relevance": 16.4
+      "score": 8.52,
+      "relevance": 8.8
     },
     {
-      "title": "Carro ‘feito no Brasil’ ou só montado aqui? Entenda nova etiqueta que vai revelar origem das peças",
-      "link": "https://g1.globo.com/carros/noticia/2026/12/17/entenda-nova-etiqueta-que-vai-revelar-origem-das-pecas-dos-carros.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-17T03:00:00.000Z",
-      "summary": "Linha de montagem da fábrica da Volkswagen em Taubaté (SP) divulgação/Volkswagen A partir de janeiro de 2028, carros novos vendidos no Brasil terão uma etiqueta que mostra a origem das peças usadas no veículo. A exigência vale tanto para os",
-      "image": "https://s2-g1.glbimg.com/wbYtQHLo34rVfGFpQlQBRf3d40U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/B/p/GjSUBBRjC4P6OurwoY6A/taubate-3.jpg",
+      "title": "69% citam inflação ou juros como maiores preocupações para a economia",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeHlOczZFaDhoU0JHb1JraHJTcjhKbXVDeTh4UjVZMDhrZTFkOW03VERRT3ZHVEdpZ0VRLUxqeGF1MDRzV3RBYzBRQVE3MzMzSmVkNlZwd0cwRTNLZWFRcGZjdlZEbEY0TGVfTnJIVXZUNEVoUFZLVWFSZldiQVNjMVZ0RmhmUVNtQjk3QUd3SEQ2eEZKZUt5SFBreEs4Qk5mZ3RuUm1vNk1xOW8?oc=5",
+      "source": "Poder360",
+      "publishedAt": "2026-12-17T09:03:08.000Z",
+      "summary": "69% citam inflação ou juros como maiores preocupações para a economia Poder360",
+      "image": null,
       "topics": [
         "negocios"
       ],
-      "score": 8.23,
-      "relevance": 8.6
+      "score": 7.09,
+      "relevance": 8
     },
     {
-      "title": "Por dentro da última capital do mundo que segue dividida por arames farpados e torres de vigilância",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/17/por-dentro-da-ultima-capital-do-mundo-que-segue-dividida-por-arames-farpados-e-torres-de-vigilancia.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-17T04:00:01.000Z",
-      "summary": "Grande parte da destruição da guerra ainda é visível em Nicósia até hoje Alamy via BBC Momentos depois de passar pelas desgastadas muralhas venezianas da cidade de Nicósia, sigo por uma série de alambrados com arame farpado por uma \"terra d",
-      "image": "https://s2-g1.glbimg.com/oD6m_csynnEEKytbV-4z7SEQyUI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/q/wYdyo8SyqcHJCiFAaIyQ/a2a78640-f7c2-11f1-a177-cdd300155b36.jpg-1-.webp",
+      "title": "Javier Bardem protagoniza filme que vai abrir festival de cinema na Índia",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUU5jWnRhc3ZOWVRnOGgxSmdmMDY3bmcybGx0MUY4bFRtOHJYZWZ6cWFZd2dfcm85MEdQVllJVU9kY01hNndOeFZ0Tmh2M1RrckhRZ1R5Z1MzOF9YT21MSDlha0NrOWxWZk5yQzRlT2FKbmx3V2FnWmVhY2tFVnR0RTF1dDFlMkFqU3gwcUNXSFZjN1BZSXhPLXdfakVkNVFXTWc?oc=5",
+      "source": "Vitória News",
+      "publishedAt": "2026-12-17T12:03:41.000Z",
+      "summary": "Javier Bardem protagoniza filme que vai abrir festival de cinema na Índia Vitória News",
+      "image": null,
       "topics": [
-        "geopolitica"
+        "cinema"
       ],
       "score": 6.97,
       "relevance": 7
     },
     {
-      "title": "Streaming: 7 dicas de séries e filmes na Netflix, Disney+ e mais",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYWpCVHZjQVY3VXJGOERjWWdXeVZ4RGtSUzJBRDk1NWNqMTFuQmlNc0JSNjlPTGRObDJuUXN0VGlzNldqMU1lOVV1VEFCVVBJa1M5V3FQQUtXbDViTHpKU3FONU5aSWQtc3lMR1ppbkVGZk5nZjF3OVd6YlBEZTMxZlNHc0xsUVgxR3hmOUY5VlZ4SzR4RG8wTVVtdFl3V0pfdllLeUNZTFpTUVllcXMyWtIBtgFBVV95cUxQM3JyT3RCV0JCblpOaERzSjNMeXhSRS1mNFI3b29hcFRibS1HU2JXQkF0cFZVblAxWkZXUnRYYTlHMTZZVGk5UkY5TDM4TmYzR25sQVF0Rm9fbUZIdjJZQ1ljR2Z3RGl6SDB6R3FzSXIyZm5jRU95TG5lVlk4UUMtMWI3bE1ITjZHeWdoRURtTUZYUERId2lUYmlpYzVEN0tIdkdaNjRBVDU1MHltWjNyZWpUc0kxZw?oc=5",
-      "source": "Estadão",
-      "publishedAt": "2026-12-16T23:27:00.000Z",
-      "summary": "Streaming: 7 dicas de séries e filmes na Netflix, Disney+ e mais Estadão",
-      "image": null,
+      "title": "Kremlin acusa Europa de travar 'guerra híbrida' contra a Rússia",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/17/kremlin-acusa-europa-de-travar-guerra-hibrida-contra-a-russia.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2026-12-17T10:17:39.000Z",
+      "summary": "Presidente da Rússia, Vladimir Putin (à esquerda), e secretário-geral da Otan, Mark Rutte. Reuters/Pavel Bednyakov/Kevin Lamarque A Rússia acusou nesta quinta-feira (17) os países europeus de travarem uma \"guerra híbrida\" contra Moscou \"há ",
+      "image": "https://s2-g1.glbimg.com/zkJZunUnH6JPlOBBQl2D7DuxAkI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/p/wqzB26TkK3znhvsQfu6Q/design-sem-nome-2026-12-17t081734.846.jpg",
       "topics": [
-        "cinema"
+        "geopolitica"
       ],
-      "score": 6.68,
-      "relevance": 8
+      "score": 6.88,
+      "relevance": 7.4
     },
     {
-      "title": "Empresas de tecnologia lamentam aprovação de lei de mercados digitais; organizações civis celebram",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQ2lxcktIZ0JNV3Q0X0NYcE1QNV93eDFoYWxQUlBoWWFlTWJBbnlPYjJLT1EyYngwWmZXYnRKMlJteGhyZ3FRaVl0TXlfNWxYUzl6SVo0Z182RlRrdGo4ZkRSZnM2OHBydUNnNERPUUtmMFNYMDBVQVhIbGFPY0phNEp6ZURLNGJqTGNyeTM4UVRlUUJKSFJGbC1NT2lPc21aR3BGT2tHUzZKU05TTWVUWUs3bmJJMWFRZDU4UmFYV1g1VVJGd0l5VjY4SER0WkhuYUhnRkd3V0J1c2dJM2xyT3RGOTU3YThoR1l6SdIB-wFBVV95cUxNLWZqVENCU0xhNlo0TUJlWDI4cHMySVItZ00tVDFtQTRORjJ5dS1KSnA0a2JMSmRfZlN6TkpraTlheUJHQzk1eTNpOXM3OU9BQXBLcjdCaGltVm01cVp4VWlJejlTemZDcWdmVl91ekRlREN0N3V3Zk9RaGxQZEVydDdxYjVkWU9VV0JxbG4wYXp3d3RxMmlxUEl0VjFMUU8xNHRWcUZiSnRpZVNMa016LTlFSTZkYnFuNUlMd1I5bjZTWVc0cGZpUTJUYnlmSnlYVmR4YW5Fd2lhUnNWSWpJTmhjU1V5RHdUQVA2di1YYzJnTWg1Z0lhMHNLMA?oc=5",
-      "source": "O GLOBO",
-      "publishedAt": "2026-12-16T23:17:44.000Z",
-      "summary": "Empresas de tecnologia lamentam aprovação de lei de mercados digitais; organizações civis celebram O GLOBO",
-      "image": null,
+      "title": "Banco Central prevê inflação acima do teto da meta até 2028",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORjZQRDk5Z3ZoMzFFSHcwQmdTemU1bFU3TWhGUThVeWRzVXNQQjM0R3BhUUppck5NdzlhaFJCbGRaS1FUTlZoRnJrZlFFZjRwUjJucjFkdEF5Um84dWJ5LVh6MldUSThlUlBRaUNDSVlycW5EeUdIelFLOTQ2ZjZjYUV1a3FtdHRVVzdaUVZGSFc?oc=5",
+      "source": "SBT News",
+      "publishedAt": "2026-12-17T11:33:58.000Z",
+      "summary": "Banco Central prevê inflação acima do teto da meta até 2028 SBT News",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMBA11L-BASEIMAGE.jpg?w=200",
       "topics": [
         "negocios"
       ],
-      "score": 6.64,
-      "relevance": 8
-    },
-    {
-      "title": "Estreias nos cinemas: veja os filmes que chegam às telonas nesta quinta-feira (17/12)",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWmY1bVpFa3lLOFExZzVyeEJINzVSeVB3T25PR0dzTlVnWFhkcmFLYVhKbjgwbnlFQ19PRmhGa3VXeGkxS050SFpnUmNEa21mVVNYOTJHWFhDd0Ffd1UzQVJ4REViWXJoR0pNOTNja2g3b1dUQUdtaEExaTVnVDhDdWx5U2thUlpvcENUNUc2TEUxN0hRcHFITkdpZ1lraFk0N2dPZDZ2NWVubUZtdlgtZXk2LS1wVFh0NFJWWFlkX1NDTmNRM1FNVVZERFloZ20tQ1Q3M251WGVtaXl6Zm9IS3Z0aDN4RzFIUDA3UnZJWHN4ek0wMDhndGZCMA?oc=5",
-      "source": "GZH",
-      "publishedAt": "2026-12-17T02:29:50.000Z",
-      "summary": "Estreias nos cinemas: veja os filmes que chegam às telonas nesta quinta-feira (17/12) GZH",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 6.57,
+      "score": 6.83,
       "relevance": 7
-    },
-    {
-      "title": "Justiça dos EUA autoriza venda da Character.AI por US$ 25 mi; chats privados entram em disputa e Brasil é um dos maiores mercados",
-      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/16/justica-dos-eua-autoriza-venda-da-characterai-por-us-25-milhoes-em-meio-a-disputa-sobre-chats-privados-de-usuarios.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-16T23:33:14.000Z",
-      "summary": "Character.AI, plataforma de inteligência artificial para criar personagens que se passam por pessoas reais Divulgação/Character.AI A Justiça dos Estados Unidos autorizou, nesta quarta-feira (16), a venda do negócio de aplicativos e chatbots",
-      "image": "https://s2-g1.glbimg.com/6uJrSPQ_mJtI7Adv9_B-q-JJ2Kc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/L/BFpxo1TeWswV2QBsLVGg/character-ai.png",
-      "topics": [
-        "negocios",
-        "geopolitica"
-      ],
-      "score": 6.37,
-      "relevance": 7.6
     }
   ],
   "items": [
     {
+      "title": "Dólar abre em queda, de olho na alta do petróleo e quadro fiscal brasileiro",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/17/dolar-ibovespa.ghtml",
+      "source": "G1",
+      "publishedAt": "2026-12-17T12:00:23.000Z",
+      "summary": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força ",
+      "image": "https://s2-g1.glbimg.com/97CB5zNPaB2JuScWgLBhASUgy4A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/8/w/SC7F9ETieI2CPsUDnQMw/2024-12-26t121802z-1-lynxmpekbp07d-rtroptp-4-turkey-money-counterfeit-dollars.jpg",
+      "topics": [
+        "negocios",
+        "geopolitica"
+      ],
+      "score": 12.31,
+      "relevance": 12.4
+    },
+    {
+      "title": "BC corta projeção de crescimento do PIB para 0,7% em 2027, pior resultado em 7 anos, e prevê mais inflação",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-corta-projecao-de-crescimento-do-pib-para-07percent-em-2027-pior-resultado-em-sete-anos-e-preve-mais-inflacao.ghtml",
+      "source": "G1",
+      "publishedAt": "2026-12-17T11:01:58.000Z",
+      "summary": "O Banco Central (BC) reduziu sua estimativa para o crescimento do Produto Interno Bruto (PIB) neste ano de 1,8% para 1,7%. Para 2027, o primeiro da nova gestão do presidente Luiz Inácio Lula da Silva, a autoridade monetária baixou a projeçã",
+      "image": "https://s2-g1.glbimg.com/vxsOnwpo8ssy1JGMi4Tlx6vXaH0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/y/WiBDy1SpqYHc85vyiGnA/54040227534-0491894320-k.jpg",
+      "topics": [
+        "negocios"
+      ],
+      "score": 11.86,
+      "relevance": 12.4
+    },
+    {
+      "title": "Banco Central decreta liquidação do BK Bank, fintech investigada por suspeita de lavagem de dinheiro para o PCC",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-liquidacao-extrajudicial-instituicao-de-pagamento.ghtml",
+      "source": "G1",
+      "publishedAt": "2026-12-17T11:43:04.000Z",
+      "summary": "Brasília, 10/07/2024 - Prédio do Banco Central do Brasil. Raphael Ribeiro/BCB O Banco Central do Brasil (BC) decretou, nesta quinta-feira (17), a liquidação extrajudicial da BK Instituição de Pagamento S.A, conhecida como BK Bank. Segundo o",
+      "image": "https://s2-g1.glbimg.com/vxsOnwpo8ssy1JGMi4Tlx6vXaH0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/y/WiBDy1SpqYHc85vyiGnA/54040227534-0491894320-k.jpg",
+      "topics": [
+        "negocios"
+      ],
+      "score": 10.02,
+      "relevance": 10.2
+    },
+    {
+      "title": "Banco Central corta pela metade previsão de crescimento do PIB em 2027",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVGhJRi1LbUFMQkU5SlRWTVROODVzZXJjVXd5R1BXVjJBZUxjMzBROWd4SHVsYUduNXU5Z0IxbGs0UW8zOG5xV2VXcmF3Y2Q2QXhoMnRMM0V0YlhtUU9wblFjMEMwNkVyaXNRZ2JpQ0s3SG1XSGUyUTNuVEpSaGNIWlNuVlBGNm1PUC1kNW5ockVsLXVGb0d6TVExUk54dw?oc=5",
+      "source": "UOL Economia",
+      "publishedAt": "2026-12-17T11:21:01.000Z",
+      "summary": "Banco Central corta pela metade previsão de crescimento do PIB em 2027 UOL Economia",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2025binary_LYNXMPELB311X-BASEIMAGE.jpg?w=200",
+      "topics": [
+        "negocios",
+        "geopolitica"
+      ],
+      "score": 8.52,
+      "relevance": 8.8
+    },
+    {
+      "title": "69% citam inflação ou juros como maiores preocupações para a economia",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeHlOczZFaDhoU0JHb1JraHJTcjhKbXVDeTh4UjVZMDhrZTFkOW03VERRT3ZHVEdpZ0VRLUxqeGF1MDRzV3RBYzBRQVE3MzMzSmVkNlZwd0cwRTNLZWFRcGZjdlZEbEY0TGVfTnJIVXZUNEVoUFZLVWFSZldiQVNjMVZ0RmhmUVNtQjk3QUd3SEQ2eEZKZUt5SFBreEs4Qk5mZ3RuUm1vNk1xOW8?oc=5",
+      "source": "Poder360",
+      "publishedAt": "2026-12-17T09:03:08.000Z",
+      "summary": "69% citam inflação ou juros como maiores preocupações para a economia Poder360",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 7.09,
+      "relevance": 8
+    },
+    {
+      "title": "Javier Bardem protagoniza filme que vai abrir festival de cinema na Índia",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUU5jWnRhc3ZOWVRnOGgxSmdmMDY3bmcybGx0MUY4bFRtOHJYZWZ6cWFZd2dfcm85MEdQVllJVU9kY01hNndOeFZ0Tmh2M1RrckhRZ1R5Z1MzOF9YT21MSDlha0NrOWxWZk5yQzRlT2FKbmx3V2FnWmVhY2tFVnR0RTF1dDFlMkFqU3gwcUNXSFZjN1BZSXhPLXdfakVkNVFXTWc?oc=5",
+      "source": "Vitória News",
+      "publishedAt": "2026-12-17T12:03:41.000Z",
+      "summary": "Javier Bardem protagoniza filme que vai abrir festival de cinema na Índia Vitória News",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 6.97,
+      "relevance": 7
+    },
+    {
+      "title": "Kremlin acusa Europa de travar 'guerra híbrida' contra a Rússia",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/17/kremlin-acusa-europa-de-travar-guerra-hibrida-contra-a-russia.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2026-12-17T10:17:39.000Z",
+      "summary": "Presidente da Rússia, Vladimir Putin (à esquerda), e secretário-geral da Otan, Mark Rutte. Reuters/Pavel Bednyakov/Kevin Lamarque A Rússia acusou nesta quinta-feira (17) os países europeus de travarem uma \"guerra híbrida\" contra Moscou \"há ",
+      "image": "https://s2-g1.glbimg.com/zkJZunUnH6JPlOBBQl2D7DuxAkI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/p/wqzB26TkK3znhvsQfu6Q/design-sem-nome-2026-12-17t081734.846.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 6.88,
+      "relevance": 7.4
+    },
+    {
+      "title": "Banco Central prevê inflação acima do teto da meta até 2028",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORjZQRDk5Z3ZoMzFFSHcwQmdTemU1bFU3TWhGUThVeWRzVXNQQjM0R3BhUUppck5NdzlhaFJCbGRaS1FUTlZoRnJrZlFFZjRwUjJucjFkdEF5Um84dWJ5LVh6MldUSThlUlBRaUNDSVlycW5EeUdIelFLOTQ2ZjZjYUV1a3FtdHRVVzdaUVZGSFc?oc=5",
+      "source": "SBT News",
+      "publishedAt": "2026-12-17T11:33:58.000Z",
+      "summary": "Banco Central prevê inflação acima do teto da meta até 2028 SBT News",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMBA11L-BASEIMAGE.jpg?w=200",
+      "topics": [
+        "negocios"
+      ],
+      "score": 6.83,
+      "relevance": 7
+    },
+    {
+      "title": "Prêmio de inovação, sede Badesul, dólar, Ibovespa, mais agenda e pílulas da economia 17.12",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQQlVYaHRjaDM1VHZ4WnRqRjN0TjdwTkdwMTFYcENZaFc2YnJsRDB5bWJiSi0wSmZxN0F0bHdYR1RTaGFGU2QwS3FmYnJPSGt1UWk4bS1SSUNFeUY3b3lRS3ZZakhGLVNiaW5DSkFoZ2s5ZlhBNC1RWVJQNThUZVViUkpwQmZXb1I2VG4teFJGQnVjZzBDX0JsUERPalBvb2tTNk1iZTc3Z0drcWMtT0NIVk1QMzc1eGNnNXZUejRBMFB4ak5UME93cmxaZklscHJFOUUxYktGeVEyYjBtNEpEcnVNbE9Xb3lMNERyYnZ2bU5BenZ6MVlqeUhFVDRCeXFvbnc0VWRLRUI5cnNiUk84Nm5BcEI0bE9y?oc=5",
+      "source": "GZH",
+      "publishedAt": "2026-12-17T11:03:45.000Z",
+      "summary": "Prêmio de inovação, sede Badesul, dólar, Ibovespa, mais agenda e pílulas da economia 17.12 GZH",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 6.7,
+      "relevance": 7
+    },
+    {
       "title": "Argentina em recessão: Como país de Milei foi do 'crescimento sem emprego' à recessão sem emprego",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52QW9oYmhWMm9DbXRRYlhIQmRDemFIUDVSdEoxS0tROFJsU0tHS1F5YmNId3NaaURIWXlLMG5QLVVzRml6U1o3b05yMUMxYVV3WWFScjJ2cHF2U3U0UXh6LWhCWdIBaEFVX3lxTE9id1RxTG1kb00xYmZYQ19CNnZ3TWF0Y2E5T1lXa0l3bk5qZHEyQm5rUEtIMGNYU011RGdMZW56YzJXSlJHTTFJaklfa1RZakdTLTF5VkNlOWFJaWl6MGdKaExKaFIxUVBB?oc=5",
       "source": "BBC",
@@ -149,22 +267,62 @@
         "negocios",
         "geopolitica"
       ],
-      "score": 8.86,
+      "score": 6.49,
       "relevance": 12.4
     },
     {
+      "title": "OMC autoriza painel para analisar tarifas dos EUA contra o Brasil",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/17/omc-tarifas-eua-brasil.ghtml",
+      "source": "G1",
+      "publishedAt": "2026-12-17T10:53:43.000Z",
+      "summary": "No G20, Lula diz que aceitar tarifaço 'equivale a usar o comércio como arma' A Organização Mundial do Comércio (OMC) aprovou nesta quinta-feira (17) o pedido do Brasil para abrir um painel que vai analisar as tarifas adicionais impostas pel",
+      "image": "https://s2-g1.glbimg.com/zjQZS5FJ4QvFEstvnSkanA9tZro=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2018/0/M/yV6nwvTw2rmJYHX44Kww/2018-11-26t121425z-1-lynxnpeeap0yg-rtroptp-4-usa-trade-wto-china.jpg",
+      "topics": [
+        "negocios",
+        "geopolitica"
+      ],
+      "score": 6.47,
+      "relevance": 6.8
+    },
+    {
       "title": "Dólar sobe e fecha a R$ 5,77, de olho em dados econômicos e quadro fiscal; Ibovespa avança",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/16/dolar-ibovespa.ghtml",
-      "source": "G1 Economia",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ucjZtQ2hHWkJpYTM4QWNCVWpGQjlmOFZISURtWUxKUzg4MUJ4QXJyMG9vZG1LMEY3VUNuTDdBdXlsb252Y0FhSWFVTUIwa3duTUotVWVNUG1HY3BwVi0yZ0xuNlNmaWc2TUVTcEpXUGlYcEZma3dUcNIBhwFBVV95cUxQblMwNXNFWVhvQjFBWmlvNUpIUE9DN2pOelJpVnFTRkk2R0VsMlpSNmFqV1VZNVU2eDBFNGZNeE4yQlRIbDl6M3hMVU16SnBhZXNNSVVjMkRReFRCTU9lS2lPV3hPRFFyTWptWC1PY3VkREpuYnNnWkt4ZnNyREtwRkcyVGpZbjQ?oc=5",
+      "source": "G1",
       "publishedAt": "2026-12-16T12:00:00.000Z",
-      "summary": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força ",
+      "summary": "Dólar sobe e fecha a R$ 5,77, de olho em dados econômicos e quadro fiscal; Ibovespa avança G1",
       "image": "https://s2-g1.glbimg.com/WWDRGDMxGNQZCy9ypuF1ackcQ90=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/a/S/u3TO0vRgyBsplTZYCmeA/2025-02-04t203004z-2-lynxmpel130tf-rtroptp-4-usa-trump-migration-colombia.jpg",
       "topics": [
         "negocios",
         "geopolitica"
       ],
-      "score": 8.81,
+      "score": 6.46,
       "relevance": 16.4
+    },
+    {
+      "title": "Harry Potter: relembre todos os filmes do universo antes da estreia da série da HBO",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRFFFQXhPMDl3bzJPdF9hOE8zUmxORE4zN0FZMVNwZWFfd0lXLWszUmZycjFIR2pfeklnSUdEc3libWY1dUpBUk1YdkNNaGNYNHRPdG52TXhXbE5QMEJHQTBxVWtTY2h4UEZDWjZRX2RoT2w2YXlNU3JsMlQtTjUxNFdKcGQtNFZraWc?oc=5",
+      "source": "Showmetech",
+      "publishedAt": "2026-12-17T10:00:00.000Z",
+      "summary": "Harry Potter: relembre todos os filmes do universo antes da estreia da série da HBO Showmetech",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 6.43,
+      "relevance": 7
+    },
+    {
+      "title": "Quanto custa para as empresas acompanhar o avanço da inteligência artificial?",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVHJmTURzWGdkQ3JYdWFKdWdaek9tNE5KWjlqcjdwSHlmYWlmVUtyRUdKUjVINGhnUjlGWkliNm1TYURxNHktYjdVNVg2WHhGZ3lOa1FvS2tyQlp4UzBwZlc1Yk1OdldxSEx5NnZnbTJCLU00ZkJyNGFmdkI5TzRZME53a3pnZDh0dXpJYWg4RkVIWWlqcHQ5RU1EVW9hX3dCVU1QcE14X1lRZS1aS19DXzU1R09Za2FoMkNPd0MxcWluZWNhUUU0LWJvUU9DNzlMMzhSRA?oc=5",
+      "source": "Movimento Econômico",
+      "publishedAt": "2026-12-17T07:48:00.000Z",
+      "summary": "Quanto custa para as empresas acompanhar o avanço da inteligência artificial? Movimento Econômico",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 6.25,
+      "relevance": 7.4
     },
     {
       "title": "Carro ‘feito no Brasil’ ou só montado aqui? Entenda nova etiqueta que vai revelar origem das peças",
@@ -176,8 +334,217 @@
       "topics": [
         "negocios"
       ],
-      "score": 8.23,
+      "score": 6.04,
       "relevance": 8.6
+    },
+    {
+      "title": "Vice-governador Geraldinho destaca economia circular e geração de empregos na entrega do Prêmio Bahia Sustentável 2026",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZ0U0enhMZUN4U3dhY0EzOF9PeXdYaGFaVlg5QTFvZU5GaUpqLUdpVDJjeVROYUhhUzRSSGxNQzBUR1BibzVRUjZFQ1JjUl96NXZuR2NQZ2RrQ3VDMEhGTEFZZWhaWjMxZXROanJTYUQ1UUUwWF9ma2JNdml5UEVYZ3JPQkFZakhRWjExNElhclhpczdWNkx1LVV1RlNaVUZfS2loMV9Ca3FtOHpoNTQ1czdhb19tRjAxQ3ZNek1VOFMza2p6V09oR1otVDNiLVJIVTlJR3NwRElYUXhTQVo3VVc5bkFkRFFod2lYcWVPYXJxUQ?oc=5",
+      "source": "Jornal Grande Bahia",
+      "publishedAt": "2026-12-17T12:00:28.000Z",
+      "summary": "Vice-governador Geraldinho destaca economia circular e geração de empregos na entrega do Prêmio Bahia Sustentável 2026 Jornal Grande Bahia",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.96,
+      "relevance": 6
+    },
+    {
+      "title": "Grupo 3RN Expande Negócios E Leva Tecnologia Ao Mercado De Crédito Consignado",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMTU4SUtvLU9aWUl2UU81YnRIZG1XSy1uYVQ4RVBidUJ6blU2NUxwUFZlNVFaOGk1LXRSc1NhVUplTjJsb0s1Z2RLX1pYWHAxRVIzVWZSLUhGZWJMbUFNWkFLSzhaS0QxYTZnWE8zMlc4V2FaeFNLclFJY2Vram1nbWhlUGpsMFdKTFFjYlFxbnhNZUVkRnVQM0VFTnk1VGVfM09QRHJ6TFFreTVmRnh3VXI5UUNlcjlEaTNybGlR?oc=5",
+      "source": "Forbes Brasil",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "summary": "Grupo 3RN Expande Negócios E Leva Tecnologia Ao Mercado De Crédito Consignado Forbes Brasil",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.96,
+      "relevance": 7
+    },
+    {
+      "title": "TikTok é multado em € 1,91 bilhão na União Europeia por recursos 'viciantes'",
+      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/17/tik-tok-ue-multa-viciante.ghtml",
+      "source": "G1",
+      "publishedAt": "2026-12-17T11:34:31.000Z",
+      "summary": "Logo do Tik Tok Jornal Nacional A União Europeia multou o TikTok em € 1,91 bilhão (cerca de R$ 12 bilhões) nesta quinta-feira (17) por considerar que recursos da plataforma podem causar dependência e prejudicar o bem-estar dos usuários, esp",
+      "image": "https://s2-g1.glbimg.com/MtqJoyhAafoeHwp-XJSQMsmc9UM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/P/c/HntGYvSymadIA5qxY94w/globo-canal-4-1-9-frame-5786.jpeg",
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.86,
+      "relevance": 6
+    },
+    {
+      "title": "Câmbio: Dólar sobe com expectativa de juros nos EUA e baixa liquidez no Brasil",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPb3ItRWIwRFhtbmdwUmZxVXp2b1dEYzhqazBtWEpLMENwSEhsUjFuemdfTEt5NE56RGg3NU9tQ1BVTXFOSmZ5WU9hSUtoeTU4NVRtUmZLTk02Q2xPQmh2d1dZbDRjT1dyNHNCWjVfaE1RT3d4aEFyVVVrSktVanU2SGRYNXBnSmRBd25JVjdUSktNR08zZUpJb25ZVW5mMC1sNGk2Q2RDcUFwdnVKN3RtVURENTVOUEpLenJSOTRZb0lyNkxTTVdJcFRNeXlEQWZmb0tDX1dIQTk5TVd5QUE?oc=5",
+      "source": "Contadores.cnt.br",
+      "publishedAt": "2026-12-17T11:33:52.000Z",
+      "summary": "Câmbio: Dólar sobe com expectativa de juros nos EUA e baixa liquidez no Brasil Contadores.cnt.br",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.86,
+      "relevance": 6
+    },
+    {
+      "title": "O dólar pode subir, cair ou ficar parado: rumo dos juros no Brasil e no mundo define o caminho da bolsa hoje",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSlpyRHZwZC1XaUFUd1d5R05XbDZPLVE4bnNVNTN0bGFPT1R0ZEdsN29PNU1nSnQtV2l0M1lXQmFfRFQxZGVRN3g4ZnlSdzFoaTMwZkdqWXd1VWJnQzVoSDZMT2FHLXlmWVFCb19RLW1WLXpHemFCcFNFQVphTjdLcXIxOGZtYnpyajFzWEc5aWl6eE9wNFBnT2hfaXVXQjlGQjZRRg?oc=5",
+      "source": "Seu Dinheiro",
+      "publishedAt": "2026-12-17T11:02:51.000Z",
+      "summary": "O dólar pode subir, cair ou ficar parado: rumo dos juros no Brasil e no mundo define o caminho da bolsa hoje Seu Dinheiro",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.74,
+      "relevance": 6
+    },
+    {
+      "title": "A inteligência artificial exige uma nova forma de trabalhar, não apenas mais automação",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWWg2RXpoeEFEbGJkaGZXRjkyVjdYVGMwWEptX1R3cGtwZ1B5Z2laWlc2TnhtRDM3Nm9SOG5jQ3dXdVVYenNPNjY3N1BMZVRTQ2kxcUcyV1pDNnkzTmJCb1RNRDFQaTNQS1JmS2w0c3R0d2tXWlFtVWYtekxmbTl1eGRwczVuMkRIdlRNTkpiZ3UwQzNJMnc5UTRmdnM0MFJaM21BcXZmYnh3bDU5Y1BzbmJ2b2V0RTk0TkpySndjd2JCb1JqS3lGTnAyd1RCcjZzTkHSAdcBQVVfeXFMTlRhR2Zoc0JKOThmX0ZUYnFSdkd2X1VfSm5sSGZyUW1QcDhEVUtUSWhsNlFKb1FNeVkxbnc5SFdYY25MZVkzYmp3bUEtdzNmQlF4R0ZwMUFGWmV1b1Q1Vy1acjN2TEFVV3dlcnpjaFI4aWJfRGhNWEhnZXpTbnJfVEp3MU5IdUhVcUIyaGdzaVEtRWwwWG1hdkJqQVplckEwOERfRDhIR1E1MTFfS0xNQ0Z5WnRhM1F3RXdDVE11eWpBdVUyb2JqLWs3UnRyRmVVRDlQaU85YVk?oc=5",
+      "source": "Estadão",
+      "publishedAt": "2026-12-17T11:00:25.000Z",
+      "summary": "A inteligência artificial exige uma nova forma de trabalhar, não apenas mais automação Estadão",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.73,
+      "relevance": 6
+    },
+    {
+      "title": "EUA e Colômbia chegam a acordo para aumentar produtos isentos de impostos - 17/12/2026 - Economia",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb1ZDR0VLVm1XcG1nNWh6UnNqcmloTGJ3R01HakR2V19vUUJScnYzcjljQ2pFRXRjWG1yTWQwek5UVVlLZmpSUmo1ajFRWUlNbkt6U3VUM0RBRzFoOVJfM0hTZFBCUjVjcWkwY1BIZElfYWpKUjZFSUd5RVFfVndlMmYtbmRjY2lpRWZ0QnFkTC1RNkMyWndVV0dvSnpvTGFKejFlYTBsMTRIaHlSWkUtdHBlLWttMm4tRlFmOWFVb1FQYW8?oc=5",
+      "source": "Folha de S.Paulo",
+      "publishedAt": "2026-12-17T10:16:00.000Z",
+      "summary": "EUA e Colômbia chegam a acordo para aumentar produtos isentos de impostos - 17/12/2026 - Economia Folha de S.Paulo",
+      "image": null,
+      "topics": [
+        "negocios",
+        "geopolitica"
+      ],
+      "score": 5.57,
+      "relevance": 6
+    },
+    {
+      "title": "Senado aprova projeto que amplia fiscalização sobre grandes empresas de tecnologia no Brasil",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQjd1b0RmZjRpbzQ5SlNFOFlUUHlqQ25aU1RlREtHVjk5cFJjUXRzQk9PbVY0ZlhYdS1ENmd4TFdQVzFTTy1VVy1BUTB5Y2EzT25JSnVvcnNsMlRZX01SLWdvdFhUd3JOSEhuZTBlSXFnVlQ3M0loUG5EYkR0MFU2bE4weDEyS2VVSmxqZzhfdlFpM2lQWUdmUURqN0VRRjd4SW1Jel9vNTdkZlN0b0tBenk1M19qTnNkcHl5YUxmN295TnFFeEJBUVpB?oc=5",
+      "source": "Grupo Ceres de Comunicação",
+      "publishedAt": "2026-12-17T10:06:17.000Z",
+      "summary": "Senado aprova projeto que amplia fiscalização sobre grandes empresas de tecnologia no Brasil Grupo Ceres de Comunicação",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.54,
+      "relevance": 6
+    },
+    {
+      "title": "Substituir funcionários por inteligência artificial é 'legítima defesa', diz Tallis Gomes, do G4",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNN2VyVkt5bjhIMlozMmwyNjhDUl9nMGxrQU8tWDdDeUlTRS1XYmpmeVMzQmIyc2h6eXpUT3h0enp4ZVlTYk42QW5MTzQweFk3MEVuUEdWSFF1R2hvcllzdlNodGFXZnpKN2Z5Ti1NS3dyMGxqaXp5STBBVGMwQ2dLaXFuMXBRd0pDM3lTV1BYZl9XZzZaV0JBeGdBbnZvdFNyNV9Ma21LclN2Zi1ueW1GMlpacnVUX2VlNnUyOA?oc=5",
+      "source": "Exame",
+      "publishedAt": "2026-12-17T10:05:40.000Z",
+      "summary": "Substituir funcionários por inteligência artificial é 'legítima defesa', diz Tallis Gomes, do G4 Exame",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.54,
+      "relevance": 6
+    },
+    {
+      "title": "\"Duna: Parte 3\": tudo sobre o novo filme, que estreia hoje nos cinemas",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMEhRQWh5bXh0UlBVNEc4SWMyYXBMQVg5RUU0bWlmRzF3V2Q2RlUtVjUzY1h5dFVDcUttMTJEUWtCRDc1c1lHV216Z0pOdUlFajNDUWVNREJRMDVscTI4WnU5N1poRnBhcTdoSDF6Q0ZCYW9kMFZfbUxpU185QUhhdzNFWXpsOS1SOWNLRjRUQ185MFR1ZlNyN3QxeDh5eXlFRzgxSUNvVmxySFlVUl9tTVRmZHlndzBhV0dUaA?oc=5",
+      "source": "Band",
+      "publishedAt": "2026-12-17T10:00:00.000Z",
+      "summary": "\"Duna: Parte 3\": tudo sobre o novo filme, que estreia hoje nos cinemas Band",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 5.52,
+      "relevance": 6
+    },
+    {
+      "title": "FIEB PROJETA CRESCIMENTO DE 1,6% PARA A ECONOMIA DA BAHIA EM 2027",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMmg0d3FJbVJnRHF3alllWDFZLTdpWkE1V1RrY3VleFZ3dDFETWNUM0piREFuUFBubklvWFdnaktFcC0wdVBZMDF3di1uUm5ESFhWSzk4djQ2d0pxbzVaV3BRY0UtWEhpd2JReUV4anR2bHhEeC11ZjFKR201bUV0bUE5MVU0Q1BEX1VRZ1FlRGtjN3FqaTFjSVRBLTRraC1sTE1pR3E4bEJISHF4RE92QjUxMA?oc=5",
+      "source": "Bahia Econômica",
+      "publishedAt": "2026-12-17T09:20:29.000Z",
+      "summary": "FIEB PROJETA CRESCIMENTO DE 1,6% PARA A ECONOMIA DA BAHIA EM 2027 Bahia Econômica",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.38,
+      "relevance": 6
+    },
+    {
+      "title": "Dólar perto de R$ 6? Remessas de lucros perdem força, mas outros fatores ainda podem pressionar o câmbio no fim do ano",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQN0RyUV9lRWIydUgwV21aUDNpaUFQbG5GSDloME5icy1uakFCcUFEdTJzU3pGUnlNQ2x0dXptMVJSS1hxWi1DcHVZbGdNMGIwM0xoUVVERU82LURmM1V4WWVVczJVRjNRUnZ6Y05pZ1F0RUVuQmVjMFN6ZHpEbWdDaDR6eXpuNTVIWjBKeklxY29ia2FVbllJenRvRVZTXzJkV1c4NjUwZlNMZFRXSVVPbnVaMUwtQUF3OU13WGF6QXBHNEw4anEySVp4R3ZlaWJlYVNDR0xFczlwTGpzU293UHBPbUx2aW1P?oc=5",
+      "source": "Seu Dinheiro",
+      "publishedAt": "2026-12-17T09:15:00.000Z",
+      "summary": "Dólar perto de R$ 6? Remessas de lucros perdem força, mas outros fatores ainda podem pressionar o câmbio no fim do ano Seu Dinheiro",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.36,
+      "relevance": 6
+    },
+    {
+      "title": "Decisões de juros na Europa e política monetária no Brasil em destaque",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObjBwcU5yc0pvMGdBdHpQRWxMTG1qaXQ2LWpfbWRmVGlCcVpMNHdEY090TEZldmo3T29KNElsLTRpa21vN2R4WndqNEM1ZEltWlRHS1lrcE8zenJSV3otYXRMRDh3UmM1S2NEeWtucVdtS3NnbXpZVTBIYmJBd1BXaVFSSDMyVml0enNGVHBfTkhudWtuSFRqbTFoWUxneHFjdTRJcHhJNHRObW1CeV9kTkNvTQ?oc=5",
+      "source": "XP Investimentos",
+      "publishedAt": "2026-12-17T11:25:03.000Z",
+      "summary": "Decisões de juros na Europa e política monetária no Brasil em destaque XP Investimentos",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.24,
+      "relevance": 5.4
+    },
+    {
+      "title": "Economia vive ambiente de estagflação e há risco de recessão, diz Kupfer",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdnExU2xGbGVGbG5VWHM4NEpKUTNUV0hETkN3WHVVa2NSRnE2dkJ4Mlo1N05BQzcwbzJNQW5Ncm5PV3oxTkh4aGMxbUFIaHR4OWxfdTZqXzVweU5MSERnN2lsSl9EWXV5d1l4cHMyZThOWnh6cll1eXZISWxkeU11eUxld0VkZUdjT2oxVTdPQkFEUVczQ1hPdXRBOWdjRXJoYlFJOERxMFdMS0NVZlFrT280VFVLaVhXM0RKT1lucl9hdWpfWGo2YkROSDE?oc=5",
+      "source": "UOL Economia",
+      "publishedAt": "2026-12-17T08:30:00.000Z",
+      "summary": "Economia vive ambiente de estagflação e há risco de recessão, diz Kupfer UOL Economia",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.21,
+      "relevance": 6
+    },
+    {
+      "title": "Gigante industrial de Joinville reduz de seis dias para segundos análise de mais de 16 mil peças com nova tecnologia",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSEx5QUNpZGVlT2hxVjdnUk82Q0gzeGhtZzc3N3doTDlHS1FCV0tyMTBNMDFvaUd6cEpIT2N0d0cwN1JlbW1zbkZXRG5hdWo4RkFlTnJmZ0hITjA1Qmc3R0g3SUNTUURFWEJnVHNJYVRVSWkzN2F1VVR1LVdkNzZZbXN2YmZZT1RxTk1lUGI4VUswQWlodXc?oc=5",
+      "source": "ND Mais",
+      "publishedAt": "2026-12-17T08:10:07.000Z",
+      "summary": "Gigante industrial de Joinville reduz de seis dias para segundos análise de mais de 16 mil peças com nova tecnologia ND Mais",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.14,
+      "relevance": 6
+    },
+    {
+      "title": "PIB de 2027 deve crescer menos de 1%, com juros altos e risco de recessão no radar",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeWFESUZ6QWdCZzVORFptQmd5UG5LWGVsZjJ3ZkpjaVhmWTNqZlltNklaNDAzQVV1SzhCMkxIYjF3akJwYTR2bHgwOFBjU2E4bzFqdjg2dGk3cU1lRXJ3dkxtc2p4SFFZTUhNUHp6dzl3ZGJzdmtGbVFmblV3dHYyRWdyRkliSkx1Tngza0FzUG7SAZYBQVVfeXFMTjhFZDYzM1ExRnJyVzBlTE5DOGJCZzZoNjlDeWkwVTdETXZ4MU9fYlIxWjRCcG9hSzFzN0hSZHE4aEt5TVo3dXgzcmFYMlJnRmtnODU0Ums4M1ZxRVk1WGdfcGN6cWJCNGtkQ1JUYWNyLVlDcGRaOWNTM1dEd0ktSFVaWGtxSmRUYkxScDM4YXJ6eW5ydTN3?oc=5",
+      "source": "InfoMoney",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "summary": "PIB de 2027 deve crescer menos de 1%, com juros altos e risco de recessão no radar InfoMoney",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.11,
+      "relevance": 6
     },
     {
       "title": "Por dentro da última capital do mundo que segue dividida por arames farpados e torres de vigilância",
@@ -189,8 +556,60 @@
       "topics": [
         "geopolitica"
       ],
-      "score": 6.97,
+      "score": 5.11,
       "relevance": 7
+    },
+    {
+      "title": "Este investimento oferece diversificação, renda fixa com menos IR e exposição a big techs e IA",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdngzR1prNWNFSHZFM1dxankwVXYwMTBEZDdHbGJ1blA1ZkdMSnFacmRtcVB4b3lVaFR0RXctM2xxVGFMbTJlOHFpbWdSU2Z3aUt5ZzhjMUJMMXR2OUNoWjlaRlVBeTU5QWlRamd1MFVIYjNkaldXblFaRXpyTmxaV3J3c1hQbG9TTVVqRThkNGlINzJ4VmpvWkN2WUhaRHczQWZQY0ZmSWNtVk4wZFRpdEZQc18zNEpTZGNhWTNYbUhQQWlxb3hubjUzSTI1R0ljVkRkbjdZN3dKX0hER1E?oc=5",
+      "source": "Seu Dinheiro",
+      "publishedAt": "2026-12-17T12:05:03.000Z",
+      "summary": "Este investimento oferece diversificação, renda fixa com menos IR e exposição a big techs e IA Seu Dinheiro",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 4.98,
+      "relevance": 5
+    },
+    {
+      "title": "Portal G1: Acordo mediado pelo TCE-PE gera economia de R$ 7,25 milhões a Petrolina",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOblNOeHBMemcwWXBrTmxwVGJzRlNwYmcydjlTbEtTTG5VZGlFQWhobmlCNk9MOW9UVG1EdWxIVDZuYThlVUYwY3lOMS1lY3pfaDJtNFNNR2U3UzNrcG9tdFNibjVKTkFjaVhpMUxFUl9uTlF6XzhOMFZpeHFXNnVRNmxLTHA3NHlDVWdVdFk2VFk4cHJ2cVY4WUI0RUsxS1ZlTDZMV0JuNldvZUZT?oc=5",
+      "source": "Atricon",
+      "publishedAt": "2026-12-17T12:00:12.000Z",
+      "summary": "Portal G1: Acordo mediado pelo TCE-PE gera economia de R$ 7,25 milhões a Petrolina Atricon",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 4.96,
+      "relevance": 5
+    },
+    {
+      "title": "BC divulga o Relatório de Política Monetária",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lU2lRTGZSTkItZndwVXJqZlZpbEdaR3kzWlhocnB0bWJLRVE2bjFETE5RUGFVOFA3TFA5YVcxNnRDUV93WUpWOVQ3ME9UTkxVZmZ3Y2N3MDNsZE9V?oc=5",
+      "source": "Banco Central do Brasil",
+      "publishedAt": "2026-12-17T10:52:16.000Z",
+      "summary": "BC divulga o Relatório de Política Monetária Banco Central do Brasil",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 4.94,
+      "relevance": 5.2
+    },
+    {
+      "title": "B3 fecha acordo com Cade para mudar regras de concorrência no mercado de ativos",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRDl4NVNHMS1SZWhCLVVjZkZUeXhmVGxqNml4NWxJeG9EZlpXMWJPMFdlN3Q2RlZwU0FqdERZck5jYnZqTWl1QkhjZExPb0F4TG9FeHZvX2xmYjlQWk5oMkFXVlh5OWtCWERQM0pydXFGd3BweVpfQjh1VGVmX0FUdV9vT0x3d0JSVFBNc1I2MzMyWjRpaVpoSE81MGpHd2FxWExSQ2MxZFNlb002dHQ2R2V3dXlfZw?oc=5",
+      "source": "ADVFN",
+      "publishedAt": "2026-12-17T11:47:07.000Z",
+      "summary": "B3 fecha acordo com Cade para mudar regras de concorrência no mercado de ativos ADVFN",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 4.92,
+      "relevance": 5
     },
     {
       "title": "Streaming: 7 dicas de séries e filmes na Netflix, Disney+ e mais",
@@ -202,7 +621,7 @@
       "topics": [
         "cinema"
       ],
-      "score": 6.68,
+      "score": 4.9,
       "relevance": 8
     },
     {
@@ -215,542 +634,145 @@
       "topics": [
         "negocios"
       ],
-      "score": 6.64,
+      "score": 4.87,
       "relevance": 8
     },
     {
-      "title": "Estreias nos cinemas: veja os filmes que chegam às telonas nesta quinta-feira (17/12)",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWmY1bVpFa3lLOFExZzVyeEJINzVSeVB3T25PR0dzTlVnWFhkcmFLYVhKbjgwbnlFQ19PRmhGa3VXeGkxS050SFpnUmNEa21mVVNYOTJHWFhDd0Ffd1UzQVJ4REViWXJoR0pNOTNja2g3b1dUQUdtaEExaTVnVDhDdWx5U2thUlpvcENUNUc2TEUxN0hRcHFITkdpZ1lraFk0N2dPZDZ2NWVubUZtdlgtZXk2LS1wVFh0NFJWWFlkX1NDTmNRM1FNVVZERFloZ20tQ1Q3M251WGVtaXl6Zm9IS3Z0aDN4RzFIUDA3UnZJWHN4ek0wMDhndGZCMA?oc=5",
-      "source": "GZH",
-      "publishedAt": "2026-12-17T02:29:50.000Z",
-      "summary": "Estreias nos cinemas: veja os filmes que chegam às telonas nesta quinta-feira (17/12) GZH",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 6.57,
-      "relevance": 7
-    },
-    {
-      "title": "Justiça dos EUA autoriza venda da Character.AI por US$ 25 mi; chats privados entram em disputa e Brasil é um dos maiores mercados",
-      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/16/justica-dos-eua-autoriza-venda-da-characterai-por-us-25-milhoes-em-meio-a-disputa-sobre-chats-privados-de-usuarios.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-16T23:33:14.000Z",
-      "summary": "Character.AI, plataforma de inteligência artificial para criar personagens que se passam por pessoas reais Divulgação/Character.AI A Justiça dos Estados Unidos autorizou, nesta quarta-feira (16), a venda do negócio de aplicativos e chatbots",
-      "image": "https://s2-g1.glbimg.com/6uJrSPQ_mJtI7Adv9_B-q-JJ2Kc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/L/BFpxo1TeWswV2QBsLVGg/character-ai.png",
-      "topics": [
-        "negocios",
-        "geopolitica"
-      ],
-      "score": 6.37,
-      "relevance": 7.6
-    },
-    {
-      "title": "Ibovespa sobe 0,7% e interrompe sequência de quatro quedas",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYTVwR3ZlbWhsV0VQMmc2WlMyMEtITzdfVmNqT0J1RUNRUS0xd1RGS2VuSnI1aVc5VHhvUW9aUEdIclBRNTFwNTFDR1Z0bGxtYXRsdzdsWkQ0NTVsZGRTZDlaeC0yd25ublJCd0NyNFpzVGJwSFR6RlZYTE5kelZ6bVBzWTdHTFlXSl9SQmZDbGlDOVZnTGExc0ZBZU9jc0JibC0tZGdncXlaREFHLVN1Q1V6alE?oc=5",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-16T22:52:00.000Z",
-      "summary": "Ibovespa sobe 0,7% e interrompe sequência de quatro quedas Agência Brasil",
-      "image": "https://agenciabrasil.ebc.com.br/ebc.png?id=1712617&o=rss",
-      "topics": [
-        "negocios",
-        "geopolitica"
-      ],
-      "score": 6.21,
-      "relevance": 7.6
-    },
-    {
-      "title": "📊 Fechamento de mercado: Ibovespa sobe e interrompe sequência de quedas; dólar fecha em leve alta A Bolsa brasileira voltou a subir nesta quarta-feira (16), interrompendo uma sequência de perdas. O Ibovespa avançou cerca de 0,9% a 1,06% encerrand",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxVnJpU19YS1BFczZvRk0wUWplQ2hJQUZpWV9zU3VDeXNXRWxoSnp6RWdPLWhOU0RFOXlVNW1zMDdmOHJKYmlraW1rMF82c01GT2c?oc=5",
-      "source": "Instagram",
-      "publishedAt": "2026-12-16T21:27:27.000Z",
-      "summary": "📊 Fechamento de mercado: Ibovespa sobe e interrompe sequência de quedas; dólar fecha em leve alta A Bolsa brasileira voltou a subir nesta quarta-feira (16), interrompendo uma sequência de perdas. O Ibovespa avançou cerca de 0,9% a 1,06% en",
+      "title": "Prefeitura de Apucarana injeta cerca de R$ 34 milhões na economia com pagamentos de dezembro",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVVAtYmpDUEkyVFZTR2JITXFPc0U0RkZVSE1iUXVYa1V0dG5yaFNqbXEteEQxcVE4cmVZOVZEN2dRTzY4SmR4ZUlrb3k5NzFsM1NSZzNEcDFRdmxGQl9vbmNtdWNtd3NtTlVzZHRBMDVWbGRRX2pHbVNGZk5haUxVbmZrTXg0d29QRmZVU1dCX1A2UVlDVDdreWhTcnVibFB6dTh4Q2toazhHT3NFeFNJS3JCUjRlX2h1WHNsajVPZW4xeVF2TTBB?oc=5",
+      "source": "Prefeitura Municipal de Apucarana",
+      "publishedAt": "2026-12-17T11:28:04.000Z",
+      "summary": "Prefeitura de Apucarana injeta cerca de R$ 34 milhões na economia com pagamentos de dezembro Prefeitura Municipal de Apucarana",
       "image": null,
       "topics": [
         "negocios"
-      ],
-      "score": 6.19,
-      "relevance": 8
-    },
-    {
-      "title": "Avanço da inteligência artificial impõe novos desafios ao mercado de trabalho",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdlpyZEFTcnJiTTQ5RHhTOGlOdm5KUEl5Z1MxOTRHQWd6VDlvcThMUGllOWh4bHRzY3UxVXJHbGJibkpiT1I3U3Rjelpfc0lmM0NUTW5qYy1SVkYxR21ZRlNvVk5zSjZLRjRycThDcGI5Rk5La1c4MXdYeWUxQ2VPNTZFclBxcTRfSE9zMEltT1FzOG5rb0xfaDVLVTM?oc=5",
-      "source": "Revista Oeste",
-      "publishedAt": "2026-12-17T00:06:19.000Z",
-      "summary": "Avanço da inteligência artificial impõe novos desafios ao mercado de trabalho Revista Oeste",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.99,
-      "relevance": 7
-    },
-    {
-      "title": "Camex prorroga por mais dois meses imposto de 12% de exportação para petróleo",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPX0JNMFAxOE9FUW1mOUduVUdfMnMxaFBtcEd2MGxTbGhIMUJHMmQ0V09IcnJBS1ljcFFpR3lFb1N3N0Y1cjQzeTRwbzBKSEE2U1pSWVk3UDdmMm9JbFh6eG5zQjZGaU81TENBSG05SzJIa3BiOVhpbHY2VmhpVjlWTDItcHFzbS1PQWVERTE1cE1zSWZfVmxQWTRSV2VRcjI2SzhrajBqMkRjX0J1MF95UXk2ZGF4WVM1NjZGT2lXWTBZNUM3QzE2MUUxX3FJSnRTSE83YtIB4wFBVV95cUxQaVdiWWRzbXZFN0NkNUphcnVkWVV2bWVIN1p4ZndseEo3djdibHNlN19IWDBoTV9kN0xuX2xXckhDdWpYVmVrWGZ1VGVyblhtdkNIS3h4LXBkLUNPZVNvaU9EbkVDSy1sSS1ZM1h5dzhxbmZmdnE5N29oN2FIMEhCXzl2dEV3d29ZOWVNT0IxNmdwQlpVbUdTZVRNTGxodXNRRzVPb1FhMlJ5YjBXVXRqYTMyZ09Nc1VRTFJSNndMQnpnaUF0Q1NKM2lxWWIzSlZxOGpPaFlZMDN6cFVGTUNjSHJwQQ?oc=5",
-      "source": "G1",
-      "publishedAt": "2026-12-16T23:12:26.000Z",
-      "summary": "Camex prorroga por mais dois meses imposto de 12% de exportação para petróleo G1",
-      "image": "https://s2-g1.glbimg.com/tH26SzveUUjlyuB-Ywp6VDv-wP0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/c/vWmjTiS82mHuBUkfDRKw/ap26117545379836.jpg",
-      "topics": [
-        "negocios",
-        "geopolitica"
-      ],
-      "score": 5.96,
-      "relevance": 7.2
-    },
-    {
-      "title": "Senado dos EUA aprova proibição de carros chineses no país até pelo menos 2042",
-      "link": "https://g1.globo.com/carros/noticia/2026/12/16/senado-dos-eua-aprova-proibicao-de-carros-chineses-no-pais-ate-pelo-menos-2042.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-16T23:14:23.000Z",
-      "summary": "Toyota nacionaliza montagem de baterias de híbrido no Brasil com criação de centro técnico em Sorocaba (SP) Marcel Scinocca/g1 O Senado dos Estados Unidos aprovou por unanimidade, nesta quarta-feira (16), um projeto de lei que proíbe a pres",
-      "image": "https://s2-g1.glbimg.com/TzVcZHzCuXIx0-I9gADGtDPKU18=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/N/35y43hSvejc7tH3pX4AQ/whatsapp-image-2026-04-17-at-12.46.50.jpeg",
-      "topics": [
-        "negocios",
-        "geopolitica"
-      ],
-      "score": 5.8,
-      "relevance": 7
-    },
-    {
-      "title": "Estados americanos processam nove empresas de inteligência artificial",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLTRjR0Q3NnJNd1RvQ2pDZFRJTzl2QWpFY3JldnUzckp1cm8zaVQ2TWRibzNhYXF0ZzFPTVFycUtLY0VNLU45R2E1UnJkdUgzU3Z3eW9qUEpER2JSdTl1VW90MWswMTl5d2RFX2NRLXZOVktYb3BQOC1JNlpwSTJicEptYzVlLXJFMHVISUllNnV2UGJkaVVRcHQtNkR1SGFXOTBFSG01bW42TS1XYnN0ZW5DM2J3aUxrdVZmc2pQN2_SAc8BQVVfeXFMUDhDX1hnRFZmeFZwZDNIM1JjX2hKbTh5SThxdWxodUNoNGVrU1VNTTlDS1FSNXRsQkljbWlfT2pNV2NXOGhLdTdPVXMzeU90eEprZHdKOTZvdFRxQUdhVXExSGhqSlF2NVV0WFFCQllPZWF1cmJ2SDdkMmpmckFmRXBQVWQyeDhPWFN1dWNnY0RVNl9wSndlcVoteGtSRkNhNEtsdnd5TjhMeUhxQnNWbWhja08xcEFqNmxENERoNE04RExsM2ZHTU82X3RQYnM4?oc=5",
-      "source": "G1",
-      "publishedAt": "2026-12-16T19:40:21.000Z",
-      "summary": "Estados americanos processam nove empresas de inteligência artificial G1",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.78,
-      "relevance": 8
-    },
-    {
-      "title": "ECONOMIA. Santa Maria gera 700 empregos formais em 2026 e supera o desempenho estadual e nacional",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNTZOeF85aWtEbW1ub293bERzM1FiSjBnanZyRllfQ2R5bG40UDBwdFJHYW9MQ3ZjbFpwZnQ0ck1CUFAteXZkZ2lncnZXMmdNaEpQRVRqTzgwdEZJaEswMUUwSEpsM1lFbUVHV01lSDZQbVhodEd1NG5yUloxUXRjMGkxMXgzN25hRE1OOHRZMFptN0RpR0tZOUl5Ym53V3IwcTQyeEdNNllSLXdJdWdFOXd1SGVuSkVOaWVkR3pqLW5fbl9aQWVkb003VXV5NVJCY0lQZ2dEbw?oc=5",
-      "source": "Claudemir Pereira",
-      "publishedAt": "2026-12-17T03:08:00.000Z",
-      "summary": "ECONOMIA. Santa Maria gera 700 empregos formais em 2026 e supera o desempenho estadual e nacional Claudemir Pereira",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.77,
-      "relevance": 6
-    },
-    {
-      "title": "Governo sanciona lei que taxa big techs, aumenta imposto sobre bancos e acaba com isenção de investimentos",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/16/governo-sanciona-lei-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-acaba-com-isencao-de-investimentos.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-16T12:15:45.000Z",
-      "summary": "Entenda como vai funcionar o imposto sobre as big techs O governo federal sancionou, sem vetos, a lei que cria uma tributação para grandes empresas de tecnologia, as chamadas big techs, aumenta a contribuição de bancos e estabelece novas re",
-      "image": "https://s2-g1.glbimg.com/RMYHYQecnvmJGjuklpx8e0_hbPc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/Y/FH1J3kT6issrgIU6S8uQ/globo-canal-4-20261203-2000-frame-83861.jpeg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.75,
-      "relevance": 10.6
-    },
-    {
-      "title": "Conselho de Segurança da ONU não consegue eleger novo secretário-geral, e impasse continua",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/16/conselho-de-seguranca-da-onu-se-reune-em-ultima-tentativa-de-eleger-secretario-geral.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-16T17:00:19.000Z",
-      "summary": "Guterres sobe para fazer discurso na Assembleia da ONU em 23 de setembro de 2025 Shannon Stapleton/Reuters O Conselho de Segurança da ONU não conseguiu chegar a um consenso nesta quarta-feira (16) sobre quem será o próximo secretário-geral ",
-      "image": "https://s2-g1.glbimg.com/ql7Z_p_cnl5zmsQ_Gb_gufV-L1o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/h/9/sWNhOITnOfu9MJbUr70Q/2025-09-23t130954z-417094060-rc2pxgaai4uk-rtrmadp-3-un-assembly.jpg",
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 5.73,
-      "relevance": 8.8
-    },
-    {
-      "title": "Economia do ES deve crescer 4,1% em 2026, impulsionada pela indústria, mas ritmo deve desacelerar em 2027",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPLWFVLTJQLWdFaE5hT2NHWVRLZ1kwTXl4N1JPaC1EMDJMNnVkbThNNlcxN2VJcU9BSzZJaVNyekFIbm1hZG9IOG9UcnhfUDFoNU5jdkU0RnRvdUtTcEh0eHFER3d5ZmlMNThoeEhVQ0dIVjcyY2xMMmJrUVlIaFhhR3p1bWozaFlHU3JsWVNIaDR4Q0I2RGtOWHBnN0ZVSXJGNVRkMHpDM2NQbkd1ODFtTWdaN29BczRQSUxnZmM0bW9GY3JIdm9nS2xyYU9lbUNmc250UjNZX1JKX1VSYl9RSkotcUs0Z1BMUmxYcXE3a2JUTGRVYmh6eGJ2Y0VPY0N1RGfSAZACQVVfeXFMTVo1RHpMRDJlNVhhWk4zbVk1b1Rpakhrb2NzbEEySnZKYWNWUEl2UE5oWm1fcDlVai1samE5SlZKTHRNaG9heWJVM2RvbU5SZmt5VEVwcmJJcVlVZEdUMmtPUkpNVGVIVmJrQ3RweGY0WXlwSnNKNzlvUE9zTjBiYnF2ZmFVMG1qd3hfQkVzTTgwUDYwbFZMdjUtN29qRmt0VGRIZEltRjdkSGstYndNdW16WVE1MnJmUzJnWTBDYUl6Nm12R1N5elNmS0RVdTM2UERHellVS1VlZ1hQaWt0VmlZaTVxODZJa2c4RHdoVzBpR2FIYjFVaTAzU1o0cE54QlZrV0xjRW5zUmlMS2dIblE?oc=5",
-      "source": "G1",
-      "publishedAt": "2026-12-16T13:15:53.000Z",
-      "summary": "Economia do ES deve crescer 4,1% em 2026, impulsionada pela indústria, mas ritmo deve desacelerar em 2027 G1",
-      "image": "https://s2-g1.glbimg.com/8N-cJN_UjBiHEyv_9_Xyz8VsTZ0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/1/KNEfcHQs6XmtSMRM86dw/thumb-videos-g1-3-.jpg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.64,
-      "relevance": 10
-    },
-    {
-      "title": "Meta aposta em aparelho de bolso para ampliar o uso de inteligência artificial fora do celular",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNnY3WnVLVnFtMDhlSHZJTTJFZUFrdktUS3BQQ2pfazh4bGR0VEtfcG9XOXpKMmF1UE5lUnplU2xSUkQzZGVwa0x1OXBzZWRvM2RISzRVWlJCRHp5RXRlNHdyUE9PNGc5U09qSUVWb3lRdDU5RHlGcExPQWRZV2dFOVJURkJaamJjanJsampQR21lb1JObFRTUVZWSGxCdFVlVG02aWVKZU96ZFZfQ1ZhbUVBaFZoczRfRzRUQzBJM1Z2QQ?oc=5",
-      "source": "Times Brasil | CNBC",
-      "publishedAt": "2026-12-17T02:30:00.000Z",
-      "summary": "Meta aposta em aparelho de bolso para ampliar o uso de inteligência artificial fora do celular Times Brasil | CNBC",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.63,
-      "relevance": 6
-    },
-    {
-      "title": "Marco legal da inteligência artificial mantém pagamento por conteúdo jornalístico",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVXg3bUk3YmZoN2NqUHBfMXRseENUNjFReVpCNjA3NmwxU1didUlndUljR0N1NFctSGRiQTRCSUp0RHRWQ1NQbkFDWUhXVFpOT1o1akV6ZzJ2c0FaTTZDOVJLT0xGdUhWMkFPLUZROE5nejFfODlFRXFmOHIxeTUtRm0yRVNIWm5UWDRLOTVua0thYWQzRkppWEc1cmxWQUtfNWNIVDk2cmpXd1MzcmFYOW1tSFNfQmlfUFJGLXlObmZOVGl3V3JQa3BXYV9KM2FHUkY1dTlpMUw5Y0cyRVFtb09VZ1ZoNzRx?oc=5",
-      "source": "cadernomercado.com.br",
-      "publishedAt": "2026-12-17T00:25:36.000Z",
-      "summary": "Marco legal da inteligência artificial mantém pagamento por conteúdo jornalístico cadernomercado.com.br",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.55,
-      "relevance": 6.4
-    },
-    {
-      "title": "Zelensky diz que renunciaria se Rússia acabar com a guerra e que EUA estão ajudando Putin a se salvar politicamente",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/16/zelensky-renunciaria-se-russia-acabar-com-guerra-eua-estao-ajudando-putin-a-se-salvar.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-16T12:49:19.000Z",
-      "summary": "G20: Daniel Sousa diz que Trump tenta 'pressionar' presidente ucraniano O presidente da Ucrânia, Volodymyr Zelensky, disse que estaria disposto a renunciar ao cargo e não disputar a reeleição se isso significasse que a Rússia encerraria a g",
-      "image": "https://s2-g1.glbimg.com/XsFqBYkMYLxWDnc-seviHxULVUo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/B/wrjuAHSpydjL1GltFVhA/2026-12-15t191705z-2000227003-rc2g8pa2srmo-rtrmadp-3-ukraine-crisis-zelenskiy.jpg",
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 5.55,
-      "relevance": 10
-    },
-    {
-      "title": "Ibovespa sobe após quatro quedas consecutivas, com recuperação de Wall Street e avanço dos bancos",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTTdFUFNaTFJFT0c3QXlpU214YkIxMXJMQ2xaRXVaWmUwSE5hX0tJVF9NQTRXSGRHLTlOcEFSbHVfdTNhZ1dMMHBOZ1FmT0hLZmtoOHZRZjVDQkx0QmZ4bDFwbU9oNC1ac3FqQmNzbTZrOUcxaVdhc0pzSEd3NWFyeTdjdzJpU3UxclNxMXlBSVlua2dhdkNqWXplVnlUMTU3TzU4UUtENGxKZ1dCd2tWbThpWEZyc2dCMXBQOWRDT3FVaWFvSXNaRlYzSkY?oc=5",
-      "source": "ADVFN",
-      "publishedAt": "2026-12-16T21:35:50.000Z",
-      "summary": "Ibovespa sobe após quatro quedas consecutivas, com recuperação de Wall Street e avanço dos bancos ADVFN",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.44,
-      "relevance": 7
-    },
-    {
-      "title": "Em São Lourenço do Sul, FURG inaugura espaço dedicado à economia solidária e à agroecologia - Universidade Federal do Rio Grande",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTmpLZnN4cVRkckNlMElBUjBxSlFjWjNqSFFUNzlFRl92X2RTcTZlR3kwR0R2d3lFUUI5a0RmUlRwTFZYYTIwcjU5bEloMTZKY1hzMlBwWXg1S3NLRHN4VUh6LURucTRZQjI4d2NjYzNpZXB1TkZKWFJPazJ6cl82eHQyekRuSXBUYTYyRXFwYkdfaUlIRFA1MUxULVpUVF9RMWtMbW5qTF9fc1c0SHk5WDhNZDllcE9GZUNEVEJCUVFVQ3hvdUdCRTFFTU10WFVTRnJCbE4xb3VZZw?oc=5",
-      "source": "FURG",
-      "publishedAt": "2026-12-16T21:25:50.000Z",
-      "summary": "Em São Lourenço do Sul, FURG inaugura espaço dedicado à economia solidária e à agroecologia Universidade Federal do Rio Grande - FURG",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.41,
-      "relevance": 7
-    },
-    {
-      "title": "Consumidores pagarão R$47,8 bilhões em subsídios na conta de energia elétrica em 2027; entenda",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/17/consumidores-pagarao-r478-bilhoes-em-subsidios-na-conta-de-energia-eletrica-em-2027-entenda.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-17T03:00:00.000Z",
-      "summary": "O orçamento da Conta de Desenvolvimento Energético (CDE) para 2027 prevê que os consumidores paguem R$ 47,8 bilhões em subsídios ao setor elétrico. 🔎A CDE é um dos principais encargos incluídos na conta de luz dos brasileiros e financia po",
-      "image": "https://s2-g1.glbimg.com/YsMeUHRwizz9S9tR6HMcgHyoSe8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/w/s/bXWPNdQ9ew3QKlApLDuQ/2.jpg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.36,
-      "relevance": 5.6
-    },
-    {
-      "title": "\"A Terra do Meu Pai\": filme premiado em Cannes e cotado ao Oscar 2027 ganha data de estreia no streaming",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZUhDYUFZZVRqN3liZk5QUmhxS3B2a1FwY09NaEtLcDBJQ1ZSSllRYzRwUUtESk5FcEplNFNqOG94UGlES09hMTdBdnprUXpMTGN4ZEVVZ0RSd2diSjVtcE1iWG9iNHQ2dWlIVWVqZzVkWHN3Zm1YZ3BIbE1TaXgwSnFGQWN4ZG1kcDhYSlZCcmR6NkFIWlNMNU5QbEZxZWhSWGFMeEZ4TjZ0M1lnNGlGVndEUlVlLW9sYmt5ak1STWlacXhVVW9HXzVDNWZ5UXNEQk5YMU9pMGVuNGVTLVhZ?oc=5",
-      "source": "Alô Alô Bahia",
-      "publishedAt": "2026-12-16T16:10:33.000Z",
-      "summary": "\"A Terra do Meu Pai\": filme premiado em Cannes e cotado ao Oscar 2027 ganha data de estreia no streaming Alô Alô Bahia",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 5.05,
-      "relevance": 8
-    },
-    {
-      "title": "Em despedida, secretário-geral da ONU fala em 'década de extremos' e faz apelo pela paz",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/16/guterres-coletiva-onu.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-16T16:09:23.000Z",
-      "summary": "Em despedida, secretário-geral da ONU fala em 'década de extremos' e faz apelo pela paz O secretário-geral da ONU, António Guterres, afirmou que o mundo passou por uma \"década de extremos\" e vive uma crise sem precedentes, que pode acelerar",
-      "image": "https://s2-g1.glbimg.com/iFQvAsc_sXrsTOohPIXRNLzLQbw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/H/FwEl3BTW6jbdXpKrTSVQ/afp-20261214-e2hr6xh-v1-highres-selectionofnextunsecretarygeneral.jpg",
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 5.04,
-      "relevance": 8
-    },
-    {
-      "title": "Festival de Cinema de Berlim vai homenagear diretor americano Gus Van Sant",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWmhZUVBXMFFsOGFOem5tcUQ3TWNJVnZGSDNocUZyQ2dNXzAtMFJwU0o0Vzd0ZmxMNVJvVmxnbmlocWdqZkp3d1laVGhBOXUzNUxzSGZIRnlzd0FzcjlyeUZidDNYdGNKUk1WZmRzaFNjYnlkZnBTVUJMd2l1eHFJSWtVZjI4WF9BRm11Z2NZZ2I5Nms2R3lSV3lReGtpa1RxT3R0T3BwQ2xnenoxR1RaX21aVXpZVjdmTnFQMjRUQm9GSmRGNUNTMENCTC0zWUp1VmVsaQ?oc=5",
-      "source": "UOL Notícias",
-      "publishedAt": "2026-12-16T19:27:07.000Z",
-      "summary": "Festival de Cinema de Berlim vai homenagear diretor americano Gus Van Sant UOL Notícias",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 5.01,
-      "relevance": 7
-    },
-    {
-      "title": "Debate abordou o futuro da indústria brasileira na economia global",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNGVsWXMyRmpfbEZHM1BWZ01SS1ZaMGdVUTdDZEpMa210aWJzN0pEWmhhejB2SEN6WGZxT0dKUG5rQmRMd2lsOWxMMjFPdkVBdHRseVpvaUhyRHVSWDZqREVBWGlSbmFFOXdJX3dqZlVRbGpncEloZzBkVEdBTDk3Z0FPbE1wUWhPNFNNTThVSkpxbGlaaXRnYmdtdFVwcWFmeEZRNlBLNHc1UDRRaHhYYTNTdFVxNEI4TGpqeTFn?oc=5",
-      "source": "Senado Federal",
-      "publishedAt": "2026-12-16T21:42:00.000Z",
-      "summary": "Debate abordou o futuro da indústria brasileira na economia global Senado Federal",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5,
-      "relevance": 6.4
-    },
-    {
-      "title": "LOA 2027: após reunião com secretária da Economia, Wagner Neto prevê mais recursos para UEG e inclusão do Goiás Crescimento no orçamento",
-      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNMm1kdV96MFRGbnlqQWZsaDg0aFI3X0xMT1Rrdm5YRElEb2xuY2FvZzAyQTBRS24wWFhPbm1NSFhCZTVnQ1kyLW9PUU9WdUJLN0c1QlNWZEt4bFlTNFBXYUdqaWpBSXZKakpxcVpCYldrUThRT2U2UlFqMUM0NXdlVWNDSzhFNUF2TmVSeVRJbDZaZ3hYMm9BYkZDUVp6WGdlYXVjY0IzRWRiWFo4OXRxNlhkWHYtQkJ2eTU4OHdsMGtacFM1WFJUdExpZjBLb0FUUWhpSVZfQmJsTmJ5RmRIelRNenZsdFlOUUNNZkJtSG9fSWdDb3MtWXJBS3J6NjlQVmlfLVNwT0kxcDFFYmt4cTZKQlJfZkw1NXc?oc=5",
-      "source": "Jornal Opção",
-      "publishedAt": "2026-12-16T22:48:00.000Z",
-      "summary": "LOA 2027: após reunião com secretária da Economia, Wagner Neto prevê mais recursos para UEG e inclusão do Goiás Crescimento no orçamento Jornal Opção",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 4.89,
-      "relevance": 6
-    },
-    {
-      "title": "Governo sanciona taxação sobre big techs: entenda o que pode mudar para usuários e consumidores",
-      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/16/governo-sanciona-imposto-sobre-big-techs-entenda-o-que-pode-mudar-para-usuarios-e-consumidores.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-16T13:18:55.000Z",
-      "summary": "Entenda como vai funcionar o imposto sobre as big techs O governo federal sancionou a lei que cria um tributo sobre grandes empresas de tecnologia, conhecidas como big techs. A medida pode afetar os preços de produtos e serviços oferecidos ",
-      "image": "https://s2-g1.glbimg.com/Djb8YU5lPdYlFreQypzwnK3p1nU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/u/BX8UdtTtAlJKU3ABz8Kg/globo-canal-4-20260914-2000-frame-166990.jpeg",
-      "topics": [
-        "negocios",
-        "geopolitica"
       ],
       "score": 4.86,
-      "relevance": 8.6
-    },
-    {
-      "title": "Avanço da inteligência artificial pressiona infraestrutura de TI e cibersegurança nas empresas brasileiras",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5iRjF4OHJtWC1RRERYTmRSRnRtbUd6Z1pPU3ZudTBURVhYNVdMcEtEeUJQdnZFcGNndEo3QlhUQ2lQS0NMWHR2UTB6MVROV0d0b2s0SWo3Wk9yRlh5b0dUTkJjX2VSMU9kaTVoU3lpX2xJT1ROcjBFTFRONmZNdw?oc=5",
-      "source": "ABC Agora",
-      "publishedAt": "2026-12-16T18:37:20.000Z",
-      "summary": "Avanço da inteligência artificial pressiona infraestrutura de TI e cibersegurança nas empresas brasileiras ABC Agora",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 4.85,
-      "relevance": 7
-    },
-    {
-      "title": "Economia verde está na base do desenvolvimento",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeTRaTDVVdlBOUE9uZzd4VngxMktBTVpIWEl3S0x2WWU2ZGd6Y3VoMzZNTkR5X21weUs0dWI3NjZ3OVJnNEE5QnIwMmhpR203elo0d2doQkhzWmdQR3dScld6Qno3WkFGOGh5SE9SN1FhYzUzaFpEZkNxd29mT1FaOEU3azRwcXRkS2tHSmYtaDlSR19CcVdxT0dWT2pxVXNkTXIwTjVGRk0wZmd3?oc=5",
-      "source": "O GLOBO",
-      "publishedAt": "2026-12-17T03:03:00.000Z",
-      "summary": "Economia verde está na base do desenvolvimento O GLOBO",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 4.8,
       "relevance": 5
     },
     {
-      "title": "Filmes de terror essenciais: dos clássicos aos recentes ⋆ ESCUTAI",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TRWdWT2JXU25EQ2JfTmlJdTAyM0VUeklzQkhkNVkzSEdHSTNJdm80YTNTSDZzcXhnemJ1Ym1iLU4wUjF2c1lTQ29HamZpelJMdHA5XzU4SjNDa0VHbHZCamVsREZEQ1Fha3k1UHFvMnNSMVprb1E?oc=5",
-      "source": "escutai",
-      "publishedAt": "2026-12-17T03:02:55.000Z",
-      "summary": "Filmes de terror essenciais: dos clássicos aos recentes ⋆ ESCUTAI escutai",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 4.8,
-      "relevance": 5
-    },
-    {
-      "title": "Prêmio Jovem Cientista reconhece pesquisas que usam IA em prol da sociedade; conheça os projetos",
-      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/16/premio-jovem-cientista-2026.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-16T19:00:01.000Z",
-      "summary": "Eloá Vitória da Silva, Manuela Antonelli e Amanda Yumi Ambriola, vencedoras da edição do 32º Prêmio Jovem Cientista Divulgação O Prêmio Jovem Cientista revelou nesta quarta-feira (16) os vencedores de sua 32ª edição. Neste ano, a premiação ",
-      "image": "https://s2-g1.glbimg.com/D6Y7o7Gf9-ovBmstHR3y9dq9yEo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/F/piqNdkRBCwNbj3C0U5ig/vencedoras-premio-jovem-cientista.png",
-      "topics": [
-        "negocios",
-        "medicina"
-      ],
-      "score": 4.78,
-      "relevance": 6.8
-    },
-    {
-      "title": "Secretário-geral da ONU cita Tancredo Neves em seu último encontro com jornalistas: 'Paciência, paciência, paciência...'; VÍDEO",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/16/secretario-geral-da-onu-cita-tancredo-neves-em-ultimo-encontro-com-jornalistas-paciencia-paciencia-paciencia.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-16T17:23:38.000Z",
-      "summary": "Em coletiva de despedida, secretário-geral da ONU cita Tancredo Neves O secretário-geral da ONU, António Guterres, citou o político brasileiro Tancredo Neves (1910-1985) nesta quarta-feira (16), em seu último encontro com jornalistas no mai",
-      "image": "https://s2-g1.glbimg.com/_9GF6c4pqKV8Xd0R-zvvdCVSoRQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/0/0/bXg7f5SQyplAGAoQLGpQ/imagem-tancredo-2.jpg",
-      "topics": [
-        "geopolitica",
-        "negocios"
-      ],
-      "score": 4.76,
-      "relevance": 7.2
-    },
-    {
-      "title": "Bolsas de Nova York fecham em alta com impulso do setor de tecnologia",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRDVsaF82MFBlbmttVlYwcXdpdkFIVUdkbDAxMVJQMXNIejdGTDRXQnBWWHppUmFhTjJrQmE4Rjc4alRaZFNQQkZscTJYQlhCTzJOdkp4MVBDY0pWYkVLTWxtVDhILUEtLV9QWU16TEdubEtQSDJQYkUwVjZUR2tRT1hPSDdTdzBiUXVJaE1uSksweklWR3lDb0RzNU5DQnQxbFdCUWp2dE4?oc=5",
-      "source": "Money Times",
-      "publishedAt": "2026-12-16T22:01:00.000Z",
-      "summary": "Bolsas de Nova York fecham em alta com impulso do setor de tecnologia Money Times",
+      "title": "Estado precisa avançar na recuperação da malha ferroviária para impulsionar economia",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQU3BtRTFYSFo2d1diS3E3XzBsOXlKUVlhTGxzdzRHeVNuTGh1X1lsT3JCZUpYS3JjSnhsZnItclJqSkJlNF9jWW44UkpjQ3NGNGdYLUZjWjBXMTRPblBfUlBQeU5Kc0lkbG1zdXVBcFJURlBYNGs1bmZZVFJBTkY5cGVoRllycWV4enNyUFRqckdSTmwwSnZkVHlUcE4wMmtvVmlNRjU5VjlnaWY0STBRV1NJRm50SWJIdGVTRzctVFpKZ1AyMThkMmF4OVpOS3JBVFFvVThBbmhMSl9aSmZiSFpYX3dwWWNlczkwRUpMNGp5OUU?oc=5",
+      "source": "Jornal do Comércio",
+      "publishedAt": "2026-12-17T09:27:35.000Z",
+      "summary": "Estado precisa avançar na recuperação da malha ferroviária para impulsionar economia Jornal do Comércio",
       "image": null,
       "topics": [
         "negocios"
       ],
-      "score": 4.74,
-      "relevance": 6
-    },
-    {
-      "title": "Dólar sobe com visão de Fed duro, enquanto peso resiste à recessão técnica argentina",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSzhQeDNJTkk3MEhDbW5PMkFRdXp6RDZvM0JoZi1sWWdvMUlsRXNjajBHQ3d1MWtzQWkzY3F4U0o5TmdQbW1WTlU4Y2pfQUx0TEtnalhPdEh0dEFuUmxlT3dsZHNwc01kbUdBNUJqZWdYazlYZnVXWG9SQ2lXNUJIS1h3bzEyTUtNUVpIcGNjdGxjRkdwTjllSzRicFJuUGVEV0hIeFhIUG5xTGJYNS1JRFNMQ0dSeWdjSjdjVDlFSdIBxAFBVV95cUxQVUFEZXpuTG9VUFNFanhJZHFmQWM1Wl94WERYSlE2b0dDbkJ2cmM2VWpBZGo1cGFTSU9kWnNrNUloZG5OakZaZnVYbUd6dEZxR0NIaWhUbjNMM2Z4NDVhWEJPbmc1ZENxZ3BCUUNDSTBnTDY5RmRFMEFXay1LcTFCdDhlNkVBYW9MU2tVNUI0VkNSRzQzT3BJX0FxcGlGUUVLVjRnaGw5cWota1Y3eFJFUkNtVGVOeElnZ1YtQlc0UWNnQlQt?oc=5",
-      "source": "InfoMoney",
-      "publishedAt": "2026-12-16T22:00:30.000Z",
-      "summary": "Dólar sobe com visão de Fed duro, enquanto peso resiste à recessão técnica argentina InfoMoney",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 4.74,
-      "relevance": 6
-    },
-    {
-      "title": "Pré-estreia de novo filme dos Vingadores provoca alvoroço nos cinemas de Goiânia; veja vídeos",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWm9XUkNRSDYzUGM3NUtWdWNLRG1RNkJZN2lsMktPMFFQaElmTUtmVkx2MTBpRDlRNkt4QXVVcGMtd1Jwc1d2d2VqcDBNU2R6clF3VjMyVmFBalc5Z1R0ZmtFeDZBMkpmamY0MURkelE2MWpYdFg3aWY5a2xtUmM3Z1BXQ2I2RnhNamFJWEw4cFRFN2JpdWFQWkRqTm5hcTNtV2djcWF1RFc4VkRDSkNCM2lwYU1rV2VUaVI4UTl1em1iU0NCSUtGSU5SVnBNNkxpWGhxV0tlbExRaFE?oc=5",
-      "source": "Mais Goiás",
-      "publishedAt": "2026-12-16T21:55:18.000Z",
-      "summary": "Pré-estreia de novo filme dos Vingadores provoca alvoroço nos cinemas de Goiânia; veja vídeos Mais Goiás",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 4.72,
-      "relevance": 6
-    },
-    {
-      "title": "Política Nacional de Economia Circular vai à sanção",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcnVpWGFLRzZ3ZHBNbXNFQlF4Q0VyYTMtQ3ZlRERqdlpIcFdzNTRlX0t4c0RRTmVGR21PREtqeE9NaGJCampNN0NHVWlVUWJIT2d2eUQ2R0FBN2hxWHVvT0pJUnNVazEwMFl4UzJQUHdXblhBU2ljRkcxSDJ2OEVhUEhpdkpjU0cxeHUtd2hYVkRSbU1QQmFKNy1KVnV1YjdqOS1UbWExS1UzUQ?oc=5",
-      "source": "Senado Federal",
-      "publishedAt": "2026-12-17T00:27:00.000Z",
-      "summary": "Política Nacional de Economia Circular vai à sanção Senado Federal",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 4.69,
+      "score": 4.86,
       "relevance": 5.4
-    },
-    {
-      "title": "ABVCAP abre curso prático de valuation voltado ao mercado de investimentos em São Paulo",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWWptaENSZjIxSnBkUnczMURaX2FJRFluRHlpQzMxc1Z1ZDA5MXNKTVNLNjVRbkhDc2x5U0ZOZ2wtTXQtUVI3Z0VZMHZQMjZlZnN5QXRNNzk3Xzd0LTM1bVR0NHhyeW1aNmljSUo3QjhVRmtxSnZhcWU1RDNQTUpHbVU0Smh2MTRUMlJkd2JLS0lSelF3UC1WdlB2aEFoUnRUaUhWWFM4YVMzMkZaSWJpd29IV2NRWGc1emc?oc=5",
-      "source": "Brasil Inovador",
-      "publishedAt": "2026-12-17T02:20:07.000Z",
-      "summary": "ABVCAP abre curso prático de valuation voltado ao mercado de investimentos em São Paulo Brasil Inovador",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 4.67,
-      "relevance": 5
     }
   ],
   "byTopic": {
     "historia": [
       {
-        "title": "Escola Bahiana de Medicina inclui questões discursivas de História e Geografia e exige estratégia dos candidatos em processo seletivo",
-        "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOcjNpLVFuWEFEZkFPbGJmYW4tUjZmVk5IWWtZUWV2TWI2dkFDNkFPVjRlRG5OM3NmeC1FUDVJU3Q3YW1VTUQ2YjR6RUFqSHdXN1hqZ3R6TWtEWnBiUGFnbzBxX3AtZ19yTUtIM0pQOThhY19KMXlWNTlsQTRkYndjcjFvLTRLQm5jbWZ4OTg3X0ZTOEZvSzdGYUN4NDRuQW12NXNYREQ3SXNDTi1SbVVMLUF1X1NnMi1DRlJleW5RanplYUlNRUtjcW42VE8tal9ZNkFocTlHVDhXZjNTSlRMWTdFN1B4QXlUM0dHVEQ1NlhaYzB1cDNGaGZjMGpEMW9RY1UwaUhn?oc=5",
-        "source": "Jornal Grande Bahia",
-        "publishedAt": "2026-12-17T04:00:02.000Z",
-        "summary": "Escola Bahiana de Medicina inclui questões discursivas de História e Geografia e exige estratégia dos candidatos em processo seletivo Jornal Grande Bahia",
+        "title": "Rio Tinto (PB) entra para a história: Presidente Sandro entrega nesta sexta-feira (18) gabinetes para os vereadores",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQUFhMkZTT2k3cFdkZFNHbC1McElCTW50MFg3cjZzMDBSMVlxVW1zVUN3Y2RyUTlVejlmR1JrOXNZRkdWMXFTWl93THBSQnprUVQwdnNqWEM2a0dwUnZSVHVJZll6YUVtaTU1REFiX19wXzZGd0REMUpkbVhrU256Sk8yM0haM0Q4X01CdF9ScHEySjR5VlRXM0Zka1lTZ0FEQ2QyRjB0OFVKZ1VzMF8tUU1QZHVPMzdHdkV1bFYzZVNzWWFaUHh2YkdwUVh3eDhXM081MWtyQUNJSlNQ?oc=5",
+        "source": "www.valenoticiapb.com.br",
+        "publishedAt": "2026-12-17T11:49:00.000Z",
+        "summary": "Rio Tinto (PB) entra para a história: Presidente Sandro entrega nesta sexta-feira (18) gabinetes para os vereadores www.valenoticiapb.com.br",
         "image": null,
         "topics": [
-          "historia",
-          "medicina"
+          "historia"
         ],
-        "score": 3.98,
+        "score": 3.94,
         "relevance": 4
       },
       {
-        "title": "Sebrae Sergipe atinge maior nota de sua história e lidera indicadores de reconhecimento nacional",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSDloQ211LW9RWTdBZlExVExOXzdRajAyVEp2NmpSSFc5X1RnNDhWQ0Vxc2wyVVVZWHpUU1E1ODFaTElwTV9BbXZtRnozRVlHLWZvT0JsLURkVmdTRTg2UGx1TWdmb2VBeXdpdno1TTFubDBiVzVGOGQtZ21kcG1MU1VqNFRGcG9JcEF5aE1mYnVOUkhlaU5mYXJFbzRCSWNzRXZXcF9Ua3pTUEFpQ2k0a1M3dlUyRUxF?oc=5",
-        "source": "AJN1",
-        "publishedAt": "2026-12-17T03:28:37.000Z",
-        "summary": "Sebrae Sergipe atinge maior nota de sua história e lidera indicadores de reconhecimento nacional AJN1",
+        "title": "História de mãe que transformou o luto em acolhimento inspira espetáculo em Goiânia",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZjBfWHlfZ0JYTWo5ZWNsd2NLQlkzNHdjdEZ4cVcyMWJ1NUpKZk9meEI0QV9HRG8zeWRLbTMzektWb1lQTTY3TTNHS3hHV0x1eGROaTcwTkpWN2JGN0VYM3dsQmpHRWdSRUxxSk9SQXRzU1ZranlaTzR6UzRGdTM1RmxqVTBxTC16aDQxWWhCaENWeHg3UTc2YlE5eEcwdmZUZUR6alV2dlZ3VXJq?oc=5",
+        "source": "A Redação",
+        "publishedAt": "2026-12-17T11:48:55.000Z",
+        "summary": "História de mãe que transformou o luto em acolhimento inspira espetáculo em Goiânia A Redação",
         "image": null,
         "topics": [
           "historia"
         ],
-        "score": 3.9,
+        "score": 3.94,
         "relevance": 4
       },
       {
-        "title": "Orçamento do Governo de São Paulo para 2027 é aprovado pela Assembleia Legislativa com maior valor da história",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTlhWd0R2YTVvb0lFakd0dDVwdHh1VWNjbXR0RTlkRjlWTkZOTU9iQzF3UTU2ZW5rMWY1bGhnYUtOYVRQc21fZ2l5M2lQcFV6RXhFTGE2M0ZTMVdjemI0ZXMzdWJ4c0NYaHhHX0Z6T2xpODB0cHpqLXpTVUFaTTRxeVhvMWFPRnJzdlRiQnlmT3hsT3pQYmczY3RRR2lBTWQzNnVIeXRIWFRzajNWdk9ZY0tzdEZ4ZmxEdGhxMTNNVHpWOE5RZm84cUpvYU1kQ2ZWN3dKS19hbFZlbEpPVW5XZFYwX2RGekNrRVQ0?oc=5",
-        "source": "BOM DIA SOROCABA",
-        "publishedAt": "2026-12-17T03:21:00.000Z",
-        "summary": "Orçamento do Governo de São Paulo para 2027 é aprovado pela Assembleia Legislativa com maior valor da história BOM DIA SOROCABA",
+        "title": "TikTok recebe maior multa da história da lei digital da União Europeia",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Da2pCRmFBYU5McDBVNlFGVndxZzE5MHNvOG8wc0E1LWI3TmRQS1QwZ0h4Y2lld1lsT0ZSQ3I0U2N3YWN0aUNrQWhPd2hQdl9CTVV5SzRrSnFtc19PcWl5N2JsN0E2MndzTlFBSlltN1IwZ3c?oc=5",
+        "source": "Exame",
+        "publishedAt": "2026-12-17T11:48:33.000Z",
+        "summary": "TikTok recebe maior multa da história da lei digital da União Europeia Exame",
         "image": null,
         "topics": [
           "historia"
         ],
-        "score": 3.88,
+        "score": 3.94,
         "relevance": 4
       },
       {
-        "title": "Notícia - IDCH da Udesc Faed recebe acervo documental de professora da UFSC e amplia seu patrimônio histórico",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSFJGYllzR2NQYUlPaWtBY3A2bHZLc1I5dGxMck9UYTAyQmVkQWtTOEJoMGFUM3FEQVEzSXFCdVNFOGZDcUlwaXZJOFFqdktOa2p0d1YzT0dvZjV4WjlNY29SdzVmVm04T2t5QjZzYVZhaWppdmQyUXgwcGJzeUJicncwWXU0ZzJ6SF81VnFiZElLclVJSW9Pd0Ztdlc0MDRfOW00N1owNGZnX3BXWERGWC1NcktjWGZXU08yY01sU2ZDWVp6eURR?oc=5",
-        "source": "Universidade do Estado de Santa Catarina (Udesc)",
-        "publishedAt": "2026-12-16T20:23:00.000Z",
-        "summary": "Notícia - IDCH da Udesc Faed recebe acervo documental de professora da UFSC e amplia seu patrimônio histórico Universidade do Estado de Santa Catarina (Udesc)",
+        "title": "Hauly, o pé-vermelho que fez história no Parlamento",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObDBZd3ZRTzU2N1ctWGhQbWtfZnlPR1Fac2hFc2p6UXFWU25nLVYwY2d5cDJwbndlLV8wM1BqOWppRmozNGw5dEg3NGNkdzNUb2prb0xfdmNtNlA4cEYxbXk1WjRkaVR4aEVWWWZvSWYyR25JV2VLSGR2b3U1TDd4LXdPSUR6bEhod2hEUm4tQ3IzaG83LVV2eks5ekg?oc=5",
+        "source": "jornaluniao.com.br",
+        "publishedAt": "2026-12-17T11:47:56.000Z",
+        "summary": "Hauly, o pé-vermelho que fez história no Parlamento jornaluniao.com.br",
         "image": null,
         "topics": [
           "historia"
         ],
-        "score": 3.71,
-        "relevance": 5
-      },
-      {
-        "title": "Da Manjedoura à história da Igreja: a fé narrada em Playmobil",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcVdPeURxQVhMQmd4dnB0bWpNZVU3cFNKdG9EOVU0VlFlZjI5Sm9kWkJVZVB1TlZMMnZtbmRVMGdCOEVDUDlqT1RTYldNVlNBMjgtNDBrZkFPNll0dWZJRzhtOEljakNDYzRRTm4yU1N4N1FjY1k3TlNIOHdYVkVWUWJNcE1NLWN0emttTjFLREhRQUQ0LWhka3hiTlM1OVFIMjR1d1Zxai0?oc=5",
-        "source": "Vatican News",
-        "publishedAt": "2026-12-17T01:46:36.000Z",
-        "summary": "Da Manjedoura à história da Igreja: a fé narrada em Playmobil Vatican News",
-        "image": null,
-        "topics": [
-          "historia"
-        ],
-        "score": 3.65,
+        "score": 3.94,
         "relevance": 4
       },
       {
-        "title": "Memorial Jacomina Veronese resgata história da medicina em Porto Alegre",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZnJpdDhRYjBKSTRaUTBWaTJoZ1BscnlQMWlvNDBmaXNoSWhvR0dIVE9IbTZzRFEzTGlRWDEteXBUM004aE5idGc3WXJVcExENTQ5aTZaLWtPRXgxN1YzRGltenh1MmRYMnpaeDQtQWJyZ25XVmxLdFZWR081M0M1TS1ndkhUZjZpUmlyNWFqdnlHdnU5RzBIWnd3Nk1pLVJtMXRnMEs5MFh6QTh1ZFpwVkx4LWpGSlZzUV9uV3N0cXpETE1hbGctNC0wNGdTN3RubjByb2JB?oc=5",
-        "source": "Correio do Povo",
-        "publishedAt": "2026-12-17T01:28:59.000Z",
-        "summary": "Memorial Jacomina Veronese resgata história da medicina em Porto Alegre Correio do Povo",
+        "title": "Exposição traz história e cultura do bairro da Liberdade em São Paulo - Notícias",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSFpQNFYyd1FLdlVCTFRxVkJ6ZzRZX2d1WHJCOU1ocjFMQzN1bFU3bzN5bXA0R2Jra2xlSWhCR2tyNExjTVdTS184MHhTN3pJaGM4OVFaNDdlYVhhVWhaN0JLMEk3RDl5YldUdkJxVU5iTkFNeExDcmxFcUtoMDhzV1Z4RUlQV2NZZVNHOWxMcWJNbGxDcHYzbmdxVE90eUFCV0lFUDRLc3VxcU96Vmc?oc=5",
+        "source": "Canção Nova",
+        "publishedAt": "2026-12-17T11:35:29.000Z",
+        "summary": "Exposição traz história e cultura do bairro da Liberdade em São Paulo Notícias - Canção Nova",
         "image": null,
         "topics": [
           "historia"
         ],
-        "score": 3.61,
+        "score": 3.91,
+        "relevance": 4
+      },
+      {
+        "title": "De apoio político a rumores de romance: entenda a história de Marina Ruy Barbosa e André Janones",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeXhRTGR4RjlzODNkZnlBdkVsc29YWWFJVTdrazk1Uk9rQ3ZyLWUwbVJ0NldXUmYxb25ROWNCbmtRTFphSFVqc29Mc1F1dkdBS1lqX1JUSjdTSzhOaHVRSjd0VU55NjJpSUhCcktueUhJSHIwTHBwQ0VKYlV4YW9KLVpTeGlxVGlVUk9QOXNpRmcwOXRlaF82TU5WQzBTQlZja2puck9tdE5pUFdZWHNpd1JBcU1LcGI3aFhtb0VwT3BubU5lUFR4MENGWmQwR0FWM002X241SQ?oc=5",
+        "source": "Alô Alô Bahia",
+        "publishedAt": "2026-12-17T11:21:23.000Z",
+        "summary": "De apoio político a rumores de romance: entenda a história de Marina Ruy Barbosa e André Janones Alô Alô Bahia",
+        "image": null,
+        "topics": [
+          "historia"
+        ],
+        "score": 3.87,
         "relevance": 4
       }
     ],
     "geopolitica": [
+      {
+        "title": "Kremlin acusa Europa de travar 'guerra híbrida' contra a Rússia",
+        "link": "https://g1.globo.com/mundo/noticia/2026/12/17/kremlin-acusa-europa-de-travar-guerra-hibrida-contra-a-russia.ghtml",
+        "source": "G1 Mundo",
+        "publishedAt": "2026-12-17T10:17:39.000Z",
+        "summary": "Presidente da Rússia, Vladimir Putin (à esquerda), e secretário-geral da Otan, Mark Rutte. Reuters/Pavel Bednyakov/Kevin Lamarque A Rússia acusou nesta quinta-feira (17) os países europeus de travarem uma \"guerra híbrida\" contra Moscou \"há ",
+        "image": "https://s2-g1.glbimg.com/zkJZunUnH6JPlOBBQl2D7DuxAkI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/p/wqzB26TkK3znhvsQfu6Q/design-sem-nome-2026-12-17t081734.846.jpg",
+        "topics": [
+          "geopolitica"
+        ],
+        "score": 6.88,
+        "relevance": 7.4
+      },
+      {
+        "title": "OMC autoriza painel para analisar tarifas dos EUA contra o Brasil",
+        "link": "https://g1.globo.com/economia/noticia/2026/12/17/omc-tarifas-eua-brasil.ghtml",
+        "source": "G1",
+        "publishedAt": "2026-12-17T10:53:43.000Z",
+        "summary": "No G20, Lula diz que aceitar tarifaço 'equivale a usar o comércio como arma' A Organização Mundial do Comércio (OMC) aprovou nesta quinta-feira (17) o pedido do Brasil para abrir um painel que vai analisar as tarifas adicionais impostas pel",
+        "image": "https://s2-g1.glbimg.com/zjQZS5FJ4QvFEstvnSkanA9tZro=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2018/0/M/yV6nwvTw2rmJYHX44Kww/2018-11-26t121425z-1-lynxnpeeap0yg-rtroptp-4-usa-trade-wto-china.jpg",
+        "topics": [
+          "negocios",
+          "geopolitica"
+        ],
+        "score": 6.47,
+        "relevance": 6.8
+      },
       {
         "title": "Por dentro da última capital do mundo que segue dividida por arames farpados e torres de vigilância",
         "link": "https://g1.globo.com/mundo/noticia/2026/12/17/por-dentro-da-ultima-capital-do-mundo-que-segue-dividida-por-arames-farpados-e-torres-de-vigilancia.ghtml",
@@ -761,8 +783,21 @@
         "topics": [
           "geopolitica"
         ],
-        "score": 6.97,
+        "score": 5.11,
         "relevance": 7
+      },
+      {
+        "title": "Senado das Filipinas aprova impeachment da vice-presidente Sara Duterte",
+        "link": "https://g1.globo.com/mundo/noticia/2026/12/17/filipinas-aprova-impeachment-da-vice-presidente-sara-duterte.ghtml",
+        "source": "G1 Mundo",
+        "publishedAt": "2026-12-17T09:32:55.000Z",
+        "summary": "O Senado das Filipinas aprovou nesta quinta-feira (17) a destituição da vice-presidente Sara Duterte e sua inabilitação permanente para ocupar cargos públicos, devido a acusações de patrimônio de origem não explicada. ✅ Siga o canal de notí",
+        "image": "https://s2-g1.glbimg.com/YfQr5-KXP8tIhDI41awEN4N7MDc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/6/h60M8JT8ebXBAK4SQRFw/2026-12-17t092734z-1868086361-rc2fpcaqtn08-rtrmadp-3-philippines-politics-conviction.jpg",
+        "topics": [
+          "geopolitica"
+        ],
+        "score": 4.52,
+        "relevance": 5
       },
       {
         "title": "Conselho de Segurança da ONU não consegue eleger novo secretário-geral, e impasse continua",
@@ -774,7 +809,7 @@
         "topics": [
           "geopolitica"
         ],
-        "score": 5.73,
+        "score": 4.2,
         "relevance": 8.8
       },
       {
@@ -787,135 +822,132 @@
         "topics": [
           "geopolitica"
         ],
-        "score": 5.55,
+        "score": 4.07,
         "relevance": 10
-      },
-      {
-        "title": "Em despedida, secretário-geral da ONU fala em 'década de extremos' e faz apelo pela paz",
-        "link": "https://g1.globo.com/mundo/noticia/2026/12/16/guterres-coletiva-onu.ghtml",
-        "source": "G1 Mundo",
-        "publishedAt": "2026-12-16T16:09:23.000Z",
-        "summary": "Em despedida, secretário-geral da ONU fala em 'década de extremos' e faz apelo pela paz O secretário-geral da ONU, António Guterres, afirmou que o mundo passou por uma \"década de extremos\" e vive uma crise sem precedentes, que pode acelerar",
-        "image": "https://s2-g1.glbimg.com/iFQvAsc_sXrsTOohPIXRNLzLQbw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/H/FwEl3BTW6jbdXpKrTSVQ/afp-20261214-e2hr6xh-v1-highres-selectionofnextunsecretarygeneral.jpg",
-        "topics": [
-          "geopolitica"
-        ],
-        "score": 5.04,
-        "relevance": 8
-      },
-      {
-        "title": "Secretário-geral da ONU cita Tancredo Neves em seu último encontro com jornalistas: 'Paciência, paciência, paciência...'; VÍDEO",
-        "link": "https://g1.globo.com/mundo/noticia/2026/12/16/secretario-geral-da-onu-cita-tancredo-neves-em-ultimo-encontro-com-jornalistas-paciencia-paciencia-paciencia.ghtml",
-        "source": "G1 Mundo",
-        "publishedAt": "2026-12-16T17:23:38.000Z",
-        "summary": "Em coletiva de despedida, secretário-geral da ONU cita Tancredo Neves O secretário-geral da ONU, António Guterres, citou o político brasileiro Tancredo Neves (1910-1985) nesta quarta-feira (16), em seu último encontro com jornalistas no mai",
-        "image": "https://s2-g1.glbimg.com/_9GF6c4pqKV8Xd0R-zvvdCVSoRQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/0/0/bXg7f5SQyplAGAoQLGpQ/imagem-tancredo-2.jpg",
-        "topics": [
-          "geopolitica",
-          "negocios"
-        ],
-        "score": 4.76,
-        "relevance": 7.2
-      },
-      {
-        "title": "Primeira-ministra italiana entrega desenho da filha, fã de K-pop, a líderes da Coreia do Sul e do Japão no G20",
-        "link": "https://g1.globo.com/mundo/noticia/2026/12/16/primeira-ministra-italiana-entrega-desenho-da-filha-fa-de-k-pop-a-lideres-da-coreia-do-sul-e-do-japao.ghtml",
-        "source": "G1 Mundo",
-        "publishedAt": "2026-12-16T15:18:11.000Z",
-        "summary": "Giorgia Meloni entrega desenho da filha fã de K-pop a líderes da Coreia e Japão A primeira-ministra da Itália, Giorgia Meloni, entregou desenhos feitos pela filha ao presidente da Coreia do Sul, Lee Jae-myung, e à primeira-ministra do Japão",
-        "image": "https://s2-g1.glbimg.com/SsoMW1J1spYzxUzde7cXpHptk_c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/V/jFOhQSQyAno0Bpc5By1w/bombou-no-g1-2024-3-.png",
-        "topics": [
-          "geopolitica"
-        ],
-        "score": 4.39,
-        "relevance": 7.2
       }
     ],
     "negocios": [
       {
-        "title": "Argentina em recessão: Como país de Milei foi do 'crescimento sem emprego' à recessão sem emprego",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52QW9oYmhWMm9DbXRRYlhIQmRDemFIUDVSdEoxS0tROFJsU0tHS1F5YmNId3NaaURIWXlLMG5QLVVzRml6U1o3b05yMUMxYVV3WWFScjJ2cHF2U3U0UXh6LWhCWdIBaEFVX3lxTE9id1RxTG1kb00xYmZYQ19CNnZ3TWF0Y2E5T1lXa0l3bk5qZHEyQm5rUEtIMGNYU011RGdMZW56YzJXSlJHTTFJaklfa1RZakdTLTF5VkNlOWFJaWl6MGdKaExKaFIxUVBB?oc=5",
-        "source": "BBC",
-        "publishedAt": "2026-12-16T19:23:27.000Z",
-        "summary": "Argentina em recessão: Como país de Milei foi do 'crescimento sem emprego' à recessão sem emprego BBC",
-        "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9520/live/3783f440-f95f-11f1-9ec6-e95abe20823b.jpg",
+        "title": "Dólar abre em queda, de olho na alta do petróleo e quadro fiscal brasileiro",
+        "link": "https://g1.globo.com/economia/noticia/2026/12/17/dolar-ibovespa.ghtml",
+        "source": "G1",
+        "publishedAt": "2026-12-17T12:00:23.000Z",
+        "summary": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força ",
+        "image": "https://s2-g1.glbimg.com/97CB5zNPaB2JuScWgLBhASUgy4A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/8/w/SC7F9ETieI2CPsUDnQMw/2024-12-26t121802z-1-lynxmpekbp07d-rtroptp-4-turkey-money-counterfeit-dollars.jpg",
         "topics": [
           "negocios",
           "geopolitica"
         ],
-        "score": 8.86,
+        "score": 12.31,
         "relevance": 12.4
       },
       {
-        "title": "Dólar sobe e fecha a R$ 5,77, de olho em dados econômicos e quadro fiscal; Ibovespa avança",
-        "link": "https://g1.globo.com/economia/noticia/2026/12/16/dolar-ibovespa.ghtml",
-        "source": "G1 Economia",
-        "publishedAt": "2026-12-16T12:00:00.000Z",
-        "summary": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força ",
-        "image": "https://s2-g1.glbimg.com/WWDRGDMxGNQZCy9ypuF1ackcQ90=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/a/S/u3TO0vRgyBsplTZYCmeA/2025-02-04t203004z-2-lynxmpel130tf-rtroptp-4-usa-trump-migration-colombia.jpg",
+        "title": "BC corta projeção de crescimento do PIB para 0,7% em 2027, pior resultado em 7 anos, e prevê mais inflação",
+        "link": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-corta-projecao-de-crescimento-do-pib-para-07percent-em-2027-pior-resultado-em-sete-anos-e-preve-mais-inflacao.ghtml",
+        "source": "G1",
+        "publishedAt": "2026-12-17T11:01:58.000Z",
+        "summary": "O Banco Central (BC) reduziu sua estimativa para o crescimento do Produto Interno Bruto (PIB) neste ano de 1,8% para 1,7%. Para 2027, o primeiro da nova gestão do presidente Luiz Inácio Lula da Silva, a autoridade monetária baixou a projeçã",
+        "image": "https://s2-g1.glbimg.com/vxsOnwpo8ssy1JGMi4Tlx6vXaH0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/y/WiBDy1SpqYHc85vyiGnA/54040227534-0491894320-k.jpg",
+        "topics": [
+          "negocios"
+        ],
+        "score": 11.86,
+        "relevance": 12.4
+      },
+      {
+        "title": "Banco Central decreta liquidação do BK Bank, fintech investigada por suspeita de lavagem de dinheiro para o PCC",
+        "link": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-liquidacao-extrajudicial-instituicao-de-pagamento.ghtml",
+        "source": "G1",
+        "publishedAt": "2026-12-17T11:43:04.000Z",
+        "summary": "Brasília, 10/07/2024 - Prédio do Banco Central do Brasil. Raphael Ribeiro/BCB O Banco Central do Brasil (BC) decretou, nesta quinta-feira (17), a liquidação extrajudicial da BK Instituição de Pagamento S.A, conhecida como BK Bank. Segundo o",
+        "image": "https://s2-g1.glbimg.com/vxsOnwpo8ssy1JGMi4Tlx6vXaH0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/y/WiBDy1SpqYHc85vyiGnA/54040227534-0491894320-k.jpg",
+        "topics": [
+          "negocios"
+        ],
+        "score": 10.02,
+        "relevance": 10.2
+      },
+      {
+        "title": "Banco Central corta pela metade previsão de crescimento do PIB em 2027",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVGhJRi1LbUFMQkU5SlRWTVROODVzZXJjVXd5R1BXVjJBZUxjMzBROWd4SHVsYUduNXU5Z0IxbGs0UW8zOG5xV2VXcmF3Y2Q2QXhoMnRMM0V0YlhtUU9wblFjMEMwNkVyaXNRZ2JpQ0s3SG1XSGUyUTNuVEpSaGNIWlNuVlBGNm1PUC1kNW5ockVsLXVGb0d6TVExUk54dw?oc=5",
+        "source": "UOL Economia",
+        "publishedAt": "2026-12-17T11:21:01.000Z",
+        "summary": "Banco Central corta pela metade previsão de crescimento do PIB em 2027 UOL Economia",
+        "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2025binary_LYNXMPELB311X-BASEIMAGE.jpg?w=200",
         "topics": [
           "negocios",
           "geopolitica"
         ],
-        "score": 8.81,
-        "relevance": 16.4
+        "score": 8.52,
+        "relevance": 8.8
       },
       {
-        "title": "Carro ‘feito no Brasil’ ou só montado aqui? Entenda nova etiqueta que vai revelar origem das peças",
-        "link": "https://g1.globo.com/carros/noticia/2026/12/17/entenda-nova-etiqueta-que-vai-revelar-origem-das-pecas-dos-carros.ghtml",
-        "source": "G1 Economia",
-        "publishedAt": "2026-12-17T03:00:00.000Z",
-        "summary": "Linha de montagem da fábrica da Volkswagen em Taubaté (SP) divulgação/Volkswagen A partir de janeiro de 2028, carros novos vendidos no Brasil terão uma etiqueta que mostra a origem das peças usadas no veículo. A exigência vale tanto para os",
-        "image": "https://s2-g1.glbimg.com/wbYtQHLo34rVfGFpQlQBRf3d40U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/B/p/GjSUBBRjC4P6OurwoY6A/taubate-3.jpg",
-        "topics": [
-          "negocios"
-        ],
-        "score": 8.23,
-        "relevance": 8.6
-      },
-      {
-        "title": "Empresas de tecnologia lamentam aprovação de lei de mercados digitais; organizações civis celebram",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQ2lxcktIZ0JNV3Q0X0NYcE1QNV93eDFoYWxQUlBoWWFlTWJBbnlPYjJLT1EyYngwWmZXYnRKMlJteGhyZ3FRaVl0TXlfNWxYUzl6SVo0Z182RlRrdGo4ZkRSZnM2OHBydUNnNERPUUtmMFNYMDBVQVhIbGFPY0phNEp6ZURLNGJqTGNyeTM4UVRlUUJKSFJGbC1NT2lPc21aR3BGT2tHUzZKU05TTWVUWUs3bmJJMWFRZDU4UmFYV1g1VVJGd0l5VjY4SER0WkhuYUhnRkd3V0J1c2dJM2xyT3RGOTU3YThoR1l6SdIB-wFBVV95cUxNLWZqVENCU0xhNlo0TUJlWDI4cHMySVItZ00tVDFtQTRORjJ5dS1KSnA0a2JMSmRfZlN6TkpraTlheUJHQzk1eTNpOXM3OU9BQXBLcjdCaGltVm01cVp4VWlJejlTemZDcWdmVl91ekRlREN0N3V3Zk9RaGxQZEVydDdxYjVkWU9VV0JxbG4wYXp3d3RxMmlxUEl0VjFMUU8xNHRWcUZiSnRpZVNMa016LTlFSTZkYnFuNUlMd1I5bjZTWVc0cGZpUTJUYnlmSnlYVmR4YW5Fd2lhUnNWSWpJTmhjU1V5RHdUQVA2di1YYzJnTWg1Z0lhMHNLMA?oc=5",
-        "source": "O GLOBO",
-        "publishedAt": "2026-12-16T23:17:44.000Z",
-        "summary": "Empresas de tecnologia lamentam aprovação de lei de mercados digitais; organizações civis celebram O GLOBO",
+        "title": "69% citam inflação ou juros como maiores preocupações para a economia",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeHlOczZFaDhoU0JHb1JraHJTcjhKbXVDeTh4UjVZMDhrZTFkOW03VERRT3ZHVEdpZ0VRLUxqeGF1MDRzV3RBYzBRQVE3MzMzSmVkNlZwd0cwRTNLZWFRcGZjdlZEbEY0TGVfTnJIVXZUNEVoUFZLVWFSZldiQVNjMVZ0RmhmUVNtQjk3QUd3SEQ2eEZKZUt5SFBreEs4Qk5mZ3RuUm1vNk1xOW8?oc=5",
+        "source": "Poder360",
+        "publishedAt": "2026-12-17T09:03:08.000Z",
+        "summary": "69% citam inflação ou juros como maiores preocupações para a economia Poder360",
         "image": null,
         "topics": [
           "negocios"
         ],
-        "score": 6.64,
+        "score": 7.09,
         "relevance": 8
       },
       {
-        "title": "Justiça dos EUA autoriza venda da Character.AI por US$ 25 mi; chats privados entram em disputa e Brasil é um dos maiores mercados",
-        "link": "https://g1.globo.com/tecnologia/noticia/2026/12/16/justica-dos-eua-autoriza-venda-da-characterai-por-us-25-milhoes-em-meio-a-disputa-sobre-chats-privados-de-usuarios.ghtml",
-        "source": "G1 Economia",
-        "publishedAt": "2026-12-16T23:33:14.000Z",
-        "summary": "Character.AI, plataforma de inteligência artificial para criar personagens que se passam por pessoas reais Divulgação/Character.AI A Justiça dos Estados Unidos autorizou, nesta quarta-feira (16), a venda do negócio de aplicativos e chatbots",
-        "image": "https://s2-g1.glbimg.com/6uJrSPQ_mJtI7Adv9_B-q-JJ2Kc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/L/BFpxo1TeWswV2QBsLVGg/character-ai.png",
+        "title": "Banco Central prevê inflação acima do teto da meta até 2028",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORjZQRDk5Z3ZoMzFFSHcwQmdTemU1bFU3TWhGUThVeWRzVXNQQjM0R3BhUUppck5NdzlhaFJCbGRaS1FUTlZoRnJrZlFFZjRwUjJucjFkdEF5Um84dWJ5LVh6MldUSThlUlBRaUNDSVlycW5EeUdIelFLOTQ2ZjZjYUV1a3FtdHRVVzdaUVZGSFc?oc=5",
+        "source": "SBT News",
+        "publishedAt": "2026-12-17T11:33:58.000Z",
+        "summary": "Banco Central prevê inflação acima do teto da meta até 2028 SBT News",
+        "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMBA11L-BASEIMAGE.jpg?w=200",
         "topics": [
-          "negocios",
-          "geopolitica"
+          "negocios"
         ],
-        "score": 6.37,
-        "relevance": 7.6
-      },
-      {
-        "title": "Ibovespa sobe 0,7% e interrompe sequência de quatro quedas",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYTVwR3ZlbWhsV0VQMmc2WlMyMEtITzdfVmNqT0J1RUNRUS0xd1RGS2VuSnI1aVc5VHhvUW9aUEdIclBRNTFwNTFDR1Z0bGxtYXRsdzdsWkQ0NTVsZGRTZDlaeC0yd25ublJCd0NyNFpzVGJwSFR6RlZYTE5kelZ6bVBzWTdHTFlXSl9SQmZDbGlDOVZnTGExc0ZBZU9jc0JibC0tZGdncXlaREFHLVN1Q1V6alE?oc=5",
-        "source": "Agência Brasil",
-        "publishedAt": "2026-12-16T22:52:00.000Z",
-        "summary": "Ibovespa sobe 0,7% e interrompe sequência de quatro quedas Agência Brasil",
-        "image": "https://agenciabrasil.ebc.com.br/ebc.png?id=1712617&o=rss",
-        "topics": [
-          "negocios",
-          "geopolitica"
-        ],
-        "score": 6.21,
-        "relevance": 7.6
+        "score": 6.83,
+        "relevance": 7
       }
     ],
     "filosofia": [
+      {
+        "title": "Filosofia chinesa no século XXI: o que propõem pensadores como Zhao Tingyang e Yuk Hui",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdlpvSlQ1cTNhay11dC0tZ3BSTmNNRGtiWlpsRVpUTVNQRkdwVVd0OXRkTnlYWENCeGExc0pvZEJMTjA0ZERsMTBNT3VHSU1SQ192UG1TS0Y1c3p6NkdtYm9kdEdOeTRVb1hBQms4WURvVzYteFVpcnNaMHl5VjFuc0tSVThFTzhFSW95VkJnUUxTamhYN1A1aDJKcGd3ZmNN?oc=5",
+        "source": "Catraca Livre",
+        "publishedAt": "2026-12-17T10:04:00.000Z",
+        "summary": "Filosofia chinesa no século XXI: o que propõem pensadores como Zhao Tingyang e Yuk Hui Catraca Livre",
+        "image": null,
+        "topics": [
+          "filosofia"
+        ],
+        "score": 4.61,
+        "relevance": 5
+      },
+      {
+        "title": "Matemática e Filosofia até ao 12.º ano. \"Que Matemática e que Filosofia?\"",
+        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQTjVjYTF6cTRDSmZQN2t2WEtWR3h1eUhQR0hIM0NaTzZiTlBFb0pKSlE0cUxkcEpaY191MWxUMG5DSkNXcENMLTMzdF9sbGQ5YmR5cjJxZXZEVVNzeEF5VzNFTG8tYW01Y1ZuNFpLd2N6Z2dCRXlKWkFUN3ZnaElhWnlsanpfWXRCZXdTbV9makI2Zmd4XzF0MkNSQnNuSGdwOHc2S1h4aWxpYTREM1JPYmp2MlktVThTdEg0SEMyVlRDLVo1TzRjMjZHR3UwdVdrSkk4NnlzT2lSZnR5ZjBkVTIwc0VQdThJYzhLQ3I2S01nbWZSaGJfdzc0dE1LM1dwMVFJ?oc=5",
+        "source": "CNN Portugal",
+        "publishedAt": "2026-12-17T07:09:52.000Z",
+        "summary": "Matemática e Filosofia até ao 12.º ano. \"Que Matemática e que Filosofia?\" CNN Portugal",
+        "image": null,
+        "topics": [
+          "filosofia"
+        ],
+        "score": 3.3,
+        "relevance": 4
+      },
+      {
+        "title": "Enzo, você trocou Woodstock pela Faria Lima!",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcHI4QXl2R3Jram9tU1YxNXc1aXVVaU1HdnhBcG9jT19NODNQTWd1VlItZDNpOVVhYTM5QlM4T3p2X3ZXanBQeUMySFNaTi1YYXFvUWxLTXhsM1NiaUZENTRpcWNwU1Z5WVBGTTRQTUxXeWlzYlkwQ0R1R1RISkk4Q1Q0b2t1Mi1KSVFUbE9fSlhIRUtFSElfRVNzaHlpRWMtbUVRZXpxYnNtSUp3LXNoaUxDaWlpTkVQcG1n0gHAAUFVX3lxTE1sNVBFRXRKUnh1bW1vYkZac3lfWkVLZ001dnBRSEJXR2t4dmV5ZnNadHMtVmExbXBSNjRrRHJhQzlNT3RoWTY1Q056YjVBYktlem4xakE3MGNBWEs5Q3JBOWptWEtmNnNlLTg3dEUxQkxjYUJqazhFY2ZOX1BlY2Q2REMtV0pRS3JNbzgybHFaVG45eHRpY2V1TmxhcnJId1ZhSnIzaXZ2elBGZ0NWengycWlBekxxbHE4NFpxeHF6OA?oc=5",
+        "source": "Estado de Minas",
+        "publishedAt": "2026-12-17T09:00:00.000Z",
+        "summary": "Enzo, você trocou Woodstock pela Faria Lima! Estado de Minas",
+        "image": null,
+        "topics": [
+          "filosofia"
+        ],
+        "score": 2.65,
+        "relevance": 3
+      },
       {
         "title": "Onde falta crítica, sobra ódio: filosofia, redes sociais e reflexão crítica",
         "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNE51d3BpcFU3NkpCNnY5U2RxNTZjOGlCRVJBQjNDZGw1MGlpTXNTLTl1UktWQ3dCWHV1bnFKbU1aZC1OY2tKZE5uYXlEbUFlQXM0ZEVVak05WkFKdnZtV2xRbHNLM1l5emJaWmxUVDZ5a3B1ZzJFTjZZdkZBY1p4RERHLVBJUQ?oc=5",
@@ -926,7 +958,7 @@
         "topics": [
           "filosofia"
         ],
-        "score": 3.28,
+        "score": 2.41,
         "relevance": 4
       },
       {
@@ -939,7 +971,7 @@
         "topics": [
           "filosofia"
         ],
-        "score": 2.89,
+        "score": 2.12,
         "relevance": 4
       },
       {
@@ -952,50 +984,50 @@
         "topics": [
           "filosofia"
         ],
-        "score": 2.86,
+        "score": 2.1,
         "relevance": 4
-      },
-      {
-        "title": "Renato planeja mudança de filosofia na forma de jogar do Grêmio em 2027",
-        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQR18zdDQ1RmMzWWtveGliZHlJdlpCODQzQzJsY0pIcjE5Sl9yanY5bmFnU01nWDdxM3E3aW5kcnpsMmJDblptckxqbGVZRnVOMF8waEEzWXRpRmpwUzlET2xkM2VvdkxhX3lsME1hUF93NGo0NjhETzRoYkFPS3Y0WFF0ajBMU3lHblhFbncxN0kzUURZMHF3YVBEZ1VRZUZBWGZMTmVKc1VRMVZtX0pPUVdWdDdrZFhYWHN6dVJlRWlCVXZjX2hXd2dRVGdCMzc1YUZuZ3ctYVRnTDBLbVhKNGlQbXVYSlB0UWozV3l0WHU2RUlHWXVmY1pn?oc=5",
-        "source": "GZH",
-        "publishedAt": "2026-12-16T15:55:50.000Z",
-        "summary": "Renato planeja mudança de filosofia na forma de jogar do Grêmio em 2027 GZH",
-        "image": null,
-        "topics": [
-          "filosofia"
-        ],
-        "score": 2.5,
-        "relevance": 4
-      },
-      {
-        "title": "O Comitê do Partido do Comitê Popular da cidade de Bac Ninh está implementando um programa temático para todo o mandato sobre o estudo e a prática dos pensamentos, da ética, dos métodos e do estilo de Ho Chi Minh.",
-        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWXRCLWVNdDVUVkJzLXd1WTV5S1drUU1hWWZSaVlfbU5sYlMtT2Rndmc3Uml5QjRiWEhCTFVlclN2UTFJTzgzdGJ1V0JPTlJHZ1dBWnFubGFUd1FTam50OWxVRnBKS2xGZUtjSnh6UmlZX05HSW9pYnYzNzM4Qm9TN0oyNmE0Nm5mNFhFWkFhRjJhSlFWXzc5WEFzMUdhcGloZ3NWaG5NLVQ5amVfV1lQSGpBWlU5NjhXcUdpOWlqOXdXMjFfclpxc2pZTFZXdm5idHYyYzZGa1F6YmlGdTZDMF9xUFlQdGR3UDFNaVJkUkw2bzA?oc=5",
-        "source": "Vietnam.vn",
-        "publishedAt": "2026-12-16T09:28:38.000Z",
-        "summary": "O Comitê do Partido do Comitê Popular da cidade de Bac Ninh está implementando um programa temático para todo o mandato sobre o estudo e a prática dos pensamentos, da ética, dos métodos e do estilo de Ho Chi Minh. Vietnam.vn",
-        "image": null,
-        "topics": [
-          "filosofia"
-        ],
-        "score": 2.44,
-        "relevance": 5
-      },
-      {
-        "title": "“Vitimismo – Mal do Século” – Por Nizomar Falcão",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GZ3lTbnAyY2VsdktIbEdMMmVpZFhDcWZ3NTg2UFlIU3h6clhtcDIwLTRvcVpDMGRMZHR5Y3Zobm50ZTZUVjl1QzFJY0xTa0U3WHBFeDVwLXJ0aTBQQ3pEUkxQLWpWbW9xTjBkTVhGRDdyZ3Roc3FKRA?oc=5",
-        "source": "Blog do Eliomar",
-        "publishedAt": "2026-12-16T22:09:04.000Z",
-        "summary": "“Vitimismo – Mal do Século” – Por Nizomar Falcão Blog do Eliomar",
-        "image": null,
-        "topics": [
-          "filosofia"
-        ],
-        "score": 2.38,
-        "relevance": 3
       }
     ],
     "cinema": [
+      {
+        "title": "Javier Bardem protagoniza filme que vai abrir festival de cinema na Índia",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUU5jWnRhc3ZOWVRnOGgxSmdmMDY3bmcybGx0MUY4bFRtOHJYZWZ6cWFZd2dfcm85MEdQVllJVU9kY01hNndOeFZ0Tmh2M1RrckhRZ1R5Z1MzOF9YT21MSDlha0NrOWxWZk5yQzRlT2FKbmx3V2FnWmVhY2tFVnR0RTF1dDFlMkFqU3gwcUNXSFZjN1BZSXhPLXdfakVkNVFXTWc?oc=5",
+        "source": "Vitória News",
+        "publishedAt": "2026-12-17T12:03:41.000Z",
+        "summary": "Javier Bardem protagoniza filme que vai abrir festival de cinema na Índia Vitória News",
+        "image": null,
+        "topics": [
+          "cinema"
+        ],
+        "score": 6.97,
+        "relevance": 7
+      },
+      {
+        "title": "Harry Potter: relembre todos os filmes do universo antes da estreia da série da HBO",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRFFFQXhPMDl3bzJPdF9hOE8zUmxORE4zN0FZMVNwZWFfd0lXLWszUmZycjFIR2pfeklnSUdEc3libWY1dUpBUk1YdkNNaGNYNHRPdG52TXhXbE5QMEJHQTBxVWtTY2h4UEZDWjZRX2RoT2w2YXlNU3JsMlQtTjUxNFdKcGQtNFZraWc?oc=5",
+        "source": "Showmetech",
+        "publishedAt": "2026-12-17T10:00:00.000Z",
+        "summary": "Harry Potter: relembre todos os filmes do universo antes da estreia da série da HBO Showmetech",
+        "image": null,
+        "topics": [
+          "cinema"
+        ],
+        "score": 6.43,
+        "relevance": 7
+      },
+      {
+        "title": "\"Duna: Parte 3\": tudo sobre o novo filme, que estreia hoje nos cinemas",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMEhRQWh5bXh0UlBVNEc4SWMyYXBMQVg5RUU0bWlmRzF3V2Q2RlUtVjUzY1h5dFVDcUttMTJEUWtCRDc1c1lHV216Z0pOdUlFajNDUWVNREJRMDVscTI4WnU5N1poRnBhcTdoSDF6Q0ZCYW9kMFZfbUxpU185QUhhdzNFWXpsOS1SOWNLRjRUQ185MFR1ZlNyN3QxeDh5eXlFRzgxSUNvVmxySFlVUl9tTVRmZHlndzBhV0dUaA?oc=5",
+        "source": "Band",
+        "publishedAt": "2026-12-17T10:00:00.000Z",
+        "summary": "\"Duna: Parte 3\": tudo sobre o novo filme, que estreia hoje nos cinemas Band",
+        "image": null,
+        "topics": [
+          "cinema"
+        ],
+        "score": 5.52,
+        "relevance": 6
+      },
       {
         "title": "Streaming: 7 dicas de séries e filmes na Netflix, Disney+ e mais",
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYWpCVHZjQVY3VXJGOERjWWdXeVZ4RGtSUzJBRDk1NWNqMTFuQmlNc0JSNjlPTGRObDJuUXN0VGlzNldqMU1lOVV1VEFCVVBJa1M5V3FQQUtXbDViTHpKU3FONU5aSWQtc3lMR1ppbkVGZk5nZjF3OVd6YlBEZTMxZlNHc0xsUVgxR3hmOUY5VlZ4SzR4RG8wTVVtdFl3V0pfdllLeUNZTFpTUVllcXMyWtIBtgFBVV95cUxQM3JyT3RCV0JCblpOaERzSjNMeXhSRS1mNFI3b29hcFRibS1HU2JXQkF0cFZVblAxWkZXUnRYYTlHMTZZVGk5UkY5TDM4TmYzR25sQVF0Rm9fbUZIdjJZQ1ljR2Z3RGl6SDB6R3FzSXIyZm5jRU95TG5lVlk4UUMtMWI3bE1ITjZHeWdoRURtTUZYUERId2lUYmlpYzVEN0tIdkdaNjRBVDU1MHltWjNyZWpUc0kxZw?oc=5",
@@ -1006,155 +1038,115 @@
         "topics": [
           "cinema"
         ],
-        "score": 6.68,
+        "score": 4.9,
         "relevance": 8
       },
       {
-        "title": "Estreias nos cinemas: veja os filmes que chegam às telonas nesta quinta-feira (17/12)",
-        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWmY1bVpFa3lLOFExZzVyeEJINzVSeVB3T25PR0dzTlVnWFhkcmFLYVhKbjgwbnlFQ19PRmhGa3VXeGkxS050SFpnUmNEa21mVVNYOTJHWFhDd0Ffd1UzQVJ4REViWXJoR0pNOTNja2g3b1dUQUdtaEExaTVnVDhDdWx5U2thUlpvcENUNUc2TEUxN0hRcHFITkdpZ1lraFk0N2dPZDZ2NWVubUZtdlgtZXk2LS1wVFh0NFJWWFlkX1NDTmNRM1FNVVZERFloZ20tQ1Q3M251WGVtaXl6Zm9IS3Z0aDN4RzFIUDA3UnZJWHN4ek0wMDhndGZCMA?oc=5",
-        "source": "GZH",
-        "publishedAt": "2026-12-17T02:29:50.000Z",
-        "summary": "Estreias nos cinemas: veja os filmes que chegam às telonas nesta quinta-feira (17/12) GZH",
+        "title": "'Duna: parte 3', 'Vingadores: Doutor Destino' e mais: as estreias e os filmes em cartaz",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUmVyV05NM0h2Y2pncmo4b09iMFg2VVNPWm5FYlU4ZVVoQ2xiMFJPUW1ibHBCOEw3eHIybTF3QzNVOWdueHZmWldkaHgycEliY2w0T1RvdGtaMVc1VzM3VFRtd1g5VF9PTUd1Nk9BYXhadTEtTm50YlVvNExZcmVreW1zeUVGeV9Ld1MxdE9lUjhUVHEtSXpXdkhKUGQ2d3VIcHBuQnpwckJLOHJ1aFZVVHNfRzVBamQxWDVKMjlQbHZEQzN4WWRoX1NR0gHYAUFVX3lxTFBTTHRCeVN6TlR2TjFGLTZRRzlrXzd3aEw2N3d1czV3RE9RVU13UjljWmJWTWF4amRKN3VxbVE2UzBpU2FxV3FNR3VhdmFoZ1pKODEwU0VySnNUTDRqOEY5YTZTQnBUOHo5LUtLU0syT1R4SnBIUDU2STBsMjBOcUF5b01WSkNBNlpZMUVsenlLenFrdVZoUk5hdW0wWm8zTjUxVEpsNFdJNEdqZ1JIT2tjMkh2LURGZHNrd3R1Y1AwVTZZTjNpbkRqMmM4ZHNRZUlSZDV0X1dGcA?oc=5",
+        "source": "O GLOBO",
+        "publishedAt": "2026-12-17T06:30:31.000Z",
+        "summary": "'Duna: parte 3', 'Vingadores: Doutor Destino' e mais: as estreias e os filmes em cartaz O GLOBO",
         "image": null,
         "topics": [
           "cinema"
         ],
-        "score": 6.57,
-        "relevance": 7
-      },
-      {
-        "title": "\"A Terra do Meu Pai\": filme premiado em Cannes e cotado ao Oscar 2027 ganha data de estreia no streaming",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZUhDYUFZZVRqN3liZk5QUmhxS3B2a1FwY09NaEtLcDBJQ1ZSSllRYzRwUUtESk5FcEplNFNqOG94UGlES09hMTdBdnprUXpMTGN4ZEVVZ0RSd2diSjVtcE1iWG9iNHQ2dWlIVWVqZzVkWHN3Zm1YZ3BIbE1TaXgwSnFGQWN4ZG1kcDhYSlZCcmR6NkFIWlNMNU5QbEZxZWhSWGFMeEZ4TjZ0M1lnNGlGVndEUlVlLW9sYmt5ak1STWlacXhVVW9HXzVDNWZ5UXNEQk5YMU9pMGVuNGVTLVhZ?oc=5",
-        "source": "Alô Alô Bahia",
-        "publishedAt": "2026-12-16T16:10:33.000Z",
-        "summary": "\"A Terra do Meu Pai\": filme premiado em Cannes e cotado ao Oscar 2027 ganha data de estreia no streaming Alô Alô Bahia",
-        "image": null,
-        "topics": [
-          "cinema"
-        ],
-        "score": 5.05,
-        "relevance": 8
-      },
-      {
-        "title": "Festival de Cinema de Berlim vai homenagear diretor americano Gus Van Sant",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWmhZUVBXMFFsOGFOem5tcUQ3TWNJVnZGSDNocUZyQ2dNXzAtMFJwU0o0Vzd0ZmxMNVJvVmxnbmlocWdqZkp3d1laVGhBOXUzNUxzSGZIRnlzd0FzcjlyeUZidDNYdGNKUk1WZmRzaFNjYnlkZnBTVUJMd2l1eHFJSWtVZjI4WF9BRm11Z2NZZ2I5Nms2R3lSV3lReGtpa1RxT3R0T3BwQ2xnenoxR1RaX21aVXpZVjdmTnFQMjRUQm9GSmRGNUNTMENCTC0zWUp1VmVsaQ?oc=5",
-        "source": "UOL Notícias",
-        "publishedAt": "2026-12-16T19:27:07.000Z",
-        "summary": "Festival de Cinema de Berlim vai homenagear diretor americano Gus Van Sant UOL Notícias",
-        "image": null,
-        "topics": [
-          "cinema"
-        ],
-        "score": 5.01,
-        "relevance": 7
-      },
-      {
-        "title": "Filmes de terror essenciais: dos clássicos aos recentes ⋆ ESCUTAI",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TRWdWT2JXU25EQ2JfTmlJdTAyM0VUeklzQkhkNVkzSEdHSTNJdm80YTNTSDZzcXhnemJ1Ym1iLU4wUjF2c1lTQ29HamZpelJMdHA5XzU4SjNDa0VHbHZCamVsREZEQ1Fha3k1UHFvMnNSMVprb1E?oc=5",
-        "source": "escutai",
-        "publishedAt": "2026-12-17T03:02:55.000Z",
-        "summary": "Filmes de terror essenciais: dos clássicos aos recentes ⋆ ESCUTAI escutai",
-        "image": null,
-        "topics": [
-          "cinema"
-        ],
-        "score": 4.8,
-        "relevance": 5
-      },
-      {
-        "title": "Pré-estreia de novo filme dos Vingadores provoca alvoroço nos cinemas de Goiânia; veja vídeos",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWm9XUkNRSDYzUGM3NUtWdWNLRG1RNkJZN2lsMktPMFFQaElmTUtmVkx2MTBpRDlRNkt4QXVVcGMtd1Jwc1d2d2VqcDBNU2R6clF3VjMyVmFBalc5Z1R0ZmtFeDZBMkpmamY0MURkelE2MWpYdFg3aWY5a2xtUmM3Z1BXQ2I2RnhNamFJWEw4cFRFN2JpdWFQWkRqTm5hcTNtV2djcWF1RFc4VkRDSkNCM2lwYU1rV2VUaVI4UTl1em1iU0NCSUtGSU5SVnBNNkxpWGhxV0tlbExRaFE?oc=5",
-        "source": "Mais Goiás",
-        "publishedAt": "2026-12-16T21:55:18.000Z",
-        "summary": "Pré-estreia de novo filme dos Vingadores provoca alvoroço nos cinemas de Goiânia; veja vídeos Mais Goiás",
-        "image": null,
-        "topics": [
-          "cinema"
-        ],
-        "score": 4.72,
+        "score": 4.82,
         "relevance": 6
+      },
+      {
+        "title": "Estreias nos cinemas do ES: Vingadores, Duna e mais",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80ZWhuQXNGa0JKSGJKdlhlMGUxaTd2TjFvVFlCQnVQWTZQUXQ3Zm1RWWozdkVsRDR4QnVRSFpXSkNCTnJOcUE0aV9TX28zOFZkVFY1ZjlYVTFEQ3Qxem1kRllaamlFRFZ3cXdTVg?oc=5",
+        "source": "ES Brasil",
+        "publishedAt": "2026-12-17T11:03:52.000Z",
+        "summary": "Estreias nos cinemas do ES: Vingadores, Duna e mais ES Brasil",
+        "image": null,
+        "topics": [
+          "cinema"
+        ],
+        "score": 4.79,
+        "relevance": 5
       }
     ],
     "medicina": [
       {
-        "title": "Hospital de Porto Alegre aparece em segundo lugar em ranking de pesquisa médica na América Latina",
-        "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNeml5dTJvQ2lHSE9xZUNaclpHaWdybFNVb190bi01cVRYRS1uMUs4NmExZG9pdmk3WVEzS2swX1pXempYWXNnRXViUEIwQ2IzZEpsVDNpdGROTU44SldZVmVLckQyeHN1QkR0Zk5LUWN0WGoydzNBN3Z2Y1d3OURVVHNZT291VlFCOXV4dGltSE1nbEFWQnE2RGE2SGlJdzhSTlZFYlZ6bmxOYmJkbmhXMGEwWEp3QktqNHYxYmI1YkctRzJzNm9FMnVXSnRZVGt4ZEZocmRsTkZIRVZSazhoeDd5bndZaUlCMVhGNUxzZXVaN3pWemN1ekJQSE9makVJMUtWNUxmVW01a05wSGszTVhma0dNaXRsamJYVzEzRFhZQjRNM2tsWg?oc=5",
-        "source": "GZH",
-        "publishedAt": "2026-12-16T17:04:00.000Z",
-        "summary": "Hospital de Porto Alegre aparece em segundo lugar em ranking de pesquisa médica na América Latina GZH",
+        "title": "MEC reduz vagas e suspende novos contratos do Fies e do Prouni em cursos de Medicina com nota baixa no Enamed",
+        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQM01GdDFIMHh3dFVsRkF1S2FGOTRtekxWVHBqc09XMlpma2VRb1VXT3JCbjJ1Qi1MWEZBbzVMdF9hdjRveHVxbHBiTV9LUnMxT3NiOFdaYU9ydmdkSWtTamJMVFpyam5sS0FXU0ZDVjZ0XzdmNm5nOHdIRVptV1I3dVd0NU1UNnRSc1M5QXdrb1ZUWEY4MXZHVHY5NzQ0dTFvQTlGVGJDMHgxM2c0aVZDdjVZR2tyZ3pkY1dXNy1weFRfamtkU2tTODlNRE9BaERVeVpPb1dodFBMajBmamZTcXN2VmlVekpnSGVDVlZOZ25kcW1pbzBv0gGGAkFVX3lxTE16b29tOWZrUlRzRXZBcHkxNkJrd0IyNy1JSGNlSzdzV1NuOEZLQnMwN2NQSEszT29RaUxrQnoxZ2MwbkpyTXM2M0ZGUmEzaE5zN0ZPc09SLVVrMDdEWlZmZHZNaWk1MVcydGlKRzIyX2tPMURWZ3lOUzdPZWI1SHozUmFzeWdNeGFGSklzSmRJYUV4WmZnMHV2M1FzLWdCM2RBMlk3R0VoWlo5aXpRMG5pV0RwckgzRXh1UFVPY1YxVThua3hudWlHYkJpbGRUUmZzUkhESFE0V1ZjcjNaWFlnX1lvSDlpdkVfdVM4OGVHRURXYmRlRFh5ek5UNW1oSEpSRkpOZkE?oc=5",
+        "source": "G1",
+        "publishedAt": "2026-12-17T10:00:03.000Z",
+        "summary": "MEC reduz vagas e suspende novos contratos do Fies e do Prouni em cursos de Medicina com nota baixa no Enamed G1",
         "image": null,
         "topics": [
           "medicina"
         ],
-        "score": 4.57,
-        "relevance": 7
-      },
-      {
-        "title": "Senado cria Frente Parlamentar Mista da Medicina — Senado Notícias",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ3JGOXl5NWFUN1hGOXBjWHFMM1pTNUxQRTZFU2M4RHIxX19CeEpkU2xJUkdRQzdVdy1yT2wzYWZuR1NlRC1fZ3plNlQ3T2ZmaENnRzZsd1AtUmQwZWVBYlE4UUtHcjFYTHFWQ0FoM2xCZ0dCYmZJNGhPZUhHWDF4b0MtcUxTYnVfWks3NkJKMmtoY3dGMXdHb3pWT05QZXJDU1Z1SFpCZk8?oc=5",
-        "source": "Senado Federal",
-        "publishedAt": "2026-12-17T01:24:01.000Z",
-        "summary": "Senado cria Frente Parlamentar Mista da Medicina — Senado Notícias Senado Federal",
-        "image": null,
-        "topics": [
-          "medicina"
-        ],
-        "score": 4.5,
+        "score": 4.6,
         "relevance": 5
       },
       {
-        "title": "Enamed 2026: proporção de cursos de medicina mal avaliados cai para 17% e proficiência aumenta para 73%",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeDc3eWR3RHBvd3RleVpTSF9ld19BVFd0czh5V1lMcld1SXFMRnllYjJwR2NpNi1yblo2VWxjWGpzeEJ0aEhqQk5UQWotMDI0a0R6Rk81U3dUQ3N4MnZwZEg3NEFfUVRmUTYydlM0VFdSeDZqbVRONVhzUmlFRThkWDhpWFdaNFhUdlBDYlVqSERTamR6VV9kR01nd3I5S3dMM3dFa3FmWUl3TDJ5UHJjVHAyWFRTLUtRU0YyR1h1M2E1cVh6STBJcE93?oc=5",
-        "source": "Futuro da Saúde",
-        "publishedAt": "2026-12-17T02:15:00.000Z",
-        "summary": "Enamed 2026: proporção de cursos de medicina mal avaliados cai para 17% e proficiência aumenta para 73% Futuro da Saúde",
+        "title": "Avaliação dos cursos: Univates sustentou qualidade e volta a celebrar a Medicina",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNM0dvNTdQaTZzVldmVWNSUUdsdU4zVVA4MUJZWTl3TzlrbmhmN1Jid0NOOXB3cmpKbERocnpIZVpVQVVmMUt3N0dxcG9NYWFia3U0czdIT3Bvb29EMzhWcE91N3ByZmNDWU16VHdmSzJ3RlRSdld4M29YMXhseVVvLUZnc0ZmOTVTZ0VpYktlS28tMVRfMHNDS0RaOU5yeGtpX0p3RURGOVl3Y0ZMT3NhLV9pZk5xT2Y3QkVWSTF2RmVUSFZQWXc?oc=5",
+        "source": "Grupo A Hora",
+        "publishedAt": "2026-12-17T10:00:00.000Z",
+        "summary": "Avaliação dos cursos: Univates sustentou qualidade e volta a celebrar a Medicina Grupo A Hora",
         "image": null,
         "topics": [
           "medicina"
         ],
-        "score": 4.09,
-        "relevance": 4.4
+        "score": 4.6,
+        "relevance": 5
       },
       {
-        "title": "Escola Bahiana de Medicina inclui questões discursivas de História e Geografia e exige estratégia dos candidatos em processo seletivo",
-        "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOcjNpLVFuWEFEZkFPbGJmYW4tUjZmVk5IWWtZUWV2TWI2dkFDNkFPVjRlRG5OM3NmeC1FUDVJU3Q3YW1VTUQ2YjR6RUFqSHdXN1hqZ3R6TWtEWnBiUGFnbzBxX3AtZ19yTUtIM0pQOThhY19KMXlWNTlsQTRkYndjcjFvLTRLQm5jbWZ4OTg3X0ZTOEZvSzdGYUN4NDRuQW12NXNYREQ3SXNDTi1SbVVMLUF1X1NnMi1DRlJleW5RanplYUlNRUtjcW42VE8tal9ZNkFocTlHVDhXZjNTSlRMWTdFN1B4QXlUM0dHVEQ1NlhaYzB1cDNGaGZjMGpEMW9RY1UwaUhn?oc=5",
+        "title": "“Médico não é mercadoria”: Heraldo Rocha critica expansão dos cursos de Medicina; MEC anuncia supervisão de 52 graduações",
+        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUTY0YjBkLW8wWVBLTmppN0N0ZFNaYV9kVkl5dmgtRFRnbThtSnhiXzBVMFFqbDNnQlFYQzlKQkJCUUh0c0RYS2VicW12UlVabThuZVl2R2FsUGdpSVJ6M2x5UVFUalBZeG5xbXNXS2VIS2pCZE93SWZSUFVhX05NcmtBa3dVZnF3N2VpbnlzU2xzdEZ0NFVhVHRIV3hWUjd2VkJUVEJxWHVDVkh5dlU3eG1hUG5qZTU0OVYwWk1WdjktX2JyY1FhMUhSTlRmeW9OWTRKcDhkeU5OcVYwNEl3TFhmUnVaVUplVzZoYVBUR2I?oc=5",
         "source": "Jornal Grande Bahia",
-        "publishedAt": "2026-12-17T04:00:02.000Z",
-        "summary": "Escola Bahiana de Medicina inclui questões discursivas de História e Geografia e exige estratégia dos candidatos em processo seletivo Jornal Grande Bahia",
+        "publishedAt": "2026-12-17T08:00:46.000Z",
+        "summary": "“Médico não é mercadoria”: Heraldo Rocha critica expansão dos cursos de Medicina; MEC anuncia supervisão de 52 graduações Jornal Grande Bahia",
         "image": null,
-        "topics": [
-          "historia",
-          "medicina"
-        ],
-        "score": 3.98,
-        "relevance": 4
-      },
-      {
-        "title": "Médicos do SUS poderão usar receitas com desenhos a partir de janeiro",
-        "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/medicos-do-sus-poderao-usar-receitas-com-desenhos-partir-de-janeiro",
-        "source": "Luiz Cláudio Ferreira - Repórter da Agência Brasil",
-        "publishedAt": "2026-12-17T00:04:00.000Z",
-        "summary": "A partir de janeiro, profissionais do Sistema Único de Saúde (SUS) poderão usar desenhos e vídeos nas receitas médicas para orientar pacientes com baixo letramento ou deficiência visual. A iniciativa foi anunciada nesta quarta-feira (16) pe",
-        "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
         "topics": [
           "medicina",
           "negocios"
         ],
-        "score": 3.76,
-        "relevance": 4.4
+        "score": 4.26,
+        "relevance": 5
       },
       {
-        "title": "Círculo Saúde supera 6 mil atendimentos na medicina preventiva",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVkJDLUVYQ2R2Wks5X253bWhkVlpad1AtcmVCeHVKWlFwZldLQnloUGZBbklIZDVXYUZySThtSE9lbGV5YTdEcjlXNnFHV3BrMi1WUENBeGluV0ktUnZRZG96MVFwRmVvNXdNWS1pdUZhbkcxRDJGandTWjdPb0ZWdEU0WlFfbkdKWWczUGRJdWdKZTR2MWVKU3lPcjJoVEFCYXJ2MWdDZkdwdWM?oc=5",
-        "source": "Repórter Guaibense",
-        "publishedAt": "2026-12-16T20:27:00.000Z",
-        "summary": "Círculo Saúde supera 6 mil atendimentos na medicina preventiva Repórter Guaibense",
+        "title": "Amazonas chega a 45 casos confirmados de sarampo na tríplice fronteira; quase 89% não eram vacinados",
+        "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/17/amazonas-chega-a-45-casos-confirmados-de-sarampo-na-triplice-fronteira-quase-89percent-nao-eram-vacinados.ghtml",
+        "source": "G1",
+        "publishedAt": "2026-12-17T11:30:54.000Z",
+        "summary": "Infectologista reforça importância da vacina contra sarampo O Amazonas subiu para 45 casos confirmados de sarampo na região da tríplice fronteira entre Brasil, Peru e Colômbia, no Alto Solimões. Os dados constam no novo informe epidemiológi",
+        "image": "https://s2-g1.glbimg.com/riTl4vD23i7qMI2otEi8VxTxyfM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/N/Loc2TyTJak4QehTyzc4w/design-sem-nome-2026-11-15t090658.412.png",
+        "topics": [
+          "medicina"
+        ],
+        "score": 4.09,
+        "relevance": 4.2
+      },
+      {
+        "title": "Enamed 2026 confirma FMABC entre as melhores Faculdades de Medicina do país",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeHl2Ukxfclh4VnRMaGlPNlpZaXBCTkp0R0RwQTBlQ0wtRU5FZjBGWkJET3JKbzM0a1JZMDBROUhfTURSSkhEM1lkZ21kMk1YQ2dKYnczWkF4UXZSZFpsazUzX3A4SC1rQ0JtUGRKaWxIOENKcW9rRGJPUXRMdEZtcDUzSDYwa1dQZ24xRTJFNGZjdUs3dUhEd1VDNU9DRHZ4QkE?oc=5",
+        "source": "ABC em OFF",
+        "publishedAt": "2026-12-17T11:47:00.000Z",
+        "summary": "Enamed 2026 confirma FMABC entre as melhores Faculdades de Medicina do país ABC em OFF",
         "image": null,
         "topics": [
           "medicina"
         ],
-        "score": 3.72,
-        "relevance": 5
+        "score": 3.94,
+        "relevance": 4
+      },
+      {
+        "title": "Medicina da Ufersa avança em excelência e atinge conceito máximo no Enamed",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY1lSTWFSc2NEUmNWdEw0ZVVKbjRCRE1yUkF4MWtkQ25BSHJYWDNwWERtak5qNjE5cXVjV1Y2ajVzbjBOUWxUVFRrWHM0WFFyYjJ0bHF0YWxiMi1XMWtLZnZ0bFk4TUVPQ0tZeURJNTFjRXAwaWJxakxjX0pnbTlZT0xEczdBWExoeEp2b0RDT3p1RHlMcHFWSTR4cDNCLS1DSEE?oc=5",
+        "source": "Saulo Vale",
+        "publishedAt": "2026-12-17T11:28:00.000Z",
+        "summary": "Medicina da Ufersa avança em excelência e atinge conceito máximo no Enamed Saulo Vale",
+        "image": null,
+        "topics": [
+          "medicina"
+        ],
+        "score": 3.89,
+        "relevance": 4
       }
     ]
   }
