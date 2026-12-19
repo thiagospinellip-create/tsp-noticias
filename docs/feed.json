@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T21:30:40.592Z",
+  "generatedAt": "2026-12-19T03:24:31.994Z",
   "site": "TSP.MMIII — tspmmiii.com",
   "count": 40,
   "topics": [
@@ -30,6 +30,46 @@
   ],
   "highlights": [
     {
+      "title": "Trump diz que vai se reunir com Kim Jong-un, da Coreia do Norte, em 2027",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/18/trump-diz-que-vai-se-reunir-com-kim-jong-un-da-coreia-do-norte-em-2027.ghtml",
+      "source": "G1",
+      "publishedAt": "2026-12-18T23:51:04.000Z",
+      "summary": "China tenta aumentar influência sobre a Coreia do Norte O presidente dos Estados Unidos, Donald Trump, afirmou nesta sexta-feira (18) que deve se reunir com o líder da Coreia do Norte, Kim Jong-un, em algum momento de 2027. A declaração foi",
+      "image": "https://s2-g1.glbimg.com/irqYtqYEnwc6F7A1iI4umWj7bH0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2019/k/Z/2lDBlcSmqTkb3rNCznyQ/hands1.jpg",
+      "topics": [
+        "geopolitica",
+        "negocios"
+      ],
+      "score": 7.67,
+      "relevance": 8.8
+    },
+    {
+      "title": "Em cenário inédito, ONU deve nomear governo interino após impasse sobre secretário-geral",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/18/em-cenario-inedito-onu-deve-nomear-governo-interino-apos-impasse-sobre-secretario-geral.ghtml",
+      "source": "G1",
+      "publishedAt": "2026-12-19T00:21:03.000Z",
+      "summary": "ONU vive impasse para escolha de secretário-geral Os países que integram o Conselho de Segurança da Organização das Nações Unidas (ONU) não conseguiram chegar a um acordo sobre quem será o próximo secretário-geral da organização. Diante do ",
+      "image": "https://s2-g1.glbimg.com/Q_gNgno831HC4kkADEt85DV78DU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/O/u/qAMsrOQU2V5BuyVmKXsA/2022-03-01t223515z-1032719589-rc2xts90ljcl-rtrmadp-3-ukraine-crisis-un.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 7.47,
+      "relevance": 8.4
+    },
+    {
+      "title": "PIB fraco não basta para cortar juros: o ritmo da economia sem pressionar a inflação está diminuindo",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOalFEV2lGOEZpQUppS3dIZ1BWQXYxbmpBdkdXZlBFWVNDS1FUMTd0OVF4cEJsSGVRaFVLTDQwNWFjeVZtaXdTZnZqYi0waXlvZ0tFdmM2ZmZPMGJ5OUJfWUc3QUhtVDVlNm0zeW5uMXVJb21jU0VsUHV5UXZWaXlVM0VJUVBMSnJRQ0hWOU5wUHlSY01zUnAwZ2pHVENEcEh2eEpTMWF5bGd0VW9Xdmp2aHREUXBRcDh2VUFzQzFfRjBmVzV4d2VpS3YyODc0MURvR2cxWVRqZlprRVlC?oc=5",
+      "source": "Estadão",
+      "publishedAt": "2026-12-19T01:03:58.000Z",
+      "summary": "PIB fraco não basta para cortar juros: o ritmo da economia sem pressionar a inflação está diminuindo Estadão",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 7.31,
+      "relevance": 8
+    },
+    {
       "title": "Japão diz que vai se preparar para 'conflito prolongado'; China e Coreia do Norte protestam",
       "link": "https://g1.globo.com/mundo/noticia/2026/12/18/japao-se-prepara-para-conflito-prolongado-estrategia-seguranca-nacional.ghtml",
       "source": "G1 Mundo",
@@ -40,8 +80,21 @@
         "geopolitica",
         "negocios"
       ],
-      "score": 9.17,
+      "score": 7.3,
       "relevance": 13.6
+    },
+    {
+      "title": "Economia em Destaque: Banco Central reduz projeção de PIB e reforça cautela",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0Z0U2x1OVRXSXQxTUVYNFhEWGpERGtJVFJZbjVhakxEcnVuVmY1QklOemhhMmJuYV82bDE2OXVlWms0NHpaWUJMTDIySkI1UXQxQjdyaXlpanB6WnBDYU1oTjlQd0ZVLXNqQldkT3dJc1R5OXdrY0hmSk5tZEVzd1c5dW94TXdzcHcwSEF1QUdSRTRFYWVZM2FSWF9SREJ2eS1ZeDRoNjlQc3ZlT1hHYkctcw?oc=5",
+      "source": "XP Investimentos",
+      "publishedAt": "2026-12-18T19:16:22.000Z",
+      "summary": "Economia em Destaque: Banco Central reduz projeção de PIB e reforça cautela XP Investimentos",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 6.87,
+      "relevance": 9.4
     },
     {
       "title": "Dólar fecha em queda, de olho na agenda fiscal e na alta dos juros no Japão; Ibovespa fica estável",
@@ -54,21 +107,21 @@
         "negocios",
         "geopolitica"
       ],
-      "score": 8.4,
+      "score": 6.69,
       "relevance": 12
     },
     {
       "title": "Como dívida recorde do México se compara à do Brasil e outros países da América Latina",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/18/como-divida-recorde-do-mexico-se-compara-a-do-brasil-e-outros-paises-da-america-latina.ghtml",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWWlyb2cxZVFNWF9IajVEcTV5bm5IUGxScXZldnBwZ0pya2Q3VHBGNENPanB4MTNXd2VPQVJhR2t3M0Q5R3VYaElwU3ByaW9RRVVacThybkVYa2xrRkhaWDZnNU9rZjNNaGlvVWNPSDlvd3BJN2ladk85M0tNRVltbHBzbU83UUI3MXNiTTNqZ0dlbTBTS3VhdnRPaFA0ZWUwWEg3dmZqcGRzWmZCNXVyRUk0VV9SbnlicDMwQ2tTUVJQdmtkUlg5aHp4ZDNRUXU3eHJKbjI0di3SAecBQVVfeXFMTmFvclVLakM5Z19SRDRmQllBVE5KcmkzWlp1NVBfLURsMVRYQ3RGM0c1Z09od2lmOGNMMkdjclNDLWY1NllSWmVib0E5bmtYVmVPNUhQdDBKLUdZd08yaHI5RVFXcXBPUnhtNXMzVkl6Q1pBVjFwRExmbXhfVERnUWVrd3FHWkpvdWJjVEZ3cTFqTzBxNlRBS09RVFB1eVFIeTFDNmdCSU9ad1JtcXdaeFQtMTloVkJhemJPcWN1dEVzQURQNVpjbGxwTzUyRE5CQ2tFVHZRZUkzQW5yRDNZd3BMaENiU0Vv?oc=5",
       "source": "G1",
       "publishedAt": "2026-12-18T20:25:52.000Z",
-      "summary": "Presidente do México, Claudia Sheinbaum, durante cúpula do G20 em dezembro de 2026. REUTERS/Jonathan Ernst A dívida pública mexicana atingiu em outubro seu nível mais alto dos últimos 35 anos: 57,4% do PIB do país, cerca de US$ 1 trilhão (R",
+      "summary": "Como dívida recorde do México se compara à do Brasil e outros países da América Latina G1",
       "image": "https://s2-g1.glbimg.com/RO_IWaTs2PSKi-pivsYwWE6oJro=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/e/wfgA9zSfi4mKtTTNobag/2026-12-14t171913z-2009294704-rc2t7pa98gkn-rtrmadp-3-g20-summit.jpg",
       "topics": [
         "negocios",
         "geopolitica"
       ],
-      "score": 7.87,
+      "score": 6.27,
       "relevance": 8.2
     },
     {
@@ -81,66 +134,52 @@
       "topics": [
         "geopolitica"
       ],
-      "score": 7.75,
+      "score": 6.18,
       "relevance": 9.2
-    },
-    {
-      "title": "Ajuste gradual das contas públicas não seria suficiente para conter alta na dívida, estima órgão do Senado",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/18/ajuste-gradual-das-contas-publicas-nao-seria-suficiente-para-conter-alta-na-divida-estima-orgao-do-senado-federal.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-18T14:30:00.000Z",
-      "summary": "A Instituição Fiscal Independente (IFI), ligada ao Senado Federal, estimou nesta sexta-feira (18) que o superávit primário necessário do setor público consolidado para manter o endividamento estável subiu de 2,1% para 2,7% do Produto Intern",
-      "image": "https://s2-g1.glbimg.com/vxsOnwpo8ssy1JGMi4Tlx6vXaH0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/y/WiBDy1SpqYHc85vyiGnA/54040227534-0491894320-k.jpg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 7.02,
-      "relevance": 9.2
-    },
-    {
-      "title": "Arrecadação federal sobe para R$ 253,9 bilhões em novembro, recorde para este mês",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/18/arrecadacao-federal-sobe-para-r-2539-bilhoes-em-novembro-recorde-para-este-mes.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-18T14:00:01.000Z",
-      "summary": "A fachada da Superintendência da Receita Federal. Pillar Pedreira/Agência Senado A arrecadação do governo federal com impostos, contribuições e demais receitas somou R$ 253,9 bilhões em novembro deste ano, informou nesta sexta-feira (18) a ",
-      "image": "https://s2-g1.glbimg.com/PSS_88CNTENTUQF3XmaK0HguQl4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/S/v8sVggTJGTe7sBArHDyQ/fachada-da-receita-federal.jpg",
-      "topics": [
-        "negocios",
-        "geopolitica"
-      ],
-      "score": 6.89,
-      "relevance": 9.2
-    },
-    {
-      "title": "EUA colocam unidade da Megaspeed, pivô de escândalo da Nvidia, em lista de restrições",
-      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/18/eua-colocam-unidade-da-megaspeed-pivo-de-escandalo-da-nvidia-em-lista-de-restricoes.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-18T19:26:46.000Z",
-      "summary": "Megaspeed Reprodução/TV Globo Os Estados Unidos incluíram nesta sexta-feira (18) 47 empresas em sua lista de restrições comerciais. Entre elas, está uma unidade indonésia da Megaspeed, empresa de nuvem sediada em Singapura no centro do escâ",
-      "image": "https://s2-g1.glbimg.com/HClNn5S2NG_XwaJCfxi7qxF92Dw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/A/BFyc7RSQGK4HqCvtvrCA/megaspeed.jpg",
-      "topics": [
-        "negocios",
-        "geopolitica"
-      ],
-      "score": 6.65,
-      "relevance": 7.2
-    },
-    {
-      "title": "SHUa, uma emergência médica pouco conhecida",
-      "link": "https://g1.globo.com/especial-publicitario/astrazeneca/noticia/2026/12/18/shua-uma-emergencia-medica-pouco-conhecida.ghtml",
-      "source": "G1",
-      "publishedAt": "2026-12-18T21:07:30.000Z",
-      "summary": "Mais que a sigla: conheça o significado dessa doença ultrarrara na vida dos pacientes e por que o diagnóstico precoce pode ser vital. Divulgação A SHUa, Síndrome Hemolítica Urêmica atípica, é uma doença grave e rara,¹ com sintomas iniciais ",
-      "image": "https://s2-g1.glbimg.com/jfe8DJfcJrdG70H78QM6qcImMjs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/Y/2P4oJYSPSexsfmadwspA/imagem-principal-g1-astrazeneca-conteudo-04-v2.jpg",
-      "topics": [
-        "medicina"
-      ],
-      "score": 6.5,
-      "relevance": 6.6
     }
   ],
   "items": [
     {
+      "title": "Trump diz que vai se reunir com Kim Jong-un, da Coreia do Norte, em 2027",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/18/trump-diz-que-vai-se-reunir-com-kim-jong-un-da-coreia-do-norte-em-2027.ghtml",
+      "source": "G1",
+      "publishedAt": "2026-12-18T23:51:04.000Z",
+      "summary": "China tenta aumentar influência sobre a Coreia do Norte O presidente dos Estados Unidos, Donald Trump, afirmou nesta sexta-feira (18) que deve se reunir com o líder da Coreia do Norte, Kim Jong-un, em algum momento de 2027. A declaração foi",
+      "image": "https://s2-g1.glbimg.com/irqYtqYEnwc6F7A1iI4umWj7bH0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2019/k/Z/2lDBlcSmqTkb3rNCznyQ/hands1.jpg",
+      "topics": [
+        "geopolitica",
+        "negocios"
+      ],
+      "score": 7.67,
+      "relevance": 8.8
+    },
+    {
+      "title": "Em cenário inédito, ONU deve nomear governo interino após impasse sobre secretário-geral",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/18/em-cenario-inedito-onu-deve-nomear-governo-interino-apos-impasse-sobre-secretario-geral.ghtml",
+      "source": "G1",
+      "publishedAt": "2026-12-19T00:21:03.000Z",
+      "summary": "ONU vive impasse para escolha de secretário-geral Os países que integram o Conselho de Segurança da Organização das Nações Unidas (ONU) não conseguiram chegar a um acordo sobre quem será o próximo secretário-geral da organização. Diante do ",
+      "image": "https://s2-g1.glbimg.com/Q_gNgno831HC4kkADEt85DV78DU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/O/u/qAMsrOQU2V5BuyVmKXsA/2022-03-01t223515z-1032719589-rc2xts90ljcl-rtrmadp-3-ukraine-crisis-un.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 7.47,
+      "relevance": 8.4
+    },
+    {
+      "title": "PIB fraco não basta para cortar juros: o ritmo da economia sem pressionar a inflação está diminuindo",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOalFEV2lGOEZpQUppS3dIZ1BWQXYxbmpBdkdXZlBFWVNDS1FUMTd0OVF4cEJsSGVRaFVLTDQwNWFjeVZtaXdTZnZqYi0waXlvZ0tFdmM2ZmZPMGJ5OUJfWUc3QUhtVDVlNm0zeW5uMXVJb21jU0VsUHV5UXZWaXlVM0VJUVBMSnJRQ0hWOU5wUHlSY01zUnAwZ2pHVENEcEh2eEpTMWF5bGd0VW9Xdmp2aHREUXBRcDh2VUFzQzFfRjBmVzV4d2VpS3YyODc0MURvR2cxWVRqZlprRVlC?oc=5",
+      "source": "Estadão",
+      "publishedAt": "2026-12-19T01:03:58.000Z",
+      "summary": "PIB fraco não basta para cortar juros: o ritmo da economia sem pressionar a inflação está diminuindo Estadão",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 7.31,
+      "relevance": 8
+    },
+    {
       "title": "Japão diz que vai se preparar para 'conflito prolongado'; China e Coreia do Norte protestam",
       "link": "https://g1.globo.com/mundo/noticia/2026/12/18/japao-se-prepara-para-conflito-prolongado-estrategia-seguranca-nacional.ghtml",
       "source": "G1 Mundo",
@@ -151,8 +190,21 @@
         "geopolitica",
         "negocios"
       ],
-      "score": 9.17,
+      "score": 7.3,
       "relevance": 13.6
+    },
+    {
+      "title": "Economia em Destaque: Banco Central reduz projeção de PIB e reforça cautela",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0Z0U2x1OVRXSXQxTUVYNFhEWGpERGtJVFJZbjVhakxEcnVuVmY1QklOemhhMmJuYV82bDE2OXVlWms0NHpaWUJMTDIySkI1UXQxQjdyaXlpanB6WnBDYU1oTjlQd0ZVLXNqQldkT3dJc1R5OXdrY0hmSk5tZEVzd1c5dW94TXdzcHcwSEF1QUdSRTRFYWVZM2FSWF9SREJ2eS1ZeDRoNjlQc3ZlT1hHYkctcw?oc=5",
+      "source": "XP Investimentos",
+      "publishedAt": "2026-12-18T19:16:22.000Z",
+      "summary": "Economia em Destaque: Banco Central reduz projeção de PIB e reforça cautela XP Investimentos",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 6.87,
+      "relevance": 9.4
     },
     {
       "title": "Dólar fecha em queda, de olho na agenda fiscal e na alta dos juros no Japão; Ibovespa fica estável",
@@ -165,21 +217,21 @@
         "negocios",
         "geopolitica"
       ],
-      "score": 8.4,
+      "score": 6.69,
       "relevance": 12
     },
     {
       "title": "Como dívida recorde do México se compara à do Brasil e outros países da América Latina",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/18/como-divida-recorde-do-mexico-se-compara-a-do-brasil-e-outros-paises-da-america-latina.ghtml",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWWlyb2cxZVFNWF9IajVEcTV5bm5IUGxScXZldnBwZ0pya2Q3VHBGNENPanB4MTNXd2VPQVJhR2t3M0Q5R3VYaElwU3ByaW9RRVVacThybkVYa2xrRkhaWDZnNU9rZjNNaGlvVWNPSDlvd3BJN2ladk85M0tNRVltbHBzbU83UUI3MXNiTTNqZ0dlbTBTS3VhdnRPaFA0ZWUwWEg3dmZqcGRzWmZCNXVyRUk0VV9SbnlicDMwQ2tTUVJQdmtkUlg5aHp4ZDNRUXU3eHJKbjI0di3SAecBQVVfeXFMTmFvclVLakM5Z19SRDRmQllBVE5KcmkzWlp1NVBfLURsMVRYQ3RGM0c1Z09od2lmOGNMMkdjclNDLWY1NllSWmVib0E5bmtYVmVPNUhQdDBKLUdZd08yaHI5RVFXcXBPUnhtNXMzVkl6Q1pBVjFwRExmbXhfVERnUWVrd3FHWkpvdWJjVEZ3cTFqTzBxNlRBS09RVFB1eVFIeTFDNmdCSU9ad1JtcXdaeFQtMTloVkJhemJPcWN1dEVzQURQNVpjbGxwTzUyRE5CQ2tFVHZRZUkzQW5yRDNZd3BMaENiU0Vv?oc=5",
       "source": "G1",
       "publishedAt": "2026-12-18T20:25:52.000Z",
-      "summary": "Presidente do México, Claudia Sheinbaum, durante cúpula do G20 em dezembro de 2026. REUTERS/Jonathan Ernst A dívida pública mexicana atingiu em outubro seu nível mais alto dos últimos 35 anos: 57,4% do PIB do país, cerca de US$ 1 trilhão (R",
+      "summary": "Como dívida recorde do México se compara à do Brasil e outros países da América Latina G1",
       "image": "https://s2-g1.glbimg.com/RO_IWaTs2PSKi-pivsYwWE6oJro=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/e/wfgA9zSfi4mKtTTNobag/2026-12-14t171913z-2009294704-rc2t7pa98gkn-rtrmadp-3-g20-summit.jpg",
       "topics": [
         "negocios",
         "geopolitica"
       ],
-      "score": 7.87,
+      "score": 6.27,
       "relevance": 8.2
     },
     {
@@ -192,8 +244,113 @@
       "topics": [
         "geopolitica"
       ],
-      "score": 7.75,
+      "score": 6.18,
       "relevance": 9.2
+    },
+    {
+      "title": "Dólar cai e Ibovespa fecha estável em meio a oscilações do mercado financeiro",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQby1lZ3hWdTZ0NUg5aHk1NFFDYjlrdWc5OE1hMi1yY2xiVWFBNDRQMmtldlU0dTNJVXN1LVc5Z1NXZFdmbm56Q25LaHBUMEdnQmdrZFNhNHhFWHJnRWo1Qkp3TXI0Ti1KWVd5cnpILXhYN1MwQkctSWZRanI3TlNtVlM4bUVYOWhETEFLYVlqODZhRHV1dkJVN2JJUHFOcHVMWHp2QU5n?oc=5",
+      "source": "Metrô News Jornal",
+      "publishedAt": "2026-12-18T23:04:00.000Z",
+      "summary": "Dólar cai e Ibovespa fecha estável em meio a oscilações do mercado financeiro Metrô News Jornal",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.92,
+      "relevance": 7
+    },
+    {
+      "title": "OTAN é acusada de planejar ataques ucranianos contra Rússia, revela chefe do Estado-Maior General da Rússia",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQanhoZm1wOUpOM3dDbnVUZTk4Q21VRURGcVpfQURVdGRNMk1kMXZYUWhCOHdNWXhDeU81TFM2WGNrd29qZl8xLU51dG1adWtGZExKNllpWklfTXpsZ0tmYnVvRC01Z2MyOE5ZTjQ4UXZQSmxhU2FwLTVPdEVucGJJSEFXOGk4MXotalo2cTJXRmJwM3FmWDZ6QklzZko5cXlMRDdkb2FqSnJyRHBYbmJuOFFSNmtVLVJTR1V2MlA0QVlhU2hxa25WZU1SUmhlbU1OYmJZ?oc=5",
+      "source": "Repórter Maceió",
+      "publishedAt": "2026-12-19T02:59:00.000Z",
+      "summary": "OTAN é acusada de planejar ataques ucranianos contra Rússia, revela chefe do Estado-Maior General da Rússia Repórter Maceió",
+      "image": null,
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 5.9,
+      "relevance": 6
+    },
+    {
+      "title": "Empresa brasileira está entre as 10 melhores para jovens profissionais de tecnologia",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORTJZZFRkdWtiUGdOYzhma21KZkNWdGtHazE4S3BHZVdWekE0VXRlR3NldklVXzJrTmZCdW1sNV9adV92eWlQa2FhbVFKRXRtOGRSV1ktdHoyYW1XVUxRYXZ6QjZoMlljNWRZeDZfQzJ0N2NnT200dzhqelZLU3gxeFduZXBWWTltaDhhb2FWVlVCSmZObmJKb2ZHM2p6M0JIcTEyb2ZEdVRTUVRaT3lIaGZIS3dlTXhhbThwUkJvNE9rYk1keThFYQ?oc=5",
+      "source": "Gazeta da Semana",
+      "publishedAt": "2026-12-19T02:50:30.000Z",
+      "summary": "Empresa brasileira está entre as 10 melhores para jovens profissionais de tecnologia Gazeta da Semana",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.87,
+      "relevance": 6
+    },
+    {
+      "title": "EUA incluem empresa sediada em SP em lista de restrições à exportação de tecnologia",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRGsxcTRvbXdCR2Vha250TldxamhqSDMwM1VmSEdyRkdwQkZMRkhOZWpCWG9vZHVTdWFORjhlQzczNUo0anM2cTBBdm5INkxVYUJybThmNGEtME5KcXVaSmhHUlBYSU5WNUZMYlpnRDB5aHR2Y1dFNm1IOUlhQjh0TFVVNVhFaUxtLXBQUHJtOERzRFhHalJKZWx5Sm85cjRRem9BZDhCSU9BS0RzRlJ0ZXRpSkQ1Z2UyajVvSE9wV3pCaFZRZ0l0dEpKQWdZcllGRlNEeE5XTHpZU2xibkd3TUQ4U3ZXRWVwSml6ZXJodEM?oc=5",
+      "source": "UOL Economia",
+      "publishedAt": "2026-12-18T21:01:00.000Z",
+      "summary": "EUA incluem empresa sediada em SP em lista de restrições à exportação de tecnologia UOL Economia",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.79,
+      "relevance": 7.4
+    },
+    {
+      "title": "Veja os livros que vão virar filmes e séries em 2027 com datas de estreia",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUlNVVk8tQk15M0lwV3Z3aFFlVHhuTnpqQzRFLURMdXV1c2s2SVBGYWZydlhmeFR1eVRtUS1SMnVFam95MFBoYXBYWm1WeUUzYnFnV1ZwMmw2RUI4UzRJYy1iTF9KOTNqOExZSDBRMGVFanZsZUdPUmdCalYtMm1XN19WcHFIajNqekRKZGZrV3RVZDdyQVZyVzJtbzA1Tk1UUUhHYndfclE3REdJUl9PNER6VFB1dzF0bUdUYmdTZF8wdw?oc=5",
+      "source": "Repórter Diário",
+      "publishedAt": "2026-12-18T22:27:23.000Z",
+      "summary": "Veja os livros que vão virar filmes e séries em 2027 com datas de estreia Repórter Diário",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 5.78,
+      "relevance": 7
+    },
+    {
+      "title": "Ganhou 4 estatuetas do Oscar e nos presenteou com uma das melhores interpretações de Colin Firth: Esse filme é uma joia do cinema britânico e está no streaming",
+      "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNWGN1ZnBkRERPeUZ3dU95UXdnMUE0YUxBUnR2TkF4WVJuVTZKRTVzNW1Fc09zaGVWR2s3TWdnMEVNVUl5X2VkNkl1U0xfbk80M3lqaGRBREMyaWxITUVKZHpJLVFJUGRKSmpDeDJVRkZaaTJ1eWRJWTJPdVg0Skk3ZWJ6S0taMmRkNjBKSC1tdFdER0JuanRycTZTVGlpR0ZLdzQ4OU9xMm1sWU02ZDV4SThEVXAzSno2a0lRTzBBY2RCMm10bDQ5YUx6dFhLdUktUUVtZFg0QzFGWGhwRnkzRi1IX1FqMzhLRUFNbUx6ZE9FRWRWVXFMVTBUTWVnektya2pzQXQ4YnlBNnd5Uk9oUlpYTS1jRU5haGJVaTFBdFFHbUQ2ZGhVeE1EZ0swMk4zWFFTVGlXb2tZX0F3X2FZcnFBYjQwVThxSkM2WlVDUG1MdFgtQTY1ZmpLZEREeXZjelRjSzZzV1p6N3JwWEpScVpfSQ?oc=5",
+      "source": "Terra",
+      "publishedAt": "2026-12-18T22:23:00.000Z",
+      "summary": "Ganhou 4 estatuetas do Oscar e nos presenteou com uma das melhores interpretações de Colin Firth: Esse filme é uma joia do cinema britânico e está no streaming Terra",
+      "image": null,
+      "topics": [
+        "cinema",
+        "negocios"
+      ],
+      "score": 5.77,
+      "relevance": 7
+    },
+    {
+      "title": "Demora na regulamentação do Redata ameaça US$ 15 bilhões em investimentos em data centers no Brasil",
+      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/18/demora-na-regulamentacao-do-redata-ameaca-us-15-bilhoes-em-investimentos-em-data-centers-no-brasil.ghtml",
+      "source": "G1 Economia",
+      "publishedAt": "2026-12-18T21:40:12.000Z",
+      "summary": "Projeto do data center em Campinas (SP) Terranova O Brasil perdeu cerca de US$ 5 bilhões (R$ 28,4 bilhões) em investimentos previstos para a construção de novos data centers nos últimos seis meses. Outros US$ 10 bilhões (R$ 56,8 bilhões) ta",
+      "image": "https://s2-g1.glbimg.com/rZbB-RKsxyebv9kcqphsdK17SVU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/E/i6YEcSQGCHAHUtmpIbfg/whatsapp-image-2026-08-20-at-19.35.56.jpeg",
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.77,
+      "relevance": 7.2
+    },
+    {
+      "title": "Diretor de filme favorito ao Oscar revela chamada de vídeo com Robert Pattinson durante parto da esposa",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOR2VEdjBmbDVSaHphUUNQS3VDUWxyejRMZjJjb0pLVGhVODRtZUhZTDF6ZmZkN1pZZW1nbTluZGl2ZEhmdGp3M1BGUWlSaDFZcUprOHlFZlhzVHZjMnZDVmVZdmVzS0pjT0lzWnoyZnlPRW15R3E2VWZ5UE5TNUd5MEwxQUR2ODNRXzU3c1lKWXgxbVlJc2NhNmY0cUEwWFR4bXFQN0tHNkJ3TlJ5Y1NqYXJFRk1XMDdnMDFubmFKdDhEcnpucmRUVWNLUVZUMkc1NXV4dGNoemFnZnlvalFYSDZFbHNXTU9VNWF1bGpZLWM2UDdwY3RJNUpYZEwwQdIBjAJBVV95cUxOOWFkbG1fSW9iWWRwbjdpOFhjVm9pYVRMS1VGNTBEUlhOY2dPOGRqcDdqVHkwcmhleGlhZ2tSeVdGYUZGTzUtYXgxcHJxLVhYdjBtMXZiM2pqWmxUOTRiQzc0RVhFOG9fdHM4VzdNQUc3SC11RVpRdGRxX18xWTlOaDdPczFBSWs0dFNpN1NybnVSaUJoajJpc2ZDN3Y2QVVjM2JoenNHd09GUVdOaXRmRjNqSHg0THBGUmYxYTJCTDNld3Vad1lDc0ZNOWhzbVp3MVJtc3ZidVBacHdPQV9hM2NtUmtJUHZDb0d4Y0dXMDNNTkpyVDR0SmcwQmc0enBmMFFINWROdlFWandV?oc=5",
+      "source": "Globo",
+      "publishedAt": "2026-12-19T01:48:36.000Z",
+      "summary": "Diretor de filme favorito ao Oscar revela chamada de vídeo com Robert Pattinson durante parto da esposa Globo",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 5.64,
+      "relevance": 6
     },
     {
       "title": "Ajuste gradual das contas públicas não seria suficiente para conter alta na dívida, estima órgão do Senado",
@@ -205,22 +362,114 @@
       "topics": [
         "negocios"
       ],
-      "score": 7.02,
+      "score": 5.6,
       "relevance": 9.2
     },
     {
+      "title": "Militar dos EUA é condenado por lucrar R$ 2,2 milhões com apostas sobre captura de Maduro",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/19/militar-dos-eua-e-condenado-por-lucrar-r-22-milhoes-com-apostas-sobre-captura-de-maduro.ghtml",
+      "source": "G1",
+      "publishedAt": "2026-12-19T03:00:00.000Z",
+      "summary": "Nicolás Maduro vai a tribunal defender a imunidade Um militar americano foi considerado culpado de fraude eletrônica nesta sexta-feira (18) após lucrar US$ 400 mil (R$ 2,26 milhões) com apostas sobre a captura de Nicolás Maduro. Segundo a i",
+      "image": "https://s2-g1.glbimg.com/P37eYxkzZ7nLhv8KXXDKzPIYCNA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/B/fPGGM5ShCLqYSrBkIayg/primeira-foto-de-maduro-preso-pelos-eua.jpg",
+      "topics": [
+        "geopolitica",
+        "negocios"
+      ],
+      "score": 5.51,
+      "relevance": 5.6
+    },
+    {
       "title": "Arrecadação federal sobe para R$ 253,9 bilhões em novembro, recorde para este mês",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/18/arrecadacao-federal-sobe-para-r-2539-bilhoes-em-novembro-recorde-para-este-mes.ghtml",
-      "source": "G1 Economia",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTFhTbG4tZXlpLVJYbWwwWC1DSW44RWQyMkNfSXBEMEhpNmhRSXVZV01OTUt5WExwcHBwYm1hdm1oOUV0V2NjcEVxY0YycUZ3M2pHSmRiNjhuZGtnWi1nU1B0S3hVb2dHTkxJMW9VNjBDTk5NQl85TkdndVdXdjZLMzJBOTh3WGlRQmdDaHlvMUptU04zOS0zOGpBV1V3M3hGOGRDenkydFJVOXJfX25yeEdhTHZWc0JlTjlWWm50Umgtdnc3WE0zWTR2OFZMd9IB3AFBVV95cUxQR3NsTnZXaHRVMmEtSkZBV3ZjS05VbDJoYkpBRS1idU9wNDhIWU8wem1BMlF1d3VkOXNUdm5ZUnJsVGZWSlFaMGw2YU5oSWtlXzJLLW1uSmxVbGVnN3l1Vmo2bGpxaFI3NXZ1dHdrc2xKeF9oT3VLQlRka0otTWxpaTVBNldXNzlvcUpfTV83bGY0UzBqVjNZcnd2d3BKQ3pZWmdqMFNhME1LWjhzaGx6NEpybFRPN1NCYTZQcEFUNWZLWVRqdTV6bU9wZjBCYzRXaHJ5YkRTRmZxbDU1?oc=5",
+      "source": "G1",
       "publishedAt": "2026-12-18T14:00:01.000Z",
-      "summary": "A fachada da Superintendência da Receita Federal. Pillar Pedreira/Agência Senado A arrecadação do governo federal com impostos, contribuições e demais receitas somou R$ 253,9 bilhões em novembro deste ano, informou nesta sexta-feira (18) a ",
+      "summary": "Arrecadação federal sobe para R$ 253,9 bilhões em novembro, recorde para este mês G1",
       "image": "https://s2-g1.glbimg.com/PSS_88CNTENTUQF3XmaK0HguQl4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/S/v8sVggTJGTe7sBArHDyQ/fachada-da-receita-federal.jpg",
       "topics": [
         "negocios",
         "geopolitica"
       ],
-      "score": 6.89,
+      "score": 5.49,
       "relevance": 9.2
+    },
+    {
+      "title": "Empresa goiana Pontua utiliza inteligência artificial para otimizar gestão de jornadas de trabalho",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY3pRMzQyR1pHQTRDc3ktYXBranhqbzFycU1La2ZmbVQzdEhpWVJGNHU5TW9aLU5zN1pjVW5zTVE0N245blF1Wm1vS1Y1alNJTDZhaGJ1cWJRczJvVE45UGpETkVzeTJVYjJUUy0xb2VYaXZ4S1laeS1lbXV5OWxkTU1pb3FjT0hVeGZLOGVhWEpXcU03YWlVTnhWYXZfek9KVFZ3?oc=5",
+      "source": "Jornal Metropolitan",
+      "publishedAt": "2026-12-18T20:57:36.000Z",
+      "summary": "Empresa goiana Pontua utiliza inteligência artificial para otimizar gestão de jornadas de trabalho Jornal Metropolitan",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.46,
+      "relevance": 7
+    },
+    {
+      "title": "Dólar cai 0,31% e fecha a semana cotado a R$ 5,65",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVnJkbGktU3UyX2E5MWtKczNPY015Q3pMNnNFaWpmTV9Oam03bXoza3h3OXJnSE9ZemNNWGx6eHA3WGo4SkNnUTBhbHBSMEx5YlBucEh4V3ZqNGFFdG1WaFpRM2dfb1RDSDhjRVNwNXNOT3MyZnJlcERndTR1RHlZNmdnSHJUVUtWNVVVaERSRTBfa0lwM1dxd2IxU3VFN1dk?oc=5",
+      "source": "Agência Brasil",
+      "publishedAt": "2026-12-18T22:20:00.000Z",
+      "summary": "Dólar cai 0,31% e fecha a semana cotado a R$ 5,65 Agência Brasil",
+      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.43,
+      "relevance": 6.6
+    },
+    {
+      "title": "ARQUEOLOGIA GALÁCTICA – COMO O NANCY GRACE ROMAN DESMONTOU A HISTÓRIA SECRETA DE FORNAX A",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbktvZ2ttbXJMcHBTdDVMWEw2Q2NYOFhsVU1WX0IxRFU2dzl4ZHY2UDUyMjdTOXRrczVvLTlOdXBWOWRkaUpBd3FMa2h6UVpod0pVWVlaNmZMQm5zY0dncjh5QU10NWhFUHV1d2huLWJ0dWRMT1ExX1BSZFdaRkVNUklIUTNZOF8yaElzdDd2SWRoN3VIa2l2QjdoVTF6X3pYcHBjaTZtMHk5bmE3N3VJRENkTmo?oc=5",
+      "source": "Space Today",
+      "publishedAt": "2026-12-19T00:35:47.000Z",
+      "summary": "ARQUEOLOGIA GALÁCTICA – COMO O NANCY GRACE ROMAN DESMONTOU A HISTÓRIA SECRETA DE FORNAX A Space Today",
+      "image": null,
+      "topics": [
+        "historia"
+      ],
+      "score": 5.38,
+      "relevance": 6
+    },
+    {
+      "title": "Netflix: 9 filmes e séries em alta para assistir no fim de semana (18)",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX1NYdXl0aDhkaXZ6LWtPQlR0UXJzdHd4TTlyMjdTUTZ2cHBOQVA1RFNvMDM4bERqTkNSaWpjQm5ienhNWDFhNEF5RWVYVXFRdlFWZE5TbGpkYUNRYmNZLVdOeG9NaEVkcmdrcjN5RXlrdGUtdktLYUJvRDJ1OTMxclFZNjlmVnByWDBsd0xMOVNvcDgyRDdsaVVLNjFFWTZmV0RKQVkzR2JWV1pwVGxFT0t30gG3AUFVX3lxTE0wbDFDc0h2T3k0WEx3czBEdFNmTlF5Vk9RaDh2ZHZPS1VFa3pJZ05hVzFIWWNuVk5ONmFDMmRuRHMzTGNxVzcxTzB3MW9yOG00aHM0V0ZfMHE5czdpSHczMmFDNDVuREhfRXBvdmYydmk5U2FERDJOWC1oWWhnRUpTUF9uU2V0TGlqMkFrTzA3SEFDTEF2Z1UyNXFJQUZCdFNFMDBsNS1KNXlmZGlDTC0yX2x3aXZnQQ?oc=5",
+      "source": "Estadão",
+      "publishedAt": "2026-12-18T20:34:00.000Z",
+      "summary": "Netflix: 9 filmes e séries em alta para assistir no fim de semana (18) Estadão",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 5.38,
+      "relevance": 7
+    },
+    {
+      "title": "Empresa goiana de tecnologia aposta em IA para ajudar negócios a se adaptar às mudanças na jornada de trabalho",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUE51RUxzUUNvNzhhU1NGLWhKSWx6M0pxVzhibkliYnpPdEpLRXI1WGRpVHk1UEw0a3FMbURzNWZIdlliUVFMLWRZY1ZiWVVNZjhnSGVUM0Rvc2h3anZOSGJoc2V6NXYxMnE1U1VzdnZ4bWFST0NiZ193Zmp1aC1ETDFHSlVBUWE5ai1qQTA5NWxBTncyclc5ZWVNakF1aGRXNzJsQ1hMLTAyYXFGTzFnS21SWUxTaTdZV3VDWHUwbGFpOXdzLTRXQ1BKYlhzT3gzRzhoNXlOckJaZXNlSjBnYVF3?oc=5",
+      "source": "Mais Goiás",
+      "publishedAt": "2026-12-18T20:23:43.000Z",
+      "summary": "Empresa goiana de tecnologia aposta em IA para ajudar negócios a se adaptar às mudanças na jornada de trabalho Mais Goiás",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.34,
+      "relevance": 7
+    },
+    {
+      "title": "Por que as empresas erram ao escolher ferramentas de inteligência artificial",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM1d5S18zMnJXNm1yMnVSdlZjS05HU0RsaHZ0SURBOUZNYk9kTVNwWEtQWXBFT1Q0X1pyUFFod1pvclUxUzRnci1aY3hhMW1tUnAwX2FqYUd2RlI3Q09QT0U0T0lSU1Vsai1iU0ctSGEzaVNMSHVjUWlDOEh4YmVTSFpNTmp4b1lSZDhMN3hFTDFTamVWeFZDRklLOVJIczJOTG5ZcVVSanFfcmI5a2liVmV1S3lGbF91Ykd2REln?oc=5",
+      "source": "bra1.com.br",
+      "publishedAt": "2026-12-18T20:15:00.000Z",
+      "summary": "Por que as empresas erram ao escolher ferramentas de inteligência artificial bra1.com.br",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.31,
+      "relevance": 7
     },
     {
       "title": "EUA colocam unidade da Megaspeed, pivô de escândalo da Nvidia, em lista de restrições",
@@ -233,474 +482,302 @@
         "negocios",
         "geopolitica"
       ],
-      "score": 6.65,
+      "score": 5.3,
       "relevance": 7.2
     },
     {
-      "title": "SHUa, uma emergência médica pouco conhecida",
-      "link": "https://g1.globo.com/especial-publicitario/astrazeneca/noticia/2026/12/18/shua-uma-emergencia-medica-pouco-conhecida.ghtml",
-      "source": "G1",
-      "publishedAt": "2026-12-18T21:07:30.000Z",
-      "summary": "Mais que a sigla: conheça o significado dessa doença ultrarrara na vida dos pacientes e por que o diagnóstico precoce pode ser vital. Divulgação A SHUa, Síndrome Hemolítica Urêmica atípica, é uma doença grave e rara,¹ com sintomas iniciais ",
-      "image": "https://s2-g1.glbimg.com/jfe8DJfcJrdG70H78QM6qcImMjs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/Y/2P4oJYSPSexsfmadwspA/imagem-principal-g1-astrazeneca-conteudo-04-v2.jpg",
+      "title": "Paris Filmes anuncia data de estreia de Wicker: Feito Sob Medida; veja",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZUY1RXBIUVRXU0ZLbWdoM0ZCclBvT2NBXzlrdHFTaGJfU2c0T3BPdWsxLWQzTHY5WFR6VzZ1UTZoX194NVBnSy1GQXJaSDBLcGFCMnlydFEyaTJNZ1ZOb1FBa0N3M3ZDbTBQcDAxd2tfcllLb0x3TjEzVmVMczEzNlRjcG5xVVNiSXR3ZEtxLUk1U3BEcXdEVGRR?oc=5",
+      "source": "Omelete",
+      "publishedAt": "2026-12-18T23:10:00.000Z",
+      "summary": "Paris Filmes anuncia data de estreia de Wicker: Feito Sob Medida; veja Omelete",
+      "image": null,
       "topics": [
-        "medicina"
+        "cinema"
       ],
-      "score": 6.5,
-      "relevance": 6.6
+      "score": 5.1,
+      "relevance": 6
     },
     {
-      "title": "Dívida pública pode chegar a R$ 11,5 trilhões em 2027, prevê Tesouro Nacional",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/18/divida-publica-pode-chegar-a-r-115-trilhoes-em-2027-preve-tesouro-nacional.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-18T17:57:36.000Z",
-      "summary": "A Dívida Pública Federal (DPF) poderá chegar a R$ 11,5 trilhões no fim de 2027, de acordo com projeções divulgadas pelo Tesouro Nacional nesta sexta-feira (18). O órgão trabalha com uma faixa entre R$ 10,9 trilhões e R$ 11,5 trilhões para o",
-      "image": "https://s2-g1.glbimg.com/BXnF6Ey4B91wTBkZWKVJ_hf5jFA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/K/o/xrGvPGTamDNsxUIUgCsg/orcamento-e-ancora.01-frame-4979.jpeg",
+      "title": "“Resident Evil”: novo filme de Zach Cregger estreia no streaming; veja onde assistir",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZDJaY3ZON1ZIZzV5NjUzMnRoZzR2SXVvYU10TXZLUUlTcldOdERERWdBYlV1MktaX1pHNkVTS0VEX0JOaHdKbC05ZkNHUGZjWGV6MDEtNEFqN3hTLTlFeE1iMVUyZ29Talp6TUFVRmNyT1dteVUzR3RyZk5fLTdocEZ4TElIUWk2MlhjVWgwWUpDeHhZaUctM3VycGJjcWltZVgzQVpEMS16Zw?oc=5",
+      "source": "tracklist.com.br",
+      "publishedAt": "2026-12-18T23:09:13.000Z",
+      "summary": "“Resident Evil”: novo filme de Zach Cregger estreia no streaming; veja onde assistir tracklist.com.br",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 5.09,
+      "relevance": 6
+    },
+    {
+      "title": "Edital oferece R$ 50 milhões para tecnologia de catadores",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNmx2aEIyekdrZ05Pd1o5VE03RnpESmxGcVc4VmpjbkdyLWh5M3hTekw2aTF0Zks2UnlSbm1pMjBob2VHNFNhQk9JbW1ObHVYY2w3UGVBc0tWTUp0ZGZQVDBKWkx5RUJVX3h0VldFOUdCSmZHdFlkVU5aa0F4M2NJai1FRGpMc0g1djBoTVkxSWFCRlJjdERTa2NZZGhfU0M0c0R3eUdzTVFaeTVEOGRmQU5uaVNwWm8x?oc=5",
+      "source": "UOL Economia",
+      "publishedAt": "2026-12-19T01:01:47.000Z",
+      "summary": "Edital oferece R$ 50 milhões para tecnologia de catadores UOL Economia",
+      "image": null,
       "topics": [
         "negocios"
       ],
-      "score": 6.11,
-      "relevance": 7
+      "score": 4.93,
+      "relevance": 5.4
     },
     {
-      "title": "Banco Central do Japão eleva taxa de juros ao maior nível em 31 anos",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/18/banco-do-japao-eleva-taxa-de-juros-ao-maior-nivel-em-31-anos.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-18T11:22:06.000Z",
-      "summary": "Iene, a moeda do Japão REUTERS/Kim Kyung-Hoon O Banco Central do Japão (BoJ) elevou nesta sexta-feira (18) a taxa básica de juros para 1,5%, o maior nível em 31 anos. A medida, que já era esperada, busca conter a inflação. Foi a terceira al",
-      "image": "https://s2-g1.glbimg.com/6nwdxXWYe036RilfWaYBt-K-Iws=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/g/W/mFibIgQ36VDEaD1jYqVQ/2024-02-26t214106z-771337701-rc21qx92wv8q-rtrmadp-3-global-markets-view-asia.jpg",
+      "title": "Juma Ópera convida hóspedes a explorar o patrimônio histórico e cultural de Manaus em frente ao Teatro…",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRzhINE83cmpCZXVWQ3ZmRzN0Ri1aUHF0d2JEUkI4aEMtWkVIQzR4NEIzRlBWOGhGMnJ5bEdUWGxKTVJkSDNnSXl4aGxiNTdFWHk2ZmZ5U2x2V0JxY3phQ00wUjJpdXM4M0dfS0diZTFNd0NJU3RLZkZ6TWJ4cERKcWV1dFRLRTFxdTFuNHhzaGFzWHNVT1NLVEF5c2N5ZzIyTDVtOVlGSEh6M1MyZ085UWhpTTJ1SFhCZXJ4QU96SElTVkRWNmFSalNZbmUtN2RKYUxlSDJnRnVoOG1POVJ0UVZOY2cxa2p3NF95Mw?oc=5",
+      "source": "Gazeta da Semana",
+      "publishedAt": "2026-12-19T02:30:40.000Z",
+      "summary": "Juma Ópera convida hóspedes a explorar o patrimônio histórico e cultural de Manaus em frente ao Teatro… Gazeta da Semana",
+      "image": null,
       "topics": [
-        "negocios"
+        "historia"
       ],
-      "score": 5.82,
-      "relevance": 8.6
-    },
-    {
-      "title": "Salário mínimo de R$ 1.743 em 2027: veja o que muda no INSS, PIS/Pasep e outros benefícios",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/18/salario-minimo-de-r-1743-em-2027-veja-o-que-muda-no-inss-pispasep-e-outros-beneficios.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-18T12:08:12.000Z",
-      "summary": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro O governo confirmou nesta sexta-feira (18) que o salário mínimo vai passar para R$ 1.743 em 2027. Isso representa um aumento de R$ 122, ou 7,52%, em relação ao valor atual, que",
-      "image": "https://s2-g1.glbimg.com/D15aO_ohIG9u7XZn54pgmudTREI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/q/a/X1EaGlTLWbAybQZcOacw/ato20231229002.jpg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.72,
-      "relevance": 8.2
-    },
-    {
-      "title": "Doenças raras colocam o acesso no centro da discussão",
-      "link": "https://g1.globo.com/especial-publicitario/astrazeneca/noticia/2026/12/18/doencas-raras-colocam-o-acesso-no-centro-da-discussao.ghtml",
-      "source": "G1",
-      "publishedAt": "2026-12-18T20:48:01.000Z",
-      "summary": "O acesso ao diagnóstico e ao tratamento é parte fundamental da jornada de quem vive com uma doença rara. Divulgação Uma doença é considerada rara quando acomete até 65 pessoas em 100 mil habitantes¹. Parece pouco, mas, em um país continenta",
-      "image": "https://s2-g1.glbimg.com/sT7rBxDOympitp2wNCrwzUgf_bU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/n/xuPhiHSPy7VlVPT5B1nQ/79c29f6f-0a06-4f62-9926-96be43909cca.png",
-      "topics": [
-        "medicina"
-      ],
-      "score": 5.64,
-      "relevance": 5.8
-    },
-    {
-      "title": "Duplicação da BR-262 no ES começa por trecho entre Marechal Floriano e Pedra Azul; projeto prevê viadutos e pontes",
-      "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/18/duplicacao-da-br-262-no-es-comeca-por-trecho-entre-marechal-floriano-e-pedra-azul-projeto-preve-viadutos-e-pontes.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-18T13:55:29.000Z",
-      "summary": "Trecho da BR-262 na Região Serrana do Espírito Santo Arquivo/Rede Gazeta O primeiro trecho da BR-262 no Espírito Santo que será contemplado com obras de duplicação será entre Marechal Floriano e Pedra Azul, em Domingos Martins, na Região Se",
-      "image": "https://s2-g1.glbimg.com/16cLMEKHnVFBsCro71RbNvp16Qo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/m/ZddrchTGSUrYuBIbNbAg/thumb-fotos-1-.jpg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.08,
-      "relevance": 6.8
-    },
-    {
-      "title": "Fortaleza abre 11 postos de saúde neste fim de semana para testagem de mpox e outros atendimentos",
-      "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/18/fortaleza-abre-11-postos-de-saude-neste-fim-de-semana-para-testagem-de-mpox-e-outros-atendimentos.ghtml",
-      "source": "G1",
-      "publishedAt": "2026-12-18T21:25:54.000Z",
-      "summary": "Ceará registra 300 casos de mpox em 2026; saiba quais os sintomas Fortaleza terá 11 postos de saúde abertos, neste sábado (19) e domingo (20), com testagem para Mpox, multivacinação e entrega de medicamentos prescritos nas farmácias das uni",
-      "image": "https://s2-g1.glbimg.com/HnyrIZlAaraHQpQg2-5Y7NY16JQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/8/a/9rfmbXT0e9KD14bpLo9w/posto-de-saude-fortaleza.jpg",
-      "topics": [
-        "medicina"
-      ],
-      "score": 4.98,
+      "score": 4.83,
       "relevance": 5
     },
     {
-      "title": "Raízen conclui recuperação extrajudicial de R$ 61,4 bilhões e prepara divisão de negócios",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/18/raizen-conclui-recuperacao-extrajudicial-e-abre-caminho-para-separar-negocios-de-energia-e-combustiveis.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-18T15:28:45.000Z",
-      "summary": "Logo da Raízen Divulgação A Raízen anunciou nesta sexta-feira (18) a conclusão de seu processo de recuperação extrajudicial, iniciado em março deste ano. Com dívidas de R$ 61,4 bilhões, o processo é o maior do tipo já registrado no Brasil. ",
-      "image": "https://s2-g1.glbimg.com/sGVd_ajUEsHLvLXmw2qiq00teGU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/V/6hFQlST0iVMfWZDEN3tg/raizen-1200px-v2-1773240962.jpg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 4.91,
-      "relevance": 6.2
-    },
-    {
-      "title": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro; decreto deve sair antes do Natal",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/18/governo-confirma-salario-minimo-de-r-1743-a-partir-de-janeiro-decreto-deve-sair-antes-do-natal.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-18T11:29:35.000Z",
-      "summary": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro O Ministério do Planejamento e Orçamento confirmou que o salário mínimo a partir de janeiro de 2027, com pagamento em fevereiro, será de R$ 1.743. O decreto presidencial que co",
-      "image": "https://s2-g1.glbimg.com/D15aO_ohIG9u7XZn54pgmudTREI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/q/a/X1EaGlTLWbAybQZcOacw/ato20231229002.jpg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 4.76,
-      "relevance": 7
-    },
-    {
-      "title": "Além do Airbnb: imóveis sociais seguem sendo vendidos acima do teto legal em SP, apesar de CPI, multas e novas regras",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/18/imoveis-sociais-vendidos-acima-do-teto-legal-em-sp.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-18T08:00:00.000Z",
-      "summary": "Além do Airbnb: como imóveis sociais são negociados acima do teto legal em SP Um apartamento de 26 metros quadrados na zona sul de São Paulo, reformado e mobiliado, é anunciado por R$ 755 mil em uma plataforma imobiliária. Sem vaga de garag",
-      "image": "https://s2-g1.glbimg.com/cQv5KrBHTRn5zU6Ka9B3uManZDY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/O/RaNu2aR2AmVZg7GZatIA/image00001.jpeg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 4.75,
-      "relevance": 8
-    },
-    {
-      "title": "Congresso dos EUA aprova proibição da importação de carros chineses",
-      "link": "https://g1.globo.com/carros/noticia/2026/12/18/congresso-dos-eua-aprova-proibicao-da-importacao-de-automoveis-chineses-china-protesta.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-18T09:40:23.000Z",
-      "summary": "Toyota nacionaliza montagem de baterias de híbrido no Brasil com criação de centro técnico em Sorocaba (SP) Marcel Scinocca/g1 A Câmara dos Representantes dos Estados Unidos aprovou na quinta-feira (17) um projeto de lei para proibir a impo",
-      "image": "https://s2-g1.glbimg.com/TzVcZHzCuXIx0-I9gADGtDPKU18=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/N/35y43hSvejc7tH3pX4AQ/whatsapp-image-2026-04-17-at-12.46.50.jpeg",
-      "topics": [
-        "negocios",
-        "geopolitica"
-      ],
-      "score": 4.56,
-      "relevance": 7.2
-    },
-    {
-      "title": "Lula sanciona lei que amplia incentivos fiscais e beneficia catadores de recicláveis",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/18/lula-sanciona-projeto-de-lei-que-preve-isencao-de-impostos-para-catadores.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-18T15:45:25.000Z",
-      "summary": "O presidente Luiz Inácio Lula da Silva (PT) sancionou nesta sexta-feira (18) uma lei que amplia os benefícios fiscais para catadores de materiais recicláveis e empresas que compram esses produtos. A medida busca incentivar a reciclagem e au",
-      "image": "https://s2-g1.glbimg.com/TSy6HI8a2uP1rniz8qz4OfYfsKo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/z/AoddNiSzK1W6xxiNiB0A/55715818163-374057b9cb-k.jpg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 4.49,
-      "relevance": 5.6
-    },
-    {
-      "title": "Coreia do Norte acusa Japão de se tornar 'Estado de guerra' por mudança de doutrina militar",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/18/coreia-do-norte-acusa-japao-se-preparar-estado-de-guerra-submarinos-nucleares.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-18T11:27:31.000Z",
-      "summary": "Presidente da Coreia do Norte, Kim Jong-un, visita instalação de enriquecimento de urânio e pesquisa nuclear em imagem publicada pela mídia norte-coreana em 26 de novembro de 2026. KCNA via REUTERS O Japão está reforçando sua postura milita",
-      "image": "https://s2-g1.glbimg.com/Cml3olskj6kSoG3v6I3CfS1_V5c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/B/A1MpLfRpafDpZWFgn5JQ/captura-de-tela-2026-11-26-082157.png",
+      "title": "Rússia alega que Otan pode mobilizar até 300 mil tropas perto das fronteiras russas em um mês",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZUpzVmhGT2NoMTJYTkNIR1lIT1hPLWI4MmF5WWZKaWdNUjFhQWhPeFhKQVYxV3piRUQycDRCNlRCMDlRZFh3VjdwWEVMc0JWdnl5UnFnVEs2am1XNmlNOHFKTng1dnhsNGdqRUdVTVFIdFVzb194SUQzRjZpa0ZPZlBFSVF1bG8tR192WktZNXFVeDFYbFlFM3dHem9FTVMzemhJbmdrNnBOaUx6bWhfU1Vya1drTTlzbUFPeVVFT1k1MXQ0dlp4TzE3bjhTa1VUNGw4?oc=5",
+      "source": "Brasil de Fato",
+      "publishedAt": "2026-12-18T21:45:00.000Z",
+      "summary": "Rússia alega que Otan pode mobilizar até 300 mil tropas perto das fronteiras russas em um mês Brasil de Fato",
+      "image": null,
       "topics": [
         "geopolitica"
       ],
-      "score": 4.48,
-      "relevance": 6.6
+      "score": 4.83,
+      "relevance": 6
     },
     {
-      "title": "Luigi Mangione chega a tribunal em NY para ouvir sentença; juíza pode condená-lo à prisão perpétua",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/18/luigi-mangione-sentenca.ghtml",
+      "title": "Estudantes do IFSC Caçador e comunidade participam do 21º Festival de Cinema Italiano no Brasil",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWXEzSEpldThuM20tSTlTemZXVm5RbjNqTmZHRzZvSVNzMFFSN1ZMeVdRcUNhR0JwM1dqVWVXVnRZVWFQWHlJZ29tZ3ZuclB1WEc5TldqajVYcHV5SVJlWUI2NlVvcF9pUTJ1cVhobDNEeTJkUjhnY3plRjc1eEdGU2t6QVFsQ2RNblN3ZG16OXJ0UE9nSHdWWnYxSkRmNEI1UjQ4ZTZkdkVuMzBWWDBybWFKUFZNdWRNT2hNXw?oc=5",
+      "source": "Portal do IFSC",
+      "publishedAt": "2026-12-18T21:31:00.000Z",
+      "summary": "Estudantes do IFSC Caçador e comunidade participam do 21º Festival de Cinema Italiano no Brasil Portal do IFSC",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 4.78,
+      "relevance": 6
+    },
+    {
+      "title": "Luigi Mangione é condenado a mais de 35 anos de prisão por assassinato de CEO",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/18/luigi-mangione-e-condenado-a-mais-de-35-anos-de-prisao-pelo-assassinato-do-ceo.ghtml",
       "source": "G1 Mundo",
-      "publishedAt": "2026-12-18T16:31:45.000Z",
-      "summary": "Luigi Mangione comparece a um tribunal em Nova York, na quinta-feira. Seth Wenig / Associated Press A Justiça dos Estados Unidos vai determinar, nesta sexta-feira (18), a sentença de Luigi Mangione, de 28 anos, pelo assassinato de Brian Tho",
+      "publishedAt": "2026-12-18T21:28:49.000Z",
+      "summary": "Luigi Mangione comparece a um tribunal em Nova York, na quinta-feira. Seth Wenig / Associated Press A Justiça dos Estados Unidos condenou Luigi Mangione, de 28 anos, a 35 anos e 5 meses de prisão nesta sexta-feira (18) pelo assassinato de B",
       "image": "https://s2-g1.glbimg.com/Qz80FiUP88LOGMy_bH_dnRfXoME=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/E/FyBa4iQAqfJU30MDYnIQ/ap26344527098384.jpg",
       "topics": [
         "geopolitica",
         "negocios"
       ],
-      "score": 4.46,
-      "relevance": 5.4
+      "score": 4.78,
+      "relevance": 6
     },
     {
-      "title": "Dezembro Laranja: prevenção é fundamental no combate ao câncer de pele",
-      "link": "https://g1.globo.com/pr/parana/especial-publicitario/hospital-erasto-gaetner-complexo-hospital-erasto-gaertner/noticia/2026/12/18/dezembro-laranja-prevencao-e-fundamental-no-combate-ao-cancer-de-pele.ghtml",
-      "source": "G1",
-      "publishedAt": "2026-12-18T20:10:27.000Z",
-      "summary": "O câncer de pele está entre os tipos de câncer mais frequentes e sua prevenção passa, principalmente, pela adoção de cuidados cotidianos com a exposição solar. Durante o Dezembro Laranja, mês dedicado à conscientização sobre a doença, o Hos",
-      "image": "https://s2-g1.glbimg.com/Q4dhRmiycyAYrtTWmDzoNTC7hIE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/S/EWM2tQSuqNVvlNgAU46g/dezembro-laranja-1.jpg",
-      "topics": [
-        "medicina"
-      ],
-      "score": 4.37,
-      "relevance": 4.6
-    },
-    {
-      "title": "Presidente da Colômbia discursa em cabine à prova de balas após relatar tentativa de atentado",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/18/presidente-da-colombia-discursa-em-cabine-a-prova-de-balas-apos-tentativa-de-atentado.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-18T19:55:15.000Z",
-      "summary": "O presidente da Colômbia, Abelardo de la Espriella, discursa protegido por uma estrutura de vidro à prova de balas em Fundación, no departamento de Magdalena, em 18 de dezembro de 2026. Presidência da Colômbia O presidente da Colômbia, Abel",
-      "image": "https://s2-g1.glbimg.com/mNI5_gc_UqLPbQSWwIDZPxId3J0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/Z/aZhNR0RTuT0tPZlohr6Q/afp-20261218-e2yh6p6-v1-highres-colombiapoliticssecurity.jpg",
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 4.33,
-      "relevance": 4.6
-    },
-    {
-      "title": "Ao lado de Trabuco, Lula diz que ninguém pode gastar mais do que ganha: ‘Se errar no cálculo, quem paga é o povo brasileiro'",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/18/ao-lado-de-trabuco-lula-diz-que-ninguem-pode-gastar-mais-do-que-ganha-se-errar-no-calculo-quem-paga-e-o-povo-brasileiro.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-18T16:21:14.000Z",
-      "summary": "O presidente Luiz Inácio Lula da Silva (PT) afirmou nesta sexta-feira (18) que é necessário ajustar as contas e \"tomar cuidado\" com o Orçamento para que o Brasil possa voltar a crescer. Lula negou que esteja fazendo cortes, mas que está \"fa",
-      "image": "https://s2-g1.glbimg.com/rtR6yby0Npo3oM7WpWeZVResQ0k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/B/4UmzfLQ3GcoxVYlpa3jQ/2026-12-01t143703z-1-lynxmpemb03go-rtroptp-4-brazil-economy-finance-minister.jpg",
+      "title": "Inteligência artificial muda a forma como empresas de segurança monitoram operações no Nordeste",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObFRuWlhOWkljVkNnTE5qaTdyQ2xSeV9tMEI2WEp5eGluN0dfOU83TGladWZGaXRSRlh5eFgxNlVQVl9wcktmMDUzekJFYWgwMkZVdFUzSDRYOTJGR2FSMVZ1R2QxcEozS3VRSlAxbzREYUpqUWhrLTZXMTl1X2FIdWg1RWthOWR3UnB0dTNsS09na3VXWlJzd0xPSWMzM3pwVVN1Unc0ems0bkxwbHJtQnNCM3ZWYTUySm9IWVk1TG9IaS05WFYxMjZMOGtOajJMcFNrUXIxTQ?oc=5",
+      "source": "bra1.com.br",
+      "publishedAt": "2026-12-18T14:02:49.000Z",
+      "summary": "Inteligência artificial muda a forma como empresas de segurança monitoram operações no Nordeste bra1.com.br",
+      "image": null,
       "topics": [
         "negocios"
       ],
-      "score": 4.1,
-      "relevance": 5
-    },
-    {
-      "title": "Crise do BRB: Fux homologa novo acordo entre DF e governo federal; Caixa emprestará R$ 3 bilhões",
-      "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/18/crise-do-brb-fux-homologa-novo-acordo.ghtml",
-      "source": "G1",
-      "publishedAt": "2026-12-18T19:59:52.000Z",
-      "summary": "Complexo de prédios do BRB, em imagem de arquivo Jornal Nacional/ Reprodução O ministro do Supremo Tribunal Federal (STF) Luiz Fux homologou nesta sexta-feira (18) o novo acordo construído entre o governo federal e o governo do Distrito Fed",
-      "image": "https://s2-g1.glbimg.com/Q2i2bbkaaOgg1CfyINYq0bg0-R4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/d/eqkGoOQNmVDwjdVxilfw/globo-canal-4-20260528-2000-frame-84836.jpeg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 3.96,
-      "relevance": 4.2
-    },
-    {
-      "title": "Vorcaro pede para participar de conciliações sobre restituição do BRB e diz ser credor do banco – e não devedor",
-      "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/18/vorcaro-pede-para-participar-de-conciliacoes-sobre-restituicao-do-brb-e-diz-ser-credor-do-banco-e-nao-devedor.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-18T03:00:00.000Z",
-      "summary": "Daniel Vorcaro Divulgação A defesa de Daniel Vorcaro, ex-dono do Banco Master, acionou o Supremo Tribunal Federal (STF) nesta quinta-feira (17) para pedir que o ex-banqueiro participe das audiências de conciliação sobre a restituição de val",
-      "image": "https://s2-g1.glbimg.com/fB_m2gbnoIG1bDYTj509yUd2QrI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/W/jvZKQ8SHuurUcBjeb97A/vorcaro.jpg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 3.92,
+      "score": 4.78,
       "relevance": 8
     },
     {
-      "title": "Dólar cai e fecha a R$ 5,67, em linha com o exterior e com falas de Galípolo no radar; Ibovespa sobe",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/17/dolar-ibovespa.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-17T12:00:23.000Z",
-      "summary": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força ",
-      "image": "https://s2-g1.glbimg.com/97CB5zNPaB2JuScWgLBhASUgy4A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/8/w/SC7F9ETieI2CPsUDnQMw/2024-12-26t121802z-1-lynxmpekbp07d-rtroptp-4-turkey-money-counterfeit-dollars.jpg",
-      "topics": [
-        "negocios",
-        "geopolitica"
-      ],
-      "score": 3.91,
-      "relevance": 14.2
-    },
-    {
-      "title": "Receita Federal publica edital de concurso com 146 vagas e salários de até R$ 22,9 mil",
-      "link": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/12/18/receita-federal-publica-edital-de-concurso.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-18T11:12:30.000Z",
-      "summary": "A fachada da Superintendência da Receita Federal. Pillar Pedreira/Agência Senado A Receita Federal publicou nesta sexta-feira (18) o edital de um novo concurso público com 146 vagas para cargos de nível superior e salários iniciais que cheg",
-      "image": "https://s2-g1.glbimg.com/PSS_88CNTENTUQF3XmaK0HguQl4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/S/v8sVggTJGTe7sBArHDyQ/fachada-da-receita-federal.jpg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 3.9,
-      "relevance": 5.8
-    },
-    {
-      "title": "Fux homologa acordo e BRB sobrevive sob comando do governo de Brasília",
-      "link": "https://www.poder360.com.br/poder-justica/fux-homologa-acordo-e-brb-sobrevive-sob-comando-do-governo-de-brasilia/",
-      "source": "\n\t\t\t\t\tPoder360 · Camila Nascimento\n\t\t\t\t",
-      "publishedAt": "2026-12-18T20:13:54.000Z",
-      "summary": "Decisão do ministro do STF valida acordo entre Distrito Federal e União para reorganizar passivos; solução envolve empréstimo de R$ 3 bi",
+      "title": "CONTEÚDO PATROCINADO por Afya | Como formar médicos para os desafios da próxima década?⁣ ⁣ Avanços tecnológicos e mudanças no perfil da população exigem uma revisão do ensino da Medicina, com foco no raciocínio clínico e na segurança do",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00WVRfblBfb0kxVlFCcU4yUTFNVnROX295ZG90TlpqVDJzd3VpOEs2S3NkbmVEaXFwZVRHS204aVBiQlU5Z2Vmb0V4V0xtSWpCdlJoMm9n?oc=5",
+      "source": "Instagram",
+      "publishedAt": "2026-12-19T02:05:24.000Z",
+      "summary": "CONTEÚDO PATROCINADO por Afya | Como formar médicos para os desafios da próxima década?⁣ ⁣ Avanços tecnológicos e mudanças no perfil da população exigem uma revisão do ensino da Medicina, com foco no raciocínio clínico e na segurança do Ins",
       "image": null,
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 3.81,
-      "relevance": 4
-    },
-    {
-      "title": "Terremoto de magnitude 7,2 atinge costa do Japão",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/18/terremoto-de-magnitude-72-atinge-costa-do-japao-e-gera-alerta-de-tsunami.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-18T13:10:57.000Z",
-      "summary": "Terremoto atingiu o Japão na noite desta sexta (18) NERV / Divulgação Um terremoto de magnitude 7,2 atingiu a costa leste do Japão, nesta sexta-feira (18). Segundo informações da Agência Especial NERV, serviço de prevenção de desastres e al",
-      "image": "https://s2-g1.glbimg.com/MQD61v36EOrMEYyBH2XDxv9KZrg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/e/8A8d6NQmGf2W9eZ7C2ig/novo-projeto-4-.jpg",
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 3.63,
-      "relevance": 5
-    },
-    {
-      "title": "Sobe para 21 o número de mortos em deslizamento nos Andes peruanos",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/18/deslizamento-nos-andes-peruanos.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-18T20:16:39.000Z",
-      "summary": "Deslizamento de terra deixa mortos no Peru Pelo menos 21 pessoas morreram e 11 estão desaparecidas desde um deslizamento de lama que destruiu dezenas de casas na região de Huancavelica, nos Andes centrais do Peru, segundo um novo balanço di",
-      "image": "https://s2-g1.glbimg.com/7e3IQxxV0ALSxEV-RrOdjvea0IU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/n/B8QYSbRUGckkMDYUzmFg/design-sem-nome-2026-12-18t071214.465.jpg",
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 3.62,
-      "relevance": 3.8
-    },
-    {
-      "title": "Boletim médico informa que estado de saúde de Sarney é estável",
-      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/boletim-medico-informa-que-estado-de-saude-de-sarney-e-estavel",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-18T18:36:00.000Z",
-      "summary": "O ex-presidente José Sarney está clinicamente estável na unidade de terapia intensiva do Hospital Sírio-Libanês, que divulgou na tarde desta sexta-feira (18) o primeiro boletim médico desde a transferência do paciente, realizada na última n",
-      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
       "topics": [
         "medicina"
       ],
-      "score": 3.58,
-      "relevance": 4
+      "score": 4.75,
+      "relevance": 5
     },
     {
-      "title": "Como cultivar hortaliças em sistema de hidroponia",
-      "link": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/18/como-cultivar-hortalicas-em-sistema-de-hidroponia.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-18T11:47:17.000Z",
-      "summary": "Tomates produzidos por hidroponia em Rondônia. Agrovida/Divulgação O cultivo de hortaliças por hidroponia é uma técnica em que as plantas se desenvolvem sem o uso de terra, recebendo os nutrientes necessários por meio de uma solução à base ",
-      "image": "https://s2-g1.glbimg.com/L2o8t2HKvcCdEXbrhm9DJnc79Rs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/P/X/19JhELR22A5oWliK6ZSw/hidroponia-1.jpg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 3.58,
-      "relevance": 5.2
-    },
-    {
-      "title": "Banco Central não descarta 'risco de recessão' na economia",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-nao-descarta-risco-de-recessao-na-economia.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-17T15:09:12.000Z",
-      "summary": "O diretor de Política Econômica do Banco Central, Paulo Picchetti, não descartou a possibilidade de recessão na economia brasileira neste final de ano, ou começo de 2027. Questionado por jornalistas, Picchetti afirmou que a economia brasile",
-      "image": "https://s2-g1.glbimg.com/jPiGvhosTvDFJOU_BYMjwn2vi5w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/T/AcAhiWTKi2zdkP9Hx1XA/55170005984-7b3dea5616-o.jpg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 3.54,
-      "relevance": 11.4
-    },
-    {
-      "title": "Mapfre renova patrocínio à Libertadores até 2030",
-      "link": "https://www.poder360.com.br/poder-sportsmkt/mapfre-renova-patrocinio-a-libertadores-ate-2030/",
-      "source": "\n\t\t\t\t\tPoder360 · PODER360\n\t\t\t\t",
-      "publishedAt": "2026-12-18T21:29:00.000Z",
-      "summary": "Acordo com a Conmebol inclui 5 novos torneios, entre eles a Libertadores Feminina e a Sub-20",
+      "title": "Petrobras (PETR4) reina na Bolsa; veja as 10 ações mais negociadas da B3 - Suno",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb1Rxd29LcEdHMmJOdkVnemZlZjBoekNWSmN2NXZPWllLUGliQ3BSbHZzc1duZktZanlVRzk4VGlpeC1PWHlwVlJZM2VQaHZXVTRSMWQ4emFINjNoNkotdGF5S3c1U2dEVXVlRDh0SXV2WDJpZjJFLUtSRFJOcnFUaHNFONIBiAFBVV95cUxOc0VlNGZHUXF1ZGVOeGRZa2Vyc2FVaU05SnZMd2JYNHBSN0pwNURnMlhsWWdmSFJwX3pBTllDSlJhQ3lXZm5uRkdNc3Y4TW1Nd2txYkJXNFdWM0VGaTNhSFFjbGplYTA3dVVvSFJQcXpkdWtfTlpGNjRibG8zYWZWT0JMMU9pcVow?oc=5",
+      "source": "Investimentos Inteligentes",
+      "publishedAt": "2026-12-18T19:40:09.000Z",
+      "summary": "Petrobras (PETR4) reina na Bolsa; veja as 10 ações mais negociadas da B3 Suno - Investimentos Inteligentes",
       "image": null,
       "topics": [
-        "geopolitica"
+        "negocios"
       ],
-      "score": 3.4,
-      "relevance": 3.4
+      "score": 4.75,
+      "relevance": 6.4
     },
     {
-      "title": "Mega da Virada 2026: até que dia e horário é possível apostar?",
-      "link": "https://g1.globo.com/loterias/noticia/2026/12/18/mega-da-virada-2026-ate-que-dia-e-horario-e-possivel-apostar.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-18T14:42:09.000Z",
-      "summary": "Seis apostas vão dividiram o maior prêmio da história da Mega da Virada no ano passado Jornal Nacional/ Reprodução O prazo para as apostas da Mega da Virada 2026 termina às 22h do dia 31 de dezembro. O sorteio será realizado às 11h do dia 1",
-      "image": "https://s2-g1.glbimg.com/UJpTYuyMbLCbb6gTzYElkJktkJ4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/1/WhCPXZTfAs8TycrifLMQ/globo-canal-4-20260101-2000-frame-76498.jpeg",
+      "title": "Dólar cai a R$ 5,659 e acumula baixa de 1,58% na semana; Ibovespa sobe 0,02%",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM1pDSUh3dFNoZC00N3dGWVQxbUtuVnhNd2hlRnFPUGZ4OGRjQmhzQTF5c1Itc19uYmxMLXhodGlObElIUlcydmJ4dHFGMklpcWdDU1pFYl9pVllKV2poWVVORHd6bzM3eTVIZmJzUXRoQUQxRVBQTTBpX09RaWVib0k2T3I5Z1pZOXMzR2tOSEdJc2ppTmxSOEpxY1pMV1RsaHpsQQ?oc=5",
+      "source": "A Crítica de Campo Grande",
+      "publishedAt": "2026-12-19T02:00:00.000Z",
+      "summary": "Dólar cai a R$ 5,659 e acumula baixa de 1,58% na semana; Ibovespa sobe 0,02% A Crítica de Campo Grande",
+      "image": null,
       "topics": [
         "negocios"
       ],
-      "score": 3.39,
-      "relevance": 4.4
+      "score": 4.74,
+      "relevance": 5
     },
     {
-      "title": "BC corta projeção de crescimento do PIB para 0,7% em 2027, pior resultado em 7 anos, e prevê mais inflação",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-corta-projecao-de-crescimento-do-pib-para-07percent-em-2027-pior-resultado-em-sete-anos-e-preve-mais-inflacao.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-17T11:01:58.000Z",
-      "summary": "O Banco Central (BC) reduziu sua estimativa para o crescimento do Produto Interno Bruto (PIB) neste ano de 1,8% para 1,7%. Para 2027, o primeiro da nova gestão do presidente Luiz Inácio Lula da Silva, a autoridade monetária baixou a projeçã",
-      "image": "https://s2-g1.glbimg.com/vxsOnwpo8ssy1JGMi4Tlx6vXaH0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/y/WiBDy1SpqYHc85vyiGnA/54040227534-0491894320-k.jpg",
+      "title": "\"Acho que meus filmes são mais realistas\": Há 42 anos, John Carpenter queria rivalizar com a ficção científica de Steven Spielberg",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96OThMSXc0MWgyN0VScFl4V1ZiMzZHLTMwUUlYTkJ1YmhFdFhQSG54SGk5azFhR1Jxakw4UEtTN3N2RlJPTlVTUEllRzRUaVEyTjNja3Z6Rld0UnJFOVA4TTJEb0dTcjE4Z1d3Yzk3aDnSAXZBVV95cUxPbi03VGJ6Q2d3R2t3WnliZy1qLWsxcnNnelVTQnpmZ0dPRmtFcmhqTzI2RC1OQWw0cVA1d21vU1RBMmZYU3luWjhsU25xMndubGtKekdFdjU2d0tNZU9UcnlKUjRJVFp4X2Z3eXJJelNGbzROanFn?oc=5",
+      "source": "AdoroCinema",
+      "publishedAt": "2026-12-19T00:00:00.000Z",
+      "summary": "\"Acho que meus filmes são mais realistas\": Há 42 anos, John Carpenter queria rivalizar com a ficção científica de Steven Spielberg AdoroCinema",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 4.74,
+      "relevance": 5.4
+    },
+    {
+      "title": "IA nos negócios: como usar a inteligência artificial sem colocar sua empresa em risco",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb2VtTDdldEdoQXBYbzZOUk56eWtBMm1KUzd1WXB6UUFmUTdmeV8zdWY2cDJYOENsMFZQOEF6c0hyQ3M3cFM4MC1faFZLTE4yTTlWUkFMRXJCd3EzMVd2WHJXT1Vxa3ZTNUZ3VkxLT1pabmhJU21OUlBGNi1sSHlLUnZoN0xkTkpyNEFiWm5kNE9mRzdLSFl2QzIxMUJjc25mcWVhSFlzdjhIZzUtQ2dvdVFnNHZsczFIaVVqSEphNkRPM1Nm?oc=5",
+      "source": "bra1.com.br",
+      "publishedAt": "2026-12-18T13:47:47.000Z",
+      "summary": "IA nos negócios: como usar a inteligência artificial sem colocar sua empresa em risco bra1.com.br",
+      "image": null,
       "topics": [
         "negocios"
       ],
-      "score": 3.29,
-      "relevance": 12.4
+      "score": 4.74,
+      "relevance": 8
     },
     {
-      "title": "Bancos reforçam previsão para PIB estável em 2027 em novos relatórios",
-      "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/bancos-reforcam-previsao-para-pib-estavel-em-2027-em-novos-relatorios/",
-      "source": "manuelasilva",
-      "publishedAt": "2026-12-18T17:54:27.000Z",
-      "summary": "Diante de um cenário de desaceleração da atividade, juros ainda restritivos e câmbio acima dos R$ 5, Santander, Bradesco, Inter e BTG reafirmam expectativa por crescimento contido no ano que vem",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/08/brb.png?w=200",
+      "title": "Filme live-action de Mashle revela visual principal e estreia em março de 2027",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaURTNVpUd0RabnAzTnBfak1DYWZvbXQteGhKaUVvUFBSdmt5MTVkUjk1MWh5ak9Ic01WQXZ0eFYyb3Y1WXZhZlozSGtIM2Rjb3dPV3NCaW9iMXRDUHFqeVFEdFF3MFpOWWVZOHR5ZHp2UTA2Y3IwcHFIeUhEZ2twU1h0dHVoNV9odHdUQ2tidjZEdjlJNVAxcHp3MDBqc2xzVVRqT3lJQnN5eElmeExSZU1zQQ?oc=5",
+      "source": "Critical Hits",
+      "publishedAt": "2026-12-19T01:53:54.000Z",
+      "summary": "Filme live-action de Mashle revela visual principal e estreia em março de 2027 Critical Hits",
+      "image": null,
       "topics": [
-        "negocios"
+        "cinema"
       ],
-      "score": 3.13,
-      "relevance": 3.6
-    },
-    {
-      "title": "Brasil assina acordo com a Saab para compra de mais 16 caças Gripen por US$ 2,2 bilhões",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/18/brasil-assina-acordo-com-a-saab-para-compra-de-mais-16-cacas-gripen-por-us-22-bilhoes.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-18T13:52:49.000Z",
-      "summary": "Brasil assina acordo com a Saab para compra de mais 16 caças Gripen por US$ 2,2 bilhões Divulgação/SAAB A fabricante sueca Saab informou nesta sexta-feira (18) que assinou um acordo com o governo brasileiro para a venda de mais 16 caças Gri",
-      "image": "https://s2-g1.glbimg.com/PQho60rXmIx4G-zGqC-laX9YDy4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/7/mGIG2MRs6iIk6HHVgQ4g/gripen-teste-quente-umido-02.avif",
-      "topics": [
-        "negocios"
-      ],
-      "score": 3.13,
-      "relevance": 4.2
-    },
-    {
-      "title": "Recebeu o 13º salário? Veja como organizar as dívidas e as despesas de início de ano",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/18/recebeu-o-13o-salario-veja-como-organizar-as-dividas-e-as-despesas-de-inicio-de-ano.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-18T03:00:00.000Z",
-      "summary": "Empresas têm até esta sexta-feira (18) para pagar a segunda parcela do 13º salário Os trabalhadores que recebem o 13º salário em duas parcelas devem receber a segunda até esta sexta-feira (18). O dinheiro chega em meio às despesas de fim de",
-      "image": "https://s2-g1.glbimg.com/JA---fkExKZ84kO4Dtsc_c_kChM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/F/B/HUBv3OThulSsJSnGTRTw/real-moeda-dinheiro-mcajr-2904223669.jpg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 3.04,
-      "relevance": 6.2
+      "score": 4.72,
+      "relevance": 5
     }
   ],
   "byTopic": {
     "historia": [
       {
-        "title": "O mistério da Floresta de Tsetsyn: como um acessório de 1.800 anos do Império Romano foi parar em terras de tribos nômades",
-        "link": "https://www.cnnbrasil.com.br/curiosidades/o-misterio-da-floresta-de-tsetsyn-como-um-acessorio-de-1-800-anos-do-imperio-romano-foi-parar-em-terras-de-tribos-nomades/",
-        "source": "afonsobenites",
-        "publishedAt": "2026-12-18T21:00:02.000Z",
-        "summary": "Peça de 2 centímetros achada em floresta do sudeste da Ucrânia data de séculos II e III d.C., quando a região era província romana da Dácia",
-        "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/07/espada-medieval.png?w=200",
+        "title": "ARQUEOLOGIA GALÁCTICA – COMO O NANCY GRACE ROMAN DESMONTOU A HISTÓRIA SECRETA DE FORNAX A",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbktvZ2ttbXJMcHBTdDVMWEw2Q2NYOFhsVU1WX0IxRFU2dzl4ZHY2UDUyMjdTOXRrczVvLTlOdXBWOWRkaUpBd3FMa2h6UVpod0pVWVlaNmZMQm5zY0dncjh5QU10NWhFUHV1d2huLWJ0dWRMT1ExX1BSZFdaRkVNUklIUTNZOF8yaElzdDd2SWRoN3VIa2l2QjdoVTF6X3pYcHBjaTZtMHk5bmE3N3VJRENkTmo?oc=5",
+        "source": "Space Today",
+        "publishedAt": "2026-12-19T00:35:47.000Z",
+        "summary": "ARQUEOLOGIA GALÁCTICA – COMO O NANCY GRACE ROMAN DESMONTOU A HISTÓRIA SECRETA DE FORNAX A Space Today",
+        "image": null,
         "topics": [
           "historia"
         ],
-        "score": 2.94,
-        "relevance": 3
+        "score": 5.38,
+        "relevance": 6
       },
       {
-        "title": "J� h� filmes sobre a matan�a mais longa que a Primeira Guerra Mundial",
-        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/mariosergioconti/2026/12/ja-ha-filmes-sobre-a-matanca-mais-longa-que-a-primeira-guerra-mundial.shtml",
-        "source": "Folha de S.Paulo",
-        "publishedAt": "2026-12-18T18:50:00.000Z",
-        "summary": "A disputa por terras, mercados e min�rios da Ucr�nia j� dura mais que a Primeira Guerra Mundial. Em aniquilamento e matan�a, contudo, os conflitos s�o incompar�veis. At� agora. Dez milh�es de militares e 7 milh�es de civis, de 28 pa�ses, mo",
+        "title": "Juma Ópera convida hóspedes a explorar o patrimônio histórico e cultural de Manaus em frente ao Teatro…",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRzhINE83cmpCZXVWQ3ZmRzN0Ri1aUHF0d2JEUkI4aEMtWkVIQzR4NEIzRlBWOGhGMnJ5bEdUWGxKTVJkSDNnSXl4aGxiNTdFWHk2ZmZ5U2x2V0JxY3phQ00wUjJpdXM4M0dfS0diZTFNd0NJU3RLZkZ6TWJ4cERKcWV1dFRLRTFxdTFuNHhzaGFzWHNVT1NLVEF5c2N5ZzIyTDVtOVlGSEh6M1MyZ085UWhpTTJ1SFhCZXJ4QU96SElTVkRWNmFSalNZbmUtN2RKYUxlSDJnRnVoOG1POVJ0UVZOY2cxa2p3NF95Mw?oc=5",
+        "source": "Gazeta da Semana",
+        "publishedAt": "2026-12-19T02:30:40.000Z",
+        "summary": "Juma Ópera convida hóspedes a explorar o patrimônio histórico e cultural de Manaus em frente ao Teatro… Gazeta da Semana",
         "image": null,
         "topics": [
-          "geopolitica",
-          "historia",
-          "cinema"
+          "historia"
         ],
-        "score": 1.98,
-        "relevance": 2.2
+        "score": 4.83,
+        "relevance": 5
+      },
+      {
+        "title": "DURANTE COLHEITA DE MANDIOCA, MORADORES DESCOBREM SÍTIO ARQUEOLÓGICO COM CENTENAS DE PEÇAS INDÍGENAS EM MONTE ALEGRE",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRjNMb05yRWtYUkNreE9yc19wYy0yeTFNbFRKcE1wYnZacG9La0Q2cE41V0k3YzdIX0l5SWp5eG82WTlLSE9jNmhmV1hIbFYwUXN5bFROVXlnS3dib3ZLWFMwRWZ6VjB1WnRfTmxiMjRlRTVjSGU0QnladFg4SjBNRW1BTmlQWXF1aDdTOFVQUlBzeEdjQ2F0N2xFR05ZWXBnWEJnTEZQMGs3Yzk0YWNxS01fbThiS0czcUowMWNRclJIbjVKdDFJVnV1bUpRdDZqdE14WFdRTjFzX3F3Y2dxZFZR?oc=5",
+        "source": "O Impacto",
+        "publishedAt": "2026-12-18T21:01:03.000Z",
+        "summary": "DURANTE COLHEITA DE MANDIOCA, MORADORES DESCOBREM SÍTIO ARQUEOLÓGICO COM CENTENAS DE PEÇAS INDÍGENAS EM MONTE ALEGRE O Impacto",
+        "image": null,
+        "topics": [
+          "historia"
+        ],
+        "score": 4.69,
+        "relevance": 6
+      },
+      {
+        "title": "Roça de mandioca revela sítio arqueológico no Pará",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc1BlTndpeks1UWJrNHFocGRNVXVDaUhob3p2RzJvYXkteC1xbWRmdjY5ekxJbVZNYzQ5eW5NXzdaSEQ2MzV4WkJlb2V5WU82RENHUUFER3VlYWM5dmVwZElNampQQjdqOEFYSW9kb3RMRmpHYVZJd1ZoSF9idUwzWS11eEJqV0JmOXlqUE5jMGdaM1RZ0gGcAUFVX3lxTFBNZ0ljeWlWVTZLYllkaUtjdE04Ri12WjlNMkFDc1FpZ3VKWnpIZmk1a0xia2VhUTVWbmd4eDBudTBxajY5aWtvbHRSMk5USHVoRlJaY05JY0N1c0VscE1sWUhMT29BLVh3MF9Ea2lMR0M2bUdpcWljMEhEWVFXN1JkcG1hbHkweE16NDJ3SnhQamI3QTBYb00xSHJvWg?oc=5",
+        "source": "DOL",
+        "publishedAt": "2026-12-18T17:50:07.000Z",
+        "summary": "Roça de mandioca revela sítio arqueológico no Pará DOL",
+        "image": null,
+        "topics": [
+          "historia"
+        ],
+        "score": 4.15,
+        "relevance": 6
+      },
+      {
+        "title": "Do Museu Pierre Chalita ao Palacete Fiscal: patrimônio histórico abriga nova unidade da Sefaz",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQb1VlV21rVC03N3lRbGlDcHZSY3ppQ2hDNjlqcVc5VjNTXzBPcGV0MUk5Vi1LWjFUZ2pqaF92TmF3ZDlvTTR5SGdyQ0lIeWtUUnh1UXN1VHktMUx6WTJlaGctZlR0cEM1MlpJbXJ1WmF5Unc2RV9EeUFkUDc5OGJXUVZQNVRsRFo0cmRuLU9uUi1leHdjRmRMaWVzR0JCejZBNmNnTUIxMWxkcUxMdUZxWlh5aWVFS2hLTWlPYmpWTjFRdWEzYllreWg5eVFmTE9aRlFnNXA4LUVhbF9GWl9LU2V5clRuNm5UMkxV?oc=5",
+        "source": "Correio dos Municípios",
+        "publishedAt": "2026-12-18T17:02:14.000Z",
+        "summary": "Do Museu Pierre Chalita ao Palacete Fiscal: patrimônio histórico abriga nova unidade da Sefaz Correio dos Municípios",
+        "image": null,
+        "topics": [
+          "historia"
+        ],
+        "score": 4.02,
+        "relevance": 6
+      },
+      {
+        "title": "Pão dos Pobres: 95 anos de história ameaçados pelo fechamento – por Giorgio Forgiarini",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSTJ3TlZOQUV2d240VldHYndXdEZRanZBeHVwdWJTTk5tbURKVk5iVktMVU5kNXlkZUNmb3I2T2UzRXpoSEhIVGJpT3lIQnprb2pubF9iaDVuSG9TRkxBWTZQSGI1RlJHRDJkNHV1VkhHZmV6Q0k3MFgzYlJLZkZjMGtaVEc4NWkzT18wbndSUUxKT2puM3N4WXVDVnRkbXVXVUY3c2cydE45VzY1V2E2aXBsdUJob3VtVE00Z1pPQ0lGcGwza3c?oc=5",
+        "source": "Claudemir Pereira",
+        "publishedAt": "2026-12-19T03:06:00.000Z",
+        "summary": "Pão dos Pobres: 95 anos de história ameaçados pelo fechamento – por Giorgio Forgiarini Claudemir Pereira",
+        "image": null,
+        "topics": [
+          "historia"
+        ],
+        "score": 3.95,
+        "relevance": 4
       }
     ],
     "geopolitica": [
+      {
+        "title": "Trump diz que vai se reunir com Kim Jong-un, da Coreia do Norte, em 2027",
+        "link": "https://g1.globo.com/mundo/noticia/2026/12/18/trump-diz-que-vai-se-reunir-com-kim-jong-un-da-coreia-do-norte-em-2027.ghtml",
+        "source": "G1",
+        "publishedAt": "2026-12-18T23:51:04.000Z",
+        "summary": "China tenta aumentar influência sobre a Coreia do Norte O presidente dos Estados Unidos, Donald Trump, afirmou nesta sexta-feira (18) que deve se reunir com o líder da Coreia do Norte, Kim Jong-un, em algum momento de 2027. A declaração foi",
+        "image": "https://s2-g1.glbimg.com/irqYtqYEnwc6F7A1iI4umWj7bH0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2019/k/Z/2lDBlcSmqTkb3rNCznyQ/hands1.jpg",
+        "topics": [
+          "geopolitica",
+          "negocios"
+        ],
+        "score": 7.67,
+        "relevance": 8.8
+      },
+      {
+        "title": "Em cenário inédito, ONU deve nomear governo interino após impasse sobre secretário-geral",
+        "link": "https://g1.globo.com/mundo/noticia/2026/12/18/em-cenario-inedito-onu-deve-nomear-governo-interino-apos-impasse-sobre-secretario-geral.ghtml",
+        "source": "G1",
+        "publishedAt": "2026-12-19T00:21:03.000Z",
+        "summary": "ONU vive impasse para escolha de secretário-geral Os países que integram o Conselho de Segurança da Organização das Nações Unidas (ONU) não conseguiram chegar a um acordo sobre quem será o próximo secretário-geral da organização. Diante do ",
+        "image": "https://s2-g1.glbimg.com/Q_gNgno831HC4kkADEt85DV78DU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/O/u/qAMsrOQU2V5BuyVmKXsA/2022-03-01t223515z-1032719589-rc2xts90ljcl-rtrmadp-3-ukraine-crisis-un.jpg",
+        "topics": [
+          "geopolitica"
+        ],
+        "score": 7.47,
+        "relevance": 8.4
+      },
       {
         "title": "Japão diz que vai se preparar para 'conflito prolongado'; China e Coreia do Norte protestam",
         "link": "https://g1.globo.com/mundo/noticia/2026/12/18/japao-se-prepara-para-conflito-prolongado-estrategia-seguranca-nacional.ghtml",
@@ -712,7 +789,7 @@
           "geopolitica",
           "negocios"
         ],
-        "score": 9.17,
+        "score": 7.3,
         "relevance": 13.6
       },
       {
@@ -725,65 +802,64 @@
         "topics": [
           "geopolitica"
         ],
-        "score": 7.75,
+        "score": 6.18,
         "relevance": 9.2
       },
       {
-        "title": "EUA colocam unidade da Megaspeed, pivô de escândalo da Nvidia, em lista de restrições",
-        "link": "https://g1.globo.com/tecnologia/noticia/2026/12/18/eua-colocam-unidade-da-megaspeed-pivo-de-escandalo-da-nvidia-em-lista-de-restricoes.ghtml",
-        "source": "G1 Economia",
-        "publishedAt": "2026-12-18T19:26:46.000Z",
-        "summary": "Megaspeed Reprodução/TV Globo Os Estados Unidos incluíram nesta sexta-feira (18) 47 empresas em sua lista de restrições comerciais. Entre elas, está uma unidade indonésia da Megaspeed, empresa de nuvem sediada em Singapura no centro do escâ",
-        "image": "https://s2-g1.glbimg.com/HClNn5S2NG_XwaJCfxi7qxF92Dw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/A/BFyc7RSQGK4HqCvtvrCA/megaspeed.jpg",
-        "topics": [
-          "negocios",
-          "geopolitica"
-        ],
-        "score": 6.65,
-        "relevance": 7.2
-      },
-      {
-        "title": "Coreia do Norte acusa Japão de se tornar 'Estado de guerra' por mudança de doutrina militar",
-        "link": "https://g1.globo.com/mundo/noticia/2026/12/18/coreia-do-norte-acusa-japao-se-preparar-estado-de-guerra-submarinos-nucleares.ghtml",
-        "source": "G1 Mundo",
-        "publishedAt": "2026-12-18T11:27:31.000Z",
-        "summary": "Presidente da Coreia do Norte, Kim Jong-un, visita instalação de enriquecimento de urânio e pesquisa nuclear em imagem publicada pela mídia norte-coreana em 26 de novembro de 2026. KCNA via REUTERS O Japão está reforçando sua postura milita",
-        "image": "https://s2-g1.glbimg.com/Cml3olskj6kSoG3v6I3CfS1_V5c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/B/A1MpLfRpafDpZWFgn5JQ/captura-de-tela-2026-11-26-082157.png",
+        "title": "OTAN é acusada de planejar ataques ucranianos contra Rússia, revela chefe do Estado-Maior General da Rússia",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQanhoZm1wOUpOM3dDbnVUZTk4Q21VRURGcVpfQURVdGRNMk1kMXZYUWhCOHdNWXhDeU81TFM2WGNrd29qZl8xLU51dG1adWtGZExKNllpWklfTXpsZ0tmYnVvRC01Z2MyOE5ZTjQ4UXZQSmxhU2FwLTVPdEVucGJJSEFXOGk4MXotalo2cTJXRmJwM3FmWDZ6QklzZko5cXlMRDdkb2FqSnJyRHBYbmJuOFFSNmtVLVJTR1V2MlA0QVlhU2hxa25WZU1SUmhlbU1OYmJZ?oc=5",
+        "source": "Repórter Maceió",
+        "publishedAt": "2026-12-19T02:59:00.000Z",
+        "summary": "OTAN é acusada de planejar ataques ucranianos contra Rússia, revela chefe do Estado-Maior General da Rússia Repórter Maceió",
+        "image": null,
         "topics": [
           "geopolitica"
         ],
-        "score": 4.48,
-        "relevance": 6.6
+        "score": 5.9,
+        "relevance": 6
       },
       {
-        "title": "Luigi Mangione chega a tribunal em NY para ouvir sentença; juíza pode condená-lo à prisão perpétua",
-        "link": "https://g1.globo.com/mundo/noticia/2026/12/18/luigi-mangione-sentenca.ghtml",
-        "source": "G1 Mundo",
-        "publishedAt": "2026-12-18T16:31:45.000Z",
-        "summary": "Luigi Mangione comparece a um tribunal em Nova York, na quinta-feira. Seth Wenig / Associated Press A Justiça dos Estados Unidos vai determinar, nesta sexta-feira (18), a sentença de Luigi Mangione, de 28 anos, pelo assassinato de Brian Tho",
-        "image": "https://s2-g1.glbimg.com/Qz80FiUP88LOGMy_bH_dnRfXoME=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/E/FyBa4iQAqfJU30MDYnIQ/ap26344527098384.jpg",
+        "title": "Militar dos EUA é condenado por lucrar R$ 2,2 milhões com apostas sobre captura de Maduro",
+        "link": "https://g1.globo.com/mundo/noticia/2026/12/19/militar-dos-eua-e-condenado-por-lucrar-r-22-milhoes-com-apostas-sobre-captura-de-maduro.ghtml",
+        "source": "G1",
+        "publishedAt": "2026-12-19T03:00:00.000Z",
+        "summary": "Nicolás Maduro vai a tribunal defender a imunidade Um militar americano foi considerado culpado de fraude eletrônica nesta sexta-feira (18) após lucrar US$ 400 mil (R$ 2,26 milhões) com apostas sobre a captura de Nicolás Maduro. Segundo a i",
+        "image": "https://s2-g1.glbimg.com/P37eYxkzZ7nLhv8KXXDKzPIYCNA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/B/fPGGM5ShCLqYSrBkIayg/primeira-foto-de-maduro-preso-pelos-eua.jpg",
         "topics": [
           "geopolitica",
           "negocios"
         ],
-        "score": 4.46,
-        "relevance": 5.4
-      },
-      {
-        "title": "Presidente da Colômbia discursa em cabine à prova de balas após relatar tentativa de atentado",
-        "link": "https://g1.globo.com/mundo/noticia/2026/12/18/presidente-da-colombia-discursa-em-cabine-a-prova-de-balas-apos-tentativa-de-atentado.ghtml",
-        "source": "G1 Mundo",
-        "publishedAt": "2026-12-18T19:55:15.000Z",
-        "summary": "O presidente da Colômbia, Abelardo de la Espriella, discursa protegido por uma estrutura de vidro à prova de balas em Fundación, no departamento de Magdalena, em 18 de dezembro de 2026. Presidência da Colômbia O presidente da Colômbia, Abel",
-        "image": "https://s2-g1.glbimg.com/mNI5_gc_UqLPbQSWwIDZPxId3J0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/Z/aZhNR0RTuT0tPZlohr6Q/afp-20261218-e2yh6p6-v1-highres-colombiapoliticssecurity.jpg",
-        "topics": [
-          "geopolitica"
-        ],
-        "score": 4.33,
-        "relevance": 4.6
+        "score": 5.51,
+        "relevance": 5.6
       }
     ],
     "negocios": [
+      {
+        "title": "PIB fraco não basta para cortar juros: o ritmo da economia sem pressionar a inflação está diminuindo",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOalFEV2lGOEZpQUppS3dIZ1BWQXYxbmpBdkdXZlBFWVNDS1FUMTd0OVF4cEJsSGVRaFVLTDQwNWFjeVZtaXdTZnZqYi0waXlvZ0tFdmM2ZmZPMGJ5OUJfWUc3QUhtVDVlNm0zeW5uMXVJb21jU0VsUHV5UXZWaXlVM0VJUVBMSnJRQ0hWOU5wUHlSY01zUnAwZ2pHVENEcEh2eEpTMWF5bGd0VW9Xdmp2aHREUXBRcDh2VUFzQzFfRjBmVzV4d2VpS3YyODc0MURvR2cxWVRqZlprRVlC?oc=5",
+        "source": "Estadão",
+        "publishedAt": "2026-12-19T01:03:58.000Z",
+        "summary": "PIB fraco não basta para cortar juros: o ritmo da economia sem pressionar a inflação está diminuindo Estadão",
+        "image": null,
+        "topics": [
+          "negocios"
+        ],
+        "score": 7.31,
+        "relevance": 8
+      },
+      {
+        "title": "Economia em Destaque: Banco Central reduz projeção de PIB e reforça cautela",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0Z0U2x1OVRXSXQxTUVYNFhEWGpERGtJVFJZbjVhakxEcnVuVmY1QklOemhhMmJuYV82bDE2OXVlWms0NHpaWUJMTDIySkI1UXQxQjdyaXlpanB6WnBDYU1oTjlQd0ZVLXNqQldkT3dJc1R5OXdrY0hmSk5tZEVzd1c5dW94TXdzcHcwSEF1QUdSRTRFYWVZM2FSWF9SREJ2eS1ZeDRoNjlQc3ZlT1hHYkctcw?oc=5",
+        "source": "XP Investimentos",
+        "publishedAt": "2026-12-18T19:16:22.000Z",
+        "summary": "Economia em Destaque: Banco Central reduz projeção de PIB e reforça cautela XP Investimentos",
+        "image": null,
+        "topics": [
+          "negocios"
+        ],
+        "score": 6.87,
+        "relevance": 9.4
+      },
       {
         "title": "Dólar fecha em queda, de olho na agenda fiscal e na alta dos juros no Japão; Ibovespa fica estável",
         "link": "https://g1.globo.com/economia/noticia/2026/12/18/dolar-ibovespa.ghtml",
@@ -795,174 +871,289 @@
           "negocios",
           "geopolitica"
         ],
-        "score": 8.4,
+        "score": 6.69,
         "relevance": 12
       },
       {
         "title": "Como dívida recorde do México se compara à do Brasil e outros países da América Latina",
-        "link": "https://g1.globo.com/economia/noticia/2026/12/18/como-divida-recorde-do-mexico-se-compara-a-do-brasil-e-outros-paises-da-america-latina.ghtml",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWWlyb2cxZVFNWF9IajVEcTV5bm5IUGxScXZldnBwZ0pya2Q3VHBGNENPanB4MTNXd2VPQVJhR2t3M0Q5R3VYaElwU3ByaW9RRVVacThybkVYa2xrRkhaWDZnNU9rZjNNaGlvVWNPSDlvd3BJN2ladk85M0tNRVltbHBzbU83UUI3MXNiTTNqZ0dlbTBTS3VhdnRPaFA0ZWUwWEg3dmZqcGRzWmZCNXVyRUk0VV9SbnlicDMwQ2tTUVJQdmtkUlg5aHp4ZDNRUXU3eHJKbjI0di3SAecBQVVfeXFMTmFvclVLakM5Z19SRDRmQllBVE5KcmkzWlp1NVBfLURsMVRYQ3RGM0c1Z09od2lmOGNMMkdjclNDLWY1NllSWmVib0E5bmtYVmVPNUhQdDBKLUdZd08yaHI5RVFXcXBPUnhtNXMzVkl6Q1pBVjFwRExmbXhfVERnUWVrd3FHWkpvdWJjVEZ3cTFqTzBxNlRBS09RVFB1eVFIeTFDNmdCSU9ad1JtcXdaeFQtMTloVkJhemJPcWN1dEVzQURQNVpjbGxwTzUyRE5CQ2tFVHZRZUkzQW5yRDNZd3BMaENiU0Vv?oc=5",
         "source": "G1",
         "publishedAt": "2026-12-18T20:25:52.000Z",
-        "summary": "Presidente do México, Claudia Sheinbaum, durante cúpula do G20 em dezembro de 2026. REUTERS/Jonathan Ernst A dívida pública mexicana atingiu em outubro seu nível mais alto dos últimos 35 anos: 57,4% do PIB do país, cerca de US$ 1 trilhão (R",
+        "summary": "Como dívida recorde do México se compara à do Brasil e outros países da América Latina G1",
         "image": "https://s2-g1.glbimg.com/RO_IWaTs2PSKi-pivsYwWE6oJro=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/e/wfgA9zSfi4mKtTTNobag/2026-12-14t171913z-2009294704-rc2t7pa98gkn-rtrmadp-3-g20-summit.jpg",
         "topics": [
           "negocios",
           "geopolitica"
         ],
-        "score": 7.87,
+        "score": 6.27,
         "relevance": 8.2
       },
       {
-        "title": "Ajuste gradual das contas públicas não seria suficiente para conter alta na dívida, estima órgão do Senado",
-        "link": "https://g1.globo.com/economia/noticia/2026/12/18/ajuste-gradual-das-contas-publicas-nao-seria-suficiente-para-conter-alta-na-divida-estima-orgao-do-senado-federal.ghtml",
-        "source": "G1 Economia",
-        "publishedAt": "2026-12-18T14:30:00.000Z",
-        "summary": "A Instituição Fiscal Independente (IFI), ligada ao Senado Federal, estimou nesta sexta-feira (18) que o superávit primário necessário do setor público consolidado para manter o endividamento estável subiu de 2,1% para 2,7% do Produto Intern",
-        "image": "https://s2-g1.glbimg.com/vxsOnwpo8ssy1JGMi4Tlx6vXaH0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/y/WiBDy1SpqYHc85vyiGnA/54040227534-0491894320-k.jpg",
-        "topics": [
-          "negocios"
-        ],
-        "score": 7.02,
-        "relevance": 9.2
-      },
-      {
-        "title": "Arrecadação federal sobe para R$ 253,9 bilhões em novembro, recorde para este mês",
-        "link": "https://g1.globo.com/economia/noticia/2026/12/18/arrecadacao-federal-sobe-para-r-2539-bilhoes-em-novembro-recorde-para-este-mes.ghtml",
-        "source": "G1 Economia",
-        "publishedAt": "2026-12-18T14:00:01.000Z",
-        "summary": "A fachada da Superintendência da Receita Federal. Pillar Pedreira/Agência Senado A arrecadação do governo federal com impostos, contribuições e demais receitas somou R$ 253,9 bilhões em novembro deste ano, informou nesta sexta-feira (18) a ",
-        "image": "https://s2-g1.glbimg.com/PSS_88CNTENTUQF3XmaK0HguQl4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/S/v8sVggTJGTe7sBArHDyQ/fachada-da-receita-federal.jpg",
-        "topics": [
-          "negocios",
-          "geopolitica"
-        ],
-        "score": 6.89,
-        "relevance": 9.2
-      },
-      {
-        "title": "EUA colocam unidade da Megaspeed, pivô de escândalo da Nvidia, em lista de restrições",
-        "link": "https://g1.globo.com/tecnologia/noticia/2026/12/18/eua-colocam-unidade-da-megaspeed-pivo-de-escandalo-da-nvidia-em-lista-de-restricoes.ghtml",
-        "source": "G1 Economia",
-        "publishedAt": "2026-12-18T19:26:46.000Z",
-        "summary": "Megaspeed Reprodução/TV Globo Os Estados Unidos incluíram nesta sexta-feira (18) 47 empresas em sua lista de restrições comerciais. Entre elas, está uma unidade indonésia da Megaspeed, empresa de nuvem sediada em Singapura no centro do escâ",
-        "image": "https://s2-g1.glbimg.com/HClNn5S2NG_XwaJCfxi7qxF92Dw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/A/BFyc7RSQGK4HqCvtvrCA/megaspeed.jpg",
-        "topics": [
-          "negocios",
-          "geopolitica"
-        ],
-        "score": 6.65,
-        "relevance": 7.2
-      },
-      {
-        "title": "Dívida pública pode chegar a R$ 11,5 trilhões em 2027, prevê Tesouro Nacional",
-        "link": "https://g1.globo.com/economia/noticia/2026/12/18/divida-publica-pode-chegar-a-r-115-trilhoes-em-2027-preve-tesouro-nacional.ghtml",
-        "source": "G1 Economia",
-        "publishedAt": "2026-12-18T17:57:36.000Z",
-        "summary": "A Dívida Pública Federal (DPF) poderá chegar a R$ 11,5 trilhões no fim de 2027, de acordo com projeções divulgadas pelo Tesouro Nacional nesta sexta-feira (18). O órgão trabalha com uma faixa entre R$ 10,9 trilhões e R$ 11,5 trilhões para o",
-        "image": "https://s2-g1.glbimg.com/BXnF6Ey4B91wTBkZWKVJ_hf5jFA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/K/o/xrGvPGTamDNsxUIUgCsg/orcamento-e-ancora.01-frame-4979.jpeg",
-        "topics": [
-          "negocios"
-        ],
-        "score": 6.11,
-        "relevance": 7
-      }
-    ],
-    "filosofia": [],
-    "cinema": [
-      {
-        "title": "J� h� filmes sobre a matan�a mais longa que a Primeira Guerra Mundial",
-        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/mariosergioconti/2026/12/ja-ha-filmes-sobre-a-matanca-mais-longa-que-a-primeira-guerra-mundial.shtml",
-        "source": "Folha de S.Paulo",
-        "publishedAt": "2026-12-18T18:50:00.000Z",
-        "summary": "A disputa por terras, mercados e min�rios da Ucr�nia j� dura mais que a Primeira Guerra Mundial. Em aniquilamento e matan�a, contudo, os conflitos s�o incompar�veis. At� agora. Dez milh�es de militares e 7 milh�es de civis, de 28 pa�ses, mo",
+        "title": "Dólar cai e Ibovespa fecha estável em meio a oscilações do mercado financeiro",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQby1lZ3hWdTZ0NUg5aHk1NFFDYjlrdWc5OE1hMi1yY2xiVWFBNDRQMmtldlU0dTNJVXN1LVc5Z1NXZFdmbm56Q25LaHBUMEdnQmdrZFNhNHhFWHJnRWo1Qkp3TXI0Ti1KWVd5cnpILXhYN1MwQkctSWZRanI3TlNtVlM4bUVYOWhETEFLYVlqODZhRHV1dkJVN2JJUHFOcHVMWHp2QU5n?oc=5",
+        "source": "Metrô News Jornal",
+        "publishedAt": "2026-12-18T23:04:00.000Z",
+        "summary": "Dólar cai e Ibovespa fecha estável em meio a oscilações do mercado financeiro Metrô News Jornal",
         "image": null,
         "topics": [
-          "geopolitica",
-          "historia",
+          "negocios"
+        ],
+        "score": 5.92,
+        "relevance": 7
+      },
+      {
+        "title": "Empresa brasileira está entre as 10 melhores para jovens profissionais de tecnologia",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORTJZZFRkdWtiUGdOYzhma21KZkNWdGtHazE4S3BHZVdWekE0VXRlR3NldklVXzJrTmZCdW1sNV9adV92eWlQa2FhbVFKRXRtOGRSV1ktdHoyYW1XVUxRYXZ6QjZoMlljNWRZeDZfQzJ0N2NnT200dzhqelZLU3gxeFduZXBWWTltaDhhb2FWVlVCSmZObmJKb2ZHM2p6M0JIcTEyb2ZEdVRTUVRaT3lIaGZIS3dlTXhhbThwUkJvNE9rYk1keThFYQ?oc=5",
+        "source": "Gazeta da Semana",
+        "publishedAt": "2026-12-19T02:50:30.000Z",
+        "summary": "Empresa brasileira está entre as 10 melhores para jovens profissionais de tecnologia Gazeta da Semana",
+        "image": null,
+        "topics": [
+          "negocios"
+        ],
+        "score": 5.87,
+        "relevance": 6
+      }
+    ],
+    "filosofia": [
+      {
+        "title": "Platão: “A sabedoria é infindável e procurá-la é a nossa eterna tarefa”",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaVRON1JYUy1Jd21HMHl0YVlQdm1BRVBsTzNFTTVkN1FfSnlmd0tReWhKZXRnVWlaOUo2U21fZWt4OHBVWWZqSTBwQ1Z6THNWNlRzSG80d0V3Z2FfTlNGQ0tMT1Z4eTJNa2FfYlVBbmxyUnJiQjlCU0VjVHRDMkM2US1WMlh4amNXSXp0WmgzMFRJNWo2SEtBQ1RBMkR2N0pvZEhqOS1mdThxeXpUS0RLV0w3YmxzUHFDb2FHOXIzVjZQdHVxX2JZakJZREpJSnFZYlNxTDh6N3Zsdm5jU1MybA?oc=5",
+        "source": "National Geographic Portugal",
+        "publishedAt": "2026-12-18T20:00:00.000Z",
+        "summary": "Platão: “A sabedoria é infindável e procurá-la é a nossa eterna tarefa” National Geographic Portugal",
+        "image": null,
+        "topics": [
+          "filosofia"
+        ],
+        "score": 3.01,
+        "relevance": 4
+      },
+      {
+        "title": "Papa indica filosofia que pretende usar no Flamengo: 'Tentar atacar muito'",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZEI5ZURvcm5EYmhCX0RxMThhTWV1b05taS11MEViZ2xSMmFOX2Zfekt3WDVRQTFHSlJOdGFLMm82V3NRRnZMTzZzVjJEVEMxOGFNVGJrMWNCem1NN3ZVallZemQ4Y2d6VHhfZEFfeWs0Mm9tQ0VZTlNGNGNaM3QzRlJRdWhiRGtkUGtoZzgwU0JrT1VOOWpuYnhObUZfY2l5M0lva1VUMGlGcGU4TUxTUldfNkxWbzRGd191ZVR4NDI5Ul9zM1pIdjQxdmI0ZjNKYWdZSm1RbTNPOGc?oc=5",
+        "source": "UOL",
+        "publishedAt": "2026-12-18T19:30:00.000Z",
+        "summary": "Papa indica filosofia que pretende usar no Flamengo: 'Tentar atacar muito' UOL",
+        "image": null,
+        "topics": [
+          "filosofia"
+        ],
+        "score": 2.95,
+        "relevance": 4
+      },
+      {
+        "title": "Fachin retoma ideia de Código de Ética durante crise no STF",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTEhWTHhyVUFRUHNOdk1qYXJneEVRZXpFWlppWmQwU1VOOHUzTW43ZlktWnhyVGJfQUxBMjI2YzB3dVdIMDRBWUN5ZVE4SVdVdnNoTEw2TjI2S2pPMTBnc3hTbzVsdVBqY1FvZlcwLWNQZXNPWUxNOXRCVXpzRnk0cmJkVk9PZHBUaV93RjZSbmNwY3ZpU2hYZGVnX21sa2xF?oc=5",
+        "source": "band.com.br",
+        "publishedAt": "2026-12-18T18:25:08.000Z",
+        "summary": "Fachin retoma ideia de Código de Ética durante crise no STF band.com.br",
+        "image": null,
+        "topics": [
+          "filosofia"
+        ],
+        "score": 2.83,
+        "relevance": 4
+      },
+      {
+        "title": "A Filosofia, a Matemática e a Educação Física entram… numa escola",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWmRsNF9wNGdVak96TFA0UWxqY1lIVUc3ZUVRaE81clRfbGUwdF9VR0g1SGtsdEU5cmZnT29sWVU3eUJQTXJJVndyYnJtdEtnd0VDb1hZSFpJY1p5em0yWkxrT1J6Z0JnMnFBQUpoemFLZzctclVncFFINWY3d1FMNXZFY2FBN3ZaNmdfMXRQNHRFcTJfOTN5OUtaVFpJYkh1NVhkTXRkM2VqVnk2a2xMUQ?oc=5",
+        "source": "SAPO",
+        "publishedAt": "2026-12-18T17:51:00.000Z",
+        "summary": "A Filosofia, a Matemática e a Educação Física entram… numa escola SAPO",
+        "image": null,
+        "topics": [
+          "filosofia"
+        ],
+        "score": 2.77,
+        "relevance": 4
+      },
+      {
+        "title": "Fachin e Cármen adiam código de ética por 90 dias para ‘reflexão’, um ano após proposta da OAB",
+        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQV01SRHNQSmRxQmVnaFBTWXBMU2NKRDdkb1NrUTQ3cTNDOVdSUmNzbEdaX2QzdUp1M0hLelh6UFdrTTd4UHdIYldqS25Pa296d2VUcldIcnQ3WVZzUVZkbkdoWmRCNU0wdDRjcWl0cmxKSnFZTGNURkNkWFd3RjUzbmZMRnRWby1hbDdSQ3lNSV8ySDN4VlJSWHZoUGJmRVRlMGJYWGZ6SlFnQ0xQTnEzcW5yVElMXzVUTFpsenM4Q2s4cllHNndod3FJZERRVjdRRllaYmlYUDYwNTVCYWNNWk9OVVFUT1gwWGU4dnlxUkFRbkFSdk5OOEJn?oc=5",
+        "source": "UOL Notícias",
+        "publishedAt": "2026-12-18T16:59:00.000Z",
+        "summary": "Fachin e Cármen adiam código de ética por 90 dias para ‘reflexão’, um ano após proposta da OAB UOL Notícias",
+        "image": null,
+        "topics": [
+          "filosofia"
+        ],
+        "score": 2.68,
+        "relevance": 4
+      },
+      {
+        "title": "Divulgado resultado final do processo seletivo para docente de Filosofia",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPempiSkU0RzE1UDA5R2xfaWlvMkEtYjd3NllvLWJKZ2RZX09tUUgyVm9rd3hDTW1RdkdfVG9IWEF1Y0llUW94djMzM2p5Y0R6RUFueWFiTGJmcFR3RTdkS1RKamhDbVNTWlNTdHg4d1ZlOWZZYWpBdENPVVgwSlNHZnlkeS1kSU1Jb3Z0MDk3b2NMdGNrOEdFWjdwOFhERGpYaUxIaXQxaTF1NFVFMzNOVnR3V0JTZXVreVRMUW9OSm1Ld2pwekdmWg?oc=5",
+        "source": "IFRN",
+        "publishedAt": "2026-12-18T15:10:37.000Z",
+        "summary": "Divulgado resultado final do processo seletivo para docente de Filosofia IFRN",
+        "image": null,
+        "topics": [
+          "filosofia"
+        ],
+        "score": 2.5,
+        "relevance": 4
+      }
+    ],
+    "cinema": [
+      {
+        "title": "Veja os livros que vão virar filmes e séries em 2027 com datas de estreia",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUlNVVk8tQk15M0lwV3Z3aFFlVHhuTnpqQzRFLURMdXV1c2s2SVBGYWZydlhmeFR1eVRtUS1SMnVFam95MFBoYXBYWm1WeUUzYnFnV1ZwMmw2RUI4UzRJYy1iTF9KOTNqOExZSDBRMGVFanZsZUdPUmdCalYtMm1XN19WcHFIajNqekRKZGZrV3RVZDdyQVZyVzJtbzA1Tk1UUUhHYndfclE3REdJUl9PNER6VFB1dzF0bUdUYmdTZF8wdw?oc=5",
+        "source": "Repórter Diário",
+        "publishedAt": "2026-12-18T22:27:23.000Z",
+        "summary": "Veja os livros que vão virar filmes e séries em 2027 com datas de estreia Repórter Diário",
+        "image": null,
+        "topics": [
           "cinema"
         ],
-        "score": 1.98,
-        "relevance": 2.2
+        "score": 5.78,
+        "relevance": 7
+      },
+      {
+        "title": "Ganhou 4 estatuetas do Oscar e nos presenteou com uma das melhores interpretações de Colin Firth: Esse filme é uma joia do cinema britânico e está no streaming",
+        "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNWGN1ZnBkRERPeUZ3dU95UXdnMUE0YUxBUnR2TkF4WVJuVTZKRTVzNW1Fc09zaGVWR2s3TWdnMEVNVUl5X2VkNkl1U0xfbk80M3lqaGRBREMyaWxITUVKZHpJLVFJUGRKSmpDeDJVRkZaaTJ1eWRJWTJPdVg0Skk3ZWJ6S0taMmRkNjBKSC1tdFdER0JuanRycTZTVGlpR0ZLdzQ4OU9xMm1sWU02ZDV4SThEVXAzSno2a0lRTzBBY2RCMm10bDQ5YUx6dFhLdUktUUVtZFg0QzFGWGhwRnkzRi1IX1FqMzhLRUFNbUx6ZE9FRWRWVXFMVTBUTWVnektya2pzQXQ4YnlBNnd5Uk9oUlpYTS1jRU5haGJVaTFBdFFHbUQ2ZGhVeE1EZ0swMk4zWFFTVGlXb2tZX0F3X2FZcnFBYjQwVThxSkM2WlVDUG1MdFgtQTY1ZmpLZEREeXZjelRjSzZzV1p6N3JwWEpScVpfSQ?oc=5",
+        "source": "Terra",
+        "publishedAt": "2026-12-18T22:23:00.000Z",
+        "summary": "Ganhou 4 estatuetas do Oscar e nos presenteou com uma das melhores interpretações de Colin Firth: Esse filme é uma joia do cinema britânico e está no streaming Terra",
+        "image": null,
+        "topics": [
+          "cinema",
+          "negocios"
+        ],
+        "score": 5.77,
+        "relevance": 7
+      },
+      {
+        "title": "Diretor de filme favorito ao Oscar revela chamada de vídeo com Robert Pattinson durante parto da esposa",
+        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOR2VEdjBmbDVSaHphUUNQS3VDUWxyejRMZjJjb0pLVGhVODRtZUhZTDF6ZmZkN1pZZW1nbTluZGl2ZEhmdGp3M1BGUWlSaDFZcUprOHlFZlhzVHZjMnZDVmVZdmVzS0pjT0lzWnoyZnlPRW15R3E2VWZ5UE5TNUd5MEwxQUR2ODNRXzU3c1lKWXgxbVlJc2NhNmY0cUEwWFR4bXFQN0tHNkJ3TlJ5Y1NqYXJFRk1XMDdnMDFubmFKdDhEcnpucmRUVWNLUVZUMkc1NXV4dGNoemFnZnlvalFYSDZFbHNXTU9VNWF1bGpZLWM2UDdwY3RJNUpYZEwwQdIBjAJBVV95cUxOOWFkbG1fSW9iWWRwbjdpOFhjVm9pYVRMS1VGNTBEUlhOY2dPOGRqcDdqVHkwcmhleGlhZ2tSeVdGYUZGTzUtYXgxcHJxLVhYdjBtMXZiM2pqWmxUOTRiQzc0RVhFOG9fdHM4VzdNQUc3SC11RVpRdGRxX18xWTlOaDdPczFBSWs0dFNpN1NybnVSaUJoajJpc2ZDN3Y2QVVjM2JoenNHd09GUVdOaXRmRjNqSHg0THBGUmYxYTJCTDNld3Vad1lDc0ZNOWhzbVp3MVJtc3ZidVBacHdPQV9hM2NtUmtJUHZDb0d4Y0dXMDNNTkpyVDR0SmcwQmc0enBmMFFINWROdlFWandV?oc=5",
+        "source": "Globo",
+        "publishedAt": "2026-12-19T01:48:36.000Z",
+        "summary": "Diretor de filme favorito ao Oscar revela chamada de vídeo com Robert Pattinson durante parto da esposa Globo",
+        "image": null,
+        "topics": [
+          "cinema"
+        ],
+        "score": 5.64,
+        "relevance": 6
+      },
+      {
+        "title": "Netflix: 9 filmes e séries em alta para assistir no fim de semana (18)",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX1NYdXl0aDhkaXZ6LWtPQlR0UXJzdHd4TTlyMjdTUTZ2cHBOQVA1RFNvMDM4bERqTkNSaWpjQm5ienhNWDFhNEF5RWVYVXFRdlFWZE5TbGpkYUNRYmNZLVdOeG9NaEVkcmdrcjN5RXlrdGUtdktLYUJvRDJ1OTMxclFZNjlmVnByWDBsd0xMOVNvcDgyRDdsaVVLNjFFWTZmV0RKQVkzR2JWV1pwVGxFT0t30gG3AUFVX3lxTE0wbDFDc0h2T3k0WEx3czBEdFNmTlF5Vk9RaDh2ZHZPS1VFa3pJZ05hVzFIWWNuVk5ONmFDMmRuRHMzTGNxVzcxTzB3MW9yOG00aHM0V0ZfMHE5czdpSHczMmFDNDVuREhfRXBvdmYydmk5U2FERDJOWC1oWWhnRUpTUF9uU2V0TGlqMkFrTzA3SEFDTEF2Z1UyNXFJQUZCdFNFMDBsNS1KNXlmZGlDTC0yX2x3aXZnQQ?oc=5",
+        "source": "Estadão",
+        "publishedAt": "2026-12-18T20:34:00.000Z",
+        "summary": "Netflix: 9 filmes e séries em alta para assistir no fim de semana (18) Estadão",
+        "image": null,
+        "topics": [
+          "cinema"
+        ],
+        "score": 5.38,
+        "relevance": 7
+      },
+      {
+        "title": "Paris Filmes anuncia data de estreia de Wicker: Feito Sob Medida; veja",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZUY1RXBIUVRXU0ZLbWdoM0ZCclBvT2NBXzlrdHFTaGJfU2c0T3BPdWsxLWQzTHY5WFR6VzZ1UTZoX194NVBnSy1GQXJaSDBLcGFCMnlydFEyaTJNZ1ZOb1FBa0N3M3ZDbTBQcDAxd2tfcllLb0x3TjEzVmVMczEzNlRjcG5xVVNiSXR3ZEtxLUk1U3BEcXdEVGRR?oc=5",
+        "source": "Omelete",
+        "publishedAt": "2026-12-18T23:10:00.000Z",
+        "summary": "Paris Filmes anuncia data de estreia de Wicker: Feito Sob Medida; veja Omelete",
+        "image": null,
+        "topics": [
+          "cinema"
+        ],
+        "score": 5.1,
+        "relevance": 6
+      },
+      {
+        "title": "“Resident Evil”: novo filme de Zach Cregger estreia no streaming; veja onde assistir",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZDJaY3ZON1ZIZzV5NjUzMnRoZzR2SXVvYU10TXZLUUlTcldOdERERWdBYlV1MktaX1pHNkVTS0VEX0JOaHdKbC05ZkNHUGZjWGV6MDEtNEFqN3hTLTlFeE1iMVUyZ29Talp6TUFVRmNyT1dteVUzR3RyZk5fLTdocEZ4TElIUWk2MlhjVWgwWUpDeHhZaUctM3VycGJjcWltZVgzQVpEMS16Zw?oc=5",
+        "source": "tracklist.com.br",
+        "publishedAt": "2026-12-18T23:09:13.000Z",
+        "summary": "“Resident Evil”: novo filme de Zach Cregger estreia no streaming; veja onde assistir tracklist.com.br",
+        "image": null,
+        "topics": [
+          "cinema"
+        ],
+        "score": 5.09,
+        "relevance": 6
       }
     ],
     "medicina": [
       {
-        "title": "SHUa, uma emergência médica pouco conhecida",
-        "link": "https://g1.globo.com/especial-publicitario/astrazeneca/noticia/2026/12/18/shua-uma-emergencia-medica-pouco-conhecida.ghtml",
-        "source": "G1",
-        "publishedAt": "2026-12-18T21:07:30.000Z",
-        "summary": "Mais que a sigla: conheça o significado dessa doença ultrarrara na vida dos pacientes e por que o diagnóstico precoce pode ser vital. Divulgação A SHUa, Síndrome Hemolítica Urêmica atípica, é uma doença grave e rara,¹ com sintomas iniciais ",
-        "image": "https://s2-g1.glbimg.com/jfe8DJfcJrdG70H78QM6qcImMjs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/Y/2P4oJYSPSexsfmadwspA/imagem-principal-g1-astrazeneca-conteudo-04-v2.jpg",
+        "title": "CONTEÚDO PATROCINADO por Afya | Como formar médicos para os desafios da próxima década?⁣ ⁣ Avanços tecnológicos e mudanças no perfil da população exigem uma revisão do ensino da Medicina, com foco no raciocínio clínico e na segurança do",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00WVRfblBfb0kxVlFCcU4yUTFNVnROX295ZG90TlpqVDJzd3VpOEs2S3NkbmVEaXFwZVRHS204aVBiQlU5Z2Vmb0V4V0xtSWpCdlJoMm9n?oc=5",
+        "source": "Instagram",
+        "publishedAt": "2026-12-19T02:05:24.000Z",
+        "summary": "CONTEÚDO PATROCINADO por Afya | Como formar médicos para os desafios da próxima década?⁣ ⁣ Avanços tecnológicos e mudanças no perfil da população exigem uma revisão do ensino da Medicina, com foco no raciocínio clínico e na segurança do Ins",
+        "image": null,
         "topics": [
           "medicina"
         ],
-        "score": 6.5,
-        "relevance": 6.6
-      },
-      {
-        "title": "Doenças raras colocam o acesso no centro da discussão",
-        "link": "https://g1.globo.com/especial-publicitario/astrazeneca/noticia/2026/12/18/doencas-raras-colocam-o-acesso-no-centro-da-discussao.ghtml",
-        "source": "G1",
-        "publishedAt": "2026-12-18T20:48:01.000Z",
-        "summary": "O acesso ao diagnóstico e ao tratamento é parte fundamental da jornada de quem vive com uma doença rara. Divulgação Uma doença é considerada rara quando acomete até 65 pessoas em 100 mil habitantes¹. Parece pouco, mas, em um país continenta",
-        "image": "https://s2-g1.glbimg.com/sT7rBxDOympitp2wNCrwzUgf_bU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/n/xuPhiHSPy7VlVPT5B1nQ/79c29f6f-0a06-4f62-9926-96be43909cca.png",
-        "topics": [
-          "medicina"
-        ],
-        "score": 5.64,
-        "relevance": 5.8
-      },
-      {
-        "title": "Fortaleza abre 11 postos de saúde neste fim de semana para testagem de mpox e outros atendimentos",
-        "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/18/fortaleza-abre-11-postos-de-saude-neste-fim-de-semana-para-testagem-de-mpox-e-outros-atendimentos.ghtml",
-        "source": "G1",
-        "publishedAt": "2026-12-18T21:25:54.000Z",
-        "summary": "Ceará registra 300 casos de mpox em 2026; saiba quais os sintomas Fortaleza terá 11 postos de saúde abertos, neste sábado (19) e domingo (20), com testagem para Mpox, multivacinação e entrega de medicamentos prescritos nas farmácias das uni",
-        "image": "https://s2-g1.glbimg.com/HnyrIZlAaraHQpQg2-5Y7NY16JQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/8/a/9rfmbXT0e9KD14bpLo9w/posto-de-saude-fortaleza.jpg",
-        "topics": [
-          "medicina"
-        ],
-        "score": 4.98,
+        "score": 4.75,
         "relevance": 5
       },
       {
-        "title": "Dezembro Laranja: prevenção é fundamental no combate ao câncer de pele",
-        "link": "https://g1.globo.com/pr/parana/especial-publicitario/hospital-erasto-gaetner-complexo-hospital-erasto-gaertner/noticia/2026/12/18/dezembro-laranja-prevencao-e-fundamental-no-combate-ao-cancer-de-pele.ghtml",
-        "source": "G1",
-        "publishedAt": "2026-12-18T20:10:27.000Z",
-        "summary": "O câncer de pele está entre os tipos de câncer mais frequentes e sua prevenção passa, principalmente, pela adoção de cuidados cotidianos com a exposição solar. Durante o Dezembro Laranja, mês dedicado à conscientização sobre a doença, o Hos",
-        "image": "https://s2-g1.glbimg.com/Q4dhRmiycyAYrtTWmDzoNTC7hIE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/S/EWM2tQSuqNVvlNgAU46g/dezembro-laranja-1.jpg",
-        "topics": [
-          "medicina"
-        ],
-        "score": 4.37,
-        "relevance": 4.6
-      },
-      {
-        "title": "Boletim médico informa que estado de saúde de Sarney é estável",
-        "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/boletim-medico-informa-que-estado-de-saude-de-sarney-e-estavel",
-        "source": "Agência Brasil",
-        "publishedAt": "2026-12-18T18:36:00.000Z",
-        "summary": "O ex-presidente José Sarney está clinicamente estável na unidade de terapia intensiva do Hospital Sírio-Libanês, que divulgou na tarde desta sexta-feira (18) o primeiro boletim médico desde a transferência do paciente, realizada na última n",
+        "title": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
+        "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
+        "source": "Agência Brasil  ",
+        "publishedAt": "2026-12-18T23:42:00.000Z",
+        "summary": "O Ministério da Saúde entregou nesta sexta-feira (18) três mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos confirmados no país. Com a aplicação intradérmica, cada frasco permite até cinco ap",
         "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
         "topics": [
           "medicina"
         ],
-        "score": 3.58,
-        "relevance": 4
+        "score": 4.51,
+        "relevance": 5.2
       },
       {
-        "title": "Mandic Campinas tem nota 4 em Medicina no Enamed 2026",
-        "link": "https://g1.globo.com/sp/sao-carlos-regiao/especial-publicitario/sao-leopoldo-mandic/noticia/2026/12/18/mandic-campinas-tem-nota-4-em-medicina-no-enamed-2026.ghtml",
+        "title": "VÍDEO: Médico entrega diploma para mãe que formou em medicina aos 61 anos no Acre",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObFhncW45VlFXXzluQ3h0SE9jMHBucWVUUFZJbVhSRWo1aVQwZmduZTJ0Y3Y3YUJTTWRIcWZLNTZ3ZERhTklGWmYtaGk3TDc3dnFweUdFNm4wV1B3NGl3Y05qaVhlNERIRmNkdFljQjdiTWNIcjNrMU85SEsxLXRpMGpWUnM3ZlZoY29jRzllanJRNXpyTThkTWxlS0RSa1FMeWZHQklsLU05UGhJSURQWnBXM29pNUMzTllBN210eWtnSmlPc1BpRldnY2FhczjSAd4BQVVfeXFMTk1faWdEOVJVY0pmbnJ5bE9ZbUJ3YjRDX0I5UkVmRnd5cWZnN1MzbEIwYmlvenNqUVY5ZGZ5ZEVqenJvWndPNWpzc2podVhXY3ZuQ1lSYmJLUWRydXFRbjl2TWZ3amllY3JzOEhUQTNUeV85Mkx6cVM0WUd2am91Nm5GNHdDRUJGbktrUWgwVUpuR3ROUGFCcUYxMG15dUNkUWw5LWxNTWFiNndRaWhXSEZ4UHVxRV9veDRVZzJLbHpwRXV5UG9HWEhxYml2T0R3SHlPR3lKTE51MDVRWUZ3?oc=5",
         "source": "G1",
-        "publishedAt": "2026-12-18T21:20:21.000Z",
-        "summary": "Mandic Campinas tem nota 4 em Medicina no Enamed 2026 Crédito: Divulgação. A formação médica da Faculdade São Leopoldo Mandic foi avaliada com nota 4, em uma escala de 1 a 5, no Exame Nacional de Avaliação da Formação Médica (Enamed) 2026, ",
-        "image": "https://s2-g1.glbimg.com/CceLiDTc_lvMwukxzDh8AAJWk30=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/8/jWcVDdSSCQFsn4xAoaRQ/1.png",
+        "publishedAt": "2026-12-18T23:35:43.000Z",
+        "summary": "VÍDEO: Médico entrega diploma para mãe que formou em medicina aos 61 anos no Acre G1",
+        "image": "https://s2-g1.glbimg.com/uLxQ8LTgePyjF2VnYaL0fR-sGxQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/q/fg6E1FQpmAvtD8wEpgnQ/nao-apagar-montagem-estadual-42-.jpg",
         "topics": [
           "medicina"
         ],
-        "score": 2.58,
-        "relevance": 2.6
+        "score": 4.32,
+        "relevance": 5
+      },
+      {
+        "title": "Secretário municipal da Saúde participa de mesa sobre Atenção Primária no 2º Congresso de Boas Práticas Médicas do Cremesp",
+        "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxORmw0dzJBYjhfOU1DM3BmcUdUUjNxMS1INDQ3ME1Hb19ZS01TMURCMkwxRGpRT1hqZnI0N0xTZ2hFTGxKSjVsT3h3bmZLeTR3dHRYcDdLR01xU1hjYXZkRjk4SkVZTVo1c295TDBNNHRDRkJWbzNUZ2VQdmUtV3dwdmtGQnFkLUJhRGpIV3hfb29fN1FKcy1jOEZwRWhhOTl6S1JXbXNTWFRJNW42NFdMV09vMlUtN3Qza2Z6cE9YM29HTDJEYktHTE9DSy1Vd3BhRWVCYmo5dnBIRGZiM1l4UW44TzlxNlFEQWlObkRSSnhYUnM5MkhiSlVYX0xmYkxnaGFXZWlLVm1tcEpITGZtWTVaNjdadkJYX1duYjA5TDJWeWJpeG5hMEVPdw?oc=5",
+        "source": "Prefeitura de São Paulo",
+        "publishedAt": "2026-12-18T21:14:18.000Z",
+        "summary": "Secretário municipal da Saúde participa de mesa sobre Atenção Primária no 2º Congresso de Boas Práticas Médicas do Cremesp Prefeitura de São Paulo",
+        "image": null,
+        "topics": [
+          "medicina"
+        ],
+        "score": 3.94,
+        "relevance": 5
+      },
+      {
+        "title": "Internações por influenza quase dobram no RJ em dezembro, e Saúde faz alerta para vacinação",
+        "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/18/internacoes-por-influenza-no-rj.ghtml",
+        "source": "G1",
+        "publishedAt": "2026-12-18T22:44:17.000Z",
+        "summary": "Internações por influenza quase dobram no RJ em dezembro A Secretaria de Estado de Saúde do Rio de Janeiro (SES-RJ) emitiu um alerta sobre o aumento dos casos de influenza neste fim de ano. Somente em dezembro, foram registradas 39 internaç",
+        "image": "https://s2-g1.glbimg.com/vme0BdJPSjurTertKDp2m55j_wM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/P/znaWPxQQGbxzJJLIsjqQ/rj2-limpo-20261218-1830-frame-116302.jpeg",
+        "topics": [
+          "medicina"
+        ],
+        "score": 3.84,
+        "relevance": 4.6
+      },
+      {
+        "title": "Enamed 2026: RS tem três cursos de Medicina com nota máxima na avaliação; veja quais",
+        "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPanZ4STBfVzdKRDNMRXBibjJ3YktmMG5obkN4Smk0Vi1JY3F2Z2JoQm1xRWZQNWZtMmNrRUw3cWRKamg0VktfbFdaX0R1TjZ4RVV4RG5qS05MRG55SzhLajlGZ1lhOVZ4WC0tcFJBVHkwcGY4d1dMQjM1VUZxc2ZNcWJzNjdUM1R4NWZjWWw0SkVmWU5lQzBfRmlydWEzZHBpakhxM1cyanlGTk1qMmZVVW1DT0luZi1BemE2d0VjWDM0WmRUSml5cy1zdmVRc3lvaWN3QzNLWlhfYjZUTW16RWxDblRMQWE3ZjdITXpkbjM4OUozeWxJLTM1cUprYzgwWHkxdVRuMUF2SEZDQkVxV0N5dkY?oc=5",
+        "source": "GZH",
+        "publishedAt": "2026-12-19T01:51:00.000Z",
+        "summary": "Enamed 2026: RS tem três cursos de Medicina com nota máxima na avaliação; veja quais GZH",
+        "image": null,
+        "topics": [
+          "medicina"
+        ],
+        "score": 3.77,
+        "relevance": 4
       }
     ]
   }
