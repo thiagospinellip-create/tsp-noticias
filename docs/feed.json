@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T16:36:37.760Z",
+  "generatedAt": "2026-12-20T20:57:53.991Z",
   "site": "TSP.MMIII — tspmmiii.com",
   "count": 40,
   "topics": [
@@ -30,6 +30,32 @@
   ],
   "highlights": [
     {
+      "title": "Juros alto nos EUA ameaça empresas de inteligência artificial",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZkZQb21DT0ZfRGlZalBTSlY2X3pPT25OS05QVi1VbFNiTzZIRUhRcWh3SDFuQ3ZXTVZ6YlktS3A2YkJyLTBwNXFySm9kbDhtNzI3Ml9HR1MtbjRZZEVtSUZGVy1wdUFRYVp2c2szTkNHZl92UWRKOGJKMHNQdktHRVVSRF9ZR2RvYjY2RGhVd19acUtNbVJaQ2UxeDVrZ0Zhd1ZHNnlBTEpTZkNXM3puc0ZLRi1jWk9oM2x6ZA?oc=5",
+      "source": "CNN Brasil",
+      "publishedAt": "2026-12-20T18:20:07.000Z",
+      "summary": "Juros alto nos EUA ameaça empresas de inteligência artificial CNN Brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEMB821Z-BASEIMAGE.jpg?w=200",
+      "topics": [
+        "negocios"
+      ],
+      "score": 7.23,
+      "relevance": 8
+    },
+    {
+      "title": "Alfred North Whitehead, filósofo e matemático britânico: \"A filosofia começa no assombro. E, no fim, quando o pensamento filosófico fez o melhor que podia, o assombro permanece\"",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUzg2c2N1M25sNERrVjRCMjZUcXBxdklmTnh4UGVNczV4VEg0amt6RHkwNVN4MTVBbXpvTG8xLXU2UkZobDNYVDJVQ19NY2dOUXVKTkYwYmMwWDNMT0hVN29xUGtGTVlJcE01ZHpNd1RZZkl6ZFpfT2JSUWRwQjRSaFJSYl9Ya19FUTZYN0xlZlZCT21VNE9ZMTdTeWh3VC1IQlhmLURFWFBESm1nZlc3c1l2elBiWGs?oc=5",
+      "source": "Correio Braziliense",
+      "publishedAt": "2026-12-20T20:25:00.000Z",
+      "summary": "Alfred North Whitehead, filósofo e matemático britânico: \"A filosofia começa no assombro. E, no fim, quando o pensamento filosófico fez o melhor que podia, o assombro permanece\" Correio Braziliense",
+      "image": null,
+      "topics": [
+        "filosofia"
+      ],
+      "score": 6.85,
+      "relevance": 7
+    },
+    {
       "title": "LCI, LCA e outros perdem isenção de Imposto de Renda em 2027; veja o que muda nos investimentos",
       "link": "https://g1.globo.com/economia/noticia/2026/12/20/lci-lca-e-outros-perdem-isencao-de-imposto-de-renda-em-2027-veja-o-que-muda-nos-investimentos.ghtml",
       "source": "G1 Economia",
@@ -39,8 +65,22 @@
       "topics": [
         "negocios"
       ],
-      "score": 7.75,
+      "score": 6.56,
       "relevance": 10.8
+    },
+    {
+      "title": "Senado dos EUA aprova mais restrições à exportação de chips após escândalo da Nvidia",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/20/eua-restricoes-exportacao-chips.ghtml",
+      "source": "G1",
+      "publishedAt": "2026-12-20T19:09:31.000Z",
+      "summary": "O logotipo da Nvidia é exibido em um painel durante a conferência Nvidia. Mark Schiefelbein / AP O Senado dos Estados Unidos aprovou neste domingo (20) três projetos de lei para reforçar o controle das exportações de chips após o escândalo ",
+      "image": "https://s2-g1.glbimg.com/A0o_oHWYVEySBctf3GTLNeHAVRE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/H/cPA3cyQqyPX4ekaB1VGg/ap26336635089840.jpg",
+      "topics": [
+        "negocios",
+        "geopolitica"
+      ],
+      "score": 5.97,
+      "relevance": 6.4
     },
     {
       "title": "500 currículos enviados e nada: a luta de uma universitária para encontrar emprego na China",
@@ -54,7 +94,7 @@
         "geopolitica",
         "medicina"
       ],
-      "score": 7.04,
+      "score": 5.96,
       "relevance": 10.6
     },
     {
@@ -67,7 +107,7 @@
       "topics": [
         "negocios"
       ],
-      "score": 6.95,
+      "score": 5.88,
       "relevance": 7
     },
     {
@@ -81,65 +121,51 @@
         "geopolitica",
         "negocios"
       ],
-      "score": 6.95,
+      "score": 5.87,
       "relevance": 8.8
     },
     {
-      "title": "Reduzir juros é primeiro passo para evitar recessão e ‘voos de galinhas’ da economia",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQalh1MGJsTE5fWDJralVGWFZZZ0ZjN3AxUTFTM2xOREdEUnNKSXFaTkJxNUtTd0phOGVLeW0xaWx1NVVHeUhyTGRfVXVWVHBnb1RxYlFzZDNYNkVfV0xCb3J3Zl9wa2hBY0lVUFFQQ3ZWVWJvRDdPQjFRbkFFUEJYMmlLZGF2Q0ZHZHNBY2ZiZUotcWp0Y1pTdUtzbENMMmN0STdydTg1c080d2IwaFE?oc=5",
-      "source": "Hora do Povo",
-      "publishedAt": "2026-12-20T15:38:42.000Z",
-      "summary": "Reduzir juros é primeiro passo para evitar recessão e ‘voos de galinhas’ da economia Hora do Povo",
+      "title": "Cliff Booth estreia na Netflix em 23 de dezembro após passagem pelos cinemas",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVh3a3BZYVgyMkJrOUN1ZC1HY3prWjlNc3paZEJUb2dTZTJmbHB2S3praG5SMXotNGRYdXZRTHl6V3RmQzVtN1l5MHBXdE15cjlyNkFqemFOd0JQLU05b05hdUZ2WkVJWWwwWVFSRzEybmNOc3VMWFdoRWppazhCLW5nNmNCMmxzdHYxenJncHNOdlBpQWQyLW1HVGR1ZERjZ2VoVHRSWnFQN1AxNVdCalg4TUhnZVB0?oc=5",
+      "source": "Critical Hits",
+      "publishedAt": "2026-12-20T20:08:51.000Z",
+      "summary": "Cliff Booth estreia na Netflix em 23 de dezembro após passagem pelos cinemas Critical Hits",
       "image": null,
       "topics": [
-        "negocios"
+        "cinema"
       ],
-      "score": 6.74,
-      "relevance": 7
-    },
-    {
-      "title": "Lula critica empresários que tentaram adiar escala 5x2 no STF: 'Tentaram atrapalhar'",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/20/lula-critica-empresarios-que-recorreram-ao-stf-contra-inicio-da-escala-5x2-tentaram-atrapalhar.ghtml",
-      "source": "G1",
-      "publishedAt": "2026-12-20T14:09:26.000Z",
-      "summary": "Lula participa de live com Janones Reprodução/Youtube O presidente Luiz Inácio Lula da Silva (PT) criticou neste domingo (20) a iniciativa de entidades empresariais que recorreram ao Supremo Tribunal Federal (STF) para tentar adiar o início",
-      "image": "https://s2-g1.glbimg.com/ZsTIFDnw0im1wvyRKGu1IKoWuXg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/m/kpv80XQDKq1bxPtmZUOw/whatsapp-image-2026-12-12-at-11.38.04.jpeg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 6.55,
-      "relevance": 7.2
-    },
-    {
-      "title": "'Não gosto de lambeção', diz Lula ao explicar por que não se levantou para Trump",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/20/lula-diz-que-nao-tem-nada-contra-trump-mas-critica-lambecao-entre-presidentes.ghtml",
-      "source": "G1",
-      "publishedAt": "2026-12-20T14:48:38.000Z",
-      "summary": "O presidente Luiz Inácio Lula da Silva (PT) afirmou neste domingo (20) que não tem nada contra o presidente dos Estados Unidos, Donald Trump, mas criticou o que chamou de \"lambeção\" entre chefes de Estado. Durante uma transmissão ao vivo co",
-      "image": "https://s2-g1.glbimg.com/Pvi8uYld2FDKo61-lvWI83S9roo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/b/diyRwHRaGDp9OzXleeRQ/2026-12-15t235519z-216226588-rc2n8payb77l-rtrmadp-3-g20-summit.jpg",
-      "topics": [
-        "geopolitica",
-        "negocios"
-      ],
-      "score": 6.53,
-      "relevance": 7
-    },
-    {
-      "title": "Petróleo volta aos US$ 90, Selic segue elevada e Banco Central acende alerta para 2027",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTldXcEVDbUZXS05wbGhGU2JJaDAtaUxBYU9URkRtZHVqUkptLTJhY0oxcGJHXy1YMDlyVC1KMDJMWlhUUVVtZ2hlQml0cWFkVDVrZm9NT1VROEEzZ21PVnIwaWZZMFFMNzZvTWJpY3paMzBMeEpGU19MNUY0cEN3bEVkcWxqZE41emxPMjFLdlNqM3E0SmREY0hORExwaDdxZmJENndrZkNvT1Q4VExr?oc=5",
-      "source": "O Petróleo",
-      "publishedAt": "2026-12-20T14:31:49.000Z",
-      "summary": "Petróleo volta aos US$ 90, Selic segue elevada e Banco Central acende alerta para 2027 O Petróleo",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 6.46,
-      "relevance": 7
+      "score": 5.81,
+      "relevance": 6
     }
   ],
   "items": [
     {
+      "title": "Juros alto nos EUA ameaça empresas de inteligência artificial",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZkZQb21DT0ZfRGlZalBTSlY2X3pPT25OS05QVi1VbFNiTzZIRUhRcWh3SDFuQ3ZXTVZ6YlktS3A2YkJyLTBwNXFySm9kbDhtNzI3Ml9HR1MtbjRZZEVtSUZGVy1wdUFRYVp2c2szTkNHZl92UWRKOGJKMHNQdktHRVVSRF9ZR2RvYjY2RGhVd19acUtNbVJaQ2UxeDVrZ0Zhd1ZHNnlBTEpTZkNXM3puc0ZLRi1jWk9oM2x6ZA?oc=5",
+      "source": "CNN Brasil",
+      "publishedAt": "2026-12-20T18:20:07.000Z",
+      "summary": "Juros alto nos EUA ameaça empresas de inteligência artificial CNN Brasil",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEMB821Z-BASEIMAGE.jpg?w=200",
+      "topics": [
+        "negocios"
+      ],
+      "score": 7.23,
+      "relevance": 8
+    },
+    {
+      "title": "Alfred North Whitehead, filósofo e matemático britânico: \"A filosofia começa no assombro. E, no fim, quando o pensamento filosófico fez o melhor que podia, o assombro permanece\"",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUzg2c2N1M25sNERrVjRCMjZUcXBxdklmTnh4UGVNczV4VEg0amt6RHkwNVN4MTVBbXpvTG8xLXU2UkZobDNYVDJVQ19NY2dOUXVKTkYwYmMwWDNMT0hVN29xUGtGTVlJcE01ZHpNd1RZZkl6ZFpfT2JSUWRwQjRSaFJSYl9Ya19FUTZYN0xlZlZCT21VNE9ZMTdTeWh3VC1IQlhmLURFWFBESm1nZlc3c1l2elBiWGs?oc=5",
+      "source": "Correio Braziliense",
+      "publishedAt": "2026-12-20T20:25:00.000Z",
+      "summary": "Alfred North Whitehead, filósofo e matemático britânico: \"A filosofia começa no assombro. E, no fim, quando o pensamento filosófico fez o melhor que podia, o assombro permanece\" Correio Braziliense",
+      "image": null,
+      "topics": [
+        "filosofia"
+      ],
+      "score": 6.85,
+      "relevance": 7
+    },
+    {
       "title": "LCI, LCA e outros perdem isenção de Imposto de Renda em 2027; veja o que muda nos investimentos",
       "link": "https://g1.globo.com/economia/noticia/2026/12/20/lci-lca-e-outros-perdem-isencao-de-imposto-de-renda-em-2027-veja-o-que-muda-nos-investimentos.ghtml",
       "source": "G1 Economia",
@@ -149,8 +175,22 @@
       "topics": [
         "negocios"
       ],
-      "score": 7.75,
+      "score": 6.56,
       "relevance": 10.8
+    },
+    {
+      "title": "Senado dos EUA aprova mais restrições à exportação de chips após escândalo da Nvidia",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/20/eua-restricoes-exportacao-chips.ghtml",
+      "source": "G1",
+      "publishedAt": "2026-12-20T19:09:31.000Z",
+      "summary": "O logotipo da Nvidia é exibido em um painel durante a conferência Nvidia. Mark Schiefelbein / AP O Senado dos Estados Unidos aprovou neste domingo (20) três projetos de lei para reforçar o controle das exportações de chips após o escândalo ",
+      "image": "https://s2-g1.glbimg.com/A0o_oHWYVEySBctf3GTLNeHAVRE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/H/cPA3cyQqyPX4ekaB1VGg/ap26336635089840.jpg",
+      "topics": [
+        "negocios",
+        "geopolitica"
+      ],
+      "score": 5.97,
+      "relevance": 6.4
     },
     {
       "title": "500 currículos enviados e nada: a luta de uma universitária para encontrar emprego na China",
@@ -164,7 +204,7 @@
         "geopolitica",
         "medicina"
       ],
-      "score": 7.04,
+      "score": 5.96,
       "relevance": 10.6
     },
     {
@@ -177,7 +217,7 @@
       "topics": [
         "negocios"
       ],
-      "score": 6.95,
+      "score": 5.88,
       "relevance": 7
     },
     {
@@ -191,8 +231,34 @@
         "geopolitica",
         "negocios"
       ],
-      "score": 6.95,
+      "score": 5.87,
       "relevance": 8.8
+    },
+    {
+      "title": "Cliff Booth estreia na Netflix em 23 de dezembro após passagem pelos cinemas",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVh3a3BZYVgyMkJrOUN1ZC1HY3prWjlNc3paZEJUb2dTZTJmbHB2S3praG5SMXotNGRYdXZRTHl6V3RmQzVtN1l5MHBXdE15cjlyNkFqemFOd0JQLU05b05hdUZ2WkVJWWwwWVFSRzEybmNOc3VMWFdoRWppazhCLW5nNmNCMmxzdHYxenJncHNOdlBpQWQyLW1HVGR1ZERjZ2VoVHRSWnFQN1AxNVdCalg4TUhnZVB0?oc=5",
+      "source": "Critical Hits",
+      "publishedAt": "2026-12-20T20:08:51.000Z",
+      "summary": "Cliff Booth estreia na Netflix em 23 de dezembro após passagem pelos cinemas Critical Hits",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 5.81,
+      "relevance": 6
+    },
+    {
+      "title": "Disputa de filmes do “Dunesday” bate recorde em Hollywood",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTFlHeW1OdHpYeUN1eWctRG41Vy05LURsb3I2ZURtQmNaN3czZFhXXzFQaFRqQ0hRRFpxbUh2WDVoazh6MUNwWkxsQk5OU051djZMR0s1amVMa1dHTTc1S1FwZm5Rd2R6QTVBM3NmWG4zRC02T1BiUWtGWDJfQUlkRFZCM0YzMDZRTVYtbzExZmR5ZGMwZk5ObtIBngFBVV95cUxPbC1ka2FWaE1tSG1yeTNET2luZzJUQWhwNV96ZFhnd0h5X1gzZnM3b2w1VjQ1dVFKVzdGRnFnb2dYLUYxX3lFeUI5TXdzUFlyeC1aNzl5SEh1eXgyUFdZMUltdkpvYXhFbnA3WHNKb3l1NThZcExfYTVIUUxwSC01MThrQXlIa1lVM1BMOEM4R1JiS3hzYVV5cGJoRUxQZw?oc=5",
+      "source": "InfoMoney",
+      "publishedAt": "2026-12-20T19:51:00.000Z",
+      "summary": "Disputa de filmes do “Dunesday” bate recorde em Hollywood InfoMoney",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 5.75,
+      "relevance": 6
     },
     {
       "title": "Reduzir juros é primeiro passo para evitar recessão e ‘voos de galinhas’ da economia",
@@ -204,26 +270,26 @@
       "topics": [
         "negocios"
       ],
-      "score": 6.74,
+      "score": 5.7,
       "relevance": 7
     },
     {
-      "title": "Lula critica empresários que tentaram adiar escala 5x2 no STF: 'Tentaram atrapalhar'",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/20/lula-critica-empresarios-que-recorreram-ao-stf-contra-inicio-da-escala-5x2-tentaram-atrapalhar.ghtml",
-      "source": "G1",
-      "publishedAt": "2026-12-20T14:09:26.000Z",
-      "summary": "Lula participa de live com Janones Reprodução/Youtube O presidente Luiz Inácio Lula da Silva (PT) criticou neste domingo (20) a iniciativa de entidades empresariais que recorreram ao Supremo Tribunal Federal (STF) para tentar adiar o início",
-      "image": "https://s2-g1.glbimg.com/ZsTIFDnw0im1wvyRKGu1IKoWuXg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/m/kpv80XQDKq1bxPtmZUOw/whatsapp-image-2026-12-12-at-11.38.04.jpeg",
+      "title": "Cuba promete resistência em caso de invasão dos EUA",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaUQ2LW5JMHF2Vmx2LVlPU2ZTM21kZWF2YzVzbmRiNFFmck9NZjlaX1ZhQ2tXeDQ5WVFfRldmR0dXaFg0R1JBc1B3ZWRId3Z5eERCMlVVNmtCS3BPb011elVBcnNuNUhDaWRyaHFrbkJzNGZMcEQ1SVJ1VDl3aUg1SzlmZWRBeWJZUXQwN3hGMENvakpGcC1OdFF4TzEzMVBzWmhwS0ZYeWo?oc=5",
+      "source": "Portal Terra da Luz",
+      "publishedAt": "2026-12-20T14:24:42.000Z",
+      "summary": "Cuba promete resistência em caso de invasão dos EUA Portal Terra da Luz",
+      "image": "https://s2-g1.glbimg.com/Naj5hvT0Wctiesn9h6YH-2eJWM8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/5/fMdEmDSPGDwetbmsBQqQ/2026-03-13t090033z-1380595140-rc2d2jafqprm-rtrmadp-3-usa-cuba.jpg",
       "topics": [
-        "negocios"
+        "geopolitica"
       ],
-      "score": 6.55,
+      "score": 5.59,
       "relevance": 7.2
     },
     {
       "title": "'Não gosto de lambeção', diz Lula ao explicar por que não se levantou para Trump",
       "link": "https://g1.globo.com/politica/noticia/2026/12/20/lula-diz-que-nao-tem-nada-contra-trump-mas-critica-lambecao-entre-presidentes.ghtml",
-      "source": "G1",
+      "source": "G1 Mundo",
       "publishedAt": "2026-12-20T14:48:38.000Z",
       "summary": "O presidente Luiz Inácio Lula da Silva (PT) afirmou neste domingo (20) que não tem nada contra o presidente dos Estados Unidos, Donald Trump, mas criticou o que chamou de \"lambeção\" entre chefes de Estado. Durante uma transmissão ao vivo co",
       "image": "https://s2-g1.glbimg.com/Pvi8uYld2FDKo61-lvWI83S9roo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/b/diyRwHRaGDp9OzXleeRQ/2026-12-15t235519z-216226588-rc2n8payb77l-rtrmadp-3-g20-summit.jpg",
@@ -231,20 +297,7 @@
         "geopolitica",
         "negocios"
       ],
-      "score": 6.53,
-      "relevance": 7
-    },
-    {
-      "title": "Petróleo volta aos US$ 90, Selic segue elevada e Banco Central acende alerta para 2027",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTldXcEVDbUZXS05wbGhGU2JJaDAtaUxBYU9URkRtZHVqUkptLTJhY0oxcGJHXy1YMDlyVC1KMDJMWlhUUVVtZ2hlQml0cWFkVDVrZm9NT1VROEEzZ21PVnIwaWZZMFFMNzZvTWJpY3paMzBMeEpGU19MNUY0cEN3bEVkcWxqZE41emxPMjFLdlNqM3E0SmREY0hORExwaDdxZmJENndrZkNvT1Q4VExr?oc=5",
-      "source": "O Petróleo",
-      "publishedAt": "2026-12-20T14:31:49.000Z",
-      "summary": "Petróleo volta aos US$ 90, Selic segue elevada e Banco Central acende alerta para 2027 O Petróleo",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 6.46,
+      "score": 5.52,
       "relevance": 7
     },
     {
@@ -257,8 +310,22 @@
       "topics": [
         "negocios"
       ],
-      "score": 6.35,
+      "score": 5.37,
       "relevance": 6.4
+    },
+    {
+      "title": "Quem ganha mais com a 'diplomacia dos pandas', a China ou os animais?",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/20/quem-ganha-mais-com-a-diplomacia-dos-pandas-a-china-ou-os-animais.ghtml",
+      "source": "G1",
+      "publishedAt": "2026-12-20T16:46:31.000Z",
+      "summary": "Pandas gêmeos dão adeus a zoológico na França Tom Nicholson / Reuters Yuandudu e Huanlili, as duas pandas gêmeas nascidas em cativeiro no zoológico de Beauval, na França, em 2021, embarcaram na quinta-feira (17) rumo à China. Os zoológicos ",
+      "image": "https://s2-g1.glbimg.com/0s45uIY8lYPyJMxYHN6ELVpWGco=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/Q/NlKUroSnutVayeBznung/2026-12-12t133225z-476607494-rc2b6pagfqje-rtrmadp-3-france-china-pandas.jpg",
+      "topics": [
+        "geopolitica",
+        "negocios"
+      ],
+      "score": 5.28,
+      "relevance": 6.2
     },
     {
       "title": "Fim da 'taxa das blusinhas' favorece Shein e Shopee no Brasil em meio a restrições nos EUA e na Europa",
@@ -271,8 +338,21 @@
         "negocios",
         "geopolitica"
       ],
-      "score": 6.22,
+      "score": 5.26,
       "relevance": 9
+    },
+    {
+      "title": "The Economist: Apesar do sucesso na alta tecnologia, a economia da China terá dificuldades em 2027",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNnRXU0QzTjU1SzY1dUxIbVJxRlRRRno3dkdRN01hNE9hNlZHVC1ma3VsYVlIYXlrLWczMnk4YUtoR0Q4OVdhelh5SlhSMWxKaUxvV0Vfbmp2RjRVLXVsN0ZqTGhCU21aMExlX2prSmxVb2NSWXQ3T196QUJZMjdqOVZYOThoU1J6aEFnZkJ1alU3M3hfdDlhSWh4Ymh2MU8ybmFXd9IBqgFBVV95cUxNWkwzTk5fZzRXZDVfZFdsV2N2NVlFLU5VbFN4c3Y1QWo1U0FQSkdlbDdPU0J1SFhiX3hnUlFxSloyaER5VWRvQmVOazRDbVo4dW5lWEc3SnlqaVhKWHFyR2pQX0dCckJWME9iNGJUSFFEWUZnUmc2cmJVdnQzWHpVY3V5Z3JhWXVKNzl0S3E0WE1rU1ZMOGhCUmVxQmNBUk5JMVRwVzZkeTBtUQ?oc=5",
+      "source": "Estadão",
+      "publishedAt": "2026-12-20T17:00:00.000Z",
+      "summary": "The Economist: Apesar do sucesso na alta tecnologia, a economia da China terá dificuldades em 2027 Estadão",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.15,
+      "relevance": 6
     },
     {
       "title": "As adolescentes vulneráveis recrutadas pela Rússia para envenenar soldados na Ucrânia",
@@ -285,7 +365,7 @@
         "geopolitica",
         "negocios"
       ],
-      "score": 5.93,
+      "score": 5.01,
       "relevance": 7.4
     },
     {
@@ -298,21 +378,34 @@
       "topics": [
         "negocios"
       ],
-      "score": 5.91,
+      "score": 5,
       "relevance": 7
     },
     {
       "title": "Tom Tamborim: minissérie baiana de animação estreia hoje",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbktYelh3Z1ZHVUJNdU9YOUM0UkZISnUxb1B6cUxPbl9FOXJFcmdwNjlRRzh1X0FHTUIwaHR0X1JQM2JJVEdsUWtzczU1VWxudHNfZDVTMlZfaWgydC11YUlvUkF4NEFIQnVZXzF5MTdfek1xSy1kRWM0b1FwalNYV3dMSElGV3NEWGhF?oc=5",
       "source": "Portal Soteropreta",
-      "publishedAt": "2026-12-20T16:10:42.000Z",
+      "publishedAt": "2026-12-20T16:10:22.000Z",
       "summary": "Tom Tamborim: minissérie baiana de animação estreia hoje Portal Soteropreta",
       "image": null,
       "topics": [
         "cinema"
       ],
-      "score": 5.9,
+      "score": 4.99,
       "relevance": 6
+    },
+    {
+      "title": "Novo filme de Haikyū ganha trailer e data de estreia no Japão",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOHpkNm1VMUpqSlBhV0hCN1V2aWphdThKSTRQVFF4RzIyanBJQ1FuQl9UYzVtRHpXWEdNNkpsdEs4Z0htSkhzeWhVaTJtblJJbHFGNllzT0p5dzZiZk53RlV4aVFRX3d1LTVaTk0wb0Y3STAxT3VUeW9rVGxfMDNkMHBTYVB1MWEtZDB6Yk14V3gxM2pmMTYyeGd2MEluLWRFZ2ozRDFzdnFHZFU?oc=5",
+      "source": "Alternativa Nerd",
+      "publishedAt": "2026-12-20T20:50:59.000Z",
+      "summary": "Novo filme de Haikyū ganha trailer e data de estreia no Japão Alternativa Nerd",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 4.98,
+      "relevance": 5
     },
     {
       "title": "Google amplia anúncios na Busca e inclui respostas geradas por inteligência artificial",
@@ -324,8 +417,73 @@
       "topics": [
         "negocios"
       ],
-      "score": 5.86,
+      "score": 4.96,
       "relevance": 6
+    },
+    {
+      "title": "Com a Bond girl de GoldenEye, série deixou Black Mirror em segundo lugar na Netflix sueca",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RQno2ZlQzZ2RENnpaZ1NHeThIVkNUT2dieENJNWk3TV9GTW0xaGZGTkpIZ00wYjVwQTlSMG9LTnYxbTNpcG1qSUlsdGJPWTBQS1pteDFlUjNNZVpUYWI2bGgzWjlEcTIxa2tlcA?oc=5",
+      "source": "Revista Bula",
+      "publishedAt": "2026-12-20T20:38:51.000Z",
+      "summary": "Com a Bond girl de GoldenEye, série deixou Black Mirror em segundo lugar na Netflix sueca Revista Bula",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 4.94,
+      "relevance": 5
+    },
+    {
+      "title": "Netflix Cancels 16 TV Shows in 2026, Including 1 Previously Renewed Series & 3 That Were ‘Quietly Canceled’",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2NzNZRU9VS2QwbHd3V2ZEdU5QVTNVMzZHelFZNkJCdHZTSE9hWVJSbURvOTRMUGxfZFpLcGdreV9NZTJZUjFhc0NVcXluV193UU8tVE9oRUNvaEFqV0l1RHFDQjdFVUJFcGc?oc=5",
+      "source": "IMDb",
+      "publishedAt": "2026-12-20T20:27:36.000Z",
+      "summary": "Netflix Cancels 16 TV Shows in 2026, Including 1 Previously Renewed Series & 3 That Were ‘Quietly Canceled’ IMDb",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 4.9,
+      "relevance": 5
+    },
+    {
+      "title": "Com o astro do K-pop Rain, série coreana liderou o Top 10 de língua não inglesa da Netflix e ainda ficou em 3º lugar",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BMjYxdzhtNG9SdzI5MmdYb1UyNDd4cmtKYkxvRzFWcFdFY2ctSHNOTzl5TXk0R0FxUW9kb25GR3RQQXVWTGg2YW5qaGFuQVBnTVZ0MGdhcWZhbFg1ZDNSTmVkYjhnMkE?oc=5",
+      "source": "Revista Bula",
+      "publishedAt": "2026-12-20T20:23:51.000Z",
+      "summary": "Com o astro do K-pop Rain, série coreana liderou o Top 10 de língua não inglesa da Netflix e ainda ficou em 3º lugar Revista Bula",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 4.89,
+      "relevance": 5
+    },
+    {
+      "title": "Ucrânia ataca ponte da Crimeia de novo, diz autoridade russa",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/20/ucrania-ataca-ponte-da-crimeia-de-novo-diz-autoridade-russa.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2026-12-20T13:50:40.000Z",
+      "summary": "Imagem de satélite feita em 16 de novembro de 2026 mostra dois pontos de impacto na Ponte de Kerch após um ataque ucraniano. A estrutura liga a Rússia à Crimeia, anexada ilegalmente por Moscou em 2014. A imagem foi registrada um dia antes d",
+      "image": "https://s2-g1.glbimg.com/mcYGL5tKBxC0I1hNPiqlJpxl2JM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/f/SggN5PQo6YtuB0htxU9g/ap26322577348394.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 4.87,
+      "relevance": 6.4
+    },
+    {
+      "title": "SPY×FAMILY temporada 4 estreia em outubro de 2027 — e o segundo filme chega no inverno",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZzRKY0UxVUVISnk2c3paRl91WFkzVzJHOXlqWTZiTmtEcElzZURhYmlqbm16a2d6T1haLVJneXJRSUo2Yk9lNlpxeGI3ZDhCak5qWmZzLURuME5zUldYNmhqUXBoN1J5T1NTc0huWElPWTlSNjJGU0NOcEQ1eEg2S0ln?oc=5",
+      "source": "Future Behind",
+      "publishedAt": "2026-12-20T20:13:01.000Z",
+      "summary": "SPY×FAMILY temporada 4 estreia em outubro de 2027 — e o segundo filme chega no inverno Future Behind",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 4.86,
+      "relevance": 5
     },
     {
       "title": "Em queda, indústria de transformação deve ter 2027 mais difícil com juros altos e importados",
@@ -337,34 +495,34 @@
       "topics": [
         "negocios"
       ],
-      "score": 5.75,
+      "score": 4.86,
       "relevance": 6
     },
     {
-      "title": "Ucrânia ataca ponte da Crimeia de novo, diz autoridade russa",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/20/ucrania-ataca-ponte-da-crimeia-de-novo-diz-autoridade-russa.ghtml",
-      "source": "G1",
-      "publishedAt": "2026-12-20T13:50:40.000Z",
-      "summary": "Imagem de satélite feita em 16 de novembro de 2026 mostra dois pontos de impacto na Ponte de Kerch após um ataque ucraniano. A estrutura liga a Rússia à Crimeia, anexada ilegalmente por Moscou em 2014. A imagem foi registrada um dia antes d",
-      "image": "https://s2-g1.glbimg.com/mcYGL5tKBxC0I1hNPiqlJpxl2JM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/f/SggN5PQo6YtuB0htxU9g/ap26322577348394.jpg",
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 5.75,
-      "relevance": 6.4
-    },
-    {
-      "title": "Os ciberataques impulsionados por inteligência artificial estão em ascensão, sobrecarregando as empresas de cibersegurança.",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeWhVQ19MNUhOT3Z2UW1qT3E3Qm1kM2hzY3cxLVBSU0JyOElTMlgxWHBCdXNKZVBBOXJoSTB5WmlOY0tqd3BoY2hGMHFJLWhaRWRsdTJxR3BPLVUxX0MyZGdTT3kweEZfR3N3SmppZTBBaHdvNmotaTBJQThzZDNBU0xUYkZDQjJTaWlaNFFrc1VYaFE?oc=5",
-      "source": "Vietnam.vn",
-      "publishedAt": "2026-12-20T11:19:26.000Z",
-      "summary": "Os ciberataques impulsionados por inteligência artificial estão em ascensão, sobrecarregando as empresas de cibersegurança. Vietnam.vn",
+      "title": "A feira da 216 Norte que faz a economia girar sem atravessador",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS1plT0NialFyX3MxdHlEQjVIeXF2LVJFWFV2czZERjlfckpUNGFYdE15TzQ3YzFqZ2IzckI5cktaY3JORThYRUdOSEx2Y0hiZU80cHJWaXNjRzlVZm0tM05YbURBdXY5NXNweTBRMGFoOUMxZnNxYVRiQWFhd3RRWVl3Rl9qNWtGRXVqWWY1RlRrQTg0QldpZzUxSUZGNW_SAacBQVVfeXFMTlVQT3M0N2U1b1Y5YWJ5dUNVdVpWVk5BQlUwcEVub1h6S1JaMWFTSUdldkNOSThMbDYxUXBvWUNVOUZNX2UydzRKX3pvRHVIX0tmRWxnb2wzTUJjV3RGbkphWU9BOFl3bWtUWlNSbmVPeldPVXNWb2NOaGVNU3NwRmt2TWxfRnhVc2dFNC13V2o0RENfc3ZpcllKTTRRRUwtNmR2UmJ0a0k?oc=5",
+      "source": "Misto Brasil",
+      "publishedAt": "2026-12-20T20:05:35.000Z",
+      "summary": "A feira da 216 Norte que faz a economia girar sem atravessador Misto Brasil",
       "image": null,
       "topics": [
         "negocios"
       ],
-      "score": 5.71,
-      "relevance": 7
+      "score": 4.83,
+      "relevance": 5
+    },
+    {
+      "title": "Por 200 mil visualizações, série argentina bateu a brasileira Pssica na disputa pelo topo da Netflix",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWcnlVYXF3QzZXdElGOXl3amczT1JNaXI0Sk9ldFZGcHI3OFNBX3Ewc1BHYUFMdkhCdElSUUpQakxDcEZNVjVTWkVPQV9makJ0bWZqRlpCa3Q1RWpycEpwQw?oc=5",
+      "source": "Revista Bula",
+      "publishedAt": "2026-12-20T20:03:51.000Z",
+      "summary": "Por 200 mil visualizações, série argentina bateu a brasileira Pssica na disputa pelo topo da Netflix Revista Bula",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 4.83,
+      "relevance": 5
     },
     {
       "title": "Produtores rurais da região de Rio Preto apostam em inovações para aumentar os lucros",
@@ -376,197 +534,29 @@
       "topics": [
         "negocios"
       ],
-      "score": 5.69,
+      "score": 4.81,
       "relevance": 7.2
     },
     {
-      "title": "IPOs multibilionários de inteligência artificial: veja as 5 ofertas de ações que movimentaram 2026",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNmhfLW45MExPZEtDQ0JJTkFKRnRzdjE4UzYzUEdabzZmbXcxWF9PQW1SNXBDSnpEVUdGejkwZmpMTXYtZXk0dktaRHpIVEtlWGl1VU50SWI1R0xXLWRDXzJnLTZqV1kwOUc0bUVxVXVHLXBsZDJBcXpuRGJ4VTRGczFVMDNpY0UwdzdtUUFaOXUwRWl1RUFaU2FWVmZSX202X3J3RjA2bjRHV3o2UHZjeldLRTNCRmt6UzZJY0U1bXZpeTRtS1ZFaW5hYl9sZw?oc=5",
-      "source": "Money Times",
-      "publishedAt": "2026-12-20T11:00:00.000Z",
-      "summary": "IPOs multibilionários de inteligência artificial: veja as 5 ofertas de ações que movimentaram 2026 Money Times",
+      "title": "A investigação que deu à Polícia Federal um prêmio internacional inspirou a série que chegou ao Top 10 da Netflix em 71 países",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NQWRtM3hkdXBVZXRFeFdVUEJWNUVqYmk1XzNPVzU2Rm5nRl9UY25Mcm84THlnQ05mNzFpRmxfT05BcVduenVsSTJwakdvS01oR3NrelpMVV85RVA5LXA4SDhUQ0p5VHM?oc=5",
+      "source": "Revista Bula",
+      "publishedAt": "2026-12-20T19:48:51.000Z",
+      "summary": "A investigação que deu à Polícia Federal um prêmio internacional inspirou a série que chegou ao Top 10 da Netflix em 71 países Revista Bula",
       "image": null,
       "topics": [
+        "cinema",
         "negocios"
       ],
-      "score": 5.64,
-      "relevance": 7
-    },
-    {
-      "title": "A Hue pretende ter 400 empresas de tecnologia digital até 2027.",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRWtkbDhiVC1vUTI2clh2c0lYZWM2aXJ4NThSRGc1U1lfYjVRVTlpb1RpSkc5R1ZaRW5hOHhqc2Y1U25wZzgtVEkxSzllWWdPV21ETFBUcWw0WkxyZlJCeW93cjJGRzFXUVIwWGZtanBfZkJwZW1vMlY2Rkd0RFpRNWNSb0pPRXpQTWZSUQ?oc=5",
-      "source": "Vietnam.vn",
-      "publishedAt": "2026-12-20T14:09:05.000Z",
-      "summary": "A Hue pretende ter 400 empresas de tecnologia digital até 2027. Vietnam.vn",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.46,
-      "relevance": 6
-    },
-    {
-      "title": "Mpox: Alto Tietê registra 15 casos e recebe 27 doses de vacina em 2026",
-      "link": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/20/mpox-alto-tiete-registra-15-casos-e-recebe-27-doses-de-vacina-em-2026.ghtml",
-      "source": "G1",
-      "publishedAt": "2026-12-20T16:28:20.000Z",
-      "summary": "Alto Tietê recebeu 27 doses da vacina, segundo a Secretaria Estadual da Saúde Reprodução O Alto Tietê registrou 15 casos de mpox em 2026 até a primeira quinzena de dezembro, segundo dados da Secretaria de Estado da Saúde. Itaquaquecetuba co",
-      "image": "https://s2-g1.glbimg.com/y1AP95_krgK2mUlZve4ZMFTEo5Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/B/XP8pr5RmqbdOct8uhqZA/edicao-imagens-g1-2026-12-17t102346.981.jpg",
-      "topics": [
-        "medicina"
-      ],
-      "score": 5.37,
-      "relevance": 5.4
-    },
-    {
-      "title": "Da cidade ao campo, inteligência artificial e inovação ampliam oportunidades no Paraná",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbmxhd09jZlI4VlNVeElTQXltNldWSVdORDlhRFgtSTNydGEyWjItUndsQTROQnhIbjhiSU0xQ29RRzY1b1Vmc3pMQVFvVUxIRmRaWHFCeUZIWGgyUTFrbHB6N2UyTFc1cVZQdVEyRDl3eV9GLW4teDh1RFdVXzdtcHJmSHk1RFVhUGtFTTZ1TnJaeDRjYVB3VExPSnlhVUNzdDktN1M2cDJ3MHFKZmU0aEMxeHZPeEx2MUNV?oc=5",
-      "source": "REDE BRASIL DE TELEVISÃO",
-      "publishedAt": "2026-12-20T13:31:07.000Z",
-      "summary": "Da cidade ao campo, inteligência artificial e inovação ampliam oportunidades no Paraná REDE BRASIL DE TELEVISÃO",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.33,
-      "relevance": 6
-    },
-    {
-      "title": "Investimento da Petrobras ajudará a conter freio na economia em 2027",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9OaGZFeVBZN3oxcUxqS0dFTHc3UmRadG5hZXBDVFZmZF9MQnZXRUF5bmdHQ2Q3TTNaTTM1b21LV3FoSzRsLUI4WG1ZZUIyUXc0SVBVMlR3dHBaUm1pRUNfUlRqTXFyZjVlS3RnTVloTmlqSWk4X1JpMQ?oc=5",
-      "source": "UOL Economia",
-      "publishedAt": "2026-12-20T13:30:00.000Z",
-      "summary": "Investimento da Petrobras ajudará a conter freio na economia em 2027 UOL Economia",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.32,
-      "relevance": 6
-    },
-    {
-      "title": "Transporte coletivo alia conforto, tecnologia e economia",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SMU9LU0FoQ29Ecmk1YVQ2aWhvNUkwd1RUZ0xEaDhvNklZdVJWdmVadXNwSlRwdjF3U21Fb3cwZUNQaXQ0ekplMkVJdEZJeXRPTHpGZjU4UzdDek0?oc=5",
-      "source": "Prefeitura de Porto Velho",
-      "publishedAt": "2026-12-20T13:17:00.000Z",
-      "summary": "Transporte coletivo alia conforto, tecnologia e economia Prefeitura de Porto Velho",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.28,
-      "relevance": 6
-    },
-    {
-      "title": "Inflação e juros elevados devem limitar o crescimento da economia brasileira; veja cenário para 2027",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMk40MTBlbV9sdU9DYlNCNlFhQkFNeFN6Sm9Ca0dkZ3NIY3R4dFlCeVJneTZ3VWhSSW5CQmZyZC02TzM1RUdTN1ZlcXJaaDdrcExMLWVtRk0tZnlrb0x0TVEyZEZtWW9xZGg4UHBxNk5IMWVzRkpYSE40QXZxcWdnM3RzVWZJMWlQblBZV1E3U3haNjhRaDNzd2JLc3l1QTBWcUJ0ZDlvbTRhRnpOd0pUem5tdFU5UmNsM05yem5nLVVXUWdHZ2pETzYzV2NHSFdnZUdxdklyb3RyUQ?oc=5",
-      "source": "R7",
-      "publishedAt": "2026-12-20T05:00:00.000Z",
-      "summary": "Inflação e juros elevados devem limitar o crescimento da economia brasileira; veja cenário para 2027 R7",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.12,
-      "relevance": 8
-    },
-    {
-      "title": "Adiamento da reforma tributária ajuda pequenas e médias empresas a se adaptar, apontam principais entidades empresariais do país",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQRVRmNi00NlVwR0otdENia3k1Y0ticDQ4dF9WRTBCRGRYREZTVWowTDJXalB2UTBPUGtWRnNPZkNxN01WbkZiMkpvRDNlcU1sbmlzaERYM19rOVRQYjRUVjFYX3ZBX2QxWmRLdkJrYXRQQVRLY1pOdHJCUUhCMTU3djBwUmY3TllNY0dfVncxU1ZPWHYwMzhIUldCZmxSODItNFdkY3pFSVFYMTdqTnZGRG1rQUhUSDJhUy1qM203X3RCRGkzN1I1OWExWFJkVFFHZEo0ZzJGekVqZnQ4YjF5ckNYOUlQT0l3blNsd2NfVERIYmtBRmtLOHlPNlpReHJIeERSdTEzRWtiQ0VWYTZF0gGeAkFVX3lxTE1Oa2tzc1licjNpM3pHeGJEcGZmenZ3OGtiWFpFZEtoNnB3ZVdfM0ZMTzg2TWw4MWZNMDROVkZPQW0wUHROblFpeDRDX1hRdVh1X3Ixd2RpTUVld2Mzd2dpWFd3dWVrOFo5cHRyb0R0ajB1ZDdMV3YzZ3d0Qnl6em1VUVZSQVlINzVNejI3aDNFLWQ1WXVSbGdjSGt5bHNoWkJtak5mUzFiNVJhYkZYUVVTRGdHSnJVZjRJaV9Gd0tMU3pSWWoyYnpPWklSVmpvbnp0VW52REFHOURBMEYzSU9wM0ZHWTBlZDBZbnBaWVk1V0hiS3k3SkxoQ1kxZFJ1SjRYUUZpSkxZZXFTZS1UOEJHTTRaaWI5ZVpaMFRXSVE?oc=5",
-      "source": "G1",
-      "publishedAt": "2026-12-20T03:00:00.000Z",
-      "summary": "Adiamento da reforma tributária ajuda pequenas e médias empresas a se adaptar, apontam principais entidades empresariais do país G1",
-      "image": "https://s2-g1.glbimg.com/rFI2JWUy2h0wF5AhhqLCnS1G2go=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/x/Gwrs1uTAAilUcSJ1JmZA/lula.jpg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.09,
-      "relevance": 8.6
-    },
-    {
-      "title": "Mpox: Veja quais são os sintomas e quem pode se vacinar na Paraíba",
-      "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/20/mpox-veja-quais-sao-os-sintomas-e-quem-pode-se-vacinar-na-paraiba.ghtml",
-      "source": "G1",
-      "publishedAt": "2026-12-20T13:55:14.000Z",
-      "summary": "Mpox Reprodução A Mpox é uma doença infecciosa que pode provocar lesões na pele e atingir diferentes partes do corpo, como rosto, mãos, pés, boca e regiões genitais. Na Paraíba, a vacinação é indicada para grupos específicos, incluindo pess",
-      "image": "https://s2-g1.glbimg.com/y1AP95_krgK2mUlZve4ZMFTEo5Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/B/XP8pr5RmqbdOct8uhqZA/edicao-imagens-g1-2026-12-17t102346.981.jpg",
-      "topics": [
-        "medicina"
-      ],
-      "score": 5.05,
-      "relevance": 5.6
-    },
-    {
-      "title": "Série nomeada aos Emmys com o português António Maria estreia esta semana na Netflix",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY3htaVVhUEYtQkZsR1FLYlBfV2xwaUcwU2ZBcE95aEV4ekRLLVlxYWZ4TnRyZnpOVG5sZzMySXgyZTZ4UVdkd3BhckhickJXRnRNU0VBcmN6eUpZZWQwTnVUN01OS25CcnVvR25UcEFTdUVDa3dBWGxENS1mbmNiRlFsQmtkOWQ4UTAtc2ZoNGo1OFRSekdheGhKd3JiZGZMZGJrMnY3SnF6SFdKVEYxOUVINkFrTzJNTHc?oc=5",
-      "source": "Magazine.HD",
-      "publishedAt": "2026-12-20T12:00:29.000Z",
-      "summary": "Série nomeada aos Emmys com o português António Maria estreia esta semana na Netflix Magazine.HD",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 5.03,
-      "relevance": 6
-    },
-    {
-      "title": "Dólar fecha a semana em queda e Bolsa permanece estável",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbGRKZ2ZZdVY3X1A5eWNOenhydlU0VVZ0bzJndUNwZ2c3Zk1GQWtVNmxhR1JwOFJMZjdDd2R1WHBJb05ySUNPMXVELVVDeHNJbUY1WGt0N280VC1xVlI5V2QtMmdiZFBpVVZ4a0I3SDlpMldmV3dXbTBSWHdibDE2LS1PbHc3RG5sNFhaa0dIUjY?oc=5",
-      "source": "Notícia Toda Hora",
-      "publishedAt": "2026-12-20T14:43:00.000Z",
-      "summary": "Dólar fecha a semana em queda e Bolsa permanece estável Notícia Toda Hora",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.02,
-      "relevance": 5.4
-    },
-    {
-      "title": "Simples Nacional: prazo para cancelar opção termina neste domingo",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLWw5X0diNTd6YkxtMjNGM1JOU0NkZ2stcm03SnVaNE5aTU1GNEpjLVUxMUlyU3ZQbUtNNDItLXh1ZWZDTURhem1DTXM5WDdGaGxpUk1xaExacXAtT2ZoRk05b19VNVlRZENVaV9wUlpWTGZOTTBLTGpDeUd1RjRWSS1yY2RjLUowX3FqSF9ZRTR0bklrZC1Ma0VoNmt2TlZ6SWlmdk9aVnlwYTU3?oc=5",
-      "source": "SBT News",
-      "publishedAt": "2026-12-20T09:00:00.000Z",
-      "summary": "Simples Nacional: prazo para cancelar opção termina neste domingo SBT News",
-      "image": "https://s2-g1.glbimg.com/DIILVism1SSwTaUd3ZW9V52Hylw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/e/hiO7y9SXKi0oruhw3PBA/prazo-dasn-mei-2022-1170x780.jpg-p28303-cover-image-resized-1-.jpg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 4.92,
-      "relevance": 6.6
-    },
-    {
-      "title": "Filme brasileiro “Feito Pipa” fica fora da pré-lista do Oscar 2027",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQakJ0Ym1JTDZFbnRjakFPNW9sRWQwTjRINUtjQmNJZlkwN0F2THpBd2JwRExGdzVNU0c3bmZNWlF4MUE0d09VNEhoYksxNWRsLWhlMXlzQklZT2ZReTMteHhDWmNRSlVNcldBNTl0X1B4dkNkMlNzRC1hb2dSWElRM241X3VXdi03ek9kSW9jTnFkYy0zTk9Iag?oc=5",
-      "source": "Clube Notícia",
-      "publishedAt": "2026-12-20T16:00:19.000Z",
-      "summary": "Filme brasileiro “Feito Pipa” fica fora da pré-lista do Oscar 2027 Clube Notícia",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 4.88,
+      "score": 4.78,
       "relevance": 5
     },
     {
-      "title": "Empresas de tecnologia vietnamitas expandem suas operações na Espanha.",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTW9idnU4VFlmQVh4dDVIMUpuTW03OXdWcnFZNDRtVHJWbnlCSXJHZ3FUTEJaU0pfMm44bnlnY28wLWFVa1JnaXVyV3A5WXZKblFhWmRkczZPbDlHdHgyX2lNVkxMbDFOZVVaYWltcFVOZFFlM25EMnFncklteEhqdVExV2ZpdnpfVjREam9rVE8?oc=5",
-      "source": "Vietnam.vn",
-      "publishedAt": "2026-12-20T06:55:42.000Z",
-      "summary": "Empresas de tecnologia vietnamitas expandem suas operações na Espanha. Vietnam.vn",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 4.82,
-      "relevance": 7
-    },
-    {
-      "title": "O que fazer com investimentos que deram prejuízo em 2026? Especialistas explicam",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMlZBNE9BaFUyOERuN1RqeVdXOVRrWW1IVHJIYTk1LUlJbzkweG95TXFHS0lMZjRFQWg2MnpTdGowWk82SldfaUxKd1FNQmJiZy1jYV91ZW5FdTk4QVkzZlI1cE5ITmtDRFJjLWdIRnduajZjYk11NTZXaGtkUDdCUkVtMTc0bWZScTNtVmJ3QVo5OW44azZuczlvUzZnLURCV2lNRUktRnhMaEhpMGx3bjFOa213WDg4VHVtT2xPWmtJMTJtcVdCV3RtMA?oc=5",
-      "source": "Folha de S.Paulo",
-      "publishedAt": "2026-12-20T15:22:00.000Z",
-      "summary": "O que fazer com investimentos que deram prejuízo em 2026? Especialistas explicam Folha de S.Paulo",
+      "title": "BR Partners renova marca corporativa e amplia presença no mercado financeiro global",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdllBcHVadmpuNUM0SmVsWFJRZGFIcnZQeUJDdWlxckw5dlJsTFE4S0c0Wk0wNkwwQ18tSGh4T05Hc242Rkl3M3JIYUZzREJkVHZMRkRiRWN6eVZLdEd5am9lOElwdUdQZERRZUItc2phU2lldnQxQzI4RDR2aUtSUmowUHZkLTl6WWxmSm9mMTRBYUdyd2pIYkltVmI1RC1vdUFVdTdDS0RibVlnTXpSMXhyMWU?oc=5",
+      "source": "Brasil Inovador",
+      "publishedAt": "2026-12-20T19:45:17.000Z",
+      "summary": "BR Partners renova marca corporativa e amplia presença no mercado financeiro global Brasil Inovador",
       "image": null,
       "topics": [
         "negocios"
@@ -575,99 +565,168 @@
       "relevance": 5
     },
     {
-      "title": "Confrontos durante protesto contra novo governo de Israel deixam 29 policiais feridos",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/20/confrontos-durante-protesto-contra-novo-governo-de-israel-deixam-policiais-feridos.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-20T10:39:31.000Z",
-      "summary": "Confrontos durante protesto contra novo governo de Israel deixam 29 policiais feridos Confrontos com manifestantes apoiadores do ex-primeiro-ministro Benjamin Netanyahu deixaram 29 policiais feridos em Tel Aviv, neste sábado (19). O grupo p",
-      "image": "https://s2-g1.glbimg.com/8ldoia6bdRS1BMcbEl1FvQzElio=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/i/pL5aepR2KlrPNa2QTV0A/ap26353845353577.jpg",
+      "title": "“O filme não começa”: cinema barra salgadinhos e revolta clientes em MG",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONVo3NW1oOWNrbXdpOVhFSk1yY01GVmUzaU9ZTHd4dTRYNi1NQjB2QWcxUVZhVjNMVlVBeHVYUW12WmJWd0g2alpYUGYtNUNEZkZMRzVzTFkyWHEyZ1lQZXFZTmJiaVd0SUpCb1MzT2pJT1d2aW5keW1hbDBsNjNYd0hLbmFRU3VtYS1KTmQ5NzBJYXJQa094dGZ3M1NucnFiMXBia1pYWVdOU1RS?oc=5",
+      "source": "Metrópoles",
+      "publishedAt": "2026-12-20T19:43:00.000Z",
+      "summary": "“O filme não começa”: cinema barra salgadinhos e revolta clientes em MG Metrópoles",
+      "image": null,
       "topics": [
-        "geopolitica"
+        "cinema"
       ],
       "score": 4.77,
-      "relevance": 6
+      "relevance": 5
     },
     {
-      "title": "Escala 5x2 no agronegócio pode criar 300 mil novos postos de trabalho e aumentar custos de produção, diz estudo",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNRUNHbWhKa0pRTFo5MXgxTG5PRGd2amtybXMtRTZHS1NMMjIyZGt6RktlVThKLUVWc1BXcmdpUHAyOUNURjkwUEJGZHB3QXdndFUtQW93UHE0bGtVXzVWWDFDdmxRVUx0cFh4MVlYNF9wSkgxdmRuamQtUmlyX3JidnJnckRwRnZHZHNncHpaWk1jNHM1X0pNNEFMbUhINFFrakNtS1ZpWTJQYzEwZkNnYU42NjBUWUxrWTc1Q2NhZjVOcnJwSU5PSVhYUnhXVGcwVWdmNGdmcmRCdUdpUHEweXhFTjJMSWIzdHVXUUhINzlpYjdlblNqTUstdnVDYmkwOU1nVzg0QVl4d9IBmAJBVV95cUxObk9rVFYzT2JsSXFpcXlhLW1XSzFhaUhISU1paGxueFBNSVZsZnZIclVNTE1tM0FWMjQ5YWkyc0hxbzZJWlBOVGxUdW5RRlFoam5MTXJwUU1vTGU3UHo1WUtnSzhRN0lGcC1IWEcyUTNXcm45anhfa1dBWmxWb0Z6NnltLXAzcndKMFZaekptcWdGQVp3bC03SDJKTDRNclAtdnFjNEVOelpOd3JoTHVXdzRzYzlMMkttN3ZMMzhNWHMyczJ1bkRNcFY5V2pyRjZSdldYWFVkN3dBaUlvZUVGZVdMOGlYZUtCNk1iQnZGQm94Z0c0eHRHQXp0UVB4Qkctd1VkUHdxb3lEcVlGRDdodWhiZzFfa1lP?oc=5",
+      "title": "Filme HAIKYU!!: VS The Little Giant estreia no Japão dia 4 de junho de 2027 e ganha trailer",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVEIxMzRkVmhiSk9SSlZKRVlEV2lyWTktaExua3hhZmZLXzc2dHVaWTdaNWoxUHYwRV9UbldjRWY4dDZrcXc4RWgxN0ZobER4UEY1SDhoYXo5dVdwUmc0V1R3eGV0QTdTcTUzcjVyRE5saDRLV2M4UWx5S0Q3ZEZNZmJsam9XeU1ELVRlSTAwV2tROW1uVGE0Wk1vYnRmRVVwY0ltSmozODhNYWFwMTY4UG1DMnVQa0NqdzV5NGNTSXQ2V0w5T2Q3RzRzZ2RiNDF0eFJYWXFCelVDUDFjclNVS2kxMUNXdw?oc=5",
+      "source": "Crunchyroll",
+      "publishedAt": "2026-12-20T19:05:00.000Z",
+      "summary": "Filme HAIKYU!!: VS The Little Giant estreia no Japão dia 4 de junho de 2027 e ganha trailer Crunchyroll",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 4.65,
+      "relevance": 5
+    },
+    {
+      "title": "'Vingadores: Doutor Destino' ignora críticas ruins e bate recorde histórico de bilheteria global",
+      "link": "https://g1.globo.com/pop-arte/cinema/noticia/2026/12/20/vingadores-doutor-destino-ignora-criticas-ruins-e-bate-recorde-historico-de-bilheteria-global.ghtml",
       "source": "G1",
-      "publishedAt": "2026-12-20T03:00:00.000Z",
-      "summary": "Escala 5x2 no agronegócio pode criar 300 mil novos postos de trabalho e aumentar custos de produção, diz estudo G1",
-      "image": "https://s2-g1.glbimg.com/b7Qo3qelZ2ZEz3YJtXEFtHfTlm8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/e/I/tjG9RKRB203jWBotrwFA/exportacao-carne-bovina-28-05-2025.mov-snapshot-00.52.452.jpg",
+      "publishedAt": "2026-12-20T18:05:14.000Z",
+      "summary": "Wyatt Russell, David Harbour, Florence Pugh, Sebastian Stan, Hannah John-Kamen, Pedro Pascal, Vanessa Kirby, Joseph Quinn, Ebon Moss-Bachrach, Paul Rudd, Anthony Mackie e Chris Hemsworth em cena de 'Vingadores: Doutor Destino' Divulgação A ",
+      "image": "https://s2-g1.glbimg.com/Cq83L__pHyxAjObIpo2lgfU2ZWc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/4/7f3rdbSp6cG7TWcGjE2Q/vingadores-doutor-destino-equipes.jpg",
       "topics": [
-        "negocios"
-      ],
-      "score": 4.74,
-      "relevance": 8
-    },
-    {
-      "title": "DAN DA DAN temporada 3 estreia em julho de 2027 — e o primeiro filme chega em 2028",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94RVFiWlNER2ZuNmRLQVpCZG5ldDFpWHRmQUg4M2FRVHZFb3ZlR29oamI3MlYwVmhibHNQWmZtcDVkNEdyVzcyVzJqb1d0b2R2V2kyNVRXcklNRl90dmRhSHI2OHZGdXd1YWg2WG13dF9KMnpIaTRrcEpGZGc?oc=5",
-      "source": "Future Behind",
-      "publishedAt": "2026-12-20T15:09:44.000Z",
-      "summary": "DAN DA DAN temporada 3 estreia em julho de 2027 — e o primeiro filme chega em 2028 Future Behind",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 4.73,
-      "relevance": 5
-    },
-    {
-      "title": "POLÍTICA | O presidente Luiz Inácio Lula da Silva (PT) inicia o quarto mandato, em 2027, com os desafios de arrumar a economia, enfrentar o Congresso e montar um plano de segurança pública que seja a vitrine do governo. ⁣ ⁣ Aliados observam que o est",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZLS14R1hVeXBKTm5TOHBmQ3hZRG90OXZLM3hqdk05OU5nbVBBTUkyZW8wX3lyZ2xVejJVSkxpUXBXc2JxYlJJckRYYUtHeXVZTkE?oc=5",
-      "source": "Instagram",
-      "publishedAt": "2026-12-20T15:07:54.000Z",
-      "summary": "POLÍTICA | O presidente Luiz Inácio Lula da Silva (PT) inicia o quarto mandato, em 2027, com os desafios de arrumar a economia, enfrentar o Congresso e montar um plano de segurança pública que seja a vitrine do governo. ⁣ ⁣ Aliados observam",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 4.72,
-      "relevance": 5
-    },
-    {
-      "title": "Netflix tem novo candidato ao Oscar com fórmula de Guerreiras do K-Pop",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV0dYV2JXb1R2aGZwYURNTjdHZG5tSTVJMHZlSTV1Zk9JYXdKeWxhWnpFOW41SWdKa1pXREJXWXhYdHRJOFhHZXNHVDdsOTR6WmZzaVFPcm9QNy1jU1BfOFdXQm4tUnJyS21XLU1UQi1GM1FLdS1jYkhFVlhXemZpeVhfbE5YOWRPbjRvZlc0UnNuUHVTVEJPdVVkbkdMNUhYR2k4ZGFFN2JiOXE1SDNPVEpwNmQ?oc=5",
-      "source": "UOL",
-      "publishedAt": "2026-12-20T15:00:00.000Z",
-      "summary": "Netflix tem novo candidato ao Oscar com fórmula de Guerreiras do K-Pop UOL",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 4.7,
-      "relevance": 5
-    },
-    {
-      "title": "Economia: Tesouro divulga calendário de leilões para 2027",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWlVkWjR3M2JMM3hoS2J1N0pnanZ0SG5iRlR1N3M0ZkZITERyUVBaU1QwNk1BZTFxdjNOc2g3a3MySF85ZzdYcUpMeGtxZUplYlJYX3JzQllTMWI4N3Y0MFVmSUl3LVRaQ3ZUYU1HLUo3ZU41dkhsX3V1WmxydnlXc3J3ZFB1TUVVZlNqU1R3N2NLOEUyTTlzX2NpN2NuUWdm?oc=5",
-      "source": "Portal Terra da Luz",
-      "publishedAt": "2026-12-20T14:53:33.000Z",
-      "summary": "Economia: Tesouro divulga calendário de leilões para 2027 Portal Terra da Luz",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 4.68,
-      "relevance": 5
-    },
-    {
-      "title": "Stellantis busca tecnologia chinesa para reduzir custos e tentar recuperar a Maserati",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSmpyVHEzS1NxeFFnRWRybUN5ckZJRTd1YnktQVo3eXBwbDdfMUpvWXFwQXhDbkdQZEsxam9fanZzRHMtR3FjMjBtSjVWN2Jzb3ZBeFhrQjEySmtReXlYdXhmci04M0x1STVvSk9MUVZCMVltNloxVzFRRGNRcG5zd2dFRjVQalRFWDV6UEM4QnA4SXRacWFQSVVlRjRraUhFRVpEUWN3bEthS04xOEd2SFpxLXFHSkJEalg3cFA3RnoxVHUzSU5KWdIB3AFBVV95cUxOUmd4Ykx3aHZuLXFhUEp3UnE0MkdGNDh0aW1JVDNBeE81MllKX19BbjlzMVFNMUUzMzV1VFJPajNGS0VyM1B3eTdtMFBIT1pRakdJTXdjdHlnUGp5Q2t1clRpWkgtd0VCRUFvUmF6MTJ4cGpmODFTTHlaVmsyVThXR1FJRFZXWHNRMzVFbm1yR01WbjV3NWtJdC15ckVRRDM1VXdPRk1mU2NEVU5NcUlZNkh4Zi04TXJmYkItc2pMM25pcFhyeHpyeXZVUlZvY3JUbS1OcGRvOGlubnN3?oc=5",
-      "source": "Bloomberg Línea Brasil",
-      "publishedAt": "2026-12-20T14:43:36.000Z",
-      "summary": "Stellantis busca tecnologia chinesa para reduzir custos e tentar recuperar a Maserati Bloomberg Línea Brasil",
-      "image": null,
-      "topics": [
+        "cinema",
         "negocios"
       ],
       "score": 4.65,
+      "relevance": 5.2
+    },
+    {
+      "title": "CONTEÚDO PATROCINADO por Afya | Como formar médicos para os desafios da próxima década?⁣ ⁣ Avanços tecnológicos e mudanças no perfil da população exigem uma revisão do ensino da Medicina, com foco no raciocínio clínico e na segurança do",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84b19MME9BQllBc0p4dG1UVVg4SXZjeDNsWXJOTGU4WktIOXJXVmJwVUJVMHZVQUhhUmJibnBnNXk1UkNwdnJWbEF0VGlVb2YzaTRaeFV3?oc=5",
+      "source": "Instagram",
+      "publishedAt": "2026-12-20T19:01:11.000Z",
+      "summary": "CONTEÚDO PATROCINADO por Afya | Como formar médicos para os desafios da próxima década?⁣ ⁣ Avanços tecnológicos e mudanças no perfil da população exigem uma revisão do ensino da Medicina, com foco no raciocínio clínico e na segurança do Ins",
+      "image": null,
+      "topics": [
+        "medicina"
+      ],
+      "score": 4.64,
+      "relevance": 5
+    },
+    {
+      "title": "Pesquisa de preços pode gerar economia de mais de R$ 100 nas compras da ceia de Natal em Rio Branco",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcjB1RVBjeHZHQVV0bXQ4WG9xQTRCTE9tdUFlNDR5cm9HX1cyUGFpck1RMzJJX3UtSS05TlV2VFN2ZldQbXU3NzlXOGdOTG5QNjFQNlpWTFdXWDRLQ2YzSm1wM1R1ZlBlX1k5TnNRTFVWd2JSekdMbE1ZMHdVVHNyUjdrQ3lsdDhhQnQxa2RXREpNTmE2d3BDT281b0hIdnFiOW5PMVRla0s0RjA4MVNnRjJZYVJYV3kxMW1rRE1jWXlnNHpBQlJvVm95bVNSY0xqQmpabkZzLXowMmVWaG5FVA?oc=5",
+      "source": "A Gazeta do Acre",
+      "publishedAt": "2026-12-20T19:00:18.000Z",
+      "summary": "Pesquisa de preços pode gerar economia de mais de R$ 100 nas compras da ceia de Natal em Rio Branco A Gazeta do Acre",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 4.64,
+      "relevance": 5
+    },
+    {
+      "title": "Dan Da Dan | 3ª temporada em julho de 2027 e filme em 2028",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcVJfcS1qLWFSdEx5ODJXR2hLUUtERzFBLWdCR3JGRHFieG5jZWpQbnF5cXg4OHB6bGF4V2plV2J6RWxmTXhUclRwa3F4eU1Kb3JweFpCN1RDbGlXcUwzOG5Uekg2QW5hdXZHLUhkYXVGaWN4WlpMMS1nRTFjZEJ1Q0ZhZkg3MkFva0E?oc=5",
+      "source": "Cromossomo Nerd",
+      "publishedAt": "2026-12-20T18:59:38.000Z",
+      "summary": "Dan Da Dan | 3ª temporada em julho de 2027 e filme em 2028 Cromossomo Nerd",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 4.63,
+      "relevance": 5
+    },
+    {
+      "title": "Com novo 'Vingadores', Marvel detém as 5 maiores estreias da história do cinema",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSUF2bW42YktTcFprTGIwazc2N25nYWY5Zng2VkhiNFpOQ2FUclg5U3pmeERjWGx0d24teFZOOWtZS1dFTTV4MHREU0I3UWtLbGUtbFlUTmdPdFY3WG1SQ2VaNjU5eG1SbmNzUTNTb0VDTFBRN2h5Rk5DWUJjVU1TaXk2UXltZ0xhdUVHQ2wzT1MxSGdlVGZPWldyX1d4SkNGelluWUFWcE95V2lqQ2pmTWpJd9IBrgFBVV95cUxNN2JQZnhYdU1XRGNpbGdlTDVqM2JpUk1jaklxVjI4T0RrUU1NM05WUVdIUkRGcUF3a25EbFQySWdFUEswZFNmUF92MHpDeHlxbEppSTVVcklSZmo0elNycEtpc3JOcTZpU0FWVjA1ckN6d0lVdjhRSV9IektFVmt6eDEwUXBTaml4NGlGZnlQUHBtNHFieWJBVGQ3ZEw3NC05RDg3UmRXT3RlQ0hUaVE?oc=5",
+      "source": "TNH1",
+      "publishedAt": "2026-12-20T18:59:10.000Z",
+      "summary": "Com novo 'Vingadores', Marvel detém as 5 maiores estreias da história do cinema TNH1",
+      "image": null,
+      "topics": [
+        "historia",
+        "cinema"
+      ],
+      "score": 4.63,
+      "relevance": 5
+    },
+    {
+      "title": "'Vingadores: Doutor Destino' se torna segunda maior estreia global da história",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMDdKMk5sbVFENjNROEFYMk1PNTU3N2NDX0xyME5URzNfR01SX3AtNTJZa2pWYklQMkdCcGpDUFlkYjFXZ3NCZU0tS3JLY0VVd3JCemF0d21Za2RqdEdWU1NaTnlJMjdZbXFkSkplZ2MtZ2ozaklBMTZaYUx0OHI2aUJFNFJ6bDU4LTZFZzJDQmNCVnNGR1lxQU51aEhnZ1U?oc=5",
+      "source": "Exame",
+      "publishedAt": "2026-12-20T18:55:59.000Z",
+      "summary": "'Vingadores: Doutor Destino' se torna segunda maior estreia global da história Exame",
+      "image": null,
+      "topics": [
+        "historia",
+        "cinema"
+      ],
+      "score": 4.62,
       "relevance": 5
     }
   ],
   "byTopic": {
     "historia": [
+      {
+        "title": "Quem é a atriz que fez história com ‘Vingadores’ e ‘Duna’ em um fim de semana de US$ 1 bilhão; entenda",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRlpUZ19xLTNnWHB4TzFHajh4MVNNSkZ2WVEtdmd0MXV2ZTdsemJSQ25TeHpGak02VU9TbW9fdE9pdG94UW5teTBFd1VvNGNNcHZRMUVwNWNwMU5PSW1YWjV5cUNoeHBUZld3eFNIbjVPX3BLVkQwNXlmNXl1c1FmX2cwZFk4bHBaYlpxb2wzcG1nSGpNV3NqTEVRb2tOOVo0NjdsSjgxTXF5MW5VOXF3TDNtSXNtM05mQ3lZMGIzdkgtNEYweEpVVXNoMW44Ymd1TlJBdGZ3?oc=5",
+        "source": "Times Brasil | CNBC",
+        "publishedAt": "2026-12-20T20:45:00.000Z",
+        "summary": "Quem é a atriz que fez história com ‘Vingadores’ e ‘Duna’ em um fim de semana de US$ 1 bilhão; entenda Times Brasil | CNBC",
+        "image": null,
+        "topics": [
+          "historia"
+        ],
+        "score": 3.97,
+        "relevance": 4
+      },
+      {
+        "title": "Vídeo de subtenente da PM torrando farinha revela história de superação no TO",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSEc4RzhiZ2NKekpEaFNjNnRvcTZ0LTZRaGwtS2F2SmVWc0Zuc09hbEhwOERjSlFEVHQ3bWkwWWNodllxSExESnVnRnoteWw1QUdPUlhjbTdSVHVUckhmOXNKNXAtcHJQQW5qakhXOUx6OGFVS0VjU0R5SEhGek84WDR3QVlSZUlQa1A5dm5YMGYxclVOaHpJbUdWRjFHY3M0N2FFWXI3UFJyUFdZNGRDa0tVbVZkM1p1dl9vbHc5QkxEZVF6UnJiRTlGRkg?oc=5",
+        "source": "Jornal do Tocantins",
+        "publishedAt": "2026-12-20T20:17:00.000Z",
+        "summary": "Vídeo de subtenente da PM torrando farinha revela história de superação no TO Jornal do Tocantins",
+        "image": null,
+        "topics": [
+          "historia"
+        ],
+        "score": 3.9,
+        "relevance": 4
+      },
+      {
+        "title": "Torcida do Al-Nassr faz história: recorde inédito supera a Supercopa da França!",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZkJ4RjRZWE53M0lVakhrYVN1cXhXRkwyZkRJN01WVmFQbUdUVGJPSU9oQ3d3N1A3endhOFhkY2hkWG8zTUxTdDZQUnF0ak9GRWE3eERDcFZsWG44NkhEZ3VKNjlKbTBOSjZscjBTdmFuem9BODluZ1RlNFptVDM0NlBEcktpTm9LTkJaNzhNNG9fTlRLVTc1VGZLLVVDYUl2eHhQWTJ0TksyejdGYy1GZldaWG9abUlSUDZWckpoZldYalVnOGMxdzBlbVZRbkt3?oc=5",
+        "source": "Goal.com",
+        "publishedAt": "2026-12-20T20:15:23.000Z",
+        "summary": "Torcida do Al-Nassr faz história: recorde inédito supera a Supercopa da França! Goal.com",
+        "image": null,
+        "topics": [
+          "historia"
+        ],
+        "score": 3.89,
+        "relevance": 4
+      },
+      {
+        "title": "4 cientistas da história mais insanos que os vilões do cinema",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOemEzeGFVZzZ1Wk1KNG9DdjVDUU9Eel8zYVd5YUN2c3F4V21SMEk4Slk0b1ZGX1FfYW9TUU80c0NBYlBpYTdBeFZlY2haUXZHT3BvVXJBeHhuMEZuN1E3X0Q5eTFhVXBlZENNQXlRLXFFdkNNb1JBN00zOGREa0U3QlhKTkhGY2VCd21LTmswbGdkYVZaMFYybUpKZjBTOHd2dGR3ZmtnSEI0X05BUEJ2XzVuTEdpbkZaR2lBT2ExMkhYZw?oc=5",
+        "source": "Aventuras na História",
+        "publishedAt": "2026-12-20T20:00:38.000Z",
+        "summary": "4 cientistas da história mais insanos que os vilões do cinema Aventuras na História",
+        "image": null,
+        "topics": [
+          "historia",
+          "cinema"
+        ],
+        "score": 3.86,
+        "relevance": 4
+      },
       {
         "title": "Arqueólogos revelam segredos de catedral medieval gigante no Sudão",
         "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcEFDVGxhbkVOSEhleFZlWUVZbGZKM08zOUp2TUFzbXk0M25CeVhDVUZaZUdmR0ZqSjIzcWl3VmsyU2UxTUpBc2VLcTFzc2xDelJpdmpDUTdOSDhIYmxRbFllVUhNS3dIRkF3X2JHUXVXS3dKN1F5WExTNVY4Q0NmeWE1RTk2emUwQ3FiM0t5d0lfSm5tU083TmxMS1hIM29iQkZnQkI5eTN6eS00WHYyWXFSY1FMQ0NJbVhoVTZkc2dHaFBxaENr?oc=5",
@@ -678,76 +737,38 @@
         "topics": [
           "historia"
         ],
-        "score": 4.52,
+        "score": 3.83,
         "relevance": 5.4
       },
       {
-        "title": "Maracanã terá museu imersivo sobre a história do futebol e do estádio",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdE5aYk0zd3lIVU9xLUJOcnhvMEd4TXE5VmdsU1pDVjdpSnFkdHJ5dUZ1bTlqTG1QejRCaHB1dHFlTHBLWVdMVXdldndxZktBNzRrV2RjTUg0d1pVQTl2NWd6TnRfaF80dDNyRG9ZU0R1LUNodjIzTGZaSzBmdkdQcThPeXJHbVF6MC1tdnNqSnFwLWcyTjBralUxQjM0b09xZXNLbVpWYjRYUQ?oc=5",
-        "source": "Rádio Itatiaia",
-        "publishedAt": "2026-12-20T11:37:37.000Z",
-        "summary": "Maracanã terá museu imersivo sobre a história do futebol e do estádio Rádio Itatiaia",
+        "title": "A história da invenção do basquete há 135 anos",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLVZBUVZIbFhLRlZsSlp4MlNpLTlLTV8ySGxxcjVpUXMyV0FjSTlCMWhqODc0dTRnTlUtMklYZE9QRDNfckx3b1g3aFdQS3RBOVlFUFZ3NXhzMmcwMm5VMlUwQjZHeDhJUzVTU25pVFlhZ3M5UG9zSFRUbUk2Y3Q5eTJqdGV3UVZGcDlJbDJIbVpvRVczT1gtSzQ1U1FxMThrRUZZcVRhRy1FOHdyT3c?oc=5",
+        "source": "Aventuras na História",
+        "publishedAt": "2026-12-20T19:00:48.000Z",
+        "summary": "A história da invenção do basquete há 135 anos Aventuras na História",
         "image": null,
         "topics": [
           "historia"
         ],
-        "score": 4.13,
-        "relevance": 5
-      },
-      {
-        "title": "Conheça seis lugares imperdíveis em Oeiras e descubra história, arquitetura e tradições da primeira capital do Piauí",
-        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTlk0RTA1ZjR6VG9RU2ZkZmV5TXJSMTh0WDl3MXpjNW5kUnFTSGhKa0J5N0JZMnE1YjRHakREVVVRUTc4ODd6OUFiNjlZd2NsbEhET3BuRzBUNHk3NWs3RV9DNmozRTJOZGY0UldONnZKMThFMFVBMGV3QzNvZDlmMU53bG9aWVNqeTZKd2s5RDJtdDdncnJxbXprRFkxVGVrNFkwbkdhcWVJZGl3WUExZ0hUTVFKZ2E1bjVDUWlpemlpVE5td0xzdktVRlNqYlVJY09HeWR3LTlYYjd3Q3lOSFpRcmR1MjE0Zm95dzJB?oc=5",
-        "source": "FlorianoNews",
-        "publishedAt": "2026-12-20T16:18:00.000Z",
-        "summary": "Conheça seis lugares imperdíveis em Oeiras e descubra história, arquitetura e tradições da primeira capital do Piauí FlorianoNews",
-        "image": null,
-        "topics": [
-          "historia"
-        ],
-        "score": 3.95,
-        "relevance": 4
-      },
-      {
-        "title": "Sebrae atinge maior índice de reconhecimento da história no Brasil",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU0trM1R0UC1SRXZrTnRvNllMT3oxN21tOGxaYTdoZjZqRmo4ZnZRczA4ckVqZkpqMEktS0w3NGdONXdudXkzUldkNmRIeVUwRlEwcWFWZTIwSmlwSWFJN1BOYVh4UmhlaDVsVUhIUG9jQ2ttWDlPdGdqQkxMX1lwN3BnVTVmMUdPNnRlMlVOYUR4cTc3bGJrenB6aFVRY0U?oc=5",
-        "source": "THMais",
-        "publishedAt": "2026-12-20T15:46:41.000Z",
-        "summary": "Sebrae atinge maior índice de reconhecimento da história no Brasil THMais",
-        "image": null,
-        "topics": [
-          "historia"
-        ],
-        "score": 3.87,
-        "relevance": 4
-      },
-      {
-        "title": "HOSHiN ENGi Re:surrection ganha trailer de história e revela o chefe King Dragon",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTzZSVjBYZnY1NkFXNy1wY0E4aWFrdGppU2RwNHQzTWxmX2ItMHNFclMtdXYtUnFoY1pIRC1uQmE1OExqbjdxWVg3Z2pjSm8teS1vNmkzbUtoMkVQb0gwekFVUnV6Y2NnazNDY016YWlUUTQ5NGEwRHpTTnJXT2tWc1NkbEEyWjRjM0dRUzVITVBqNE8xUmpMZzRXbnB5bXBLRlB0QnV5Zjl4YWFrLVE?oc=5",
-        "source": "Universo Nintendo",
-        "publishedAt": "2026-12-20T15:38:30.000Z",
-        "summary": "HOSHiN ENGi Re:surrection ganha trailer de história e revela o chefe King Dragon Universo Nintendo",
-        "image": null,
-        "topics": [
-          "historia"
-        ],
-        "score": 3.85,
-        "relevance": 4
-      },
-      {
-        "title": "Arqueólogos investigavam cozinha de Pompeia quando descobriram duas fossas com 220 litros de resíduos de esgoto preservados há quase 2 mil anos",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTVp5Q3FkSWMtSEFyU1ZhalkwVjRvMUxybmhqRW1kbXY3c0h4bXpwbUEzdUh4SUhmSHlyV0c0VHZqMjdQV0pJM25HVGowWGhGeDBtV3lRNDBfemV4ajBhM19Ia0g2MXZqYTg2UHJ5cW9GTDJveU1ubVRsaGNOT2VvSVBzQ2htQXV2WGNQS29nMElKWmNHWkFWTnpUblpsSEN6TG5IWmgzdXl6UDlibmZhTVJrMkd0VUdaQWJmbXdzLWtyZmRmOGxROFl0bmh3bmZ2YXg5TUQ4YlF4MWdfdkZN?oc=5",
-        "source": "Diário do Litoral",
-        "publishedAt": "2026-12-20T15:32:00.000Z",
-        "summary": "Arqueólogos investigavam cozinha de Pompeia quando descobriram duas fossas com 220 litros de resíduos de esgoto preservados há quase 2 mil anos Diário do Litoral",
-        "image": null,
-        "topics": [
-          "historia"
-        ],
-        "score": 3.84,
+        "score": 3.71,
         "relevance": 4
       }
     ],
     "geopolitica": [
+      {
+        "title": "Senado dos EUA aprova mais restrições à exportação de chips após escândalo da Nvidia",
+        "link": "https://g1.globo.com/mundo/noticia/2026/12/20/eua-restricoes-exportacao-chips.ghtml",
+        "source": "G1",
+        "publishedAt": "2026-12-20T19:09:31.000Z",
+        "summary": "O logotipo da Nvidia é exibido em um painel durante a conferência Nvidia. Mark Schiefelbein / AP O Senado dos Estados Unidos aprovou neste domingo (20) três projetos de lei para reforçar o controle das exportações de chips após o escândalo ",
+        "image": "https://s2-g1.glbimg.com/A0o_oHWYVEySBctf3GTLNeHAVRE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/H/cPA3cyQqyPX4ekaB1VGg/ap26336635089840.jpg",
+        "topics": [
+          "negocios",
+          "geopolitica"
+        ],
+        "score": 5.97,
+        "relevance": 6.4
+      },
       {
         "title": "A estratégia de pressão máxima de Trump contra Cuba (e por que é diferente do que fez com a Venezuela)",
         "link": "https://g1.globo.com/mundo/noticia/2026/12/20/a-estrategia-de-pressao-maxima-de-trump-contra-cuba-e-por-que-e-diferente-do-que-fez-com-a-venezuela.ghtml",
@@ -759,13 +780,26 @@
           "geopolitica",
           "negocios"
         ],
-        "score": 6.95,
+        "score": 5.87,
         "relevance": 8.8
+      },
+      {
+        "title": "Cuba promete resistência em caso de invasão dos EUA",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaUQ2LW5JMHF2Vmx2LVlPU2ZTM21kZWF2YzVzbmRiNFFmck9NZjlaX1ZhQ2tXeDQ5WVFfRldmR0dXaFg0R1JBc1B3ZWRId3Z5eERCMlVVNmtCS3BPb011elVBcnNuNUhDaWRyaHFrbkJzNGZMcEQ1SVJ1VDl3aUg1SzlmZWRBeWJZUXQwN3hGMENvakpGcC1OdFF4TzEzMVBzWmhwS0ZYeWo?oc=5",
+        "source": "Portal Terra da Luz",
+        "publishedAt": "2026-12-20T14:24:42.000Z",
+        "summary": "Cuba promete resistência em caso de invasão dos EUA Portal Terra da Luz",
+        "image": "https://s2-g1.glbimg.com/Naj5hvT0Wctiesn9h6YH-2eJWM8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/5/fMdEmDSPGDwetbmsBQqQ/2026-03-13t090033z-1380595140-rc2d2jafqprm-rtrmadp-3-usa-cuba.jpg",
+        "topics": [
+          "geopolitica"
+        ],
+        "score": 5.59,
+        "relevance": 7.2
       },
       {
         "title": "'Não gosto de lambeção', diz Lula ao explicar por que não se levantou para Trump",
         "link": "https://g1.globo.com/politica/noticia/2026/12/20/lula-diz-que-nao-tem-nada-contra-trump-mas-critica-lambecao-entre-presidentes.ghtml",
-        "source": "G1",
+        "source": "G1 Mundo",
         "publishedAt": "2026-12-20T14:48:38.000Z",
         "summary": "O presidente Luiz Inácio Lula da Silva (PT) afirmou neste domingo (20) que não tem nada contra o presidente dos Estados Unidos, Donald Trump, mas criticou o que chamou de \"lambeção\" entre chefes de Estado. Durante uma transmissão ao vivo co",
         "image": "https://s2-g1.glbimg.com/Pvi8uYld2FDKo61-lvWI83S9roo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/b/diyRwHRaGDp9OzXleeRQ/2026-12-15t235519z-216226588-rc2n8payb77l-rtrmadp-3-g20-summit.jpg",
@@ -773,8 +807,22 @@
           "geopolitica",
           "negocios"
         ],
-        "score": 6.53,
+        "score": 5.52,
         "relevance": 7
+      },
+      {
+        "title": "Quem ganha mais com a 'diplomacia dos pandas', a China ou os animais?",
+        "link": "https://g1.globo.com/mundo/noticia/2026/12/20/quem-ganha-mais-com-a-diplomacia-dos-pandas-a-china-ou-os-animais.ghtml",
+        "source": "G1",
+        "publishedAt": "2026-12-20T16:46:31.000Z",
+        "summary": "Pandas gêmeos dão adeus a zoológico na França Tom Nicholson / Reuters Yuandudu e Huanlili, as duas pandas gêmeas nascidas em cativeiro no zoológico de Beauval, na França, em 2021, embarcaram na quinta-feira (17) rumo à China. Os zoológicos ",
+        "image": "https://s2-g1.glbimg.com/0s45uIY8lYPyJMxYHN6ELVpWGco=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/Q/NlKUroSnutVayeBznung/2026-12-12t133225z-476607494-rc2b6pagfqje-rtrmadp-3-france-china-pandas.jpg",
+        "topics": [
+          "geopolitica",
+          "negocios"
+        ],
+        "score": 5.28,
+        "relevance": 6.2
       },
       {
         "title": "As adolescentes vulneráveis recrutadas pela Rússia para envenenar soldados na Ucrânia",
@@ -787,51 +835,24 @@
           "geopolitica",
           "negocios"
         ],
-        "score": 5.93,
+        "score": 5.01,
         "relevance": 7.4
-      },
-      {
-        "title": "Ucrânia ataca ponte da Crimeia de novo, diz autoridade russa",
-        "link": "https://g1.globo.com/mundo/noticia/2026/12/20/ucrania-ataca-ponte-da-crimeia-de-novo-diz-autoridade-russa.ghtml",
-        "source": "G1",
-        "publishedAt": "2026-12-20T13:50:40.000Z",
-        "summary": "Imagem de satélite feita em 16 de novembro de 2026 mostra dois pontos de impacto na Ponte de Kerch após um ataque ucraniano. A estrutura liga a Rússia à Crimeia, anexada ilegalmente por Moscou em 2014. A imagem foi registrada um dia antes d",
-        "image": "https://s2-g1.glbimg.com/mcYGL5tKBxC0I1hNPiqlJpxl2JM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/f/SggN5PQo6YtuB0htxU9g/ap26322577348394.jpg",
-        "topics": [
-          "geopolitica"
-        ],
-        "score": 5.75,
-        "relevance": 6.4
-      },
-      {
-        "title": "Confrontos durante protesto contra novo governo de Israel deixam 29 policiais feridos",
-        "link": "https://g1.globo.com/mundo/noticia/2026/12/20/confrontos-durante-protesto-contra-novo-governo-de-israel-deixam-policiais-feridos.ghtml",
-        "source": "G1 Mundo",
-        "publishedAt": "2026-12-20T10:39:31.000Z",
-        "summary": "Confrontos durante protesto contra novo governo de Israel deixam 29 policiais feridos Confrontos com manifestantes apoiadores do ex-primeiro-ministro Benjamin Netanyahu deixaram 29 policiais feridos em Tel Aviv, neste sábado (19). O grupo p",
-        "image": "https://s2-g1.glbimg.com/8ldoia6bdRS1BMcbEl1FvQzElio=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/i/pL5aepR2KlrPNa2QTV0A/ap26353845353577.jpg",
-        "topics": [
-          "geopolitica"
-        ],
-        "score": 4.77,
-        "relevance": 6
-      },
-      {
-        "title": "Inteligência dos EUA aponta Rússia como responsável por explosões em fábrica na Sérvia, diz NYT",
-        "link": "https://g1.globo.com/mundo/noticia/2026/12/19/inteligencia-dos-eua-aponta-russia-como-responsavel-por-explosoes-em-fabrica-na-servia-diz-nyt.ghtml",
-        "source": "G1 Mundo",
-        "publishedAt": "2026-12-19T19:00:26.000Z",
-        "summary": "Imagem aérea mostra escombros no local da explosão de uma fábrica estatal de explosivos em Baric, nos subúrbios de Belgrado, na Sérvia, em 14 de dezembro de 2026. REUTERS/Marko Djurica O \"The New York Times\" noticiou neste sábado (19) que o",
-        "image": "https://s2-g1.glbimg.com/C4-HD__o18jxuWtaZz06uvCNlW0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/5/m8F849QOSib33cg4eS6Q/2026-12-14t104520z-747837013-rc2m7pa9085t-rtrmadp-3-serbia-blast-1-.jpg",
-        "topics": [
-          "geopolitica",
-          "negocios"
-        ],
-        "score": 4.61,
-        "relevance": 10.6
       }
     ],
     "negocios": [
+      {
+        "title": "Juros alto nos EUA ameaça empresas de inteligência artificial",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZkZQb21DT0ZfRGlZalBTSlY2X3pPT25OS05QVi1VbFNiTzZIRUhRcWh3SDFuQ3ZXTVZ6YlktS3A2YkJyLTBwNXFySm9kbDhtNzI3Ml9HR1MtbjRZZEVtSUZGVy1wdUFRYVp2c2szTkNHZl92UWRKOGJKMHNQdktHRVVSRF9ZR2RvYjY2RGhVd19acUtNbVJaQ2UxeDVrZ0Zhd1ZHNnlBTEpTZkNXM3puc0ZLRi1jWk9oM2x6ZA?oc=5",
+        "source": "CNN Brasil",
+        "publishedAt": "2026-12-20T18:20:07.000Z",
+        "summary": "Juros alto nos EUA ameaça empresas de inteligência artificial CNN Brasil",
+        "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEMB821Z-BASEIMAGE.jpg?w=200",
+        "topics": [
+          "negocios"
+        ],
+        "score": 7.23,
+        "relevance": 8
+      },
       {
         "title": "LCI, LCA e outros perdem isenção de Imposto de Renda em 2027; veja o que muda nos investimentos",
         "link": "https://g1.globo.com/economia/noticia/2026/12/20/lci-lca-e-outros-perdem-isencao-de-imposto-de-renda-em-2027-veja-o-que-muda-nos-investimentos.ghtml",
@@ -842,7 +863,7 @@
         "topics": [
           "negocios"
         ],
-        "score": 7.75,
+        "score": 6.56,
         "relevance": 10.8
       },
       {
@@ -857,7 +878,7 @@
           "geopolitica",
           "medicina"
         ],
-        "score": 7.04,
+        "score": 5.96,
         "relevance": 10.6
       },
       {
@@ -870,7 +891,7 @@
         "topics": [
           "negocios"
         ],
-        "score": 6.95,
+        "score": 5.88,
         "relevance": 7
       },
       {
@@ -883,37 +904,50 @@
         "topics": [
           "negocios"
         ],
-        "score": 6.74,
+        "score": 5.7,
         "relevance": 7
       },
       {
-        "title": "Lula critica empresários que tentaram adiar escala 5x2 no STF: 'Tentaram atrapalhar'",
-        "link": "https://g1.globo.com/politica/noticia/2026/12/20/lula-critica-empresarios-que-recorreram-ao-stf-contra-inicio-da-escala-5x2-tentaram-atrapalhar.ghtml",
-        "source": "G1",
-        "publishedAt": "2026-12-20T14:09:26.000Z",
-        "summary": "Lula participa de live com Janones Reprodução/Youtube O presidente Luiz Inácio Lula da Silva (PT) criticou neste domingo (20) a iniciativa de entidades empresariais que recorreram ao Supremo Tribunal Federal (STF) para tentar adiar o início",
-        "image": "https://s2-g1.glbimg.com/ZsTIFDnw0im1wvyRKGu1IKoWuXg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/m/kpv80XQDKq1bxPtmZUOw/whatsapp-image-2026-12-12-at-11.38.04.jpeg",
-        "topics": [
-          "negocios"
-        ],
-        "score": 6.55,
-        "relevance": 7.2
-      },
-      {
-        "title": "Petróleo volta aos US$ 90, Selic segue elevada e Banco Central acende alerta para 2027",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTldXcEVDbUZXS05wbGhGU2JJaDAtaUxBYU9URkRtZHVqUkptLTJhY0oxcGJHXy1YMDlyVC1KMDJMWlhUUVVtZ2hlQml0cWFkVDVrZm9NT1VROEEzZ21PVnIwaWZZMFFMNzZvTWJpY3paMzBMeEpGU19MNUY0cEN3bEVkcWxqZE41emxPMjFLdlNqM3E0SmREY0hORExwaDdxZmJENndrZkNvT1Q4VExr?oc=5",
-        "source": "O Petróleo",
-        "publishedAt": "2026-12-20T14:31:49.000Z",
-        "summary": "Petróleo volta aos US$ 90, Selic segue elevada e Banco Central acende alerta para 2027 O Petróleo",
+        "title": "Tendências 21/dez/2026 | das principais ações da Bolsa",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM1psNnNCVXRyS3VkRmkxOWxLcmJTejRkaXZVX0VMTU9vWVNxYW1oQ1NjZk1GOUU1VE1EcFFBMmFnNk9IOUY1WF9VNE82SFd1QkNSSFNScEQ1eEN0bkhBOC1sMWVnS3p2WUlhT28xdHpuTG5vTVlGX2tURHV4UXQ4MkFqMzJPSmtWbkpnbEdBcjkxUnFpcVFyN3ZoMVZBOGlXVGxwM1FxaW4wbmJIN0E?oc=5",
+        "source": "XP Investimentos",
+        "publishedAt": "2026-12-20T16:24:16.000Z",
+        "summary": "Tendências 21/dez/2026 | das principais ações da Bolsa XP Investimentos",
         "image": null,
         "topics": [
           "negocios"
         ],
-        "score": 6.46,
-        "relevance": 7
+        "score": 5.37,
+        "relevance": 6.4
       }
     ],
     "filosofia": [
+      {
+        "title": "Alfred North Whitehead, filósofo e matemático britânico: \"A filosofia começa no assombro. E, no fim, quando o pensamento filosófico fez o melhor que podia, o assombro permanece\"",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUzg2c2N1M25sNERrVjRCMjZUcXBxdklmTnh4UGVNczV4VEg0amt6RHkwNVN4MTVBbXpvTG8xLXU2UkZobDNYVDJVQ19NY2dOUXVKTkYwYmMwWDNMT0hVN29xUGtGTVlJcE01ZHpNd1RZZkl6ZFpfT2JSUWRwQjRSaFJSYl9Ya19FUTZYN0xlZlZCT21VNE9ZMTdTeWh3VC1IQlhmLURFWFBESm1nZlc3c1l2elBiWGs?oc=5",
+        "source": "Correio Braziliense",
+        "publishedAt": "2026-12-20T20:25:00.000Z",
+        "summary": "Alfred North Whitehead, filósofo e matemático britânico: \"A filosofia começa no assombro. E, no fim, quando o pensamento filosófico fez o melhor que podia, o assombro permanece\" Correio Braziliense",
+        "image": null,
+        "topics": [
+          "filosofia"
+        ],
+        "score": 6.85,
+        "relevance": 7
+      },
+      {
+        "title": "Dos clássicos ao feed, a filosofia ganha espaço nas redes",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNU4xVjJpYlM0blB3RVl0SWVnRlFxb1p0Zm9oX3UxZXo5ZmJfWE1pRGROTUV3WkNCenFTWmxJWlZyYW5ra3NXSEJNS2lieFlLaHRSdUFpUWNVbUpOckdWdlNyX0JRSG13Z29weC1xdlpfUmtobVo4RVhHeDZmTlRLSUJSbHotV1Y1MWxfS29IM1VmVktvcEtwMU1PVmVsWGdYME9Id1VtMkpKcFJW?oc=5",
+        "source": "Jornal Minuano",
+        "publishedAt": "2026-12-20T17:40:00.000Z",
+        "summary": "Dos clássicos ao feed, a filosofia ganha espaço nas redes Jornal Minuano",
+        "image": null,
+        "topics": [
+          "filosofia"
+        ],
+        "score": 3.52,
+        "relevance": 4
+      },
       {
         "title": "Da reflexão à autoria: estudantes de Camaçari lançam livro sobre filosofia e autoconhecimento",
         "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWnJtVDRKRXpta25fNzRWZjJhcDVGOWpCTDdxemdDNzFtQmFuVFNJNWxPcnkzZ0JXY2NGT09MUFM4NFpBZ3hnS19fcXBjMjBTSC0ybC1QRXRyV1FmQjhLdlZiSU83MGJlYXVnOUNYbkFGVDQzbU5jVmVFWjZlV0Z5M0lQZFlNbnk0SFlDaUtWdUFoQmlLY3lDUmRweUgyUFNEeEtUS29ySGNhUmN6Q2NSUWRWMWtCVmczZ3NzVXVnYnZJZC1IT3d1U1FELURZSFhYaEVibC0tdkhxUQ?oc=5",
@@ -924,7 +958,7 @@
         "topics": [
           "filosofia"
         ],
-        "score": 3.62,
+        "score": 3.06,
         "relevance": 4
       },
       {
@@ -937,8 +971,21 @@
         "topics": [
           "filosofia"
         ],
-        "score": 3.53,
+        "score": 2.99,
         "relevance": 4
+      },
+      {
+        "title": "As duas bolas de bilhar que David Hume usou em 1748 para mostrar que nunca vemos de fato a causa de nada",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd0NnX2hTbW9aUEJ4Y3Zlc29ycE5FNXRjUktwcm15bUI5RVRMN2JJWFhFREtDVVFhdzg2bUwwdTAxZi12emtKWWVDVHRWQnVXbE54aGl1QS1jbEJGbWdLRFdBN0JhR3o0NVB0NVFYSDBNVnJVTkpMS2U0MUx6NjJFSXpiVE0ycS1RUU9sNURHTGY1bzF6Ujc2VA?oc=5",
+        "source": "Correio Braziliense",
+        "publishedAt": "2026-12-20T20:20:00.000Z",
+        "summary": "As duas bolas de bilhar que David Hume usou em 1748 para mostrar que nunca vemos de fato a causa de nada Correio Braziliense",
+        "image": null,
+        "topics": [
+          "filosofia"
+        ],
+        "score": 2.93,
+        "relevance": 3
       },
       {
         "title": "Frase do dia da Filosofia: 'Você pode ter tudo o que desejou e continuar infeliz porque nunca aprendeu a desejar menos' - reflexão inspirada em Epicuro",
@@ -950,131 +997,104 @@
         "topics": [
           "filosofia"
         ],
-        "score": 2.43,
+        "score": 2.05,
         "relevance": 4
-      },
-      {
-        "title": "Linguagem, Filosofia e Tecnologia",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5UUxwNEdnM3A4UmJtcVZXYWdQOXNiQXB4ZTZjdTRjTzNJeW5yd3NSRVJDUDBhajU1dDU0bno5aUFsbzJaZVJ4R3pCRkF5MXRfUzNidzFSZ296NV9TN200TGcwaUJMQ185aENaZ012Qy1BcDJNbWJxN2VnQzFCQms?oc=5",
-        "source": "H2FOZ",
-        "publishedAt": "2026-12-19T13:02:00.000Z",
-        "summary": "Linguagem, Filosofia e Tecnologia H2FOZ",
-        "image": null,
-        "topics": [
-          "filosofia",
-          "negocios"
-        ],
-        "score": 1.38,
-        "relevance": 4
-      },
-      {
-        "title": "Capes aprova oferta de Licenciatura em Filosofia pela UFGD para professores da rede estadual de MS",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbDFNODFFdUFkVGJhZmFiRklIdTNmVUhzWjJQTS1ZQUhyRVFOSlZES1F6ZDAzTDBCbDFEWVcxVFlSeHhnT2tuRzB0bk0waGtUbFJNODg4Smo1WENMeEVBS1ZyamM0V0g1RUpnTmt1UXMtTS1nUkZPLVUzT2loUHVLRXgxczlELXBIX3BVWFJZbEFWR1lSaE5wRmhOenVnQXlTNkk3SjhCcTBPRnZpYVBfSnFUMU95WmJDdmtlT183MG0tcEozc1N3?oc=5",
-        "source": "Enfoque MS",
-        "publishedAt": "2026-12-19T13:01:10.000Z",
-        "summary": "Capes aprova oferta de Licenciatura em Filosofia pela UFGD para professores da rede estadual de MS Enfoque MS",
-        "image": null,
-        "topics": [
-          "filosofia"
-        ],
-        "score": 1.38,
-        "relevance": 4
-      },
-      {
-        "title": "Como escolher o espumante para o Natal e o Réveillon",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZWZRTVFxdkdTT2c4MVlFbGp3TngxQU9MbWFuNkdnZkpReUJKSDUyY0U1eWxmaVpxY3JvTEVzZzFQODYySkc2d3Nia0hsMzA4WnZPVEpXaGMxRmlkWWc4Q2FRNEU3eXBYc2pxcFlPTjJ4UEg5M0t1cW1ZbUFOT0plamVnU05LTWZNUG84NmxnS1U1WEcwYzVQY0g1WVZHNThpZ0E1MVJiUG1JQ3c4MDBraFd1WkdLa2VuNDZobjczUdIBxAFBVV95cUxPdDRSUklpQUFyQkwyVmhqckh3SDdJV0VUbmo5UXk1eWFMNERrZEdSVTJJXzBJMXpKT2laMndOekJsZndkVVVjdXJkMkZMT2ZVcGtmUmRScWNqNFQ5T0I4U2gzRUpqZy1GTVpTUUdxcXlwMkdid2ZncGEtT0t1b1k3ZkhXWHlJdmRRMU9YalEtTXZJZVFfMVd0VW1RUGhDU045cHJZTnB3bF9mcXBsWXdndHpUOXY0Q2hjeVF6OU5oM1BjRE9x?oc=5",
-        "source": "Estadão",
-        "publishedAt": "2026-12-19T14:00:00.000Z",
-        "summary": "Como escolher o espumante para o Natal e o Réveillon Estadão",
-        "image": null,
-        "topics": [
-          "filosofia"
-        ],
-        "score": 1.08,
-        "relevance": 3
       }
     ],
     "cinema": [
       {
+        "title": "Cliff Booth estreia na Netflix em 23 de dezembro após passagem pelos cinemas",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVh3a3BZYVgyMkJrOUN1ZC1HY3prWjlNc3paZEJUb2dTZTJmbHB2S3praG5SMXotNGRYdXZRTHl6V3RmQzVtN1l5MHBXdE15cjlyNkFqemFOd0JQLU05b05hdUZ2WkVJWWwwWVFSRzEybmNOc3VMWFdoRWppazhCLW5nNmNCMmxzdHYxenJncHNOdlBpQWQyLW1HVGR1ZERjZ2VoVHRSWnFQN1AxNVdCalg4TUhnZVB0?oc=5",
+        "source": "Critical Hits",
+        "publishedAt": "2026-12-20T20:08:51.000Z",
+        "summary": "Cliff Booth estreia na Netflix em 23 de dezembro após passagem pelos cinemas Critical Hits",
+        "image": null,
+        "topics": [
+          "cinema"
+        ],
+        "score": 5.81,
+        "relevance": 6
+      },
+      {
+        "title": "Disputa de filmes do “Dunesday” bate recorde em Hollywood",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTFlHeW1OdHpYeUN1eWctRG41Vy05LURsb3I2ZURtQmNaN3czZFhXXzFQaFRqQ0hRRFpxbUh2WDVoazh6MUNwWkxsQk5OU051djZMR0s1amVMa1dHTTc1S1FwZm5Rd2R6QTVBM3NmWG4zRC02T1BiUWtGWDJfQUlkRFZCM0YzMDZRTVYtbzExZmR5ZGMwZk5ObtIBngFBVV95cUxPbC1ka2FWaE1tSG1yeTNET2luZzJUQWhwNV96ZFhnd0h5X1gzZnM3b2w1VjQ1dVFKVzdGRnFnb2dYLUYxX3lFeUI5TXdzUFlyeC1aNzl5SEh1eXgyUFdZMUltdkpvYXhFbnA3WHNKb3l1NThZcExfYTVIUUxwSC01MThrQXlIa1lVM1BMOEM4R1JiS3hzYVV5cGJoRUxQZw?oc=5",
+        "source": "InfoMoney",
+        "publishedAt": "2026-12-20T19:51:00.000Z",
+        "summary": "Disputa de filmes do “Dunesday” bate recorde em Hollywood InfoMoney",
+        "image": null,
+        "topics": [
+          "cinema"
+        ],
+        "score": 5.75,
+        "relevance": 6
+      },
+      {
         "title": "Tom Tamborim: minissérie baiana de animação estreia hoje",
         "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbktYelh3Z1ZHVUJNdU9YOUM0UkZISnUxb1B6cUxPbl9FOXJFcmdwNjlRRzh1X0FHTUIwaHR0X1JQM2JJVEdsUWtzczU1VWxudHNfZDVTMlZfaWgydC11YUlvUkF4NEFIQnVZXzF5MTdfek1xSy1kRWM0b1FwalNYV3dMSElGV3NEWGhF?oc=5",
         "source": "Portal Soteropreta",
-        "publishedAt": "2026-12-20T16:10:42.000Z",
+        "publishedAt": "2026-12-20T16:10:22.000Z",
         "summary": "Tom Tamborim: minissérie baiana de animação estreia hoje Portal Soteropreta",
         "image": null,
         "topics": [
           "cinema"
         ],
-        "score": 5.9,
+        "score": 4.99,
         "relevance": 6
       },
       {
-        "title": "Série nomeada aos Emmys com o português António Maria estreia esta semana na Netflix",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY3htaVVhUEYtQkZsR1FLYlBfV2xwaUcwU2ZBcE95aEV4ekRLLVlxYWZ4TnRyZnpOVG5sZzMySXgyZTZ4UVdkd3BhckhickJXRnRNU0VBcmN6eUpZZWQwTnVUN01OS25CcnVvR25UcEFTdUVDa3dBWGxENS1mbmNiRlFsQmtkOWQ4UTAtc2ZoNGo1OFRSekdheGhKd3JiZGZMZGJrMnY3SnF6SFdKVEYxOUVINkFrTzJNTHc?oc=5",
-        "source": "Magazine.HD",
-        "publishedAt": "2026-12-20T12:00:29.000Z",
-        "summary": "Série nomeada aos Emmys com o português António Maria estreia esta semana na Netflix Magazine.HD",
+        "title": "Novo filme de Haikyū ganha trailer e data de estreia no Japão",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOHpkNm1VMUpqSlBhV0hCN1V2aWphdThKSTRQVFF4RzIyanBJQ1FuQl9UYzVtRHpXWEdNNkpsdEs4Z0htSkhzeWhVaTJtblJJbHFGNllzT0p5dzZiZk53RlV4aVFRX3d1LTVaTk0wb0Y3STAxT3VUeW9rVGxfMDNkMHBTYVB1MWEtZDB6Yk14V3gxM2pmMTYyeGd2MEluLWRFZ2ozRDFzdnFHZFU?oc=5",
+        "source": "Alternativa Nerd",
+        "publishedAt": "2026-12-20T20:50:59.000Z",
+        "summary": "Novo filme de Haikyū ganha trailer e data de estreia no Japão Alternativa Nerd",
         "image": null,
         "topics": [
           "cinema"
         ],
-        "score": 5.03,
-        "relevance": 6
-      },
-      {
-        "title": "Filme brasileiro “Feito Pipa” fica fora da pré-lista do Oscar 2027",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQakJ0Ym1JTDZFbnRjakFPNW9sRWQwTjRINUtjQmNJZlkwN0F2THpBd2JwRExGdzVNU0c3bmZNWlF4MUE0d09VNEhoYksxNWRsLWhlMXlzQklZT2ZReTMteHhDWmNRSlVNcldBNTl0X1B4dkNkMlNzRC1hb2dSWElRM241X3VXdi03ek9kSW9jTnFkYy0zTk9Iag?oc=5",
-        "source": "Clube Notícia",
-        "publishedAt": "2026-12-20T16:00:19.000Z",
-        "summary": "Filme brasileiro “Feito Pipa” fica fora da pré-lista do Oscar 2027 Clube Notícia",
-        "image": null,
-        "topics": [
-          "cinema"
-        ],
-        "score": 4.88,
+        "score": 4.98,
         "relevance": 5
       },
       {
-        "title": "DAN DA DAN temporada 3 estreia em julho de 2027 — e o primeiro filme chega em 2028",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94RVFiWlNER2ZuNmRLQVpCZG5ldDFpWHRmQUg4M2FRVHZFb3ZlR29oamI3MlYwVmhibHNQWmZtcDVkNEdyVzcyVzJqb1d0b2R2V2kyNVRXcklNRl90dmRhSHI2OHZGdXd1YWg2WG13dF9KMnpIaTRrcEpGZGc?oc=5",
-        "source": "Future Behind",
-        "publishedAt": "2026-12-20T15:09:44.000Z",
-        "summary": "DAN DA DAN temporada 3 estreia em julho de 2027 — e o primeiro filme chega em 2028 Future Behind",
+        "title": "Com a Bond girl de GoldenEye, série deixou Black Mirror em segundo lugar na Netflix sueca",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RQno2ZlQzZ2RENnpaZ1NHeThIVkNUT2dieENJNWk3TV9GTW0xaGZGTkpIZ00wYjVwQTlSMG9LTnYxbTNpcG1qSUlsdGJPWTBQS1pteDFlUjNNZVpUYWI2bGgzWjlEcTIxa2tlcA?oc=5",
+        "source": "Revista Bula",
+        "publishedAt": "2026-12-20T20:38:51.000Z",
+        "summary": "Com a Bond girl de GoldenEye, série deixou Black Mirror em segundo lugar na Netflix sueca Revista Bula",
         "image": null,
         "topics": [
           "cinema"
         ],
-        "score": 4.73,
+        "score": 4.94,
         "relevance": 5
       },
       {
-        "title": "Netflix tem novo candidato ao Oscar com fórmula de Guerreiras do K-Pop",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV0dYV2JXb1R2aGZwYURNTjdHZG5tSTVJMHZlSTV1Zk9JYXdKeWxhWnpFOW41SWdKa1pXREJXWXhYdHRJOFhHZXNHVDdsOTR6WmZzaVFPcm9QNy1jU1BfOFdXQm4tUnJyS21XLU1UQi1GM1FLdS1jYkhFVlhXemZpeVhfbE5YOWRPbjRvZlc0UnNuUHVTVEJPdVVkbkdMNUhYR2k4ZGFFN2JiOXE1SDNPVEpwNmQ?oc=5",
-        "source": "UOL",
-        "publishedAt": "2026-12-20T15:00:00.000Z",
-        "summary": "Netflix tem novo candidato ao Oscar com fórmula de Guerreiras do K-Pop UOL",
+        "title": "Netflix Cancels 16 TV Shows in 2026, Including 1 Previously Renewed Series & 3 That Were ‘Quietly Canceled’",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2NzNZRU9VS2QwbHd3V2ZEdU5QVTNVMzZHelFZNkJCdHZTSE9hWVJSbURvOTRMUGxfZFpLcGdreV9NZTJZUjFhc0NVcXluV193UU8tVE9oRUNvaEFqV0l1RHFDQjdFVUJFcGc?oc=5",
+        "source": "IMDb",
+        "publishedAt": "2026-12-20T20:27:36.000Z",
+        "summary": "Netflix Cancels 16 TV Shows in 2026, Including 1 Previously Renewed Series & 3 That Were ‘Quietly Canceled’ IMDb",
         "image": null,
         "topics": [
           "cinema"
         ],
-        "score": 4.7,
+        "score": 4.9,
         "relevance": 5
-      },
-      {
-        "title": "Os 10 filmes mais vistos da Netflix em 2026",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMVlsdWVScldvUmVRUUZFOHNrU2F5RHdGUTlvQlJDUUduemR2eHh1NEVCZDZsTFdSRnNwNUx1eTZ2RlVKOGE1YmFsZ2w4TC1URmw5eHNtQ2Uyajk5ajZCdFZKQVdkUDczYVlDdmNMZFhUMFRxb0FoX0JHWFhwaExyRUpWOVNlV1NyWlBQamhncDc?oc=5",
-        "source": "UOL",
-        "publishedAt": "2026-12-20T10:00:00.000Z",
-        "summary": "Os 10 filmes mais vistos da Netflix em 2026 UOL",
-        "image": null,
-        "topics": [
-          "cinema"
-        ],
-        "score": 4.65,
-        "relevance": 6
       }
     ],
     "medicina": [
+      {
+        "title": "CONTEÚDO PATROCINADO por Afya | Como formar médicos para os desafios da próxima década?⁣ ⁣ Avanços tecnológicos e mudanças no perfil da população exigem uma revisão do ensino da Medicina, com foco no raciocínio clínico e na segurança do",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84b19MME9BQllBc0p4dG1UVVg4SXZjeDNsWXJOTGU4WktIOXJXVmJwVUJVMHZVQUhhUmJibnBnNXk1UkNwdnJWbEF0VGlVb2YzaTRaeFV3?oc=5",
+        "source": "Instagram",
+        "publishedAt": "2026-12-20T19:01:11.000Z",
+        "summary": "CONTEÚDO PATROCINADO por Afya | Como formar médicos para os desafios da próxima década?⁣ ⁣ Avanços tecnológicos e mudanças no perfil da população exigem uma revisão do ensino da Medicina, com foco no raciocínio clínico e na segurança do Ins",
+        "image": null,
+        "topics": [
+          "medicina"
+        ],
+        "score": 4.64,
+        "relevance": 5
+      },
       {
         "title": "Mpox: Alto Tietê registra 15 casos e recebe 27 doses de vacina em 2026",
         "link": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/20/mpox-alto-tiete-registra-15-casos-e-recebe-27-doses-de-vacina-em-2026.ghtml",
@@ -1085,55 +1105,15 @@
         "topics": [
           "medicina"
         ],
-        "score": 5.37,
+        "score": 4.54,
         "relevance": 5.4
       },
       {
-        "title": "Mpox: Veja quais são os sintomas e quem pode se vacinar na Paraíba",
-        "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/20/mpox-veja-quais-sao-os-sintomas-e-quem-pode-se-vacinar-na-paraiba.ghtml",
-        "source": "G1",
-        "publishedAt": "2026-12-20T13:55:14.000Z",
-        "summary": "Mpox Reprodução A Mpox é uma doença infecciosa que pode provocar lesões na pele e atingir diferentes partes do corpo, como rosto, mãos, pés, boca e regiões genitais. Na Paraíba, a vacinação é indicada para grupos específicos, incluindo pess",
-        "image": "https://s2-g1.glbimg.com/y1AP95_krgK2mUlZve4ZMFTEo5Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/B/XP8pr5RmqbdOct8uhqZA/edicao-imagens-g1-2026-12-17t102346.981.jpg",
-        "topics": [
-          "medicina"
-        ],
-        "score": 5.05,
-        "relevance": 5.6
-      },
-      {
-        "title": "Vc viu? Suspeitas de fraude na folha de servidores estaduais, nova internação de Sarney, morte de vereador e outras notícias da semana no g1 MA",
-        "link": "https://g1.globo.com/ma/maranhao/noticia/2026/12/20/vc-viu-suspeitas-de-fraude-na-folha-de-servidores-estaduais-nova-internacao-de-sarney-morte-de-vereador-e-outras-noticias-da-semana-no-g1-ma.ghtml",
-        "source": "G1",
-        "publishedAt": "2026-12-20T14:41:33.000Z",
-        "summary": "Suspeitas de fraude na folha de servidores estaduais, nova internação de Sarney, morte de vereador e outras notícias da semana no g1 MA Reprodução/TV Mirante/Divulgação/Redes sociais Confira o resumo de algumas das principais notícias divul",
-        "image": "https://s2-g1.glbimg.com/7iq3Eykd61ZpL0NOJPsUHcpdplA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/3/InutSjTvqdEJzLDszzEg/montagens-1920-x-1080-px-4-.png",
-        "topics": [
-          "medicina",
-          "negocios"
-        ],
-        "score": 4.27,
-        "relevance": 4.6
-      },
-      {
-        "title": "Hematologia de ponta encurta o caminho da pesquisa ao paciente - 20/12/2026 - Einstein Hospital Israelita",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUEYyLVpJUDRHVXJBTjBLa19RVklBUG1ZMFVXVmkzbkprNl82UWhIbTdPUUZEa3JIekpURXBpZG4zcjZ0VE5TaU1FMkpqRFdNaC1LQ0VxWlY0aG1TVTQySUU2bE5OSXhTSXktZHVUclJ0dkFZVm9uV1Q0a1I1VklkODVUS3BrRFBZLWRYdmhobmNsdWtmbENGWFVUbUxKSTFKZmVkdDVJUlEtRDNKV3VjdnpQcjNlZV9YZDJybWtzeFE0R2hjdzRneVFDdDRXY1NOeGpZ?oc=5",
-        "source": "Estúdio Folha",
-        "publishedAt": "2026-12-20T10:35:00.000Z",
-        "summary": "Hematologia de ponta encurta o caminho da pesquisa ao paciente - 20/12/2026 - Einstein Hospital Israelita Estúdio Folha",
-        "image": null,
-        "topics": [
-          "medicina"
-        ],
-        "score": 3.96,
-        "relevance": 5
-      },
-      {
-        "title": "O que fez universidade do interior de Minas ter o melhor curso de Medicina do País, segundo o Enamed",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZGFONXYtNVI1X28xdE9yRF9qdXpnY0hfZlJZNFZ4YnpVXy1WUDFyMmxqOEhEaFZTRHRmcDVTeWNadVNqMDFqd19iYUNhVUkzSjgwd1piaWtSenllQzgwSjlMSGNyT01NRE1lMlZXUmdmQV84S3B6M0l0NEhqRUgxS2xrdlFkYUM3alR3dnBtUzZLMUZTNFVmd0N0WjVRN3BiaVFEOElOYjRsVjdEbUxia3dWMmxpRm9lMWV5WkFqVVp1U3dKdFhWb2p1eGQ1VHdHWUHSAdcBQVVfeXFMTWlZOGIzN3diMGk2OEZfVGVVOGw0TkdtQmphNl9QYnhLMkdIX1FZTmc0S2dTcXd3SXhnRXdWaHZ5YXhkeHJSaGpQZGlsVExvcEZaakoxdFhlY1lfV003clFJeEpvQmIxcEpsc2R0eUtxWUNKU1czcWRTbUNRV3ZuU1NRYXlPamZiUjZUTE1zVzlsOFc5TVVISU5JMS1LeUNlMXd3VGpIQjFPVWFBMjhMa1hUN2V3bHlpZHBYTDkxSDR5Mkw2VEdmTTZ6cTZVR3lqZ2VPNjExSzQ?oc=5",
-        "source": "Estadão",
-        "publishedAt": "2026-12-20T15:11:11.000Z",
-        "summary": "O que fez universidade do interior de Minas ter o melhor curso de Medicina do País, segundo o Enamed Estadão",
+        "title": "Da escola pública à pesquisa internacional: estudante de Medicina de Campo Mourão apresenta estudo em conferência mundial sobre aids",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTndCeTRNSllnbVI3ZEZFTDVWeDJzam9YcEdrVHE1UTZfTWZnZEVONUlndDB4dVEyYTBHTjB5NHlyRm5yaGNoRFdiOXA5ZkRRWW84UGlmLWFKbnhZakJQTUpLcTdtajdIRFRRUFRBQUtNRWdYUk9mRzRHaGxEU21SekF0OC1OekJVX01FUzB0NGtHOVUxZWpzcTVIcGlPRFpJUWFCaEdOSEhBanBqRVlxVm9hQ0g2SFc1Z05IQ21qWHJhWUNfUHd0cmcyWHVQSmUtVXVoS3VqLUNZTjJ6MjB6cmh5OVJOblVCcWNGaA?oc=5",
+        "source": "Blog do Raoni",
+        "publishedAt": "2026-12-20T19:34:33.000Z",
+        "summary": "Da escola pública à pesquisa internacional: estudante de Medicina de Campo Mourão apresenta estudo em conferência mundial sobre aids Blog do Raoni",
         "image": null,
         "topics": [
           "medicina"
@@ -1142,16 +1122,42 @@
         "relevance": 4
       },
       {
-        "title": "Cursos de medicina do Piauí têm notas 3 e 4 no Enamed 2026",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZEJUN2diRVBvYWFxSnVJcVNDZUhpMXlSSEEzTU12QnYtUHNtdTJ1X3hYZG4yNVdrX0N2ZGU0dU5MbktmOXdweTZyeVg1TU1GaDFUWjdna2FSUHdJZ1dHNVpPM0YyUVoySVpUSE56YklaZWotck92dW1jQ0g4V0JyV0tUZUNEdmRESmpKNDJZaGJkQkRPWDlKX1RZTzh6TUJxT1ZVTXdmN1FPTmV1aUpBbkhRT0dqem0tMkHSAb8BQVVfeXFMTXFiZUNZak5MWHRZbVVTUHlIVFROcXd6OU1KOWhpNDAxNWhvSDlWRHp6bHlGSlRyTHhNazBRdmJUOV9LX2J1OTNkT3BkbTlQZmVwWGNaREZLMnBtTkpSN1VUc2hCdldROEZsWlY5SkRSelpJTjBRZkZKWUtFamNoZXNCOWo5Z09LNlBGWkV3eTVId3M5X3Q4MWJaMGp2X2RFSG1hY0pRZE1iRWJneWdUS1BGclFIeE1IM3ZqVXAtOFk?oc=5",
-        "source": "GP1",
-        "publishedAt": "2026-12-20T13:45:00.000Z",
-        "summary": "Cursos de medicina do Piauí têm notas 3 e 4 no Enamed 2026 GP1",
+        "title": "Nvidia ajudará a desenvolver um centro de pesquisas com o Centro Médico Sheba, de Israel",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNc1l3cjFxaFBFTU5vS0RsVEE0cW5GQVRtSWJldUI1TWx5clk0U1BIRW1zbTM5MWJKUkhWMHRCNTgyQm8xT3VjbXJKekpZQVNMNGFDZ1c3azZ4ZjZoQ0xUa19QRWNLazF4NzRudm1sN25IRnowaGZmc191TDRDV1NXU1ZmY3I4Vmx5TjNCMmtYZ3p3MGxBRW5kTEpNR3VfNDlHdWJaZk1CWjg0bl90Vl9nNTJyMHhKUW1adDJzUDJZWFZUUlEyN3BjTWw0ZjV0VnhpUFRtRkhCWFB6R0ZxS1VF?oc=5",
+        "source": "UOL Economia",
+        "publishedAt": "2026-12-20T19:03:11.000Z",
+        "summary": "Nvidia ajudará a desenvolver um centro de pesquisas com o Centro Médico Sheba, de Israel UOL Economia",
         "image": null,
         "topics": [
           "medicina"
         ],
-        "score": 3.58,
+        "score": 3.72,
+        "relevance": 4
+      },
+      {
+        "title": "Konrad Lorenz, Nobel da Medicina: “Não existem falsas analogias: uma analogia pode ser mais ou menos pormenorizada e, por conseguinte, mais ou menos informativa”",
+        "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxON1pYck9LVEdRcEpYWDlQeklIR1JEd2hWekU0OUVZQlZLNlJqQWRFMGxoQ2JZLUQzcnFlNlZlM0hyQzV5Y05nQ1loeFhhbk1EcURMMjc5WWhVUUsxaWc1UzhWcUpxSWVvdHRxU1hkNk5VN2hlbFk5QkFVajcyM0NUdWJpTU1UejNlYmc0REFZNm5UeDd5elRBM09TRzNXYmd6cmFZQTRfZHp0NG82X0paZ2d6Qzk0anpmV3JZaFNtMGJ0S3JFYzZPempMbzhuWnh6UDNmSU5CUm5aVHlZbDJOVllVVllnaU1BeHlrclBVeVotbkhPYlRSMDdoZFdJRFBES2lzUTBHSnlBU2d3VmdJTDRRVzdHb210YldPV25lWQ?oc=5",
+        "source": "National Geographic Portugal",
+        "publishedAt": "2026-12-20T19:02:00.000Z",
+        "summary": "Konrad Lorenz, Nobel da Medicina: “Não existem falsas analogias: uma analogia pode ser mais ou menos pormenorizada e, por conseguinte, mais ou menos informativa” National Geographic Portugal",
+        "image": null,
+        "topics": [
+          "medicina"
+        ],
+        "score": 3.71,
+        "relevance": 4
+      },
+      {
+        "title": "Medicina da Unesc conquista segunda melhor avaliação de Santa Catarina",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZEhSR3hMQk9mam1ScXBuMXV4by1IZDFLQXRXZTFyZTFwSFVmd0QwdGpUdTU1aEdMTGJmR2FLMnlrWEg4X3NtMjkyam1JQU4tY0x1QmZTanJKdGpKWi1iT2c0NnB2cU9OMnhGQzhFLW51WWh2TXNBZDdkdTNXNmdhWGhBb0l1WS1jdHhsUUVWV3FIc3RKYkZrNk5Jd0JlMHp5NzQ0ZWwyUm9IMDhy?oc=5",
+        "source": "Hora Hiper",
+        "publishedAt": "2026-12-20T19:00:00.000Z",
+        "summary": "Medicina da Unesc conquista segunda melhor avaliação de Santa Catarina Hora Hiper",
+        "image": null,
+        "topics": [
+          "medicina"
+        ],
+        "score": 3.71,
         "relevance": 4
       }
     ]
