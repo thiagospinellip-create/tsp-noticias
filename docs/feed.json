@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T04:17:43.719Z",
+  "generatedAt": "2026-12-23T12:56:39.311Z",
   "site": "TSP.MMIII — tspmmiii.com",
   "count": 40,
   "topics": [
@@ -30,115 +30,311 @@
   ],
   "highlights": [
     {
-      "title": "Trump recebe novo premiê de Israel nos EUA e diz que 'não há plano imediato em relação ao Irã'",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/22/trump-recebe-novo-premie-de-israel-nos-eua.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-22T22:20:09.000Z",
-      "summary": "Trump recebe novo premiê de Israel nos EUA O presidente dos Estados Unidos, Donald Trump, recebeu o novo primeiro-ministro de Israel, Gadi Eisenkot, em Mar-a-Lago, seu resort de luxo na Flórida, nesta terça-feira (22). Eisenkot, que assumiu",
-      "image": "https://s2-g1.glbimg.com/HruUgMI5qHJ-NPfJFypiaUvPdsU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/S/AAnqvIRAAG7FSaRCdkxg/2026-12-22t221810z-695669566-hp1emcm1py701-rtrmadp-3-usa-trump.jpg",
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 8.74,
-      "relevance": 11
-    },
-    {
-      "title": "REPRISE - A crise do modelo econômico e a inteligência artificial - O Assunto #1872",
-      "link": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/23/reprise-a-crise-do-modelo-economico-e-a-inteligencia-artificial-o-assunto-1872.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-23T03:30:00.000Z",
-      "summary": "Em março, o CEO da maior gestora de ativos do mundo, a BlackRock, enviou uma carta aos investidores com uma previsão: \"o velho modelo do capitalismo está se fragmentando\". No comunicado, Larry Fink afirma que a riqueza está cada vez mais co",
-      "image": "https://s2-g1.glbimg.com/u3WK2V7igKn20ggVFa71iKcWAMM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/W/WPzafzRZOyeFQqkeHV9Q/globo-canal-4-20260311-2000-frame-16954.jpeg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 8.73,
-      "relevance": 9
-    },
-    {
-      "title": "Dólar sobe a R$ 5,67 e Ibovespa recua com inflação e reforma tributária no radar",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQXlWZHFEcno4QkVJRVF0VEJCU2FhbFFuMlN1SU50ellPbi1xdndKckVfYXBrc2E5T3huSzhMZXh6QUdzZ0VydHA2T3ZTTnF3a2s3LUZRc1hnak41VTJMTy13ZDRrc2o1cUhRX2Y5SVNmeThaRmhKdVNHZnotdDBQdnN3c2RJRG5BTGhjZnVaWXNTeklTZkN4V1lHMEVWZUtyRXhuaFBPWTlpQlNjajhvZWJRWXV2XzBQOW1lQWYyZnhFUXBVcHp4ekNoTWp5aWwyd1BpcEloaUdaLXpwOGxqNHhCdG5MOWFscHA4?oc=5",
-      "source": "Portal do Agronegócio",
-      "publishedAt": "2026-12-22T14:10:00.000Z",
-      "summary": "Dólar sobe a R$ 5,67 e Ibovespa recua com inflação e reforma tributária no radar Portal do Agronegócio",
-      "image": "https://s2-g1.glbimg.com/jtEhk2PBzxG_p_Tjk_T7hW-tLew=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/u/ANm8sNRum329AkIUyooQ/globo-canal-4-20261123-2000-frame-57575.jpeg",
+      "title": "Dólar abre com mercado à espera de dados de inflação e anúncio da equipe econômica de Trabuco",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwbkllamFDMXNxV01fQWthTTBPdHd2T0JGLV9OMEJvbmxOcGQzTjU1RXBZbnV5elhIRnRERU1UM0FIZUhMb3lpb01MbWlJZl9kTUFTR3laSUVOWGttTnNYSUgtY01yUktyclJIMnpoR3FGOFkyZm5HcdIBhwFBVV95cUxPSzVMSjNHdENHWEQyYXJJRndHXzNzRTcySlFmM2lfakZJcWJJLXBmNEhoSTh3d01JeExaamtIQVV4U2VoTXVfa3FtMTZBb0pJdExLb0RHdDZmZTZLV2RMMThFOFNLd0FnQ3l6UHVZbk9RbGFYa0VYaDdrTnN4djlWcExidDFqbGc?oc=5",
+      "source": "G1",
+      "publishedAt": "2026-12-23T12:00:00.000Z",
+      "summary": "Dólar abre com mercado à espera de dados de inflação e anúncio da equipe econômica de Trabuco G1",
+      "image": "https://s2-g1.glbimg.com/5b3No2jzOqlFV_iL1WjQlBxTNwQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/f/D/MS4yEaTkqIFoMjdGfx3A/2025-12-31t181616z-716243511-rc2tria44ux8-rtrmadp-3-usa-moneymarket-liquidity.jpg",
       "topics": [
         "negocios",
         "geopolitica"
       ],
-      "score": 8.36,
+      "score": 13.89,
       "relevance": 14.4
+    },
+    {
+      "title": "Trump sinaliza ruptura histórica na ajuda dos EUA a Israel e critica Netanyahu em visita de novo premiê",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/23/trump-acena-com-ruptura-historica-na-ajuda-financeira-a-israel-e-critica-netanyahu.ghtml",
+      "source": "G1",
+      "publishedAt": "2026-12-23T11:15:17.000Z",
+      "summary": "Trump se reúne com novo primeiro-ministro de Israel O presidente dos Estados Unidos, Donald Trump, sinalizou uma mudança histórica nas relações entre Washington e Israel ao afirmar que o Estado israelense não precisa mais da assistência fin",
+      "image": "https://s2-g1.glbimg.com/HruUgMI5qHJ-NPfJFypiaUvPdsU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/S/AAnqvIRAAG7FSaRCdkxg/2026-12-22t221810z-695669566-hp1emcm1py701-rtrmadp-3-usa-trump.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 9.56,
+      "relevance": 10.2
+    },
+    {
+      "title": "Inflação oficial, equipe de Trabuco, dólar, Ibovespa, mais agenda e pílulas da economia 23.12",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOXzc1bVc3bGpRcVpQRC1iWmxCY2hiVHlycWlRWk9UblVSQTJvOGZna2ZXMzZIT0hMVjBtZ2h3M0R6SXkzc0lEVzdUWW5pN29ZMDlqdFljTUhEQlJNSUVrZmtNbEViQjJXMGRSbGVWR0NkVVloQ1BCclRlS2xoUzlpMFNUbzNKbVpJM1dmVXF1T1BNVldla1UyMWJ2MHlSTUNnbUR5T2RCc3lGTFJ5cEVuQjFkZ19kUWZWT0gxUHhBamFXUzNObzFaZHplQkpSdW9XTXluRTd6ZE43VGh5ZTNWdUtRMGFwRzZNbG9sNFVFVzBQWTZOZmhqRXZQQ2l0MTVjNC1lZUxsTmQ1c0cyTjZ2REQwMlpDY3B1V0ZuaQ?oc=5",
+      "source": "GZH",
+      "publishedAt": "2026-12-23T11:48:33.000Z",
+      "summary": "Inflação oficial, equipe de Trabuco, dólar, Ibovespa, mais agenda e pílulas da economia 23.12 GZH",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 7.66,
+      "relevance": 8
+    },
+    {
+      "title": "ECONOMIA | Clientes da Neon tiveram dados cadastrais expostos em um incidente de segurança comunicado pelo Banco Central nesta terça-feira (22). Foram 471.843 chaves Pix atingidas, em falhas nos sistemas da instituição entre 1º de agosto e 27 de novembro.\n\nEntre as informações vazadas estão nome, CPF, agência, número e tipo de conta e as próprias chaves Pix. Segundo o BC, senhas, saldos e movimentações não foram expostos, e os dados não permitem acessar contas ou movimentar dinheiro.\n\nQuem foi afetado será avisado só pelo aplicativo ou internet banking — desconfie de ligações, SMS ou e-mails sobre o caso. A Neon diz que adota medidas corretivas, e o BC investiga o episódio.\n\nFonte: Metrópoles/Banco Central, 22/12/2026. Foto ilustrativa: Reprodução.\n\n#G7News #Pix #Economia - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcHZKQnVyZ3J5N2xSRHNLaFZaQnhzbll3VDRSdDlwbWZtMHlNRWN3U2VMd0F2TUkweTZ1YzdMZTJYTXAzeXZ2Q09KT2FVQ2prRlg2dUlpMmNYcEV4bnJZbnBfQ1ZKb1RvTzczSF9jbWp5TEhjdllLdmF4Qk1kd1BQd3Y2TXVWWVU3R3VNSE53R1pkZEFTZDJ4WjBybU5PbW9fVmFVNVU5cU9FdlFPbVM4bU9BZWkwODM3c2g2YzBEVzZOZG81X1V4QUw3TkU1cWdoYUZ1V3BMUQ?oc=5",
+      "source": "Google Notícias",
+      "publishedAt": "2026-12-23T08:02:26.000Z",
+      "summary": "ECONOMIA | Clientes da Neon tiveram dados cadastrais expostos em um incidente de segurança comunicado pelo Banco Central nesta terça-feira (22). Foram 471.843 chaves Pix atingidas, em falhas nos sistemas da instituição entre 1º de agosto e ",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 7.45,
+      "relevance": 9
     },
     {
       "title": "Morreu nesta terça-feira (22), aos 96 anos, Clint Eastwood, um dos maiores astros de Hollywood desde os anos 1960, que redefiniu o cinema americano na frente e atrás das câmeras, seja como ator de faroestes e filmes policiais, seja como diretor de mais d",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hZVJBbWJINU5hVlpxWkhyVzRvTDB1RXo1aWh5bEhDLVNja1JaZ09FYTJBVDd4YWxDUENtai1TZU1mTjNBY2VraE1sUFFuaERadHc?oc=5",
       "source": "Instagram",
-      "publishedAt": "2026-12-23T02:00:21.000Z",
+      "publishedAt": "2026-12-23T08:01:42.000Z",
       "summary": "Morreu nesta terça-feira (22), aos 96 anos, Clint Eastwood, um dos maiores astros de Hollywood desde os anos 1960, que redefiniu o cinema americano na frente e atrás das câmeras, seja como ator de faroestes e filmes policiais, seja como dir",
       "image": null,
       "topics": [
         "cinema"
       ],
-      "score": 8.24,
+      "score": 7.45,
       "relevance": 9
     },
     {
-      "title": "Juros devem permanecer elevados por mais tempo, e Banco Central reduz previsão de crescimento do PIB de 2027 para 0,7%",
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOeHRDZnVYdWRoelZlWjkyOTNGU1pBS0trOWdKQmdVTFc2WWtMQlNzQ29VbDNjSjVTSDNJZGlmbzBxMHJ5RFhfSGM5ek52N2pKUi1iZy1OSW1adHhKdE5RcFpxZFRhQ0VTN21ucUN2cnJYNUxDM3kxWG11YjNYODJFLUpuNzBrZzBZZGlJUGY5dlJxSHV1QTBDTnJjOXJmeW40QklNM1VwRmJEZ3gxRFFUMzVTVS1zNU5CdnZyRGtJTDBzZ05QM0FhN3pmYXpjVUxkQzFsWWlWblFEbG41RHJDeHdIRmtQeDFtT1dXUW5ySTFXV09UR1ItRkVRZFBDQ3dfOWhYbVEwMzZmc1Q2SW1wUGhKa3VWNmZFMkZMaw?oc=5",
-      "source": "Portal do Agronegócio",
-      "publishedAt": "2026-12-22T20:30:00.000Z",
-      "summary": "Juros devem permanecer elevados por mais tempo, e Banco Central reduz previsão de crescimento do PIB de 2027 para 0,7% Portal do Agronegócio",
+      "title": "Estagflação: Banco Central e mercado financeiro preveem inflação com retração econômica",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNLVUzQTNuVjF6WWNsOG1zSXEyRmpaQ2VhTVl2ck9NbzFfX202SVFyNFd1UkxjYlp5Si0talM0MEhwVzRTWlM3YklFRFZIUm5XdEZ4MjhYQWVYWkRMSVBIYkhzd0xDN1lWa2pRVHQ4dE82dGlRQnBtQWVOSUF0eDMwekNrSUZaV01FMHBqUHNEcFBST1JZN2U0SWs1c0t5aGVjenpod2Z1SVhqQklTMHBfT0lGWngwSnRLU1A1dlEteEh2cVI4bE1ROTlic01ZQmRDcnllRi13SVVwd3AtMVY4X1dDd2ljWnFfRFFlR0I4MGdkeTU5SFhmZ09iRmFTR1pG?oc=5",
+      "source": "Diario de Pernambuco",
+      "publishedAt": "2026-12-23T09:00:00.000Z",
+      "summary": "Estagflação: Banco Central e mercado financeiro preveem inflação com retração econômica Diario de Pernambuco",
       "image": null,
       "topics": [
         "negocios"
       ],
-      "score": 7.26,
-      "relevance": 9.8
+      "score": 7.22,
+      "relevance": 8.4
     },
     {
-      "title": "Brasil e EUA chegam a acordo sobre embaixadores e dão fim a 'guerra fria diplomática' que já durava 4 meses",
-      "link": "https://www.bbc.com/portuguese/articles/c6r775j8v8y0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Brasil",
-      "publishedAt": "2026-12-22T23:52:20.000Z",
-      "summary": "Daniel Perez, deputado na Flórida, recebeu autorização para ser o embaixador dos EUA em Brasília; já a embaixadora brasileira em Washington, Maria Luisa Viotti, terá seu visto restabelecido",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9a48/live/bf0c0eb0-fe60-11f1-83aa-1be806eb3ef7.png",
-      "topics": [
-        "geopolitica",
-        "historia"
-      ],
-      "score": 6.75,
-      "relevance": 8
-    },
-    {
-      "title": "78% dos CEOs pretendem ampliar investimentos em inteligência artificial em 2027 - Portal IN",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZlJQNmpHVnhncElkYUttal9fVEYyV2k3QVY4eFEyd050cmEzb1JBUU9nLWc0OXpwTDVSLWlTRG1Ub0JheGkwdnBleWMzcGZZZDFFU0dIb0xBOV9sbkhsX0lzQXJmeWhRZTEzM1dwUXRDMVNObDBsLWM5WC1HUXYxNGRIamNaXzNkdXoyRDJKU2hBQnJvR3NvcVJta3VDNVJ6Y0V2dWJHNThlc1hTdHhyZXdST1FGeFE?oc=5",
-      "source": "Pompeu Vasconcelos",
-      "publishedAt": "2026-12-23T03:01:00.000Z",
-      "summary": "78% dos CEOs pretendem ampliar investimentos em inteligência artificial em 2027 Portal IN - Pompeu Vasconcelos",
+      "title": "Microsoft alerta para «imposto permanente» da inteligência artificial nos custos das empresas",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcldTUXk4Qmd4YnpPb2drbS1NUWZsS1FSVmloY3BJODZjSENwSjVFMlB1RTRMY1p4TGl6czB2NF9lODR6SUxoc3liTl9GOTNZRndHT0duM0FUcTFiVE83SjllLTJLN2Z2S2dCbUZuM1BWUFpMNW4zZFk3X2pVWDA2WVh3ZTc3eU1UaFM4QUNsNGZXbDJoWlRxY3plYkxRX2xTVThGZk9LOGhnSzFYc0h4U1gtdVo?oc=5",
+      "source": "Jornal Mercado",
+      "publishedAt": "2026-12-23T12:09:47.000Z",
+      "summary": "Microsoft alerta para «imposto permanente» da inteligência artificial nos custos das empresas Jornal Mercado",
       "image": null,
       "topics": [
         "negocios"
       ],
-      "score": 6.66,
-      "relevance": 7
+      "score": 7.18,
+      "relevance": 7.4
     },
     {
-      "title": "“Feito Peipa” estreia na Netflix em janeiro",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XZGl1VzdsUFNmUHBNbUZaeHMtUTVWWGNoU294SEtEVVRnSUtXSGxmcEdDRExIa3dWcGI5TnZ1ZHV6SWpmTTB4Wk5QTmpjQjFDaFlXWUtWV1NjVWtUTzAtblhR?oc=5",
-      "source": "escutai",
-      "publishedAt": "2026-12-23T03:55:16.000Z",
-      "summary": "“Feito Peipa” estreia na Netflix em janeiro escutai",
+      "title": "Inteligência Artificial Acelera Ciberataques e Eleva Custos de Protecção das Empresas Num Mercado Mundial de US$ 244 Mil Milhões",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRmNvd1dQWDFfUEtjWTd5UnBhRVRIbk93elRGeVVSMm5MTmU0VGNzYmc3eVpzbDdpX20yS0Mwc2tHbWFKaEdJR0RfUFJwakQ4SEQtelZQZm5PeFU2eWJXMDdURXMxOXVhVmVRVlV6Z016MDBrVjZXdEp6Y3AtZmYwXzVYSFlUUDlkenJsdmNtMzhBZEd1dmZWQ1Z6Wkh5bWtJLWdxQkxtOVJCZ0Z3N2JMbF9NaVdnWFFCaF9lRW9lcVhlQ1hIb3MwVjRDM3YtbTlfLURpRjVmT3AwdWFUV2Uydk9LbnpteV96N3lr?oc=5",
+      "source": "O.Económico",
+      "publishedAt": "2026-12-23T07:52:03.000Z",
+      "summary": "Inteligência Artificial Acelera Ciberataques e Eleva Custos de Protecção das Empresas Num Mercado Mundial de US$ 244 Mil Milhões O.Económico",
       "image": null,
       "topics": [
-        "historia",
-        "cinema"
+        "negocios"
       ],
-      "score": 5.91,
-      "relevance": 6
+      "score": 6.91,
+      "relevance": 8.4
     }
   ],
   "items": [
     {
+      "title": "Dólar abre com mercado à espera de dados de inflação e anúncio da equipe econômica de Trabuco",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwbkllamFDMXNxV01fQWthTTBPdHd2T0JGLV9OMEJvbmxOcGQzTjU1RXBZbnV5elhIRnRERU1UM0FIZUhMb3lpb01MbWlJZl9kTUFTR3laSUVOWGttTnNYSUgtY01yUktyclJIMnpoR3FGOFkyZm5HcdIBhwFBVV95cUxPSzVMSjNHdENHWEQyYXJJRndHXzNzRTcySlFmM2lfakZJcWJJLXBmNEhoSTh3d01JeExaamtIQVV4U2VoTXVfa3FtMTZBb0pJdExLb0RHdDZmZTZLV2RMMThFOFNLd0FnQ3l6UHVZbk9RbGFYa0VYaDdrTnN4djlWcExidDFqbGc?oc=5",
+      "source": "G1",
+      "publishedAt": "2026-12-23T12:00:00.000Z",
+      "summary": "Dólar abre com mercado à espera de dados de inflação e anúncio da equipe econômica de Trabuco G1",
+      "image": "https://s2-g1.glbimg.com/5b3No2jzOqlFV_iL1WjQlBxTNwQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/f/D/MS4yEaTkqIFoMjdGfx3A/2025-12-31t181616z-716243511-rc2tria44ux8-rtrmadp-3-usa-moneymarket-liquidity.jpg",
+      "topics": [
+        "negocios",
+        "geopolitica"
+      ],
+      "score": 13.89,
+      "relevance": 14.4
+    },
+    {
+      "title": "Trump sinaliza ruptura histórica na ajuda dos EUA a Israel e critica Netanyahu em visita de novo premiê",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/23/trump-acena-com-ruptura-historica-na-ajuda-financeira-a-israel-e-critica-netanyahu.ghtml",
+      "source": "G1",
+      "publishedAt": "2026-12-23T11:15:17.000Z",
+      "summary": "Trump se reúne com novo primeiro-ministro de Israel O presidente dos Estados Unidos, Donald Trump, sinalizou uma mudança histórica nas relações entre Washington e Israel ao afirmar que o Estado israelense não precisa mais da assistência fin",
+      "image": "https://s2-g1.glbimg.com/HruUgMI5qHJ-NPfJFypiaUvPdsU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/S/AAnqvIRAAG7FSaRCdkxg/2026-12-22t221810z-695669566-hp1emcm1py701-rtrmadp-3-usa-trump.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 9.56,
+      "relevance": 10.2
+    },
+    {
+      "title": "Inflação oficial, equipe de Trabuco, dólar, Ibovespa, mais agenda e pílulas da economia 23.12",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOXzc1bVc3bGpRcVpQRC1iWmxCY2hiVHlycWlRWk9UblVSQTJvOGZna2ZXMzZIT0hMVjBtZ2h3M0R6SXkzc0lEVzdUWW5pN29ZMDlqdFljTUhEQlJNSUVrZmtNbEViQjJXMGRSbGVWR0NkVVloQ1BCclRlS2xoUzlpMFNUbzNKbVpJM1dmVXF1T1BNVldla1UyMWJ2MHlSTUNnbUR5T2RCc3lGTFJ5cEVuQjFkZ19kUWZWT0gxUHhBamFXUzNObzFaZHplQkpSdW9XTXluRTd6ZE43VGh5ZTNWdUtRMGFwRzZNbG9sNFVFVzBQWTZOZmhqRXZQQ2l0MTVjNC1lZUxsTmQ1c0cyTjZ2REQwMlpDY3B1V0ZuaQ?oc=5",
+      "source": "GZH",
+      "publishedAt": "2026-12-23T11:48:33.000Z",
+      "summary": "Inflação oficial, equipe de Trabuco, dólar, Ibovespa, mais agenda e pílulas da economia 23.12 GZH",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 7.66,
+      "relevance": 8
+    },
+    {
+      "title": "ECONOMIA | Clientes da Neon tiveram dados cadastrais expostos em um incidente de segurança comunicado pelo Banco Central nesta terça-feira (22). Foram 471.843 chaves Pix atingidas, em falhas nos sistemas da instituição entre 1º de agosto e 27 de novembro.\n\nEntre as informações vazadas estão nome, CPF, agência, número e tipo de conta e as próprias chaves Pix. Segundo o BC, senhas, saldos e movimentações não foram expostos, e os dados não permitem acessar contas ou movimentar dinheiro.\n\nQuem foi afetado será avisado só pelo aplicativo ou internet banking — desconfie de ligações, SMS ou e-mails sobre o caso. A Neon diz que adota medidas corretivas, e o BC investiga o episódio.\n\nFonte: Metrópoles/Banco Central, 22/12/2026. Foto ilustrativa: Reprodução.\n\n#G7News #Pix #Economia - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcHZKQnVyZ3J5N2xSRHNLaFZaQnhzbll3VDRSdDlwbWZtMHlNRWN3U2VMd0F2TUkweTZ1YzdMZTJYTXAzeXZ2Q09KT2FVQ2prRlg2dUlpMmNYcEV4bnJZbnBfQ1ZKb1RvTzczSF9jbWp5TEhjdllLdmF4Qk1kd1BQd3Y2TXVWWVU3R3VNSE53R1pkZEFTZDJ4WjBybU5PbW9fVmFVNVU5cU9FdlFPbVM4bU9BZWkwODM3c2g2YzBEVzZOZG81X1V4QUw3TkU1cWdoYUZ1V3BMUQ?oc=5",
+      "source": "Google Notícias",
+      "publishedAt": "2026-12-23T08:02:26.000Z",
+      "summary": "ECONOMIA | Clientes da Neon tiveram dados cadastrais expostos em um incidente de segurança comunicado pelo Banco Central nesta terça-feira (22). Foram 471.843 chaves Pix atingidas, em falhas nos sistemas da instituição entre 1º de agosto e ",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 7.45,
+      "relevance": 9
+    },
+    {
+      "title": "Morreu nesta terça-feira (22), aos 96 anos, Clint Eastwood, um dos maiores astros de Hollywood desde os anos 1960, que redefiniu o cinema americano na frente e atrás das câmeras, seja como ator de faroestes e filmes policiais, seja como diretor de mais d",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hZVJBbWJINU5hVlpxWkhyVzRvTDB1RXo1aWh5bEhDLVNja1JaZ09FYTJBVDd4YWxDUENtai1TZU1mTjNBY2VraE1sUFFuaERadHc?oc=5",
+      "source": "Instagram",
+      "publishedAt": "2026-12-23T08:01:42.000Z",
+      "summary": "Morreu nesta terça-feira (22), aos 96 anos, Clint Eastwood, um dos maiores astros de Hollywood desde os anos 1960, que redefiniu o cinema americano na frente e atrás das câmeras, seja como ator de faroestes e filmes policiais, seja como dir",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 7.45,
+      "relevance": 9
+    },
+    {
+      "title": "Estagflação: Banco Central e mercado financeiro preveem inflação com retração econômica",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNLVUzQTNuVjF6WWNsOG1zSXEyRmpaQ2VhTVl2ck9NbzFfX202SVFyNFd1UkxjYlp5Si0talM0MEhwVzRTWlM3YklFRFZIUm5XdEZ4MjhYQWVYWkRMSVBIYkhzd0xDN1lWa2pRVHQ4dE82dGlRQnBtQWVOSUF0eDMwekNrSUZaV01FMHBqUHNEcFBST1JZN2U0SWs1c0t5aGVjenpod2Z1SVhqQklTMHBfT0lGWngwSnRLU1A1dlEteEh2cVI4bE1ROTlic01ZQmRDcnllRi13SVVwd3AtMVY4X1dDd2ljWnFfRFFlR0I4MGdkeTU5SFhmZ09iRmFTR1pG?oc=5",
+      "source": "Diario de Pernambuco",
+      "publishedAt": "2026-12-23T09:00:00.000Z",
+      "summary": "Estagflação: Banco Central e mercado financeiro preveem inflação com retração econômica Diario de Pernambuco",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 7.22,
+      "relevance": 8.4
+    },
+    {
+      "title": "Microsoft alerta para «imposto permanente» da inteligência artificial nos custos das empresas",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcldTUXk4Qmd4YnpPb2drbS1NUWZsS1FSVmloY3BJODZjSENwSjVFMlB1RTRMY1p4TGl6czB2NF9lODR6SUxoc3liTl9GOTNZRndHT0duM0FUcTFiVE83SjllLTJLN2Z2S2dCbUZuM1BWUFpMNW4zZFk3X2pVWDA2WVh3ZTc3eU1UaFM4QUNsNGZXbDJoWlRxY3plYkxRX2xTVThGZk9LOGhnSzFYc0h4U1gtdVo?oc=5",
+      "source": "Jornal Mercado",
+      "publishedAt": "2026-12-23T12:09:47.000Z",
+      "summary": "Microsoft alerta para «imposto permanente» da inteligência artificial nos custos das empresas Jornal Mercado",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 7.18,
+      "relevance": 7.4
+    },
+    {
+      "title": "Inteligência Artificial Acelera Ciberataques e Eleva Custos de Protecção das Empresas Num Mercado Mundial de US$ 244 Mil Milhões",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRmNvd1dQWDFfUEtjWTd5UnBhRVRIbk93elRGeVVSMm5MTmU0VGNzYmc3eVpzbDdpX20yS0Mwc2tHbWFKaEdJR0RfUFJwakQ4SEQtelZQZm5PeFU2eWJXMDdURXMxOXVhVmVRVlV6Z016MDBrVjZXdEp6Y3AtZmYwXzVYSFlUUDlkenJsdmNtMzhBZEd1dmZWQ1Z6Wkh5bWtJLWdxQkxtOVJCZ0Z3N2JMbF9NaVdnWFFCaF9lRW9lcVhlQ1hIb3MwVjRDM3YtbTlfLURpRjVmT3AwdWFUV2Uydk9LbnpteV96N3lr?oc=5",
+      "source": "O.Económico",
+      "publishedAt": "2026-12-23T07:52:03.000Z",
+      "summary": "Inteligência Artificial Acelera Ciberataques e Eleva Custos de Protecção das Empresas Num Mercado Mundial de US$ 244 Mil Milhões O.Económico",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 6.91,
+      "relevance": 8.4
+    },
+    {
+      "title": "Retrospectiva: em virada geopolítica, China fez os Estados Unidos irem ao seu encontro em 2026",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWkdMQ1FtcHRfZl9fRDcwZXhIUFQ5Z25yQlMyUExlem5tVV90QUZ0LXZPZnBLblpIN21PT3hDRENXSzJ3MG84Z0ZTaDBKVXhzd3gyNnBJeXVmR1lqQ1daYWl1amNGLVNKWko0al9QVDYyaUVWZEtsbnVFVmY0dGlOX1c2WG5qZXY0bHpzQmFhTm9jUW9Ib3JoU1FHT1dVcUdleE5TSDNXX2dLcnR1V00zWFhoelpnSWVDRnZ3dDA0c19fNERLa1Vja0ln?oc=5",
+      "source": "Grupo Portal de Notícias",
+      "publishedAt": "2026-12-23T11:58:57.000Z",
+      "summary": "Retrospectiva: em virada geopolítica, China fez os Estados Unidos irem ao seu encontro em 2026 Grupo Portal de Notícias",
+      "image": null,
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 6.75,
+      "relevance": 7
+    },
+    {
+      "title": "Empresas do Maranhão apresentam projetos de ciência e tecnologia nos negócios",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdW5RbnZCTDlNWHY0NU11Q09VUzZIMGpaY3FjNHotZ2VwTERlUVAxU3d4Qi12ck1KMEhfUHdZR2JjTWJJSEtGekxhMHhlck1aQ0hGUkhRMVMyQUxJWEhGbEQyNXpJdVZhZUViLVBScE9GdC1ydVoxMjhXMHZIZnR2SjNOdlVjdVlVa3ZMMVFoVUJVRzhJdjExR2ROaDd2dk9ncjl0cnpaems4bm9TbWNSZ1V0bHZjWFIybW52V19kZGZNUVpTMGRDY0VTQTY3WlUzcUtBcEduZXkyeXFmd3Z5aFA4eHQ5R3A1SUHSAfgBQVVfeXFMT1FiQ1A2ME10TUVqVDlvSTlwT2JacjJJU3k2alNIUXhKaWhBR1ZIMm8xTFd4aVNxY2FUVHhwOUNpSjlBSEtKeDRRS1lCXzVRUl85bm9rb2RoS3BxcGQzM0NoVjdsRkhrNHdYeHJyZm53dlAyaU0zSU9MLXRlelZkTXM0TjZzMk05VnVoZW5JU2haZWs5TG9hSnlkU1cyOTZZajdaclBtNlU5b0ljUENyNExlcXRjcTVVV0ZhOVJ6SjVOMDdZUzdjVGpncWxtaUY0cG9xbF85WldIck1VbFF1QTZJZS1vQVV1NFR5SUVQa19qY1A1MkZLNmk?oc=5",
+      "source": "G1",
+      "publishedAt": "2026-12-23T11:34:32.000Z",
+      "summary": "Empresas do Maranhão apresentam projetos de ciência e tecnologia nos negócios G1",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 6.64,
+      "relevance": 7
+    },
+    {
+      "title": "Trump diz 'vamos ver' sobre lei que restringe chips de IA à China",
+      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/23/trump-diz-vamos-ver-sobre-lei-que-restringe-chips-de-ia-a-china.ghtml",
+      "source": "G1",
+      "publishedAt": "2026-12-23T12:11:03.000Z",
+      "summary": "O presidente dos Estados Unidos, Donald Trump, durante entrevista coletiva na cúpula do G20, em 15 de dezembro de 2026 Yves Herman/REUTERS O presidente dos Estados Unidos, Donald Trump, não quis dizer se assinará um projeto de lei que refor",
+      "image": "https://s2-g1.glbimg.com/Z4pyIxRfnbG1SLBrZ1crc5sk_II=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/K/MMzhedR7SdTUARsNGIlA/2026-12-15t231714z-1121844827-rc2g8pavclg0-rtrmadp-3-g20-summit.jpg",
+      "topics": [
+        "negocios",
+        "geopolitica"
+      ],
+      "score": 6.6,
+      "relevance": 6.8
+    },
+    {
+      "title": "Publicitário denuncia ter recebido 5 diagnósticos diferentes e feito 8 exames de sangue antes de confirmar mpox em Salvador",
+      "link": "https://g1.globo.com/ba/bahia/saudenabahia/noticia/2026/12/23/denuncia-publicitario-diagnostico-mpox-salvador.ghtml",
+      "source": "G1",
+      "publishedAt": "2026-12-23T12:07:41.000Z",
+      "summary": "Bahia reforça vigilância contra mpox Um publicitário de 30 anos denunciou falhas no atendimento em unidades de saúde da rede municipal de Salvador após procurar assistência médica com sintomas de mpox. Johene Amorim relatou que recebeu diag",
+      "image": "https://s2-g1.glbimg.com/BU_i-5PClPMHqqBH-90K7TT5wIA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/k/FfFzM8RcezVmxKx2lb8Q/whatsapp-image-2026-12-23-at-09.04.19.jpg",
+      "topics": [
+        "medicina",
+        "negocios"
+      ],
+      "score": 6.4,
+      "relevance": 6.6
+    },
+    {
+      "title": "Ásia: bolsas fecham mistas após ceticismo de Trump sobre lei para restringir exportação de chip - Suno",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc2xib3VkQWtPNVQxVE1Rald3cjYxOGNYdzB0T2lHNnJ5VjJYSWNNOXp3T21FRmlpeTZRX0c2b0dMdDNtUFQ5TGs5eXNmNnZTRWRGT3pRWnFhRnM4MUtVSHc2a1VYQWlMblBYQndzNVZ2YXNvdXJ4QWhHQ0Jkd1lSSkU5ZldHM3NPYlNwd0Y2MlI4cGotNzVpbUlXT3gxdzZLTXFhejJFMURWWDFpU3lId28yTEIwYTFlckxwc3hPZkZZdFFyTl9F0gHMAUFVX3lxTFBIVWJCR1BnQ1g3Rk5mWC1TWkNYVjJzdmx3M05TZkNpaTBtWGNfYTk4NGRzRy1jQmNsVUJGWHgxX2N1UF9UVERnLUNmYTlPYnVlc3RuSThDVmw2U1Q1Y0cxUjNOX1ZxZzRSS1l2YVllbXZ4MkVrZjdGRmNaRnFQZ0xWZWVkYlRRWTY4ZkRuQ0RzaVVzUWJpMUJTTXN2a05KNEkxWmVILTNIcG9Ua2pGX2pMV0Q0aG1HSXR6SnU5OFhOUnlXOFhUSDdFQndYdw?oc=5",
+      "source": "Investimentos Inteligentes",
+      "publishedAt": "2026-12-23T12:48:46.000Z",
+      "summary": "Ásia: bolsas fecham mistas após ceticismo de Trump sobre lei para restringir exportação de chip Suno - Investimentos Inteligentes",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 6.37,
+      "relevance": 6.4
+    },
+    {
+      "title": "Em crise, montadoras alemãs ampliam incentivo para demissão voluntária",
+      "link": "https://g1.globo.com/carros/noticia/2026/12/23/em-crise-montadoras-alemas-ampliam-incentivo-para-demissao-voluntaria.ghtml",
+      "source": "G1",
+      "publishedAt": "2026-12-23T11:13:47.000Z",
+      "summary": "Volkswagen quer acelerar cortes e está oferecendo bônus de 50 mil euros para funcionários que assinarem logo acordos de rescisão contratual. Sylvio Dittrich/imageBROKER/picture alliance A indústria automobilística alemã está sob enorme pres",
+      "image": "https://s2-g1.glbimg.com/lZ0TLXXkwwF4aMx9e0MIs-_E9lU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/0/21shBWRLydGbtbC55afw/72861360-1004.jpg",
+      "topics": [
+        "negocios"
+      ],
+      "score": 6.37,
+      "relevance": 6.8
+    },
+    {
+      "title": "9 filmes essenciais de Clint Eastwood no streaming para relembrar seu legado | Filmes e Séries - Por Mattheus Goto",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYUtmQWxZcENpNlF0eW1QVVl6SjAzNDJaNmlTSmJXOXlRWGIzYmt1Wi1SV1BVNzVSOWJya1BOLVQ1cHE3eVhnTFpZTC0zeG91Z1QzTWV4LWx4NHhXMjJTTnZLejFLZVRrYVZMaWh2TWUtQi1MUHA0UGl1bzRoT3FFUHVXN2pmYWlyMHJFeEw5a0JRUTFOQVhmVjNhajlrZEVreHdpZVlaRHprNzV4Wm5rbnFFNHNDZGkxVy1CczZScTNTNndiZHFHVGdiR1VfMXM5?oc=5",
+      "source": "VEJA SÃO PAULO",
+      "publishedAt": "2026-12-23T10:22:23.000Z",
+      "summary": "9 filmes essenciais de Clint Eastwood no streaming para relembrar seu legado | Filmes e Séries - Por Mattheus Goto VEJA SÃO PAULO",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 6.34,
+      "relevance": 7
+    },
+    {
       "title": "Trump recebe novo premiê de Israel nos EUA e diz que 'não há plano imediato em relação ao Irã'",
       "link": "https://g1.globo.com/mundo/noticia/2026/12/22/trump-recebe-novo-premie-de-israel-nos-eua.ghtml",
       "source": "G1 Mundo",
@@ -148,7 +344,7 @@
       "topics": [
         "geopolitica"
       ],
-      "score": 8.74,
+      "score": 6.27,
       "relevance": 11
     },
     {
@@ -161,8 +357,62 @@
       "topics": [
         "negocios"
       ],
-      "score": 8.73,
+      "score": 6.26,
       "relevance": 9
+    },
+    {
+      "title": "Dólar abre a R$ 5,66, influenciado por IPCA-15, no Brasil, e PIB, nos EUA",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcDRaSzExTVVGRGJoTWttNVRMNDQtbUJvOHRoZV9UY1E3SXhzQWlIR3BPcUVydnFvek9RNlRDUUpfNnVYeHhlWjY3OTFkUllCOTBtWnBxbzYxbjJnVlg4VVNnNUNsX3oybEdEdGlHY2RGc0lCWUlGY1Nrc2tKUWVUQmhuNUx3Z184M3JyTUZPTjVjQzVCM09GQjlGaHJUUE9hMG1reVJHYmE2c2NObFdjUXhCNUU?oc=5",
+      "source": "UOL Economia",
+      "publishedAt": "2026-12-23T12:10:31.000Z",
+      "summary": "Dólar abre a R$ 5,66, influenciado por IPCA-15, no Brasil, e PIB, nos EUA UOL Economia",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 6.21,
+      "relevance": 6.4
+    },
+    {
+      "title": "Formação sobre Inteligência Artificial em pequenas e médias empresas decorre em Lagoa",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMVBfYkVLa3VCbVRMRXlJcmxRQTMwd1hpbmJRekI0S0VTQzgwa0d6WUlXc0IxWnMwbGhLbUc2RGpZMzNBSHJLaW1LeVllQ2EyY1VqLUlLR05wRkk2OFZFZmtRRXhOcDJheXJORHNHX183VE42cEtMWElyR2F3X0lQZWZ2MlZxVkxZX1pNa0hsLWcxa3o0Z195dG1wV0JPam9uVnR6a0lBb3pNME8tUzJjQ0ZzYw?oc=5",
+      "source": "Jornal do Algarve",
+      "publishedAt": "2026-12-23T09:39:00.000Z",
+      "summary": "Formação sobre Inteligência Artificial em pequenas e médias empresas decorre em Lagoa Jornal do Algarve",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 6.17,
+      "relevance": 7
+    },
+    {
+      "title": "IA pode facilitar ataques a bancos e colocar dinheiro de clientes em risco? Entenda",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9jS2kwd3BrS3p3N1o1QVliZzJSZmNHb21tTDBDN25faG4weFNCMjREUkZmb09TVmxGaFRrTnpsRE1HZFNmM2twb1J3Q1UyTmc5bnVSLTZnV3BtTE00RUM5ZUFTOWdYbUFNZG5lckxQUEdUMFdJdHZTcVR30gGIAUFVX3lxTE1RQTcwM2Vja1FNbWowVlJmTmQ3RW5aYUs2R09PMGktd21lWjhhaHQxd2lNQlZ4QVF4UlFYSGRHSkhaMGFpcEtlVjljWW5HX3lBQTlCVDFLT0VqSWhlUHY1S1hCdDI5c2s5dzhwaXpXcEdHejBfdjZmX2N0TGY2a0RPcVBoR3NsVEc?oc=5",
+      "source": "G1",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "summary": "IA pode facilitar ataques a bancos e colocar dinheiro de clientes em risco? Entenda G1",
+      "image": "https://s2-g1.glbimg.com/Veh5p5L9Uwmr1gkIwzhyYB3EzrU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/D/9Q8nk1RuGrll5s7uldEg/kevin-horvat-pyjp2zmxulk-unsplash.jpg",
+      "topics": [
+        "negocios",
+        "geopolitica"
+      ],
+      "score": 6.04,
+      "relevance": 8.2
+    },
+    {
+      "title": "Por que o desemprego segue no menor nível da história mesmo com a economia perdendo força?",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdjVIczBBT3lERzF6TVdMSkcxb1JObE9VWDFINUlYRjVINkltaE5adVlxR1ZnbzRQRWgzLVdRYVhDV29lOHRKbXVjZHJJdFllWlRZUkdmTlVDSkRQV1ZaWC1Qa2VXMXJaYVAyemYxbXdidnhPY2NFV2l5bDdqRUNuNEJDRHRZQWJNWmE5UE5BUTZHUlhoZktrTTY1YWlybXlyWVQ0QjRsMW45YldReE1zSGdDX3IyZw?oc=5",
+      "source": "Exame",
+      "publishedAt": "2026-12-23T09:03:59.000Z",
+      "summary": "Por que o desemprego segue no menor nível da história mesmo com a economia perdendo força? Exame",
+      "image": null,
+      "topics": [
+        "historia",
+        "negocios"
+      ],
+      "score": 6.03,
+      "relevance": 7
     },
     {
       "title": "Dólar sobe a R$ 5,67 e Ibovespa recua com inflação e reforma tributária no radar",
@@ -175,21 +425,220 @@
         "negocios",
         "geopolitica"
       ],
-      "score": 8.36,
+      "score": 5.99,
       "relevance": 14.4
     },
     {
-      "title": "Morreu nesta terça-feira (22), aos 96 anos, Clint Eastwood, um dos maiores astros de Hollywood desde os anos 1960, que redefiniu o cinema americano na frente e atrás das câmeras, seja como ator de faroestes e filmes policiais, seja como diretor de mais d",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hZVJBbWJINU5hVlpxWkhyVzRvTDB1RXo1aWh5bEhDLVNja1JaZ09FYTJBVDd4YWxDUENtai1TZU1mTjNBY2VraE1sUFFuaERadHc?oc=5",
-      "source": "Instagram",
-      "publishedAt": "2026-12-23T02:00:21.000Z",
-      "summary": "Morreu nesta terça-feira (22), aos 96 anos, Clint Eastwood, um dos maiores astros de Hollywood desde os anos 1960, que redefiniu o cinema americano na frente e atrás das câmeras, seja como ator de faroestes e filmes policiais, seja como dir",
+      "title": "Chester menor, panetone zero e menos álcool: como a indústria se adapta ao Natal na era das canetas emagrecedoras",
+      "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/23/chester-menor-panetone-zero-e-menos-alcool-como-a-industria-se-adapta-ao-natal-na-era-das-canetas-emagrecedoras.ghtml",
+      "source": "G1 Economia",
+      "publishedAt": "2026-12-23T06:00:00.000Z",
+      "summary": "Empresas como Cacau Show, Perdigão e Diageo estão diversificando seus portfólios com chocolates funcionais, porções menores de Chester e drinques com menor teor alcoólico. Arte/g1 A ceia de Natal dos brasileiros está mudando. As vendas de p",
+      "image": "https://s2-g1.glbimg.com/LI_FTQMRxwqu3NGfGssSIEYzPmI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/m/q/HtQMDtTiC8sZA9jIEocg/pexels-karolina-grabowska-5718027.jpg",
+      "topics": [
+        "negocios",
+        "medicina"
+      ],
+      "score": 5.97,
+      "relevance": 7.8
+    },
+    {
+      "title": "Morre astro do cinema Clint Eastwood",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdm9OU2pseGt4NVh3RlRkUFc4Yk45TlFUdTlockttbTNCTHQyQjB5UHBNZDdvM1UtZmNSTjlHVDBCNFdQd2FDSmtOakVWNEYtSUlJMmw2d1ZCaUI1dmVDbzROcUppblBTWGV5RWh6VWFGa05SSGhXOE1VLURPcmNIeUx3dGZFamRBbUZtWW9sYzlhQVhNSVRLVVNvTQ?oc=5",
+      "source": "Diário de Suzano",
+      "publishedAt": "2026-12-23T11:50:00.000Z",
+      "summary": "Morre astro do cinema Clint Eastwood Diário de Suzano",
       "image": null,
       "topics": [
         "cinema"
       ],
-      "score": 8.24,
-      "relevance": 9
+      "score": 5.75,
+      "relevance": 6
+    },
+    {
+      "title": "Brasil supera 3 milhões de veículos emplacados pela 1ª vez em 12 anos; diz pesquisa",
+      "link": "https://g1.globo.com/carros/noticia/2026/12/23/brasil-supera-3-milhoes-de-veiculos-emplacados-pesquisa.ghtml",
+      "source": "G1 Economia",
+      "publishedAt": "2026-12-23T10:56:46.000Z",
+      "summary": "Brasil supera 3 milhões de veículos emplacados pela 1ª vez em 12 anos. Reprodução/EPTV O Brasil voltou a registrar mais de 3 milhões de veículos emplacados em um único ano, marca que não era alcançada desde 2014. O resultado foi atingido ne",
+      "image": "https://s2-g1.glbimg.com/IUOCpdVW3EH_4sv4fqovW6EL2lQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/T/Lh8ioZR72j04JvIf6oqw/design-sem-nome-2026-12-18t200651.302.jpg",
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.74,
+      "relevance": 6.2
+    },
+    {
+      "title": "Prévia da inflação acelera em dezembro e encerra 2026 acima do teto da meta",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaW9uNzJ5UEZTNWtkWDBSckhXRkROWjdQV2ZjcmFOY01BbVJoSWh4NHVNTl81VEdPQmthQjNBdXBlQkJBb0VPckdtZzJPN09lc1YtUEp1UmhFbTJmMmtLdTJpX0w0U1pHeC13TUlra1VWeGZySkxESlR6QmlDZUJNOE5VMzZyZkEwQko5eFZ3Mm1GaE9zNl9Cb09UZzlrRG5BQ2ZXQWtHTjN5VFlBbWIzWmJB?oc=5",
+      "source": "VEJA",
+      "publishedAt": "2026-12-23T12:01:33.000Z",
+      "summary": "Prévia da inflação acelera em dezembro e encerra 2026 acima do teto da meta VEJA",
+      "image": "https://s2-g1.glbimg.com/UhKNtrC7T3gTtZ_eWQw1VuJqpw4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/D/af1TyuSC2GxUcWfhCjvA/fotos-g1-1920-x-1080-px-2026-11-15t221745.214.png",
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.6,
+      "relevance": 5.8
+    },
+    {
+      "title": "Lei do Primeiro Emprego muda regras para contratações de jovens; FGTS será menor",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/23/lei-do-primeiro-emprego-muda-regras-para-contratacoes-de-jovens-em-primeiro-emprego-fgts-sera-menor.ghtml",
+      "source": "G1 Economia",
+      "publishedAt": "2026-12-23T03:00:00.000Z",
+      "summary": "O Congresso Nacional derrubou na última quinta-feira (17) o veto do presidente Luiz Inácio Lula da Silva (PT) ao projeto de lei conhecido como “Lei do Primeiro Emprego”. As regras valerão para jovens de 18 a 29 anos. Com derrubada do veto, ",
+      "image": "https://s2-g1.glbimg.com/eFaJCU5KQd7WTcdMsgyaO3H_auw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/p/u61IVuSqS9BxUdu59ADQ/mg-7630.jpg",
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.59,
+      "relevance": 8.2
+    },
+    {
+      "title": "Por que Canadá está pedindo à população que guarde dinheiro em espécie?",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTzVUbVQ0QzFEdW4zc0hpMzdWLU11dk52WlhXZUFraGUycDJ3NFpTQmhfRl9CSGJCUloxYXdkbmk2RkVrTDluR0dMTzVkZG9WRVRzRGhXZXFEQXREVFkyVHp3Q05hd2czQnY3czZCYTZ4RlFMYnB0VENLY25EZkRjV0h6Z3N1T1U1TGxOUVhBRGdTakZrdEdjYUs1Y0dpZUV6c2g1ck9XVTQwLWc1X1B6LXZoQk8tRGw5Um05M1ZmZmpVcGfSAdIBQVVfeXFMTWxvYkNYS2xBbXJObE90ajg4SFFUaFFjQS1lR29URFk4T3pTQTJycTllT2FKSFJPbUJRNDlHSWJ4XzdPV1hRVG1zSzQwcm1KazVVWnZKTFVtcUVxY2EtNVBOajZMWGVIMnFKOGphRTdmdTlNWW9uOVR5dDhmVmIwQVhkbktzX2NDOUVPNGVXXzJ2YTg4UG9zWEJRT0FCODQ5dWFoaDdPbkVRRzZCb1VYZ0NlelJ2UUI3RUNmaF9CSGJub1QwN2VySlpNZVE4MWFJLXFB?oc=5",
+      "source": "G1",
+      "publishedAt": "2026-12-23T07:00:01.000Z",
+      "summary": "Por que Canadá está pedindo à população que guarde dinheiro em espécie? G1",
+      "image": "https://s2-g1.glbimg.com/hqL9TB43yXY6KFc4yc46X0YdfkQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/x/GIcO2WQXmJSaLg01tBSA/montagem-horizontal-1280x720px-50-.jpg",
+      "topics": [
+        "negocios",
+        "geopolitica"
+      ],
+      "score": 5.57,
+      "relevance": 7
+    },
+    {
+      "title": "Os melhores filmes de Clint Eastwood, o 'Estranho sem Nome' que se tornou gigante do cinema americano",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSmFKXzRCV2UtTkx2bTZrdkNmVVpRb0p4OEtZazJvNVIxNkNBNS1RUnd3NUZPbDhZVndOUk53a192LWY2ekxYZmxKcExsTFB0Y0I3RGRnTXE5SFJvY1JFb25kOFV4U0V2NF9nclBTZi1rdGd2Qm9MOWNrY0ZMTGQ0Y3l5V0FpWGdySHU0bFdYRG8wcXY3ZmpDX3ZDY00tTjhpRGY1b2dRUndJYnRodmFKUG4wdUZqanhFTHRheFczakZpN3lwYzdET2R3QzhsUHBmb3c?oc=5",
+      "source": "A Gazeta",
+      "publishedAt": "2026-12-23T10:47:00.000Z",
+      "summary": "Os melhores filmes de Clint Eastwood, o 'Estranho sem Nome' que se tornou gigante do cinema americano A Gazeta",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ea80/live/0cf7f900-fea6-11f1-857b-116d6e26972c.jpg",
+      "topics": [
+        "cinema"
+      ],
+      "score": 5.52,
+      "relevance": 6
+    },
+    {
+      "title": "Clint Eastwood morreu de quê? Saiba a causa da morte do ator e diretor vencedor do Oscar",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUGVNc1BPbkNSU19JeWxpMkxpeXZzakZ0TjBfMUU1bUpCVUxTVldZbHd1c2h6YmMzMnY4XzFPRE1BREF2cE5kRXNGZlVTVDlzT1pwNjZ2LU4xY1A1R09pT0QtSEJBcVZsMXE0RjVjUENLMm1mQXJDY3YzMUM0WW00TkxYQ01sOHhha2tUQ0FNVnRzd0xHZ2diS0FDbG9vRXoyS2pCRHNKTUhiR2o0dEY4MDQ0dzVQTXdKNnR4dkhhZVVLdHNrdDdXT1h4cmdJMkU?oc=5",
+      "source": "Jornal Correio",
+      "publishedAt": "2026-12-23T10:36:12.000Z",
+      "summary": "Clint Eastwood morreu de quê? Saiba a causa da morte do ator e diretor vencedor do Oscar Jornal Correio",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 5.48,
+      "relevance": 6
+    },
+    {
+      "title": "Morre aos 96 anos Clint Eastwood, um dos maiores ícones da história do cinema",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQTVuSHNQU3JxX01nVnBQWmF2YUk3eldNZlhkNlg5cHpfeFJJbEd3QjJQZU5JRkhBdHE1VWhqOC1Pa3lLc2xYN19NVmJmWWE2emwtMEVOVThiYUJZV3BqX3h2MmlHS0xIUFF3bDRmZ0VnaHcwVVl2bFFwLUNNY0VWVmpGemRYM1hWTXF2OTd6UzV6cmJxVDR3TmFHUkhPYXdyaEp1STAzWE9vUWg5bkJCbGI2aVR2MFZKOUxKdGxnMl9GaVBFRHl2YUF0cTlZUzlpR1pWbQ?oc=5",
+      "source": "Jornal do Comércio",
+      "publishedAt": "2026-12-23T10:27:11.000Z",
+      "summary": "Morre aos 96 anos Clint Eastwood, um dos maiores ícones da história do cinema Jornal do Comércio",
+      "image": null,
+      "topics": [
+        "historia",
+        "cinema"
+      ],
+      "score": 5.45,
+      "relevance": 6
+    },
+    {
+      "title": "Empresas de tecnologia recorrem a astrólogos e bruxos para guiar decisões",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXRmFUc0RjRWFpeEQtSUVpd05sd3FYRzh5Q2licmhhQ0RFYzE3dGxpc2lxZDlINXoyNkJucE9xenlhRXRNWjlZWVRjZGhCTFJidEpQdFkteXBmaWhJZXhlc0NtVTF3NWkyQjdHdDJFU2hwa0VUd2JBeg?oc=5",
+      "source": "Fato Paulista",
+      "publishedAt": "2026-12-23T10:20:36.000Z",
+      "summary": "Empresas de tecnologia recorrem a astrólogos e bruxos para guiar decisões Fato Paulista",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.43,
+      "relevance": 6
+    },
+    {
+      "title": "Crise econômica e inteligência artificial desafiam o capitalismo",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPck9lWEdnMWRJb3k0alcwVHhLTEV3eVdNYWlBWXBJb0VnUHRtd0ppYlVtYm1CbnRpV3d4a3ptTFROUzFfY3l4S2dNT09LcFNHaHEtbm1kaUNvU3hMM0c2SXRrV3lCMDFTWmpTTUJsV19rV3pHbjNwX21RUWhhTnk4NmlRSDNtcUY0emVPUEhWX3hJUXdPMzJxWHdXLWdOdXFTTzVTUGxrV1hlRHF6b09Xbk5ieEltWUVKY3c?oc=5",
+      "source": "cadernomercado.com.br",
+      "publishedAt": "2026-12-23T08:14:05.000Z",
+      "summary": "Crise econômica e inteligência artificial desafiam o capitalismo cadernomercado.com.br",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.34,
+      "relevance": 6.4
+    },
+    {
+      "title": "Geopolítica, tecnologia e clima testam competitividade da Europa",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLTFaWjBhRlNzeDYxSldhSkZKNVJRcm9qVEUxYldJYml0VHVTdngyaTVueHhOUU02UUpsNng0U2Q3eDV5S1FVZ3RBTXJzMzhwS2dKRTNmS3BaOHVXWWozMFN0VEJPRHZ3N3EzaFB2MEZ6d2J4aWxYRHFubWNtdU9iVTRUcXFzQ0NsUXJyRmtqT1VNN19UMVAtOFg3czlFOWMzenVQbm5aa3dmcy03aWJwZ3pDWjZ1NU52cGtldw?oc=5",
+      "source": "Jornal de Negócios",
+      "publishedAt": "2026-12-23T12:31:08.000Z",
+      "summary": "Geopolítica, tecnologia e clima testam competitividade da Europa Jornal de Negócios",
+      "image": null,
+      "topics": [
+        "geopolitica",
+        "negocios"
+      ],
+      "score": 5.31,
+      "relevance": 5.4
+    },
+    {
+      "title": "Mesmo com economia fraca, Selic deve cair pouco em 2027",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTzVQd01JWkhQQV9LdTAxTFVGNmZJS1l4Rnc3YVRqMjFtZ2Q4dDB4ajJqeVlEY2VEX3BEc2kyb0tYa0NBa0dsdzZwUkxCMzRaZUxvaFFjdU91QVdrR2hRT0pCT2R5cW1GbENFRFpMR2lLX0x6NkVDWlZzQWQ1c2RPVkJ5T3hrMWtWamZyQnR3RTRMdXR4SkotbWJoYWhaVzI4VHRfY2UxQXFmQ0hIMEt6Y0Rn0gHAAUFVX3lxTFBtNjN6Q2VjOVV5bzVzckpkWVFCUTNzRENaRWFhRXBKdkUtUDVGeTVaZWtaSElFWHlaVk9ydDI3bVc2ZzZhTUhJMWNFV2tvOW05MDEtMGRhQTZsUi1wVjRNY1RkVzVwcC1RVWNvQ04zNmZtUkZjNTllckpLMjBMR2xZaVRXSDBqenpPb3RRTDYtQ01KemY4OVppVVUyb0NLV1VudVRCUl9RUmE3NWNRNVJuSnA3YnViYTNjUU1uazVVbg?oc=5",
+      "source": "Valor Econômico",
+      "publishedAt": "2026-12-23T08:00:00.000Z",
+      "summary": "Mesmo com economia fraca, Selic deve cair pouco em 2027 Valor Econômico",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.29,
+      "relevance": 6.4
+    },
+    {
+      "title": "Bancos terão horário especial no Natal e no Ano-Novo; veja como ficam os pagamentos",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPR3YwbU42ZEtjNDg5bVktbWd2LWt1SmJUTXNiLXlhLXFfaUFPdnMyd1JPRC1aa0xSWDRNV0hmRTJDNjFlb3BKX3ItVWhrVFNXMkJyT1hsNEdpcGJkMHd5V2E2clJ6UHRaUzJSVlVnb1FpVWZZMUlnWm1yb3NldlNVb0c5SDhoM1pKMnZwNC1ydjdHRjgyOXhHcFdLNXROOGdDZENCa01aSTJSajNBc0lhQk5ld2ljLXh3YzZWS1U4eVREMnBYSnBBT3lsZUMxdXM?oc=5",
+      "source": "Folha de S.Paulo",
+      "publishedAt": "2026-12-23T07:00:00.000Z",
+      "summary": "Bancos terão horário especial no Natal e no Ano-Novo; veja como ficam os pagamentos Folha de S.Paulo",
+      "image": "https://s2-g1.glbimg.com/fnGu6y8TM2jj-dOB1-QirXUBsXo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/j/ZULBKoTfODRA9ezN4F8Q/globo-canal-4-20260720-2000-frame-95063.jpeg",
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.25,
+      "relevance": 6.6
+    },
+    {
+      "title": "A conta do Banco Master: Banco Central liquidou 25 instituições financeiras em 2026, mas ainda tem trabalho pela frente; entenda",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOMkotMTlFM1htN2psQ1JOVHdBeDJHdjY4VG5vd3ExVWR5X3RITUk1ckZhWldsVnltTTU1QmRSZi1wanp2aGxaQnhhbEZFSnBmOGdaQUtCNFlYSnhYQkNUUHlENEVEaGl1YzVmSVZjTHZQRnNjV2Ntd2ZJQm1oS3FTQzZYem8tVTExM3NIaUx0OVZhY0NyTldIOTVDcEZUaEhSTHlhQ2k0dHB1SC1BUUt5T2h2ZWFqS3ZURWVtYmtnSVd2WWNGdl9Bc0VKd2Zlb2l2dUhqOFNtclVrWnk5STBfbVhGX1JYYmFIeUR1Y3JKNWZmMzhaai1EaVM3eTdtVU1BVGhR?oc=5",
+      "source": "Seu Dinheiro",
+      "publishedAt": "2026-12-23T09:22:00.000Z",
+      "summary": "A conta do Banco Master: Banco Central liquidou 25 instituições financeiras em 2026, mas ainda tem trabalho pela frente; entenda Seu Dinheiro",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.23,
+      "relevance": 6
+    },
+    {
+      "title": "Licença-paternidade aumenta pela 1ª vez em 40 anos, mas Brasil está longe de países com igualdade entre homens e mulheres",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/23/licenca-paternidade-aumenta-pela-1a-vez-em-40-anos-mas-brasil-esta-longe-de-paises-com-igualdade-entre-homens-e-mulheres.ghtml",
+      "source": "G1 Economia",
+      "publishedAt": "2026-12-23T10:11:09.000Z",
+      "summary": "Célio, engenheiro de software, e Karina, empresária, combinaram os períodos de licença no trabalho para cuidar do filho. Arquivo pessoal (via BBC) Quando Liam nasceu, Karina e Célio Latorraca passaram os primeiros 40 dias juntos em casa cui",
+      "image": "https://s2-g1.glbimg.com/4hGlVW-WF88Y7qfqla61BFh5QJM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/c/Iok4MrTASodSZLz5yIsg/2b0af460-f8c5-11f1-a177-cdd300155b36.jpg",
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.22,
+      "relevance": 5.8
     },
     {
       "title": "Juros devem permanecer elevados por mais tempo, e Banco Central reduz previsão de crescimento do PIB de 2027 para 0,7%",
@@ -201,555 +650,131 @@
       "topics": [
         "negocios"
       ],
-      "score": 7.26,
+      "score": 5.2,
       "relevance": 9.8
     },
     {
-      "title": "Brasil e EUA chegam a acordo sobre embaixadores e dão fim a 'guerra fria diplomática' que já durava 4 meses",
-      "link": "https://www.bbc.com/portuguese/articles/c6r775j8v8y0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Brasil",
-      "publishedAt": "2026-12-22T23:52:20.000Z",
-      "summary": "Daniel Perez, deputado na Flórida, recebeu autorização para ser o embaixador dos EUA em Brasília; já a embaixadora brasileira em Washington, Maria Luisa Viotti, terá seu visto restabelecido",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9a48/live/bf0c0eb0-fe60-11f1-83aa-1be806eb3ef7.png",
-      "topics": [
-        "geopolitica",
-        "historia"
-      ],
-      "score": 6.75,
-      "relevance": 8
-    },
-    {
-      "title": "78% dos CEOs pretendem ampliar investimentos em inteligência artificial em 2027 - Portal IN",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZlJQNmpHVnhncElkYUttal9fVEYyV2k3QVY4eFEyd050cmEzb1JBUU9nLWc0OXpwTDVSLWlTRG1Ub0JheGkwdnBleWMzcGZZZDFFU0dIb0xBOV9sbkhsX0lzQXJmeWhRZTEzM1dwUXRDMVNObDBsLWM5WC1HUXYxNGRIamNaXzNkdXoyRDJKU2hBQnJvR3NvcVJta3VDNVJ6Y0V2dWJHNThlc1hTdHhyZXdST1FGeFE?oc=5",
-      "source": "Pompeu Vasconcelos",
-      "publishedAt": "2026-12-23T03:01:00.000Z",
-      "summary": "78% dos CEOs pretendem ampliar investimentos em inteligência artificial em 2027 Portal IN - Pompeu Vasconcelos",
+      "title": "Ouro permanece pressionado pelos juros do Fed e pela força do dólar",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS3NqeVVNN2lXSU1US0xzVlFDR3pqNkFyRmVPX0F6WEJ2QlBoTDZCWHJTRl8tYnJlWVBWOWR6dUdCcktLQndZeVE4M2otV3hPOFUxZng0bTFjLXg5RTNIdUFla1hURkVCdE1lSDdRRG5QRUxDckJGSmo5a0NPS19mRzB3YlltemNnWFE2REo3Zm1mR2c?oc=5",
+      "source": "ADVFN",
+      "publishedAt": "2026-12-23T09:09:17.000Z",
+      "summary": "Ouro permanece pressionado pelos juros do Fed e pela força do dólar ADVFN",
       "image": null,
       "topics": [
         "negocios"
       ],
-      "score": 6.66,
-      "relevance": 7
-    },
-    {
-      "title": "“Feito Peipa” estreia na Netflix em janeiro",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XZGl1VzdsUFNmUHBNbUZaeHMtUTVWWGNoU294SEtEVVRnSUtXSGxmcEdDRExIa3dWcGI5TnZ1ZHV6SWpmTTB4Wk5QTmpjQjFDaFlXWUtWV1NjVWtUTzAtblhR?oc=5",
-      "source": "escutai",
-      "publishedAt": "2026-12-23T03:55:16.000Z",
-      "summary": "“Feito Peipa” estreia na Netflix em janeiro escutai",
-      "image": null,
-      "topics": [
-        "historia",
-        "cinema"
-      ],
-      "score": 5.91,
+      "score": 5.19,
       "relevance": 6
-    },
-    {
-      "title": "Casas Bahia apresenta plano para renegociar R$ 17,3 bilhões em dívidas",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSjVHcUc0RnROb29GR0p4aFQ5bHNidVFOZm0ySjJTWmtjZ2dRR2o1dFZfaVFKeG5ka1J3S3VXTG9ydzFJTE96RWE4Q3F1R0lGQ2pYNUxTaUJfWXFuVnZWWk9yUWVPYTNzNTVkd19TRkNXZVBqTWF1cGNSSU96V1pUSW54V25WbVJiSTM1dFBXMXlKZlJWYV82Z2hCZXFCVXRNTzR4QVN6YWpIRm5uSVNKakRmM0MzbzU0bndQTmtpQVgzXzRlX01zMw?oc=5",
-      "source": "UOL Economia",
-      "publishedAt": "2026-12-22T19:09:28.000Z",
-      "summary": "Casas Bahia apresenta plano para renegociar R$ 17,3 bilhões em dívidas UOL Economia",
-      "image": "https://s2-g1.glbimg.com/jUMHwddNxO1eky7Kzu04sNeD4Lg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/2/iokNNWQVqsiBFrPztDjA/thumb-fotos-2026-08-28t173140.036.jpg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.91,
-      "relevance": 8.4
-    },
-    {
-      "title": "Com 4 indicações para Kharmel Cochrane, por \"Digger\", \"O Drama\", \"Razão e Sensibilidade\" e \"Wicker\", conheça os indicados do Artios Awards 2027, a premiação dos diretores de elenco! - Cinema é Tudo Isso! - Blog - Termômetro Oscar 2022",
-      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNSDZxSnhkeldrY21PaGxFaUZHc2ZLUkNjemZHci1UeXRLUm5JZHZucU9nSDBmZHR5ckdzTDFObmQtaTdqWmhyem9qUVhUWXZQR3BOb1VraEl0S2NVb1RVY0lxMHVMeTRFaVJWUjF6U0FIWlRRbzdCazIzc1pZNE1BZ1F6OEV5WTNyOExXaC1Jak1BS2wxRjh6OHFCOUlPLWpkeUxEY3BGRmVJRUVEN0V6Y3N4RnFWM0szT3hueElUVTMzTDU2OEN3TXZkcG9mODNDSHgtT3E5YUFzYU9BVFo0cG1GbndQejA5ZkNXU1BzQU01RkNHZGpVaS1rb0hWRXpxdjNMNWtkZGFTQU5ZcnV1MmZEQ3NkNjdwWmxxLUNGMkYxdTJKRUU5TS1SZnJ1UXNLMGFpMUtkWkZldW9ZbnMtbll2aHRoQjhlb0xNc2tCWQ?oc=5",
-      "source": "Candidatos, Indicados e Vencedores",
-      "publishedAt": "2026-12-23T03:40:45.000Z",
-      "summary": "Com 4 indicações para Kharmel Cochrane, por \"Digger\", \"O Drama\", \"Razão e Sensibilidade\" e \"Wicker\", conheça os indicados do Artios Awards 2027, a premiação dos diretores de elenco! Cinema é Tudo Isso! - Blog - Termômetro Oscar 2022 - Candi",
-      "image": null,
-      "topics": [
-        "cinema",
-        "negocios"
-      ],
-      "score": 5.86,
-      "relevance": 6
-    },
-    {
-      "title": "Irã acusa EUA de estar por trás da morte de iranianos no Iraque e promete vingança",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/22/ira-acusa-eua-de-estar-por-tras-da-morte-de-iranianos-no-iraque-e-promete-vinganca.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-22T20:32:58.000Z",
-      "summary": "Irã exibe arsenal militar em exposição em Teerã O Irã responsabilizou os Estados Unidos, nesta terça-feira (22), por um ataque com drones que matou três iranianos e um comandante do grupo extremista pró-iraniano Kataeb Hezbollah no Iraque e",
-      "image": "https://s2-g1.glbimg.com/R9csfW82gd9uCDfBW0lyHygDztg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/6/ZVzIm6RTCIsAw03TFgJg/2026-12-22t064638z-669246444-rc2tcpafc1eq-rtrmadp-3-iraq-security.jpg",
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 5.79,
-      "relevance": 7.8
-    },
-    {
-      "title": "Câncer e medicina de precisão: por que conhecer o perfil genético dos tumores pode transformar o diagnóstico e o tratamento",
-      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPUF9YVV9XNTJuc0U3RV9famhMcjRoOWFzOWtDVV8zT1Q4MGpoYVNfUEFnNjVfa21zTzhwV3ZuZWlaN2U2NkdkV3ZiOFZwdlVJSE12aklrQWg1YVVERE9EMXNGZXAteVlCUFlwazQ4MWhhX3JNYnJpRmdveFhpUkpVNGZHWUdOLVMxY1E0UFNBV09ZTWkzWGlROWxacjVQZFJMN2ZLZC1zNDlrNlBTcGlTbG51TXo3OG5NbnlwN3pkQXFDaUxrVTByT3Y1XzBhUEEzUWFoNVhZLTE1amw0aUlubnFEYzgyZGhSUTFfWXo4UEZ4d0ptMG9UdVpDdy1Kb3hsWTNmeHpDMUxMaGF4TUlkMkhXT05hWnpiLWQ1T1BpNUhud9IBsAJBVV95cUxQVlFUQ3E3b0dadVZ2ODROVU9RYTZKQ0RyLTE4dDFzT0djeTBmODFLY1FCNTZHZUtrTzVTOVMyeHB1T2xRSzJSYkl1bjNZZ0NXZF81WDJlVHFwMU5faFhTaTRmTWo3QVM4V0dqQllUV0hGaDVpdmpjUnhNV2dfTml3T0Y5WlBiS0VaanNlN25tbFRrZG9ZbE56UlZmQmF4SkMtejVDcHRSY2VpN2JrQ2R5dTJQMHlaVFN5ZDhlVkVORk0zVjM1UlhSZVhteWE1aGtjVmdwekFUX0dKTFNSbW1TcXZvVGpXOHNqdGJTV1dVYi1BREc1TWdpMjJYeVQ5M3lSYW9OU2RCVmw4enVtLWdOR3l5Vm43V3R3S1JmUS15QUJDZ3htenRjWlNSLUZQNlZV?oc=5",
-      "source": "Valor Econômico",
-      "publishedAt": "2026-12-22T19:20:37.000Z",
-      "summary": "Câncer e medicina de precisão: por que conhecer o perfil genético dos tumores pode transformar o diagnóstico e o tratamento Valor Econômico",
-      "image": null,
-      "topics": [
-        "medicina"
-      ],
-      "score": 5.67,
-      "relevance": 8
-    },
-    {
-      "title": "Angry Birds 3: O Filme estreia nos cinemas brasileiros em 1º de janeiro de 2027",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdk0za1dQTjVjZjJ1djVEU2dSbU42WnNjTTlVRkF2RTBaWk5odW9tVWZ4WkMtNVl4RVNvNmxTRllIS2w5M0Y1TnA1b29XTUxHRE5mTUxXSHBfMnc3UzU5LXNkTFREWEE4eHowaWVtTmducVVnam5jZWxsOURfODJwMloyRUZwVzFxSnVNbXViWnRpTDd2Unh1U1loRGRfbm4xdHE0TTRrVmIwYmVZeGRwWjNwcF8ySmx0c2FMOA?oc=5",
-      "source": "Toca Cultural",
-      "publishedAt": "2026-12-23T02:32:38.000Z",
-      "summary": "Angry Birds 3: O Filme estreia nos cinemas brasileiros em 1º de janeiro de 2027 Toca Cultural",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 5.61,
-      "relevance": 6
-    },
-    {
-      "title": "Cinema perde Clint Eastwood, astro e diretor vencedor do Oscar, aos 96 anos",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMVVMcU1NNjQwam1pQzJxalpjaktYbmpKRnNQNzAzQndRSmlTd0NraWVlQ21Nc2Z2cDN0dnRVX0dTa1kxdzByZm5wMmN2aGMzY3hWLWNIZUxVRngtb1RvTFg3aWtaQkFrT1Y5OGgzSEJ3LWdTWGNKRVJaQ3VHOGVGV2NCR2otNUVoaDVSc29aNDNJdlptUGhhdWtYMGlhTTJQQVBJZXpQbnZDOEhwTWNCZA?oc=5",
-      "source": "Gazeta Carajás",
-      "publishedAt": "2026-12-23T02:30:00.000Z",
-      "summary": "Cinema perde Clint Eastwood, astro e diretor vencedor do Oscar, aos 96 anos Gazeta Carajás",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 5.6,
-      "relevance": 6
-    },
-    {
-      "title": "Clint Eastwood ganhou quatro Oscars por trabalhos como diretor e produtor",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd0hQbmNVVmE0RWRMUzBKWVZaTlNDbmhNYlU0cXc4dUZlX1FsbGstdVNHS2w1aEJxVlVjNnV4YVdwNTAyOUNRR05CSUtVLXA2S09fWnVrQncwcm9lUWUxWUVjQXFvWjcxc25FdElNM3JBN012TlRXbDM3M0N0UV85bXBsTUtiQzEyWUdoLVVqMnJ3YzkzUDdjSDkwMkUxS0xJMzhYZXZETUsyLS1VWWlkYXB2TThWZThY?oc=5",
-      "source": "UOL",
-      "publishedAt": "2026-12-23T02:21:51.000Z",
-      "summary": "Clint Eastwood ganhou quatro Oscars por trabalhos como diretor e produtor UOL",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 5.57,
-      "relevance": 6
-    },
-    {
-      "title": "Clint Eastwood, lenda do cinema e vencedor de quatro Oscars, morre aos 96 anos",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUk1GRHk1OFFWbDZyX1dwMW5XVTFZUUdwcE1yWm5fTVdfcjJ4ZjZrZnY4b3VURUJPTDJ5NHFTYWZhaGFLZnZKeVFtbDE4RURVT0NHbGhETjNpdlg0MkZ0US1RNHVWenI4NkItN0NxRFRjUEdJLTdHa2IxNmFZQzdUVk5rVGlBc3JqZnA1ZkFsWXlib3hhMFUxcXV4U1RWWmFhY29lY21rV0VmN1p5NktoXzlNU1MxUmFq?oc=5",
-      "source": "Portal 98 FM Natal",
-      "publishedAt": "2026-12-23T02:19:50.000Z",
-      "summary": "Clint Eastwood, lenda do cinema e vencedor de quatro Oscars, morre aos 96 anos Portal 98 FM Natal",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 5.56,
-      "relevance": 6
-    },
-    {
-      "title": "Empresa tradicional de SC cria sistema com Inteligência Artificial e reduz roubo de canetas emagrecedoras em 85% em farmácias no Brasil",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOajhSdHFTN2VXSmNJcWhvbTJtOHh4RmRHbzE3SG1xN3o5VE53R2xJRmQxQ1JoNVh5aUJBSVJOVFloUmd2LUpfZC1PVmdFX01oWjM1VjJMZWprWnFjMHNyRW1CUGtQRy05UWljbVFCaTBrcGhKRkxUX2pmX1hLbWVTaXBWVjgzX2VKN3BnWlQtTFNYdU5QRU0wSV9kejRyNUhnLWZPbHpzb0hMNXVrY0hjWFo2a1VTMDVHU1h5OF9pZGJTZUJxTXlDaXFJb01adVhLVUxwSDNFMXFsWGdRTC15ejRkbDJOVE5OVkxpUzUxNXlOTk9nQnJTdTR6RTI?oc=5",
-      "source": "ND Mais",
-      "publishedAt": "2026-12-22T22:18:40.000Z",
-      "summary": "Empresa tradicional de SC cria sistema com Inteligência Artificial e reduz roubo de canetas emagrecedoras em 85% em farmácias no Brasil ND Mais",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.56,
-      "relevance": 7
-    },
-    {
-      "title": "Morre aos 96 anos Clint Eastwood, ícone do cinema que brilhou como ator e diretor",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWm1zS0J4NHdYWWF2WWFucjVOTDVvX1h6VlFfS0ZCVTRfWlpCSXFUbURvS2V5TThpZ2ZSZFctTmpPN1pPR0RNd1BZRDZhUkZkM004LUNoMnREMW9BY3RaRl91MFpZWWpyX28tbEVQamt0cmZuLTRxalRLR2o5RzNXbkhMdzhyTk05aHZIcS1fbHdqaTFqb2tGamw2cFc4dUlHdy01cEwxeVFDS0FxcFEtNkhNXzNQWHhZb1E?oc=5",
-      "source": "A Gazeta",
-      "publishedAt": "2026-12-23T02:17:00.000Z",
-      "summary": "Morre aos 96 anos Clint Eastwood, ícone do cinema que brilhou como ator e diretor A Gazeta",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9e89/live/56dc4160-fe75-11f1-83aa-1be806eb3ef7.jpg",
-      "topics": [
-        "cinema"
-      ],
-      "score": 5.55,
-      "relevance": 6
-    },
-    {
-      "title": "Os filmes que fizeram de Clint Eastwood um ícone do cinema mundial",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcHhxbmpRVkFlb0FONGlfd3ZWaDFpN1RNYTlCUFdHRGlVaC1KN1ZCazZPQ3JVcm1lU1NNa0pES1lxc2tpeEZyMTRLMnd4WkdlWUJFQkNjdy1rQUxvdWh0VHJFcGx3NXhuNGxiSFRvbUxLdWR3WEpraXNQWFlCQ2RPMVFnVE0?oc=5",
-      "source": "tmc.com.br",
-      "publishedAt": "2026-12-23T02:12:08.000Z",
-      "summary": "Os filmes que fizeram de Clint Eastwood um ícone do cinema mundial tmc.com.br",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 5.54,
-      "relevance": 6
-    },
-    {
-      "title": "49% das empresas brasileiras adotam inteligência artificial na gestão e expandem automação - IT Forum",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oYzNFY2F5TEZXaDNncnAxaXpvV2pJRmZtdmFJbTNWY0xGaU9tMTZab2JlZXBKd1RfZmpBTHdTZDAyd1FPaG12ZUFCZzVCUjdIbjhLbXZQRmpKZVZNREc2dW0wUGlOOENwSE5QTWxFU3Q5QzRoblBZX9IBfkFVX3lxTFBwQ2c1X0RBLWhhaVFIYU1uN054LUZpdkJjUWR4a25ScWhMRVBJZlZsV0hscWJYQjJOZElBNDh3OWRXVkxXWmIzZnZHYjEwT3A2endodHE0YnBSTk1sZXZ1VW85X1ZKYmxyaUNBZGVUNllMN1hmNXl3MUNTaVQzUQ?oc=5",
-      "source": "IT Forum",
-      "publishedAt": "2026-12-22T22:00:23.000Z",
-      "summary": "49% das empresas brasileiras adotam inteligência artificial na gestão e expandem automação - IT Forum IT Forum",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.49,
-      "relevance": 7
-    },
-    {
-      "title": "Itália intensifica cobrança de impostos sobre gigantes de tecnologia e inclui Spotify, TikTok e Google na mira",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX0pHV2ctRFVRODQxTnVhNzVFZUV5aVZ2S291QndiNzB6b2NQenJxNUlJRC1mTWZHREloTmo3ZUhUbHg5QUdkRWhrbV9CNjdneUtjTVNhbGhpejcwUGJNaFF1WUZnRFN3ZDl2VXZvYmx1cDhZV1hMeFdsZHZEU28tYkEtOVhweFBB0gGXAUFVX3lxTFBwdS1heHhUWDZHam5NbFpKT1dwODNvSjRDRHEzQkdoUzU0RWluanpTcnM4NUlKeVNCeDBZZmNWd2dyaXdJMTV1SUwtQlJRenZYMXBNNnZCYVFSQmtnRmhEajB0WFg2OFd2bzNWN29IUnNBV1ZFdFRPWEFhZ3FFeUF3Q3YxWTYxTTJGT1NQR1V3ZWR4MTBVVms?oc=5",
-      "source": "G1",
-      "publishedAt": "2026-12-22T17:58:54.000Z",
-      "summary": "Itália intensifica cobrança de impostos sobre gigantes de tecnologia e inclui Spotify, TikTok e Google na mira G1",
-      "image": "https://s2-g1.glbimg.com/uVsGqs7PfbHTZx6SJvk4z7aaS7Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/0/kfDtKMSrq6MmpJloTVAA/2026-09-16t120005z-294817933-rc2fuhall57l-rtrmadp-3-brazil-google-carbon.jpg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.38,
-      "relevance": 8
-    },
-    {
-      "title": "Morre Clint Eastwood, um dos maiores nomes da história do cinema, aos 96 anos",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMlR1allPanR4eV9sd2hUVFUwbTVBQkhST1FWclEtZFhTbThKanFXa3ppQWxETTRkZ0Vnd1YxZklfLUlzRnY4SmVQWFZRd2t4aHVKSmJ1c18zc3BVQVJZX20zRUxIZXdDZG1tTkxHQjc0Umh6cW9pbm9VMGZfWkJ1bUppU0szWC1qMzdKbllTWV9kaGxNVGtFYV9BSTNZV3c4YjdpM0d5X29kMGh6bGQyNGo3TXlNck82Tmc?oc=5",
-      "source": "Revista Fórum",
-      "publishedAt": "2026-12-23T02:07:28.000Z",
-      "summary": "Morre Clint Eastwood, um dos maiores nomes da história do cinema, aos 96 anos Revista Fórum",
-      "image": null,
-      "topics": [
-        "historia",
-        "cinema"
-      ],
-      "score": 5.33,
-      "relevance": 5.8
-    },
-    {
-      "title": "EUA usarão leis atuais para punir empresas de IA por danos causados pela tecnologia",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbDg5XzB5VFB6b29YQWJMTk0ySi13dmUyeDgtbWlPeHoxeFlLX050QW91c2JLYXBMaWNiM1pmUnhtNHlMc3otSURSYnFmVXcwMExoSHE5MVktVzk0SlBPZGJEVGpzRGhtaW9zRFhOMXl3Vkk3QWpIY2JucHdabHRBUGpVUmdVT25IbmRVV0xZY3BiTEtoOTg0VVpDQnNmbWtoMHlXT0lVaGtNcU95VnJ3ODRoQS1uODRFblMyWENud0xaR3hsaUxVd1VGWHp3d19lVFlQU2kyaDl3SmdG0gHiAUFVX3lxTE0wTlMyZGtfeTVFaXdXVC1DdWw2enl3TjVaaTRCblo2Z2FHOHFjMEtRNmM3UFgydzM2TVpfNzVMbkpyWlk5d2NSalJLbnhZYlpVWW9hVFpXRncwNFUxb2hCNEhRWFdJcFExVWJCMUE5eG1HQUpSZnlMSnBtVVBQYjN5REZUMjd6UUJpRFVXM05kZ1NPRDR3ajNwWHVXb29FVWoxd0I1eF8tUXhmRmhTbGM4dC16Wnhwc1BBN0FnaUtiaHM3b3VaLVlDek42SGU1ODhsckUtTG0wNTZpcjhGMDRvYXc?oc=5",
-      "source": "Estadão",
-      "publishedAt": "2026-12-23T01:00:00.000Z",
-      "summary": "EUA usarão leis atuais para punir empresas de IA por danos causados pela tecnologia Estadão",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.28,
-      "relevance": 6
-    },
-    {
-      "title": "Félix usa app de mensagens para facilitar envio de dinheiro dos EUA para o Brasil",
-      "link": "https://g1.globo.com/economia/especial-publicitario/felix-pago/noticia/2026/12/22/felix-usa-app-de-mensagens-para-facilitar-envio-de-dinheiro-dos-eua-para-o-brasil.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-22T20:57:50.000Z",
-      "summary": "Fundadores da plataforma Félix Divulgação Enviar dinheiro para o Brasil faz parte da rotina de milhões de brasileiros que vivem no exterior. Além de ajudar familiares, muitos mantêm compromissos financeiros no país de origem, como contas de",
-      "image": "https://s2-g1.glbimg.com/sDyZPv0nUX4ZUFI7I1m8H7cbjfw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/1/Bb9OxrSaKF9N1uPH7OOw/felix-founders.jpg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.28,
-      "relevance": 7
-    },
-    {
-      "title": "O dólar fechou praticamente estável nesta terça-feira (22), com leve queda de 0,02%, cotado a R$ 5,6547. Já o Ibovespa, principal índice da Bolsa brasileira, recuou 0,98%, aos 165.740 pontos, em um pregão marcado pela cautela dos investidores. O merca",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Nclc4Z3lvR1NqVGJhQ1BHVnJ6bVUxYlRydkxlUlp4QVRXc3drT0ZiNldrbzhCQURSWTRwWE1nXzkxcnFJQUhqaDZ6N0JHcktpbVE?oc=5",
-      "source": "Instagram",
-      "publishedAt": "2026-12-22T20:56:30.000Z",
-      "summary": "O dólar fechou praticamente estável nesta terça-feira (22), com leve queda de 0,02%, cotado a R$ 5,6547. Já o Ibovespa, principal índice da Bolsa brasileira, recuou 0,98%, aos 165.740 pontos, em um pregão marcado pela cautela dos investidor",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.27,
-      "relevance": 7
-    },
-    {
-      "title": "Resumão diário do JN: PF investiga Flávio Bolsonaro e Willer Tomaz por lavagem de dinheiro em plataformas de apostas; Brasil e EUA fecham acordo para retomar negociações sobre economia e crime organizado",
-      "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxNd3F6cm01eDdLNmxZV1RqdVU0UWdaZGRYMHhwUFlIYTNtUWxRTFY1VEFuM3lJZmJRX29zWXZRa0RFR1VWN21LdGZqUnN4Vlg1blVxRmt1TFlDTi1BSnItN1ZMLTVQN3JIRl80Y2p1WVRBTWlJUkdTY2dBLVdvclI5TGZ3MEZxNjJ2YVQ3YnRjTG45Rm10d1VCTFJTMXJkODN3ZlRUNkVHSm52aGdQVm1CVG9OT3VGMnhPNDdueHRSM3p5WlExMlJvcHVjRGthazA5ejhmb05ZWko1VjR2WENINkY3YlA5M2VnMW9WVG5qbDk0c2thQ0ZYTVFMcF9oU19pdWRLbVRJRjdzTXFXYmVOOG1JblVDUlBtLVR3eTFhYWJYWDVXYWFrMDFJYTFFTHZaZ2lMSXU3aDNmdnBRenBPN2I1OVZCVHR2Wi1Cakw5QllJUzRyVF8zNC1KemUzRjd5aXFpT2ZQSHF2ckIzZV84RVlsOGJPUUstYk130gGKA0FVX3lxTE1rbTFOS2xMcmw4R09Xek1NTzNBS0pudHZ3YjVsT3F1YWs0X1BtaXQyamFPRTcxRHhRblMwNnBubnBxaHBIekxodGNQdDc1SE5Sdng1TTh6aDhQcUFNbjhseTU5MnA3cTJINmVINXdoaEtIcDhzajZfUmwtVTFvWUFINFlsdDRENFplZG9kMDZfb1RHcV8tbUpaWnV3VnE4emFXXzh6ang2SmhKZ19ZUkp1dHptRWN4MFE3bGVBcDVDVkRoUmxpR2NNb05mRV9ENUEzeHd3VWJ1VG1zU0FIQzBvVWNGS09fREhXbFdGVjMzZDFBeDBXSGY1ektOYUs3RDFsRmVQVG9nSjRaZW9aX095YnFBRTlsY1VraDBqVmI1aW95MGdBVkVTYTJhNmFlOVd3RnNYTWlqR29sdXEtT2trNzRMeDBLSGZSbHd1ZnBOeDdDX1ZkM3BvNWFQYmkzRlg3M0lqYk1SdjliOVNuRXdoWlJUUWxnQURDN21ZbXJoZEhiY2xiekdsdVE?oc=5",
-      "source": "G1",
-      "publishedAt": "2026-12-23T00:51:43.000Z",
-      "summary": "Resumão diário do JN: PF investiga Flávio Bolsonaro e Willer Tomaz por lavagem de dinheiro em plataformas de apostas; Brasil e EUA fecham acordo para retomar negociações sobre economia e crime organizado G1",
-      "image": null,
-      "topics": [
-        "negocios",
-        "geopolitica"
-      ],
-      "score": 5.26,
-      "relevance": 6
-    },
-    {
-      "title": "Vídeo: China expõe treinamento militar sob frio extremo em meio à disputa geopolítica com os EUA",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVzZjM0pmbUZXOEFUWUFnWnF4aGFONFJXVVlocXNITjlCMC1CbG5ac1FDaU41dll0cXdIMkZ1bjRqVThPdjdtdnE3djAycmlYM2RLR2RBMTJaVTV4N1lDWklDd0RrS1p4ckY2MGdFX2tnUHo1VndpQTRNcEozdzZIREhtcFE3QVA4R3VLZWtzUkpKOEdDT2dkTjIwUmZlREVjY0dfeWw5MnpTR0xlcVdjLWZjc2h2QTFOcWtTRzNqVTZScWQ0eXFR?oc=5",
-      "source": "Diário da Manhã",
-      "publishedAt": "2026-12-23T00:48:00.000Z",
-      "summary": "Vídeo: China expõe treinamento militar sob frio extremo em meio à disputa geopolítica com os EUA Diário da Manhã",
-      "image": null,
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 5.24,
-      "relevance": 6
-    },
-    {
-      "title": "Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia",
-      "link": "https://www.bbc.com/portuguese/articles/crpdw6p74zlyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Brasil",
-      "publishedAt": "2026-12-22T08:02:58.000Z",
-      "summary": "O Brasil e outros quatro países asiáticos agora precisam de licença do governo americano para comprar semicondutores avançados.",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f260/live/afb1b780-ee75-11f1-b90e-97940d1d4fba.jpg",
-      "topics": [
-        "negocios",
-        "geopolitica"
-      ],
-      "score": 5.23,
-      "relevance": 11.4
-    },
-    {
-      "title": "Lançamentos do Paramount+ em janeiro de 2027: lista completa de filmes e séries",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeWc0MUlXWjM5WGdtd0ZmRWIyX2ZEc1J6aXdWTm1iOVNrM2F3ZUlNZlRPUzROcXVUQnNiUC01OGFSRkdmZnRSUjZXUmpjMmtkdXNRb25kSE5JZDM2cG14QXFoYy1jVldJQ1NTeTFfVDUwNmQ4dm1mbC1iN0pzVXo5TWxjY1hfdXZpRmFkM3hrY19VSTlZUk5KZS1GR0xRQllueUZiTDBpVDdrMmdrQThLSWJKS2JzWWMzQlJRaHJhbw?oc=5",
-      "source": "Mundo Conectado",
-      "publishedAt": "2026-12-23T00:15:00.000Z",
-      "summary": "Lançamentos do Paramount+ em janeiro de 2027: lista completa de filmes e séries Mundo Conectado",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 5.13,
-      "relevance": 6
-    },
-    {
-      "title": "Prefeitura de Caxias lança programa de incentivo fiscal para atrair empresas e impulsionar o desenvolvimento econômico",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZDFPTGQxS24wa051OUFZWXdOVzdaVlNTQUNBX0xtUHp6QnRaY2lZMDNsQ2p5ejRUcGFTQ1hramhjZDRfaUpUMnl2ZmhqYkRQaC13UlJIZkVCR2tYTW1ZUGkzMWRhZlBEcVZxVi1hRElIRGpzN3FXQ2phS0JSMldOam14b2tHM0JWSkZuV2ZwVGZManRnVWN1YlBIM2QxdzBPWkNxOGliZFVXQkRjTXVPbS1rOWM1eEtjSGNwakZUNUhCNW5uWElkOTJSQjVFdGFUT3RwVVRVRWRleW5YZlRlZlFndV9JWGdwTEJj?oc=5",
-      "source": "Prefeitura Municipal de Caxias",
-      "publishedAt": "2026-12-22T23:55:21.000Z",
-      "summary": "Prefeitura de Caxias lança programa de incentivo fiscal para atrair empresas e impulsionar o desenvolvimento econômico Prefeitura Municipal de Caxias",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.07,
-      "relevance": 6
-    },
-    {
-      "title": "“Mal podemos esperar para ir”, diz novo embaixador dos EUA no Brasil",
-      "link": "https://www.poder360.com.br/poder-internacional/mal-podemos-esperar-para-ir-diz-novo-embaixador-dos-eua-no-brasil/",
-      "source": "\n\t\t\t\t\tPoder360 · PODER360\n\t\t\t\t",
-      "publishedAt": "2026-12-23T02:28:50.000Z",
-      "summary": "Daniel Perez foi aceito como representante norte-americano no país em acordo mútuo que restaurará visto de embaixadora brasileira",
-      "image": "https://static.poder360.com.br/uploads/2026/12/daniel-perez-comemoracao.png",
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 5.04,
-      "relevance": 5.4
-    },
-    {
-      "title": "EUA anunciam mais exercícios militares perto de Cuba",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/22/eua-anunciam-exercicios-militares-perto-de-cuba-apos-manobras-em-guantanamo.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-22T16:54:33.000Z",
-      "summary": "EUA vão enviar militares para Guantánamo para realizar exercícios militares Militares norte-americanos estão realizando mais exercícios militares perto de Cuba, anunciaram nesta terça-feira (22) as Forças Armadas em um comunicado. Na segund",
-      "image": "https://s2-g1.glbimg.com/X_DJW8CE0fXDSOz8mgnAaPjD5lE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/G/mqiPQ2Q9umFV1J22qgqA/design-sem-nome-2026-12-16t075822.536.jpg",
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 5.03,
-      "relevance": 7.8
-    },
-    {
-      "title": "Universo Cinematográfico Marvel prepara 7 filmes aguardados pelos fãs, com X-Men, Vingadores e outros heróis em estreias previstas até 2028",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb2FzQUgtLUdGTGV2WUptYURRODJXRzJsLTNQcGJzaU52NkV2YTBoOGF5cjdwOGNoSnlTR0dLZE14U3lxRHI2VW5ycm1JUzItSjZ6VHNPdUVOcmdjLWt1ZjB3dXFGRG43Wm5NQ1NET2twZDBJWmlhcjRPNk5fY3p3V2lkWQ?oc=5",
-      "source": "ND Mais",
-      "publishedAt": "2026-12-22T16:15:45.000Z",
-      "summary": "Universo Cinematográfico Marvel prepara 7 filmes aguardados pelos fãs, com X-Men, Vingadores e outros heróis em estreias previstas até 2028 ND Mais",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 5.03,
-      "relevance": 8
-    },
-    {
-      "title": "Netflix em janeiro: veja as séries e filmes que estreiam no catálogo",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUXNBbGhSNUg5RVNrQlB2cUpRTTBGV2ZLTTJ5TXNWYmpta3pWLXMzU3JCbkhhMVE3NTlBZHRKdWlHZWQydjNmdnBOMXlKYXRJOXJUTEFjTTNGN3h2UzhSYjlSbV9HSUc4X0lpZmpzdlRGV2EzNksybXhfYS1pcVc3eWhpS3ZpNlJYbTIxeDh2emFCRWswNDBrV1pYWWNtT0FkR3U1LS1VTXU2dVFoOFNXU2lfZEprQllKdUlYVExwRl90dTY5dl9ud9IBzgFBVV95cUxOX1hKTmVLME9RZXV5N0xWME8xRUxOT3V4d3NMbzZYU3BpcXBnQnkxWkV6OG1GWEsxZzdzQVBXTGFIVjRiaVBIc2VJUWs2YWJDdWkwQ0dfbGtJeTFEb0dNYmFtSnk3MW5PSWZ2X1NDQnVQb0JCT1JXMGd0aWk4YkFJR0d0SzdHbjhVaE1JZUNvcXhoSUt4Y0w3U0ZTNDdhWl9SN0xGMGVxdG5hUFRmTXVUSkYxRUE2VVJOa0c1cV9mUDRoTmFNaVJXQTU3ME5PUQ?oc=5",
-      "source": "BNews SP",
-      "publishedAt": "2026-12-22T16:00:58.000Z",
-      "summary": "Netflix em janeiro: veja as séries e filmes que estreiam no catálogo BNews SP",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 4.99,
-      "relevance": 8
-    },
-    {
-      "title": "Mahershala Ali: 5 filmes do ator vencedor de dois Oscars para assistir no streaming",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SZDhtZHhxLUhnSnBqMmd0Wmw5bFRfN3FlQ09BbFlXZ3o3VEdBcEI1V1p3WjMxVmNPbmNycGlnb29MdUV3eVlMblM4SWJ5b2ZZaDR5UEFuR2FEU1NUUmJudnd6MTZKVWFMRDhVMnhKX2dvT1p4SFIxdtIBfkFVX3lxTE9TUDg5Q0pXNHF4Qmg3akRsUDNwUFR4RDlwTEVpcTAtSy1jY3BJRmZzaUh5d2pseFZxdVJWVE1oSGJpUUgzQWw4SHAwWGFOQmZ4cFYzTnZkb2pSbVFwZktHM0ZpNW90OUs4dWFuMEh5S1RKUnJYclRpYmt3LUhUUQ?oc=5",
-      "source": "Mundo Negro",
-      "publishedAt": "2026-12-22T16:00:30.000Z",
-      "summary": "Mahershala Ali: 5 filmes do ator vencedor de dois Oscars para assistir no streaming Mundo Negro",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 4.98,
-      "relevance": 8
-    },
-    {
-      "title": "Primeiro documentário totalmente autorizado do Fleetwood Mac estreia em janeiro, na Apple TV",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRFYtN0xvdHB2M0tMVDctZXZ4d3RZVEdyUW0zbXVjXzliUjFCaGVQbzlMZnM5Si0wNlB1MDVndlRwN0VaMFhwT3FEaGFlRTRYNF9veFpQZEFET25vNU1UeG9FQmxZajRvbThLdVVKRWZDN2FhZnQxeGtuMmJ1SXBWZU5QTUlId1k3bnE5OHRmYU40SnBXaE0taHBNOWIwVWt5NVlmcHZDNkRMamltY0JEU3RiU1c?oc=5",
-      "source": "kissfm.com.br",
-      "publishedAt": "2026-12-23T04:06:26.000Z",
-      "summary": "Primeiro documentário totalmente autorizado do Fleetwood Mac estreia em janeiro, na Apple TV kissfm.com.br",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 4.96,
-      "relevance": 5
-    },
-    {
-      "title": "Empresa gaúcha investe R$ 2 milhões em tecnologia que busca garantir origem do cobre",
-      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOcGN4N043NVlOS3djU2VVTGVudGVzR2JiUXNYVGE3NmtvQzV4ZWp4X09Bd1Nic25SN0lSMEh1RGQwTFF0Q3JNV09sMnJ0aXNNYjBTWGYxeEJCbjhlNnNyeWJBOUllMTFqNFVGSEQxWUg4OUpkdGxpU1RiS3NqLXZ2dk43c0ZubFlJWGMtQmdTRk9jQ2VkRkxrWG8yQ0VxdDBSQ2tsUlB4ZURHQmZEUjZtMHhnenBCeTdFSWs4RzVfWlBYSUVhV084bks2MnZVbGZnSEE0T0tqaWd5aENHdGRUX3RKWThyOWFWbXljRUNCVXpJdDBoZFJiWGkzVUI2M2JzbWhiNHZLeERNQzJUdnlmbG9tc0s?oc=5",
-      "source": "GZH",
-      "publishedAt": "2026-12-22T23:09:09.000Z",
-      "summary": "Empresa gaúcha investe R$ 2 milhões em tecnologia que busca garantir origem do cobre GZH",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 4.92,
-      "relevance": 6
-    },
-    {
-      "title": "Banco Central e CVM vão atuar em conjunto na supervisão de ativos tokenizados",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeGxqZ24xamdZeEk5ajVOMG1RZVRSOEZtdWdJR1ZXNGFHRmNCcHk3TUkxWlBaYi1leTRYcnhDeW1mMWZuZWFDbHpTM2JrSVozNURjVXdPVW15aTEtV1FCZEUyMjJ5YzNYSFMxbC1fRXdfcnNES21fLXVxYmhaTlRkTjhvUlJaeHRSckpBQm1SMjFQNzlQS2lLYlg2cGdLMHROaVpoYUlpdGVDcXRYdmszWDNxS1J3elhSWlIwVTktOGd3ZHB5RThwYw?oc=5",
-      "source": "Folha de S.Paulo",
-      "publishedAt": "2026-12-22T22:58:00.000Z",
-      "summary": "Banco Central e CVM vão atuar em conjunto na supervisão de ativos tokenizados Folha de S.Paulo",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 4.89,
-      "relevance": 6
-    },
-    {
-      "title": "A inteligência artificial democratiza a tecnologia, mas e as oportunidades de negócio?",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMDhpYU9tVUd5ZG9tOHlXOXczR3Vyd29zdlBnU2xGOU0wdFJNZWFCQmU2azBmZ1JtUjk3MW11ajEwU3VnQ0xIZEI2WG5VVmpjM2hfclQwUFhSVWVTamZzT3c4cm5SZWRBa0RNWmRvck13N3Q5NTg2QmVkd2NmZllsR09UOEpkRktOS1VCeWxDZFBNaWdVY3NyZUMyeklIQ0JSNC1PdVVCVEJEQ0hSeF9xNnY3NzZNS3Jn?oc=5",
-      "source": "Monitor Mercantil",
-      "publishedAt": "2026-12-22T19:00:00.000Z",
-      "summary": "A inteligência artificial democratiza a tecnologia, mas e as oportunidades de negócio? Monitor Mercantil",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 4.89,
-      "relevance": 7
-    },
-    {
-      "title": "HCELLVI mira posição entre as maiores empresas de tecnologia do mundo e apresenta projeção de US$ 108,93 bilhões",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPb3BObjhGZGVDclVSY09jbHJwNjNKbUlwekFBUmlURFVxTjFMbVZReEI4NDBBMnB3T2RjdnZnd0FUSjQxaVFZZjlIN1VEWF9YYmFkejBmdnVic3huOVBDa0J0OURDWnU0QTJmeXJ1WHZDMkVVT3EzNXI4OThlNV9rU2Q3NzVwMWtfcVpza1Q2cC0zMXNQUnVVdUItQlJYZGlTU1lqOVRORjdHN09pSUlaelYwMEVmdzdSVXlfR05VY1c4eHRWUXVxUkZxME14VGpXc0hMVjJObUZRblpobTlwbUJvSWNUTThXdUJnelNwNXBhMVllRUh4UUJ1TkFxZlNMTXhjV0lMbWdyazVXY2Ribnp30gGgAkFVX3lxTFBMRTlwTmJwTmR2Q0ZtWGM5V2poX0hMdDI2WC11QVJMWGRXeS1GQkh5ek9KYVVmSTlNU2tyN1oxOEozODhVemJlbFdrU0phTUFBQVUyMnlDakJEZHFBZTZpbVJvQWlyMGdRYjBud0tqd0lBWXFGbk9HcjQwaG9ETjVieU43bk1vMEpUMThrd3FXb2J5cGo4RFN3aFJKSmFqV2VoZUJLWXRST2NhN2FWQ3hfd3NJZENuWEx0RloyZXhEZkIyaEllY2E2RG0teWp1TzhOaDMzaFlFWUpVVjByWHpkNjVhZG5ZbWVFbkRNdURNZHhMbHFsZ05UZjN4VlNFY2pCSzBNVTI0TzRfR2xJSnZYX0pFMndTMjYtWkdzTHNUXw?oc=5",
-      "source": "Valor Econômico",
-      "publishedAt": "2026-12-22T21:16:28.000Z",
-      "summary": "HCELLVI mira posição entre as maiores empresas de tecnologia do mundo e apresenta projeção de US$ 108,93 bilhões Valor Econômico",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 4.88,
-      "relevance": 6.4
     }
   ],
   "byTopic": {
     "historia": [
       {
-        "title": "Egito descobre sarcófagos inéditos ligados à família de Ramsés II em sítio arqueológico",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVmFXdFNUUEZrZDJvMHdHVzc1LVpaQlBOX1U4TDhhd2oyN1ZsZlREUTBGVmhpbkFIZXZNSXJ6cXMtYng3ZnF1bzhTdnltR2pFVE53aHgwR1lFVW8wNFRqTkl0ZVJYQ295V0ZGME1nRUlGRWtocjhvejFiNWhhaVRCZUtkSTlpaEJPQ2VzRllsNnF6WnQ3b3g2T0l0ZnZiaE1FVkJLWE5ZZC10UTc0Q1lXZnBoNW9IQVR4LUFEYk5scw?oc=5",
-        "source": "Rádio Itatiaia",
-        "publishedAt": "2026-12-22T19:27:27.000Z",
-        "summary": "Egito descobre sarcófagos inéditos ligados à família de Ramsés II em sítio arqueológico Rádio Itatiaia",
+        "title": "Com 40 vagas, mestrado em Arqueologia do Pronera é ofertado por Incra e Univasf em São Raimundo Nonato",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTnNuVWxpVjF6RllJTVNZb1drdXM2RTR6TkJfNFFWN21KdTJMb0tXaVpQRXZPbDA3QUZZYnlCLUZjcHRfZk5xYWFlSTZNNzBqN0RhcDA1TjYyTVNXVzh3MU9EVXZNbXZKbC1DSUR2a1ZCSkVzMVNaX1ZqU3pMQkM1VVQ4QWNZVEFhN0F1THNuMmptLTBHcEswR0RIRGluQ2dIT0Fja0YyaVVxLTJQLXZnN24tNVJoTnRyZlRpMWF4aC1lQQ?oc=5",
+        "source": "Info Newss",
+        "publishedAt": "2026-12-23T11:54:05.000Z",
+        "summary": "Com 40 vagas, mestrado em Arqueologia do Pronera é ofertado por Incra e Univasf em São Raimundo Nonato Info Newss",
         "image": null,
         "topics": [
           "historia"
         ],
-        "score": 4.27,
-        "relevance": 6
-      },
-      {
-        "title": "Historiadora aponta desafio na preservação do patrimônio e necessidade de reflexão urgente",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM3FMUHhJVkVZUXIxbjhwWGl1VDVzeEk2bkxURmVmTFBXUGU3NjZfZ2JqQ2xhZTI1TU5scWxCdFplWDhMNEZGSW5uVUFrd0JWNmFTclJ3Q1VRZHY3TTNJNEdFLWk0OGRIREYxLW8xU2VSZGZXX1BDenNoa25jNGhnbWxnRkg1QXdkN2xIbWNvaGVBbjJXWlE3SDNqU3pOeUFyUjZCUE5WVFF6WVdRM1hIY2diT3R2TlRWRGpMcVhB?oc=5",
-        "source": "J3News",
-        "publishedAt": "2026-12-22T22:39:38.000Z",
-        "summary": "Historiadora aponta desafio na preservação do patrimônio e necessidade de reflexão urgente J3News",
-        "image": null,
-        "topics": [
-          "historia"
-        ],
-        "score": 4.02,
+        "score": 4.8,
         "relevance": 5
       },
       {
-        "title": "“Rauls” é baseada em história real? De onde vêm a gíria e a série da Netflix",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Xb2ROSU1pSnJsNWMyTWtNbTh0b0RROU05eEdpT1NoT1ExcHR5NTdGVzNjNnVEbjI5TTU1NElSWEhTTm1ibEVGT3d6ZDBWWEF5NV9KaWRfa2pxNDFuNllDSWpqUGhLWjVpRHJhR3g2cXlmM1FiZFE?oc=5",
-        "source": "escutai",
-        "publishedAt": "2026-12-23T04:16:01.000Z",
-        "summary": "“Rauls” é baseada em história real? De onde vêm a gíria e a série da Netflix escutai",
-        "image": null,
-        "topics": [
-          "historia",
-          "cinema"
-        ],
-        "score": 4,
-        "relevance": 4
-      },
-      {
-        "title": "Jogador com mais partidas da história: Fábio, do Fluminense, entra no Guinness",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaG03MU5FTmwyQWdkUnUycWZRRTdDLXRPbWJRRDNGQjZYZXRUTmpzUGl2ZHZqamh6SVljQ002aF9yMEpGejBxang1Qzd2bW9sbEpSR3hpdjMwLTNzNlpsZnNmTWlPTGV5U2VWMk1nZGxoMGo1cFVyOUI0dVVVNGE1UF9JNmRpOUM3cDgzdA?oc=5",
-        "source": "Diário da Guanabara",
-        "publishedAt": "2026-12-23T02:31:08.000Z",
-        "summary": "Jogador com mais partidas da história: Fábio, do Fluminense, entra no Guinness Diário da Guanabara",
+        "title": "Museu de História Natural promove campanha para construir viveiro sustentável em Cuiabá",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQ21UZVREZWtxRElqeW1aNXFJTnBFa3YwbGdPMXZQMWo0Q1dFcFZGNU9zcGI2aFgtakxrX1hwbEpXeXFLcE5wQ1prSlZQMDJzYmh2dEJNNGRsTjRIS0UyeW1lMmRrSm9ObVFOYXJJUmEzVWx4Z0R6NXNVMHNJTTBYYjFSNWdWUFQ2Nnpxb1ROOEgzTGY4OEItd1FhSUN0YTN6ZUV3a2pRXzNpZmlvMThEdENhTkVnUGVnNmlmMkg1YVlrRDBmekRFZkYwdHI3Q3k1dzhUM0ZVRThRUGpyTmc?oc=5",
+        "source": "Gazeta Digital",
+        "publishedAt": "2026-12-23T11:22:00.000Z",
+        "summary": "Museu de História Natural promove campanha para construir viveiro sustentável em Cuiabá Gazeta Digital",
         "image": null,
         "topics": [
           "historia"
         ],
-        "score": 3.74,
-        "relevance": 4
+        "score": 4.71,
+        "relevance": 5
       },
       {
-        "title": "Morre Clint Eastwood, um dos maiores nomes da história do cinema, aos 96 anos",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMlR1allPanR4eV9sd2hUVFUwbTVBQkhST1FWclEtZFhTbThKanFXa3ppQWxETTRkZ0Vnd1YxZklfLUlzRnY4SmVQWFZRd2t4aHVKSmJ1c18zc3BVQVJZX20zRUxIZXdDZG1tTkxHQjc0Umh6cW9pbm9VMGZfWkJ1bUppU0szWC1qMzdKbllTWV9kaGxNVGtFYV9BSTNZV3c4YjdpM0d5X29kMGh6bGQyNGo3TXlNck82Tmc?oc=5",
-        "source": "Revista Fórum",
-        "publishedAt": "2026-12-23T02:07:28.000Z",
-        "summary": "Morre Clint Eastwood, um dos maiores nomes da história do cinema, aos 96 anos Revista Fórum",
-        "image": null,
-        "topics": [
-          "historia",
-          "cinema"
-        ],
-        "score": 5.33,
-        "relevance": 5.8
-      },
-      {
-        "title": "Websérie sobre o AMX conta a história do Esquadrão Adelphi",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONWxfcGlBa2RqYjZLQVdDdlNfUXFELXh4VTFDN1c0cjh2c3c1dnhMdmxacmpZaU9Ob0xkd3pIOWY4LXRMc1plYjFhN2JaaWV2Vm9GYjZrakJqTm5DMWxQUUFVYjZ4TmxLQ2dPeDB1MWVXTkFrNEd5cENYbVVtQlhsLXF3ZjFUanVhdlVsR1BZWQ?oc=5",
-        "source": "Tecnodefesa",
-        "publishedAt": "2026-12-23T01:48:44.000Z",
-        "summary": "Websérie sobre o AMX conta a história do Esquadrão Adelphi Tecnodefesa",
+        "title": "Clint Eastwood: relembre a trajetória de um dos maiores astros da história de Hollywood",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWVVabDBRTlQ2UUJMZDEwMnhnUVJMaXI5LWxrTEZrNEZVQkRZdHNjOW1VUXlmR292LXB1aEdHeUtQS2gzdlVuRjR6bEJ3NUZMZEY3V0NVUU1TV2d4clNTQ25mazh5YlFEMTViLVpaVGR2MGE0MWNIWlJGSmRMMUhBb0hwaGcxQQ?oc=5",
+        "source": "Rede 98",
+        "publishedAt": "2026-12-23T12:16:00.000Z",
+        "summary": "Clint Eastwood: relembre a trajetória de um dos maiores astros da história de Hollywood Rede 98",
         "image": null,
         "topics": [
           "historia"
         ],
-        "score": 3.64,
+        "score": 3.9,
+        "relevance": 4
+      },
+      {
+        "title": "A história do festival de bumerangue que trouxe competidores de todo o Brasil para Jaraguá do Sul - JDV",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TblNCaU43d0pYMWtmYTJ6ck5kWW56WTBqeFQxbzlSeUMxbDlBNTQ1WlNfaV9ZLUtVUlV6ZHg4ZUcxR3lGaGF5LXhXcmVtWjRvLW4wUWJpY2RVSTdJeE9mTlpzWjdvUkZB?oc=5",
+        "source": "Jornal do Vale",
+        "publishedAt": "2026-12-23T12:03:35.000Z",
+        "summary": "A história do festival de bumerangue que trouxe competidores de todo o Brasil para Jaraguá do Sul JDV - Jornal do Vale",
+        "image": null,
+        "topics": [
+          "historia"
+        ],
+        "score": 3.87,
+        "relevance": 4
+      },
+      {
+        "title": "Metro 2039 ganha trailer de história em 7 de janeiro",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdmtXWGRRTHA2YzU5RC1FUURNdEVpUmU0UVF5X09kYWh4cUdhZ2ZIcVlIeGkzd0dDMTB6YmFRQVFMbHl1ZTdtUlRoS1Y0d1puZS1HeUV5b1pZT3E3bWxJTEJsdUZlbGE1dHV3ODVPSkd6Sk1UVmtmVDRubDdkU2ZpVnlFdVZhRHRCSEdBeVVNNWo?oc=5",
+        "source": "Critical Hits",
+        "publishedAt": "2026-12-23T12:03:31.000Z",
+        "summary": "Metro 2039 ganha trailer de história em 7 de janeiro Critical Hits",
+        "image": null,
+        "topics": [
+          "historia"
+        ],
+        "score": 3.87,
+        "relevance": 4
+      },
+      {
+        "title": "Com a maior bancada da história, petistas querem ampliar pautas e defesa de direitos",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVDVNSnR1ZDk3ZkdPNWlsRHNlWWg1Rzl2SmpiQ2hrRU5MZXJoOGdmYmVleGh4M1MxWm4zalRhSWlFMzV1akZxb0JPVW1DMHlqS0NDYW0wZ29USExYSGZXX1VBZHQ1U1hsQlk3elhKMnhsVDNmMWRIRkpsTmkwUjE0MkpEbUZVSXZYRTdSYUZLekJGazRMZ0xOMUpONS1vRUhEQVY5M9IBrAFBVV95cUxOb1FlazByR0RCNkFOcWdYQ1UxMGlqZFZ0VkVObEp0dDhIUXM3M1ZZcjdQc0RXUGJGaXhPb3Y1eDN0T1d4bTZKVmpRSW40bUhRdkw0bUFuZkNSMDVJa2FQeVdsNm9YbW1UdE5pOHdTR3lLeWU0bFd2eC10X0hEdGR1Zkx4TlozZGdjc3lZTWxiV2FwcVM3NDdvUi1JM3d1Sm11Y1luTWFnaHF3LVVm?oc=5",
+        "source": "Partido dos Trabalhadores",
+        "publishedAt": "2026-12-23T12:00:00.000Z",
+        "summary": "Com a maior bancada da história, petistas querem ampliar pautas e defesa de direitos Partido dos Trabalhadores",
+        "image": null,
+        "topics": [
+          "historia"
+        ],
+        "score": 3.86,
         "relevance": 4
       }
     ],
     "geopolitica": [
+      {
+        "title": "Trump sinaliza ruptura histórica na ajuda dos EUA a Israel e critica Netanyahu em visita de novo premiê",
+        "link": "https://g1.globo.com/mundo/noticia/2026/12/23/trump-acena-com-ruptura-historica-na-ajuda-financeira-a-israel-e-critica-netanyahu.ghtml",
+        "source": "G1",
+        "publishedAt": "2026-12-23T11:15:17.000Z",
+        "summary": "Trump se reúne com novo primeiro-ministro de Israel O presidente dos Estados Unidos, Donald Trump, sinalizou uma mudança histórica nas relações entre Washington e Israel ao afirmar que o Estado israelense não precisa mais da assistência fin",
+        "image": "https://s2-g1.glbimg.com/HruUgMI5qHJ-NPfJFypiaUvPdsU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/S/AAnqvIRAAG7FSaRCdkxg/2026-12-22t221810z-695669566-hp1emcm1py701-rtrmadp-3-usa-trump.jpg",
+        "topics": [
+          "geopolitica"
+        ],
+        "score": 9.56,
+        "relevance": 10.2
+      },
+      {
+        "title": "Retrospectiva: em virada geopolítica, China fez os Estados Unidos irem ao seu encontro em 2026",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWkdMQ1FtcHRfZl9fRDcwZXhIUFQ5Z25yQlMyUExlem5tVV90QUZ0LXZPZnBLblpIN21PT3hDRENXSzJ3MG84Z0ZTaDBKVXhzd3gyNnBJeXVmR1lqQ1daYWl1amNGLVNKWko0al9QVDYyaUVWZEtsbnVFVmY0dGlOX1c2WG5qZXY0bHpzQmFhTm9jUW9Ib3JoU1FHT1dVcUdleE5TSDNXX2dLcnR1V00zWFhoelpnSWVDRnZ3dDA0c19fNERLa1Vja0ln?oc=5",
+        "source": "Grupo Portal de Notícias",
+        "publishedAt": "2026-12-23T11:58:57.000Z",
+        "summary": "Retrospectiva: em virada geopolítica, China fez os Estados Unidos irem ao seu encontro em 2026 Grupo Portal de Notícias",
+        "image": null,
+        "topics": [
+          "geopolitica"
+        ],
+        "score": 6.75,
+        "relevance": 7
+      },
       {
         "title": "Trump recebe novo premiê de Israel nos EUA e diz que 'não há plano imediato em relação ao Irã'",
         "link": "https://g1.globo.com/mundo/noticia/2026/12/22/trump-recebe-novo-premie-de-israel-nos-eua.ghtml",
@@ -760,8 +785,21 @@
         "topics": [
           "geopolitica"
         ],
-        "score": 8.74,
+        "score": 6.27,
         "relevance": 11
+      },
+      {
+        "title": "Paz no Oriente Médio depende de esforços conjuntos, afirma Lavrov",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNDNlUHRlSnM2aUZ4OWdSdjFySnVYTDRpOVNoWHdFTUU0Um5WZU8xaEZvQzJfeGtPb0FwNEJBN1N4TlJOUGxhSEJLRzdqaGc4ZG9UTmdYcHFjRmZUZEFHSGt0UXBIUnliZmRqc3ZkUzdyQWNSUUNYX21uRnl6cmowZWJWbHdxVGtkTV9QQkdxcC1NTWp6SnVvVk9sUUxyVXJBS1NiUm1nUjNUeTBYa0ZEWkNPQnAwVmhNY3dNTWI1SmJQdw?oc=5",
+        "source": "Tribuna do Sertão",
+        "publishedAt": "2026-12-23T12:09:00.000Z",
+        "summary": "Paz no Oriente Médio depende de esforços conjuntos, afirma Lavrov Tribuna do Sertão",
+        "image": null,
+        "topics": [
+          "geopolitica"
+        ],
+        "score": 4.85,
+        "relevance": 5
       },
       {
         "title": "Brasil e EUA chegam a acordo sobre embaixadores e dão fim a 'guerra fria diplomática' que já durava 4 meses",
@@ -774,156 +812,143 @@
           "geopolitica",
           "historia"
         ],
-        "score": 6.75,
+        "score": 4.84,
         "relevance": 8
       },
       {
-        "title": "Irã acusa EUA de estar por trás da morte de iranianos no Iraque e promete vingança",
-        "link": "https://g1.globo.com/mundo/noticia/2026/12/22/ira-acusa-eua-de-estar-por-tras-da-morte-de-iranianos-no-iraque-e-promete-vinganca.ghtml",
-        "source": "G1 Mundo",
-        "publishedAt": "2026-12-22T20:32:58.000Z",
-        "summary": "Irã exibe arsenal militar em exposição em Teerã O Irã responsabilizou os Estados Unidos, nesta terça-feira (22), por um ataque com drones que matou três iranianos e um comandante do grupo extremista pró-iraniano Kataeb Hezbollah no Iraque e",
-        "image": "https://s2-g1.glbimg.com/R9csfW82gd9uCDfBW0lyHygDztg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/6/ZVzIm6RTCIsAw03TFgJg/2026-12-22t064638z-669246444-rc2tcpafc1eq-rtrmadp-3-iraq-security.jpg",
-        "topics": [
-          "geopolitica"
-        ],
-        "score": 5.79,
-        "relevance": 7.8
-      },
-      {
-        "title": "Vídeo: China expõe treinamento militar sob frio extremo em meio à disputa geopolítica com os EUA",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVzZjM0pmbUZXOEFUWUFnWnF4aGFONFJXVVlocXNITjlCMC1CbG5ac1FDaU41dll0cXdIMkZ1bjRqVThPdjdtdnE3djAycmlYM2RLR2RBMTJaVTV4N1lDWklDd0RrS1p4ckY2MGdFX2tnUHo1VndpQTRNcEozdzZIREhtcFE3QVA4R3VLZWtzUkpKOEdDT2dkTjIwUmZlREVjY0dfeWw5MnpTR0xlcVdjLWZjc2h2QTFOcWtTRzNqVTZScWQ0eXFR?oc=5",
-        "source": "Diário da Manhã",
-        "publishedAt": "2026-12-23T00:48:00.000Z",
-        "summary": "Vídeo: China expõe treinamento militar sob frio extremo em meio à disputa geopolítica com os EUA Diário da Manhã",
+        "title": "Rússia defende solução político-diplomática para conflitos",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORnlZMWZSWUF6Z0hSejd4ZFBIQV9LUVQ1VU05OV9xRTRiQ3JrTzI2TzFkNUYxTXBfaVVkVnNXZXJxaHJvMFliTVM2Q2J1dVpCeU40VVFCTDB5dk5vd0JWVjhrbmxaSXR2VU44bVFvN2tWOHVzenFuOXNrNnRBRGdweFRjSUF6bm5DSkFUZ0ZpSmFHZjI2T1JRV254Qkk?oc=5",
+        "source": "Correio da Manhã Canadá",
+        "publishedAt": "2026-12-23T10:46:32.000Z",
+        "summary": "Rússia defende solução político-diplomática para conflitos Correio da Manhã Canadá",
         "image": null,
         "topics": [
           "geopolitica"
         ],
-        "score": 5.24,
-        "relevance": 6
-      },
-      {
-        "title": "“Mal podemos esperar para ir”, diz novo embaixador dos EUA no Brasil",
-        "link": "https://www.poder360.com.br/poder-internacional/mal-podemos-esperar-para-ir-diz-novo-embaixador-dos-eua-no-brasil/",
-        "source": "\n\t\t\t\t\tPoder360 · PODER360\n\t\t\t\t",
-        "publishedAt": "2026-12-23T02:28:50.000Z",
-        "summary": "Daniel Perez foi aceito como representante norte-americano no país em acordo mútuo que restaurará visto de embaixadora brasileira",
-        "image": "https://static.poder360.com.br/uploads/2026/12/daniel-perez-comemoracao.png",
-        "topics": [
-          "geopolitica"
-        ],
-        "score": 5.04,
-        "relevance": 5.4
-      },
-      {
-        "title": "EUA anunciam mais exercícios militares perto de Cuba",
-        "link": "https://g1.globo.com/mundo/noticia/2026/12/22/eua-anunciam-exercicios-militares-perto-de-cuba-apos-manobras-em-guantanamo.ghtml",
-        "source": "G1 Mundo",
-        "publishedAt": "2026-12-22T16:54:33.000Z",
-        "summary": "EUA vão enviar militares para Guantánamo para realizar exercícios militares Militares norte-americanos estão realizando mais exercícios militares perto de Cuba, anunciaram nesta terça-feira (22) as Forças Armadas em um comunicado. Na segund",
-        "image": "https://s2-g1.glbimg.com/X_DJW8CE0fXDSOz8mgnAaPjD5lE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/G/mqiPQ2Q9umFV1J22qgqA/design-sem-nome-2026-12-16t075822.536.jpg",
-        "topics": [
-          "geopolitica"
-        ],
-        "score": 5.03,
-        "relevance": 7.8
+        "score": 4.6,
+        "relevance": 5
       }
     ],
     "negocios": [
       {
-        "title": "REPRISE - A crise do modelo econômico e a inteligência artificial - O Assunto #1872",
-        "link": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/23/reprise-a-crise-do-modelo-economico-e-a-inteligencia-artificial-o-assunto-1872.ghtml",
-        "source": "G1 Economia",
-        "publishedAt": "2026-12-23T03:30:00.000Z",
-        "summary": "Em março, o CEO da maior gestora de ativos do mundo, a BlackRock, enviou uma carta aos investidores com uma previsão: \"o velho modelo do capitalismo está se fragmentando\". No comunicado, Larry Fink afirma que a riqueza está cada vez mais co",
-        "image": "https://s2-g1.glbimg.com/u3WK2V7igKn20ggVFa71iKcWAMM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/W/WPzafzRZOyeFQqkeHV9Q/globo-canal-4-20260311-2000-frame-16954.jpeg",
-        "topics": [
-          "negocios"
-        ],
-        "score": 8.73,
-        "relevance": 9
-      },
-      {
-        "title": "Dólar sobe a R$ 5,67 e Ibovespa recua com inflação e reforma tributária no radar",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQXlWZHFEcno4QkVJRVF0VEJCU2FhbFFuMlN1SU50ellPbi1xdndKckVfYXBrc2E5T3huSzhMZXh6QUdzZ0VydHA2T3ZTTnF3a2s3LUZRc1hnak41VTJMTy13ZDRrc2o1cUhRX2Y5SVNmeThaRmhKdVNHZnotdDBQdnN3c2RJRG5BTGhjZnVaWXNTeklTZkN4V1lHMEVWZUtyRXhuaFBPWTlpQlNjajhvZWJRWXV2XzBQOW1lQWYyZnhFUXBVcHp4ekNoTWp5aWwyd1BpcEloaUdaLXpwOGxqNHhCdG5MOWFscHA4?oc=5",
-        "source": "Portal do Agronegócio",
-        "publishedAt": "2026-12-22T14:10:00.000Z",
-        "summary": "Dólar sobe a R$ 5,67 e Ibovespa recua com inflação e reforma tributária no radar Portal do Agronegócio",
-        "image": "https://s2-g1.glbimg.com/jtEhk2PBzxG_p_Tjk_T7hW-tLew=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/u/ANm8sNRum329AkIUyooQ/globo-canal-4-20261123-2000-frame-57575.jpeg",
+        "title": "Dólar abre com mercado à espera de dados de inflação e anúncio da equipe econômica de Trabuco",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwbkllamFDMXNxV01fQWthTTBPdHd2T0JGLV9OMEJvbmxOcGQzTjU1RXBZbnV5elhIRnRERU1UM0FIZUhMb3lpb01MbWlJZl9kTUFTR3laSUVOWGttTnNYSUgtY01yUktyclJIMnpoR3FGOFkyZm5HcdIBhwFBVV95cUxPSzVMSjNHdENHWEQyYXJJRndHXzNzRTcySlFmM2lfakZJcWJJLXBmNEhoSTh3d01JeExaamtIQVV4U2VoTXVfa3FtMTZBb0pJdExLb0RHdDZmZTZLV2RMMThFOFNLd0FnQ3l6UHVZbk9RbGFYa0VYaDdrTnN4djlWcExidDFqbGc?oc=5",
+        "source": "G1",
+        "publishedAt": "2026-12-23T12:00:00.000Z",
+        "summary": "Dólar abre com mercado à espera de dados de inflação e anúncio da equipe econômica de Trabuco G1",
+        "image": "https://s2-g1.glbimg.com/5b3No2jzOqlFV_iL1WjQlBxTNwQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/f/D/MS4yEaTkqIFoMjdGfx3A/2025-12-31t181616z-716243511-rc2tria44ux8-rtrmadp-3-usa-moneymarket-liquidity.jpg",
         "topics": [
           "negocios",
           "geopolitica"
         ],
-        "score": 8.36,
+        "score": 13.89,
         "relevance": 14.4
       },
       {
-        "title": "Juros devem permanecer elevados por mais tempo, e Banco Central reduz previsão de crescimento do PIB de 2027 para 0,7%",
-        "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOeHRDZnVYdWRoelZlWjkyOTNGU1pBS0trOWdKQmdVTFc2WWtMQlNzQ29VbDNjSjVTSDNJZGlmbzBxMHJ5RFhfSGM5ek52N2pKUi1iZy1OSW1adHhKdE5RcFpxZFRhQ0VTN21ucUN2cnJYNUxDM3kxWG11YjNYODJFLUpuNzBrZzBZZGlJUGY5dlJxSHV1QTBDTnJjOXJmeW40QklNM1VwRmJEZ3gxRFFUMzVTVS1zNU5CdnZyRGtJTDBzZ05QM0FhN3pmYXpjVUxkQzFsWWlWblFEbG41RHJDeHdIRmtQeDFtT1dXUW5ySTFXV09UR1ItRkVRZFBDQ3dfOWhYbVEwMzZmc1Q2SW1wUGhKa3VWNmZFMkZMaw?oc=5",
-        "source": "Portal do Agronegócio",
-        "publishedAt": "2026-12-22T20:30:00.000Z",
-        "summary": "Juros devem permanecer elevados por mais tempo, e Banco Central reduz previsão de crescimento do PIB de 2027 para 0,7% Portal do Agronegócio",
+        "title": "Inflação oficial, equipe de Trabuco, dólar, Ibovespa, mais agenda e pílulas da economia 23.12",
+        "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOXzc1bVc3bGpRcVpQRC1iWmxCY2hiVHlycWlRWk9UblVSQTJvOGZna2ZXMzZIT0hMVjBtZ2h3M0R6SXkzc0lEVzdUWW5pN29ZMDlqdFljTUhEQlJNSUVrZmtNbEViQjJXMGRSbGVWR0NkVVloQ1BCclRlS2xoUzlpMFNUbzNKbVpJM1dmVXF1T1BNVldla1UyMWJ2MHlSTUNnbUR5T2RCc3lGTFJ5cEVuQjFkZ19kUWZWT0gxUHhBamFXUzNObzFaZHplQkpSdW9XTXluRTd6ZE43VGh5ZTNWdUtRMGFwRzZNbG9sNFVFVzBQWTZOZmhqRXZQQ2l0MTVjNC1lZUxsTmQ1c0cyTjZ2REQwMlpDY3B1V0ZuaQ?oc=5",
+        "source": "GZH",
+        "publishedAt": "2026-12-23T11:48:33.000Z",
+        "summary": "Inflação oficial, equipe de Trabuco, dólar, Ibovespa, mais agenda e pílulas da economia 23.12 GZH",
         "image": null,
         "topics": [
           "negocios"
         ],
-        "score": 7.26,
-        "relevance": 9.8
+        "score": 7.66,
+        "relevance": 8
       },
       {
-        "title": "78% dos CEOs pretendem ampliar investimentos em inteligência artificial em 2027 - Portal IN",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZlJQNmpHVnhncElkYUttal9fVEYyV2k3QVY4eFEyd050cmEzb1JBUU9nLWc0OXpwTDVSLWlTRG1Ub0JheGkwdnBleWMzcGZZZDFFU0dIb0xBOV9sbkhsX0lzQXJmeWhRZTEzM1dwUXRDMVNObDBsLWM5WC1HUXYxNGRIamNaXzNkdXoyRDJKU2hBQnJvR3NvcVJta3VDNVJ6Y0V2dWJHNThlc1hTdHhyZXdST1FGeFE?oc=5",
-        "source": "Pompeu Vasconcelos",
-        "publishedAt": "2026-12-23T03:01:00.000Z",
-        "summary": "78% dos CEOs pretendem ampliar investimentos em inteligência artificial em 2027 Portal IN - Pompeu Vasconcelos",
+        "title": "ECONOMIA | Clientes da Neon tiveram dados cadastrais expostos em um incidente de segurança comunicado pelo Banco Central nesta terça-feira (22). Foram 471.843 chaves Pix atingidas, em falhas nos sistemas da instituição entre 1º de agosto e 27 de novembro.\n\nEntre as informações vazadas estão nome, CPF, agência, número e tipo de conta e as próprias chaves Pix. Segundo o BC, senhas, saldos e movimentações não foram expostos, e os dados não permitem acessar contas ou movimentar dinheiro.\n\nQuem foi afetado será avisado só pelo aplicativo ou internet banking — desconfie de ligações, SMS ou e-mails sobre o caso. A Neon diz que adota medidas corretivas, e o BC investiga o episódio.\n\nFonte: Metrópoles/Banco Central, 22/12/2026. Foto ilustrativa: Reprodução.\n\n#G7News #Pix #Economia - Facebook",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcHZKQnVyZ3J5N2xSRHNLaFZaQnhzbll3VDRSdDlwbWZtMHlNRWN3U2VMd0F2TUkweTZ1YzdMZTJYTXAzeXZ2Q09KT2FVQ2prRlg2dUlpMmNYcEV4bnJZbnBfQ1ZKb1RvTzczSF9jbWp5TEhjdllLdmF4Qk1kd1BQd3Y2TXVWWVU3R3VNSE53R1pkZEFTZDJ4WjBybU5PbW9fVmFVNVU5cU9FdlFPbVM4bU9BZWkwODM3c2g2YzBEVzZOZG81X1V4QUw3TkU1cWdoYUZ1V3BMUQ?oc=5",
+        "source": "Google Notícias",
+        "publishedAt": "2026-12-23T08:02:26.000Z",
+        "summary": "ECONOMIA | Clientes da Neon tiveram dados cadastrais expostos em um incidente de segurança comunicado pelo Banco Central nesta terça-feira (22). Foram 471.843 chaves Pix atingidas, em falhas nos sistemas da instituição entre 1º de agosto e ",
         "image": null,
         "topics": [
           "negocios"
         ],
-        "score": 6.66,
-        "relevance": 7
+        "score": 7.45,
+        "relevance": 9
       },
       {
-        "title": "Casas Bahia apresenta plano para renegociar R$ 17,3 bilhões em dívidas",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSjVHcUc0RnROb29GR0p4aFQ5bHNidVFOZm0ySjJTWmtjZ2dRR2o1dFZfaVFKeG5ka1J3S3VXTG9ydzFJTE96RWE4Q3F1R0lGQ2pYNUxTaUJfWXFuVnZWWk9yUWVPYTNzNTVkd19TRkNXZVBqTWF1cGNSSU96V1pUSW54V25WbVJiSTM1dFBXMXlKZlJWYV82Z2hCZXFCVXRNTzR4QVN6YWpIRm5uSVNKakRmM0MzbzU0bndQTmtpQVgzXzRlX01zMw?oc=5",
-        "source": "UOL Economia",
-        "publishedAt": "2026-12-22T19:09:28.000Z",
-        "summary": "Casas Bahia apresenta plano para renegociar R$ 17,3 bilhões em dívidas UOL Economia",
-        "image": "https://s2-g1.glbimg.com/jUMHwddNxO1eky7Kzu04sNeD4Lg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/2/iokNNWQVqsiBFrPztDjA/thumb-fotos-2026-08-28t173140.036.jpg",
+        "title": "Estagflação: Banco Central e mercado financeiro preveem inflação com retração econômica",
+        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNLVUzQTNuVjF6WWNsOG1zSXEyRmpaQ2VhTVl2ck9NbzFfX202SVFyNFd1UkxjYlp5Si0talM0MEhwVzRTWlM3YklFRFZIUm5XdEZ4MjhYQWVYWkRMSVBIYkhzd0xDN1lWa2pRVHQ4dE82dGlRQnBtQWVOSUF0eDMwekNrSUZaV01FMHBqUHNEcFBST1JZN2U0SWs1c0t5aGVjenpod2Z1SVhqQklTMHBfT0lGWngwSnRLU1A1dlEteEh2cVI4bE1ROTlic01ZQmRDcnllRi13SVVwd3AtMVY4X1dDd2ljWnFfRFFlR0I4MGdkeTU5SFhmZ09iRmFTR1pG?oc=5",
+        "source": "Diario de Pernambuco",
+        "publishedAt": "2026-12-23T09:00:00.000Z",
+        "summary": "Estagflação: Banco Central e mercado financeiro preveem inflação com retração econômica Diario de Pernambuco",
+        "image": null,
         "topics": [
           "negocios"
         ],
-        "score": 5.91,
+        "score": 7.22,
         "relevance": 8.4
       },
       {
-        "title": "Empresa tradicional de SC cria sistema com Inteligência Artificial e reduz roubo de canetas emagrecedoras em 85% em farmácias no Brasil",
-        "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOajhSdHFTN2VXSmNJcWhvbTJtOHh4RmRHbzE3SG1xN3o5VE53R2xJRmQxQ1JoNVh5aUJBSVJOVFloUmd2LUpfZC1PVmdFX01oWjM1VjJMZWprWnFjMHNyRW1CUGtQRy05UWljbVFCaTBrcGhKRkxUX2pmX1hLbWVTaXBWVjgzX2VKN3BnWlQtTFNYdU5QRU0wSV9kejRyNUhnLWZPbHpzb0hMNXVrY0hjWFo2a1VTMDVHU1h5OF9pZGJTZUJxTXlDaXFJb01adVhLVUxwSDNFMXFsWGdRTC15ejRkbDJOVE5OVkxpUzUxNXlOTk9nQnJTdTR6RTI?oc=5",
-        "source": "ND Mais",
-        "publishedAt": "2026-12-22T22:18:40.000Z",
-        "summary": "Empresa tradicional de SC cria sistema com Inteligência Artificial e reduz roubo de canetas emagrecedoras em 85% em farmácias no Brasil ND Mais",
+        "title": "Microsoft alerta para «imposto permanente» da inteligência artificial nos custos das empresas",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcldTUXk4Qmd4YnpPb2drbS1NUWZsS1FSVmloY3BJODZjSENwSjVFMlB1RTRMY1p4TGl6czB2NF9lODR6SUxoc3liTl9GOTNZRndHT0duM0FUcTFiVE83SjllLTJLN2Z2S2dCbUZuM1BWUFpMNW4zZFk3X2pVWDA2WVh3ZTc3eU1UaFM4QUNsNGZXbDJoWlRxY3plYkxRX2xTVThGZk9LOGhnSzFYc0h4U1gtdVo?oc=5",
+        "source": "Jornal Mercado",
+        "publishedAt": "2026-12-23T12:09:47.000Z",
+        "summary": "Microsoft alerta para «imposto permanente» da inteligência artificial nos custos das empresas Jornal Mercado",
         "image": null,
         "topics": [
           "negocios"
         ],
-        "score": 5.56,
-        "relevance": 7
+        "score": 7.18,
+        "relevance": 7.4
+      },
+      {
+        "title": "Inteligência Artificial Acelera Ciberataques e Eleva Custos de Protecção das Empresas Num Mercado Mundial de US$ 244 Mil Milhões",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRmNvd1dQWDFfUEtjWTd5UnBhRVRIbk93elRGeVVSMm5MTmU0VGNzYmc3eVpzbDdpX20yS0Mwc2tHbWFKaEdJR0RfUFJwakQ4SEQtelZQZm5PeFU2eWJXMDdURXMxOXVhVmVRVlV6Z016MDBrVjZXdEp6Y3AtZmYwXzVYSFlUUDlkenJsdmNtMzhBZEd1dmZWQ1Z6Wkh5bWtJLWdxQkxtOVJCZ0Z3N2JMbF9NaVdnWFFCaF9lRW9lcVhlQ1hIb3MwVjRDM3YtbTlfLURpRjVmT3AwdWFUV2Uydk9LbnpteV96N3lr?oc=5",
+        "source": "O.Económico",
+        "publishedAt": "2026-12-23T07:52:03.000Z",
+        "summary": "Inteligência Artificial Acelera Ciberataques e Eleva Custos de Protecção das Empresas Num Mercado Mundial de US$ 244 Mil Milhões O.Económico",
+        "image": null,
+        "topics": [
+          "negocios"
+        ],
+        "score": 6.91,
+        "relevance": 8.4
       }
     ],
     "filosofia": [
       {
-        "title": "PUCPRESS conquista Prêmio ABEU 2026 com obra sobre filosofia moral",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNm9RTkpnR0V6Q1BKaXlRQmctbGJCcnR3bnk3SkRqVWFRbjlPV2x6QUVmZ1dfNFUwaGF4R2h5eW1pY3ZmbENfSDNjbFk2Qzc4S05jRWYwVE1fXzJndUp2ZDAtMm1DWGliRzJkNlhqb3RCU09ZR1R2NkkyTmZvV1lvV3dvTkR3QnBLZDM1QlR4dnp1bVJCNHFSTzV4MVJZMWdGbkJPZmNydVo4bmM?oc=5",
-        "source": "Jornal O candeeiro",
-        "publishedAt": "2026-12-21T16:50:52.000Z",
-        "summary": "PUCPRESS conquista Prêmio ABEU 2026 com obra sobre filosofia moral Jornal O candeeiro",
+        "title": "F1: McLaren muda filosofia do carro para corrigir erros em 2027 - Motorsport.com",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOVlVUGJ1ZUhSV1V2SlpxTFR4RldjckdPWlREMWwydDhfQ0g0T2s5cnJfRl9jTVcwVjUyQ05qXzV5M2NQNzBZRjJ3OFZSYUVUU055UkNTX0JvdThPaVpLZk1EVjVTcTd3MldyX0w3bW1CeExZZ05OdTdpbElKZmpMR3JfQlcxam96ZnBLbHpvTThFUW9fdlJBNDFGSWtiaDZJV1hzLTlJZWtzbjJqS21R?oc=5",
+        "source": "Fórmula 1, NASCAR, MotoGP, Fórmula Indy",
+        "publishedAt": "2026-12-23T11:30:16.000Z",
+        "summary": "F1: McLaren muda filosofia do carro para corrigir erros em 2027 Motorsport.com - Fórmula 1, NASCAR, MotoGP, Fórmula Indy",
         "image": null,
         "topics": [
           "filosofia"
         ],
-        "score": 1.28,
-        "relevance": 5
+        "score": 3.78,
+        "relevance": 4
+      },
+      {
+        "title": "Filosofia estoica: o ensinamento milenar contra a distração com a vida alheia",
+        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxORXVHd3JVSklBOHVQUG5CQlVDMHdTMy0wLTRPSHJRbzBZdEdEeGwyOU0zQms0aTQyMjVlNnFYU3JFVF9MS0ZfTnZXSjhPV3hGaThWaDgzWk9Uc3VXaGVQaS11NUFaS0FlZ1AzTlZGSTliS0t0YXBLaEY4ODBia2JtREdWb1V2LXBGeTdOd3NrWFNRQkRHMktTRWJYRTFIQk5oVXVDUURsOURCWjVJWU5oZzJpb0MyUTV4ODhhd1E4dEFDMm1HMGI3NmVsYjVrb1RFSnpUREZpajdGMmJMdWxsT2piZDVvZURfN05Ba2ktdF9tTW5nbTV2MmxDYURVRGpVQTc4?oc=5",
+        "source": "primeira página sc",
+        "publishedAt": "2026-12-23T08:59:11.000Z",
+        "summary": "Filosofia estoica: o ensinamento milenar contra a distração com a vida alheia primeira página sc",
+        "image": null,
+        "topics": [
+          "filosofia"
+        ],
+        "score": 3.43,
+        "relevance": 4
+      },
+      {
+        "title": "Da carne à alma: 6 livros que alargaram meus horizontes em 2026",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRVR1bG1UbmxfTFllWlM3dWJwOS1vYUMwSkJ3bllTRGMxMDhfMmhCRmNKMC04cmdxSktjVkNUV1V5T2k4NVZUOFF3QkFZdlU1bFBPUWpYZ3NvZndnaWZRemRfWXF6Zy1Bc21Qd21ZWmtUQkYwNWxwcHJpWF9QVEE0bHcxSUNZcW1vYkFhejc0Y3lVWVNja1Vtd045QXg?oc=5",
+        "source": "VEJA",
+        "publishedAt": "2026-12-23T11:22:22.000Z",
+        "summary": "Da carne à alma: 6 livros que alargaram meus horizontes em 2026 VEJA",
+        "image": null,
+        "topics": [
+          "filosofia"
+        ],
+        "score": 2.82,
+        "relevance": 3
       },
       {
         "title": "F1: Lambiase pode ter dificuldade para se adaptar à filosofia da McLaren",
@@ -935,8 +960,21 @@
         "topics": [
           "filosofia"
         ],
-        "score": 0.88,
+        "score": 0.63,
         "relevance": 4
+      },
+      {
+        "title": "Notas sobre José Arthur Giannotti -",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE95ZWh5ZGdMZ0FNakVILWZfRFdzTEVmSmg0c2I0U0VhbHQydjFQZGN1QzRlR1B3Yjl0NVNSejRJc2xtbmpCVnZjVTZUd1ZFcEVldDJZbktDSkZLTV9tTTQzbEd2dW5pWEt4dk13azU4VkdOZw?oc=5",
+        "source": "A Terra e Redonda",
+        "publishedAt": "2026-12-21T14:56:40.000Z",
+        "summary": "Notas sobre José Arthur Giannotti - A Terra e Redonda",
+        "image": null,
+        "topics": [
+          "filosofia"
+        ],
+        "score": 0.51,
+        "relevance": 3
       }
     ],
     "cinema": [
@@ -944,84 +982,136 @@
         "title": "Morreu nesta terça-feira (22), aos 96 anos, Clint Eastwood, um dos maiores astros de Hollywood desde os anos 1960, que redefiniu o cinema americano na frente e atrás das câmeras, seja como ator de faroestes e filmes policiais, seja como diretor de mais d",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hZVJBbWJINU5hVlpxWkhyVzRvTDB1RXo1aWh5bEhDLVNja1JaZ09FYTJBVDd4YWxDUENtai1TZU1mTjNBY2VraE1sUFFuaERadHc?oc=5",
         "source": "Instagram",
-        "publishedAt": "2026-12-23T02:00:21.000Z",
+        "publishedAt": "2026-12-23T08:01:42.000Z",
         "summary": "Morreu nesta terça-feira (22), aos 96 anos, Clint Eastwood, um dos maiores astros de Hollywood desde os anos 1960, que redefiniu o cinema americano na frente e atrás das câmeras, seja como ator de faroestes e filmes policiais, seja como dir",
         "image": null,
         "topics": [
           "cinema"
         ],
-        "score": 8.24,
+        "score": 7.45,
         "relevance": 9
       },
       {
-        "title": "“Feito Peipa” estreia na Netflix em janeiro",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XZGl1VzdsUFNmUHBNbUZaeHMtUTVWWGNoU294SEtEVVRnSUtXSGxmcEdDRExIa3dWcGI5TnZ1ZHV6SWpmTTB4Wk5QTmpjQjFDaFlXWUtWV1NjVWtUTzAtblhR?oc=5",
-        "source": "escutai",
-        "publishedAt": "2026-12-23T03:55:16.000Z",
-        "summary": "“Feito Peipa” estreia na Netflix em janeiro escutai",
+        "title": "9 filmes essenciais de Clint Eastwood no streaming para relembrar seu legado | Filmes e Séries - Por Mattheus Goto",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYUtmQWxZcENpNlF0eW1QVVl6SjAzNDJaNmlTSmJXOXlRWGIzYmt1Wi1SV1BVNzVSOWJya1BOLVQ1cHE3eVhnTFpZTC0zeG91Z1QzTWV4LWx4NHhXMjJTTnZLejFLZVRrYVZMaWh2TWUtQi1MUHA0UGl1bzRoT3FFUHVXN2pmYWlyMHJFeEw5a0JRUTFOQVhmVjNhajlrZEVreHdpZVlaRHprNzV4Wm5rbnFFNHNDZGkxVy1CczZScTNTNndiZHFHVGdiR1VfMXM5?oc=5",
+        "source": "VEJA SÃO PAULO",
+        "publishedAt": "2026-12-23T10:22:23.000Z",
+        "summary": "9 filmes essenciais de Clint Eastwood no streaming para relembrar seu legado | Filmes e Séries - Por Mattheus Goto VEJA SÃO PAULO",
+        "image": null,
+        "topics": [
+          "cinema"
+        ],
+        "score": 6.34,
+        "relevance": 7
+      },
+      {
+        "title": "Morre astro do cinema Clint Eastwood",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdm9OU2pseGt4NVh3RlRkUFc4Yk45TlFUdTlockttbTNCTHQyQjB5UHBNZDdvM1UtZmNSTjlHVDBCNFdQd2FDSmtOakVWNEYtSUlJMmw2d1ZCaUI1dmVDbzROcUppblBTWGV5RWh6VWFGa05SSGhXOE1VLURPcmNIeUx3dGZFamRBbUZtWW9sYzlhQVhNSVRLVVNvTQ?oc=5",
+        "source": "Diário de Suzano",
+        "publishedAt": "2026-12-23T11:50:00.000Z",
+        "summary": "Morre astro do cinema Clint Eastwood Diário de Suzano",
+        "image": null,
+        "topics": [
+          "cinema"
+        ],
+        "score": 5.75,
+        "relevance": 6
+      },
+      {
+        "title": "Os melhores filmes de Clint Eastwood, o 'Estranho sem Nome' que se tornou gigante do cinema americano",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSmFKXzRCV2UtTkx2bTZrdkNmVVpRb0p4OEtZazJvNVIxNkNBNS1RUnd3NUZPbDhZVndOUk53a192LWY2ekxYZmxKcExsTFB0Y0I3RGRnTXE5SFJvY1JFb25kOFV4U0V2NF9nclBTZi1rdGd2Qm9MOWNrY0ZMTGQ0Y3l5V0FpWGdySHU0bFdYRG8wcXY3ZmpDX3ZDY00tTjhpRGY1b2dRUndJYnRodmFKUG4wdUZqanhFTHRheFczakZpN3lwYzdET2R3QzhsUHBmb3c?oc=5",
+        "source": "A Gazeta",
+        "publishedAt": "2026-12-23T10:47:00.000Z",
+        "summary": "Os melhores filmes de Clint Eastwood, o 'Estranho sem Nome' que se tornou gigante do cinema americano A Gazeta",
+        "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ea80/live/0cf7f900-fea6-11f1-857b-116d6e26972c.jpg",
+        "topics": [
+          "cinema"
+        ],
+        "score": 5.52,
+        "relevance": 6
+      },
+      {
+        "title": "Clint Eastwood morreu de quê? Saiba a causa da morte do ator e diretor vencedor do Oscar",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUGVNc1BPbkNSU19JeWxpMkxpeXZzakZ0TjBfMUU1bUpCVUxTVldZbHd1c2h6YmMzMnY4XzFPRE1BREF2cE5kRXNGZlVTVDlzT1pwNjZ2LU4xY1A1R09pT0QtSEJBcVZsMXE0RjVjUENLMm1mQXJDY3YzMUM0WW00TkxYQ01sOHhha2tUQ0FNVnRzd0xHZ2diS0FDbG9vRXoyS2pCRHNKTUhiR2o0dEY4MDQ0dzVQTXdKNnR4dkhhZVVLdHNrdDdXT1h4cmdJMkU?oc=5",
+        "source": "Jornal Correio",
+        "publishedAt": "2026-12-23T10:36:12.000Z",
+        "summary": "Clint Eastwood morreu de quê? Saiba a causa da morte do ator e diretor vencedor do Oscar Jornal Correio",
+        "image": null,
+        "topics": [
+          "cinema"
+        ],
+        "score": 5.48,
+        "relevance": 6
+      },
+      {
+        "title": "Morre aos 96 anos Clint Eastwood, um dos maiores ícones da história do cinema",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQTVuSHNQU3JxX01nVnBQWmF2YUk3eldNZlhkNlg5cHpfeFJJbEd3QjJQZU5JRkhBdHE1VWhqOC1Pa3lLc2xYN19NVmJmWWE2emwtMEVOVThiYUJZV3BqX3h2MmlHS0xIUFF3bDRmZ0VnaHcwVVl2bFFwLUNNY0VWVmpGemRYM1hWTXF2OTd6UzV6cmJxVDR3TmFHUkhPYXdyaEp1STAzWE9vUWg5bkJCbGI2aVR2MFZKOUxKdGxnMl9GaVBFRHl2YUF0cTlZUzlpR1pWbQ?oc=5",
+        "source": "Jornal do Comércio",
+        "publishedAt": "2026-12-23T10:27:11.000Z",
+        "summary": "Morre aos 96 anos Clint Eastwood, um dos maiores ícones da história do cinema Jornal do Comércio",
         "image": null,
         "topics": [
           "historia",
           "cinema"
         ],
-        "score": 5.91,
-        "relevance": 6
-      },
-      {
-        "title": "Com 4 indicações para Kharmel Cochrane, por \"Digger\", \"O Drama\", \"Razão e Sensibilidade\" e \"Wicker\", conheça os indicados do Artios Awards 2027, a premiação dos diretores de elenco! - Cinema é Tudo Isso! - Blog - Termômetro Oscar 2022",
-        "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNSDZxSnhkeldrY21PaGxFaUZHc2ZLUkNjemZHci1UeXRLUm5JZHZucU9nSDBmZHR5ckdzTDFObmQtaTdqWmhyem9qUVhUWXZQR3BOb1VraEl0S2NVb1RVY0lxMHVMeTRFaVJWUjF6U0FIWlRRbzdCazIzc1pZNE1BZ1F6OEV5WTNyOExXaC1Jak1BS2wxRjh6OHFCOUlPLWpkeUxEY3BGRmVJRUVEN0V6Y3N4RnFWM0szT3hueElUVTMzTDU2OEN3TXZkcG9mODNDSHgtT3E5YUFzYU9BVFo0cG1GbndQejA5ZkNXU1BzQU01RkNHZGpVaS1rb0hWRXpxdjNMNWtkZGFTQU5ZcnV1MmZEQ3NkNjdwWmxxLUNGMkYxdTJKRUU5TS1SZnJ1UXNLMGFpMUtkWkZldW9ZbnMtbll2aHRoQjhlb0xNc2tCWQ?oc=5",
-        "source": "Candidatos, Indicados e Vencedores",
-        "publishedAt": "2026-12-23T03:40:45.000Z",
-        "summary": "Com 4 indicações para Kharmel Cochrane, por \"Digger\", \"O Drama\", \"Razão e Sensibilidade\" e \"Wicker\", conheça os indicados do Artios Awards 2027, a premiação dos diretores de elenco! Cinema é Tudo Isso! - Blog - Termômetro Oscar 2022 - Candi",
-        "image": null,
-        "topics": [
-          "cinema",
-          "negocios"
-        ],
-        "score": 5.86,
-        "relevance": 6
-      },
-      {
-        "title": "Angry Birds 3: O Filme estreia nos cinemas brasileiros em 1º de janeiro de 2027",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdk0za1dQTjVjZjJ1djVEU2dSbU42WnNjTTlVRkF2RTBaWk5odW9tVWZ4WkMtNVl4RVNvNmxTRllIS2w5M0Y1TnA1b29XTUxHRE5mTUxXSHBfMnc3UzU5LXNkTFREWEE4eHowaWVtTmducVVnam5jZWxsOURfODJwMloyRUZwVzFxSnVNbXViWnRpTDd2Unh1U1loRGRfbm4xdHE0TTRrVmIwYmVZeGRwWjNwcF8ySmx0c2FMOA?oc=5",
-        "source": "Toca Cultural",
-        "publishedAt": "2026-12-23T02:32:38.000Z",
-        "summary": "Angry Birds 3: O Filme estreia nos cinemas brasileiros em 1º de janeiro de 2027 Toca Cultural",
-        "image": null,
-        "topics": [
-          "cinema"
-        ],
-        "score": 5.61,
-        "relevance": 6
-      },
-      {
-        "title": "Cinema perde Clint Eastwood, astro e diretor vencedor do Oscar, aos 96 anos",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMVVMcU1NNjQwam1pQzJxalpjaktYbmpKRnNQNzAzQndRSmlTd0NraWVlQ21Nc2Z2cDN0dnRVX0dTa1kxdzByZm5wMmN2aGMzY3hWLWNIZUxVRngtb1RvTFg3aWtaQkFrT1Y5OGgzSEJ3LWdTWGNKRVJaQ3VHOGVGV2NCR2otNUVoaDVSc29aNDNJdlptUGhhdWtYMGlhTTJQQVBJZXpQbnZDOEhwTWNCZA?oc=5",
-        "source": "Gazeta Carajás",
-        "publishedAt": "2026-12-23T02:30:00.000Z",
-        "summary": "Cinema perde Clint Eastwood, astro e diretor vencedor do Oscar, aos 96 anos Gazeta Carajás",
-        "image": null,
-        "topics": [
-          "cinema"
-        ],
-        "score": 5.6,
-        "relevance": 6
-      },
-      {
-        "title": "Clint Eastwood ganhou quatro Oscars por trabalhos como diretor e produtor",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd0hQbmNVVmE0RWRMUzBKWVZaTlNDbmhNYlU0cXc4dUZlX1FsbGstdVNHS2w1aEJxVlVjNnV4YVdwNTAyOUNRR05CSUtVLXA2S09fWnVrQncwcm9lUWUxWUVjQXFvWjcxc25FdElNM3JBN012TlRXbDM3M0N0UV85bXBsTUtiQzEyWUdoLVVqMnJ3YzkzUDdjSDkwMkUxS0xJMzhYZXZETUsyLS1VWWlkYXB2TThWZThY?oc=5",
-        "source": "UOL",
-        "publishedAt": "2026-12-23T02:21:51.000Z",
-        "summary": "Clint Eastwood ganhou quatro Oscars por trabalhos como diretor e produtor UOL",
-        "image": null,
-        "topics": [
-          "cinema"
-        ],
-        "score": 5.57,
+        "score": 5.45,
         "relevance": 6
       }
     ],
     "medicina": [
+      {
+        "title": "Publicitário denuncia ter recebido 5 diagnósticos diferentes e feito 8 exames de sangue antes de confirmar mpox em Salvador",
+        "link": "https://g1.globo.com/ba/bahia/saudenabahia/noticia/2026/12/23/denuncia-publicitario-diagnostico-mpox-salvador.ghtml",
+        "source": "G1",
+        "publishedAt": "2026-12-23T12:07:41.000Z",
+        "summary": "Bahia reforça vigilância contra mpox Um publicitário de 30 anos denunciou falhas no atendimento em unidades de saúde da rede municipal de Salvador após procurar assistência médica com sintomas de mpox. Johene Amorim relatou que recebeu diag",
+        "image": "https://s2-g1.glbimg.com/BU_i-5PClPMHqqBH-90K7TT5wIA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/k/FfFzM8RcezVmxKx2lb8Q/whatsapp-image-2026-12-23-at-09.04.19.jpg",
+        "topics": [
+          "medicina",
+          "negocios"
+        ],
+        "score": 6.4,
+        "relevance": 6.6
+      },
+      {
+        "title": "O cirurgião plástico Geraldo de Margella Lages Rebelo se tornou membro honorário da Academia de Medicina do Piauí",
+        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUnBDS0xsY0p2Rl82SzBvUXFxUDVGdXZYT3RyYXhFUXB2OE10MmtZNmo0YmJEZXlsLW43bzlCcVlIWnFXZl9KaHVuV0VacDBuNDdjdGF1bTFMamhQVFZRejF1ODhNc0M0Q2pvUEM1SzNmTmhzdUxEVjc1S3RsZlpoLWRSb2hBV3hWSzNoWXl5RVRYN0Q3c2tlb0xuWDRaVktFQUM5Um1ROHgtQzdscE9lSnE5TDBaQWN3bGxrQXBEYUF4aDBua21jU2FsVko0ZFFxTDdzeWowM1NfRnlHLW91ay1jZ3AwWmhnSXFUX1R3?oc=5",
+        "source": "www.clubenoticias.com",
+        "publishedAt": "2026-12-23T12:28:24.000Z",
+        "summary": "O cirurgião plástico Geraldo de Margella Lages Rebelo se tornou membro honorário da Academia de Medicina do Piauí www.clubenoticias.com",
+        "image": null,
+        "topics": [
+          "medicina"
+        ],
+        "score": 4.91,
+        "relevance": 5
+      },
+      {
+        "title": "Medicina da Unisc celebra 20 anos com a marca de mil médicos formados",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOY2JQSXhpWWFabHdYTmNxN3N3a0kyVFZFc0R1a0ZLenpmRVE5cVplTElNNWlTZWJza0dIX3l5b2NvOVJlWS1VS2Z1YjdPaVJ2a3pnWm1oOFhhdDRLOXJTTjZKbGxTdjFnTzV4MjJMMklZMzExdVFMTU1KWG1UMC1VTjFoLWtGLU9XemdNcXJkTVNkSERfYUxzaGdNbERIWlFhNmhndGhnWWJsSHlVSEE?oc=5",
+        "source": "Portal Arauto",
+        "publishedAt": "2026-12-23T11:31:00.000Z",
+        "summary": "Medicina da Unisc celebra 20 anos com a marca de mil médicos formados Portal Arauto",
+        "image": null,
+        "topics": [
+          "medicina"
+        ],
+        "score": 4.73,
+        "relevance": 5
+      },
+      {
+        "title": "Gestão da saúde masculina exige prevenção e diagnóstico precoce",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT2owZDdFNTNLbUxvQ1Q0RzBualgxSER1ZEhiOFdvOWNGam90VXBORXJYeXk0OUxKT3RlQll4czFXc0c5OC1SWW5Ed18zaGlkTW05NGp5NDdsQjItQU01MUZBVVltZ3NGdlpQSEx3Y1FLTDJVRk10WnozbGNDdi1za0ZBVEFlMVlJdEZXQlZ5SXVlb2lnajd2ckVXZVJHZWU5MFBlaw?oc=5",
+        "source": "Saúde Business",
+        "publishedAt": "2026-12-23T09:00:00.000Z",
+        "summary": "Gestão da saúde masculina exige prevenção e diagnóstico precoce Saúde Business",
+        "image": null,
+        "topics": [
+          "medicina"
+        ],
+        "score": 4.3,
+        "relevance": 5
+      },
       {
         "title": "Câncer e medicina de precisão: por que conhecer o perfil genético dos tumores pode transformar o diagnóstico e o tratamento",
         "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPUF9YVV9XNTJuc0U3RV9famhMcjRoOWFzOWtDVV8zT1Q4MGpoYVNfUEFnNjVfa21zTzhwV3ZuZWlaN2U2NkdkV3ZiOFZwdlVJSE12aklrQWg1YVVERE9EMXNGZXAteVlCUFlwazQ4MWhhX3JNYnJpRmdveFhpUkpVNGZHWUdOLVMxY1E0UFNBV09ZTWkzWGlROWxacjVQZFJMN2ZLZC1zNDlrNlBTcGlTbG51TXo3OG5NbnlwN3pkQXFDaUxrVTByT3Y1XzBhUEEzUWFoNVhZLTE1amw0aUlubnFEYzgyZGhSUTFfWXo4UEZ4d0ptMG9UdVpDdy1Kb3hsWTNmeHpDMUxMaGF4TUlkMkhXT05hWnpiLWQ1T1BpNUhud9IBsAJBVV95cUxQVlFUQ3E3b0dadVZ2ODROVU9RYTZKQ0RyLTE4dDFzT0djeTBmODFLY1FCNTZHZUtrTzVTOVMyeHB1T2xRSzJSYkl1bjNZZ0NXZF81WDJlVHFwMU5faFhTaTRmTWo3QVM4V0dqQllUV0hGaDVpdmpjUnhNV2dfTml3T0Y5WlBiS0VaanNlN25tbFRrZG9ZbE56UlZmQmF4SkMtejVDcHRSY2VpN2JrQ2R5dTJQMHlaVFN5ZDhlVkVORk0zVjM1UlhSZVhteWE1aGtjVmdwekFUX0dKTFNSbW1TcXZvVGpXOHNqdGJTV1dVYi1BREc1TWdpMjJYeVQ5M3lSYW9OU2RCVmw4enVtLWdOR3l5Vm43V3R3S1JmUS15QUJDZ3htenRjWlNSLUZQNlZV?oc=5",
@@ -1032,72 +1122,20 @@
         "topics": [
           "medicina"
         ],
-        "score": 5.67,
+        "score": 4.06,
         "relevance": 8
       },
       {
-        "title": "O que é e quais os sintomas do condrossarcoma, câncer nos ossos descoberto por Sandra Annenberg",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcFBRSFQ5cDlrQ19UcWhzWmxweHh5c2k0ZGQteFh6X2RWYnlobjRFeFJNR2VFRkxaTWJ0eDNQMlJENFc3SUMycXZNLVloelg1UmZuUzF2YjRtdzFBWFB1OUJHRWprNlVTZUg1ZEFubDhGVjBDbGtmdEJvR3Z4WGMyTzlKQm1jeV9OOW8xajl0cTNSTVBGUTBqOGh1cEFUMERPT0Rpb040dFNOUkhzbkg4VmUtckJPVDJLQnRxOGlHaE5lVjVzbkM3Vl9xWHBRakE3NTBFaEg1UmI?oc=5",
-        "source": "Estadão",
-        "publishedAt": "2026-12-23T00:20:00.000Z",
-        "summary": "O que é e quais os sintomas do condrossarcoma, câncer nos ossos descoberto por Sandra Annenberg Estadão",
+        "title": "Morador de Novo Hamburgo que começou como servente de obras se forma em Medicina aos 41 anos",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS05YdnN0Y0YxNnNFbmI0NncxMFlaUUxXQlpfS2g4cHVDUDFKM2RobGxKeUxNTTV6a2tRTC12d1BGbVlwQzBpZ1ZJZU5MckllaHh4d2pIRVQ2aVl1V1psNlA2RTNyT0huTURhdUpxcHJpVHVJQ1dTV1ZJck9RdGZKRmZWOEZncGU0YXh4ZnpZang0ZThLb1BzM2NvM205Q1AzeTUxXzNvM1lhT3F1?oc=5",
+        "source": "DuduNews",
+        "publishedAt": "2026-12-23T11:27:37.000Z",
+        "summary": "Morador de Novo Hamburgo que começou como servente de obras se forma em Medicina aos 41 anos DuduNews",
         "image": null,
         "topics": [
           "medicina"
         ],
-        "score": 4.29,
-        "relevance": 5
-      },
-      {
-        "title": "Novas pistas de tratamento contra o câncer e teste para detectar Alzheimer ganham destaques em 2026",
-        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORmZUQWIwVFc5VFF1OFkxVVI0dlhaMzhJVkpTWFlJWUMyM2hlaEhVSUk3VDBJYzZ2QnNMamhuSUd1Z05EWk9nbjczMHhlTE04UkkxcEVNeGVicVZoM0FCMmR4dUI0eTBVa1liTUJBT2w4LXZZQWptdW1nV2plSXN6X09BSllsT0RuclZpYV93NWxKLVNlXzdnSFE4bklmRkNaZFgwUURyQmV3RTRZNE9xbVcxNHpDT1FHck8tUWs2VS0yZjdkcXFsNlJEam9ZZmZpVDQ2Sk9tRmh2Zjg2Wmw1RVRhUU5GY3JhT0xzZ1p6Mi1xSlM5?oc=5",
-        "source": "RFI",
-        "publishedAt": "2026-12-22T18:18:49.000Z",
-        "summary": "Novas pistas de tratamento contra o câncer e teste para detectar Alzheimer ganham destaques em 2026 RFI",
-        "image": null,
-        "topics": [
-          "medicina"
-        ],
-        "score": 4.09,
-        "relevance": 6
-      },
-      {
-        "title": "Secretaria Municipal de Saúde de Belo Horizonte MG abre concurso com 45 vagas para médicos",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZWg1SHg1RWlPc0Q3cnFSVjNJVk1aUGo2MW1UalE4R3JJTVZsUTlScTdwNU8wcFpTV3pzN0xrc3psZWE3cnBFQVprVTZrMXoydHdyZ3pYM25QcXAtZ1pQUDJPaXFpbEQzRWpKSmZIVVc4WnZFYWpJcTJ2eF9ObTNWQldEV1o3OG5FbXhBdW5VUmdWdVhKQXRNMjVGelRUcmNSRkRFWGdWdy0weE50ODdkSVlLMEhjVkZTME9YQkhB?oc=5",
-        "source": "Qconcursos Folha Dirigida",
-        "publishedAt": "2026-12-22T22:00:36.000Z",
-        "summary": "Secretaria Municipal de Saúde de Belo Horizonte MG abre concurso com 45 vagas para médicos Qconcursos Folha Dirigida",
-        "image": null,
-        "topics": [
-          "medicina"
-        ],
-        "score": 3.93,
-        "relevance": 5
-      },
-      {
-        "title": "Rede D’Or é referência em cirurgias hepáticas complexas e em transplantes de fígado",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMll5ZGVhTTdvblp1bjI3R05OQ0JhZnlURUYxUzVUcXM3Sl9XS2VQZ3dmRXJnVzlmNjY5VE9XSkNNV0c3d2dhdEo5R0xfZmhzWFU2Zm1RaWNpYXhBNDRQRHZBUWdpaUtKZjZwYWw0ak82UEV0dDNlUUs4c3ZEaXRoVE9nekMwVmZ0emZIei1JWjBQNGszYVRnMTMtY3dCR1NJZ3FSVTUxRFVJLVF2MGNSRVA3OVVXdDJiQVVZeXFCYkXSAcYBQVVfeXFMUFI1SkhkdTBMUS1rcGVPYjB0WXg2YWVvSkZTU29xeFBiWnZ3N2hJb1ZBd0xfdXNVZURXSzF2YUN5dDVHSGRtU1JkWXBzYmtNZ0E2eFhod2pSMXlNNnV5UnJMS2hOVlZ2Y1VnZEQ3ZVEwRDVsZlBZNi04ekkwZmh0UmhVMHBVWF9heGZIZTF1WWUybnhjOHBydlI3cmRpX045TWJXTGMxbi1UZVZhUU95cTllUDYwbUw4U08zU2V2amhPcENPbUlB?oc=5",
-        "source": "Estadão",
-        "publishedAt": "2026-12-23T03:01:00.000Z",
-        "summary": "Rede D’Or é referência em cirurgias hepáticas complexas e em transplantes de fígado Estadão",
-        "image": null,
-        "topics": [
-          "medicina"
-        ],
-        "score": 3.81,
-        "relevance": 4
-      },
-      {
-        "title": "Aprovado em medicina em quatro universidades, conheça o jovem que ficou em 1º lugar na UEM; veja sua rotina de estudos",
-        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQW94VHVYRFpaNU9LQjVzNXh6Y0NVZUNYQXltOGJPLUVCZHJQc0UyYmNrcXV6U3dmMVdwSFkycUdWY2dpZ2cxMkY0QlE3SHQ4bXdBTmJhMGw5UFVWSXhkeGZxWWU4N185cHQxczNoWnpQbVBGUjJuOC1pSWxwbkx4WVZrVUJUbElMc1ZlNE1naU56ZFYydmZ1TVpoVFhIT0RFdTJqdV9aOV9tcS1SUG1LU2s4aGFwd2JMM2JDZUN5WGtCb21sMGJiRnh3dU5CSFBSZmR3djRtdmp4UDBlbnVkVXM3NS1TSUtWa29RajlZaVhsZ9IB9wFBVV95cUxOWmlya2JGUjhXRUw1YTVyUUQ0N25VdFc1eVc5R0d2SG9UdlhSdFBPbElYNXEySXdESUZmaTNfVVh5bDIybU5jVXh2ZldhbWYzTzkwYk1YMW0yM0gwT2Q1YjNaQ09fNXh6WVBISnBEYzhYV0prMEYtU0JoVWMyYUNMVFNqSGF3azh4dk9ycUN5N3FUejgzMnFndDRRNmJYdlFkczhtX0RBajM1V285SmJaQzV5d0hOTzVqYVg1d0F6THNfVXhEOGpSazl6WWFoYWp3dHpEdEVlWDEwaGUwazVPOEZITEdWV2Z5RDZzU3VOUWNTaWdPTGlR?oc=5",
-        "source": "GMC Online",
-        "publishedAt": "2026-12-23T00:54:00.000Z",
-        "summary": "Aprovado em medicina em quatro universidades, conheça o jovem que ficou em 1º lugar na UEM; veja sua rotina de estudos GMC Online",
-        "image": null,
-        "topics": [
-          "medicina"
-        ],
-        "score": 3.51,
+        "score": 3.78,
         "relevance": 4
       }
     ]
