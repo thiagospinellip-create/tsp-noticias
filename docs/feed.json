@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:20:42.827Z",
+  "generatedAt": "2026-12-29T22:58:01.036Z",
   "site": "TSP.MMIII — tspmmiii.com",
   "count": 40,
   "topics": [
@@ -30,7 +30,20 @@
   ],
   "highlights": [
     {
-      "title": "Dólar recua e Ibovespa avança de olho no cenário externo e nos dados de desemprego no Brasil",
+      "title": "Trump recebeu alerta de Israel sobre possível ataque de drones iranianos a Mar-a-Lago a partir de Cuba, diz agência",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/29/trump-recebeu-alerta-de-israel-sobre-possivel-ataque-de-drones-iranianos-a-mar-a-lago-a-partir-de-cuba-diz-agencia.ghtml",
+      "source": "G1",
+      "publishedAt": "2026-12-29T22:01:33.000Z",
+      "summary": "Conselho de Segurança da ONU se reúne hoje para debater ataque dos EUA contra Cuba O presidente dos Estados Unidos, Donald Trump, foi alertado por Israel de que o Irã teria enviado drones a Cuba que poderiam ser usados em ataques contra o t",
+      "image": "https://s2-g1.glbimg.com/mno0YmtJL0b4wUnhmH1-D3hphq4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/d/A/BX1yySQUOnbBmS6QYaXg/2025-10-13t121503z-76277313-rc2zaha33jje-rtrmadp-3-israel-palestinians-trump.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 10.61,
+      "relevance": 11
+    },
+    {
+      "title": "Dólar tem leve queda e fecha a R$ 5,67; Ibovespa sobe com emprego recorde e mudança no BB no radar",
       "link": "https://g1.globo.com/economia/noticia/2026/12/29/dolar-ibovespa.ghtml",
       "source": "G1 Economia",
       "publishedAt": "2026-12-29T12:00:00.000Z",
@@ -40,8 +53,35 @@
         "negocios",
         "geopolitica"
       ],
-      "score": 14.44,
-      "relevance": 15.8
+      "score": 9.96,
+      "relevance": 15.2
+    },
+    {
+      "title": "Chefe da ONU diz que risco de escalada em Cuba é real; Rússia e China acusam EUA de minar a paz e buscar mudança de regime",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/29/conselho-seguranca-onu-reuniao-ataque-eua-cuba.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2026-12-29T15:06:31.000Z",
+      "summary": "Chefe da ONU diz que risco de escalada em Cuba é real e pede diálogo O secretário-geral da ONU, António Guterres, afirmou nesta terça-feira (29) no Conselho de Segurança das Nações Unidas que o risco de escalada em Cuba é real após um ataqu",
+      "image": "https://s2-g1.glbimg.com/NrHSeFv99Ac764cBwSyznDulneQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/D/XyJsj1QmeSmT9G40yTGQ/2026-12-29t161724z-1786385031-rc2shpa3hang-rtrmadp-3-cuba-crisis-usa-un-1-.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 9.01,
+      "relevance": 12.2
+    },
+    {
+      "title": "Três possíveis respostas de Cuba ao ataque dos EUA",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/29/tres-possiveis-respostas-de-cuba-ao-ataque-dos-eua.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2026-12-29T17:49:34.000Z",
+      "summary": "Três possíveis respostas de Cuba ao ataque dos EUA YAMIL LAGE/AFP via Getty Images via BBC Com o bombardeio desta segunda-feira (28/12), Cuba se une à Venezuela e ao Irã na lista de países que foram alvo de ataques militares dos Estados Uni",
+      "image": "https://s2-g1.glbimg.com/wqelpD3AxbxA0hf7S6DMCQ3cxkQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/a/0itGCzQSe1h8WABq6xSg/fotojet-45-.jpg",
+      "topics": [
+        "geopolitica",
+        "negocios"
+      ],
+      "score": 8.53,
+      "relevance": 10.4
     },
     {
       "title": "Como Rússia e China podem se beneficiar de ataque dos EUA a Cuba",
@@ -54,94 +94,65 @@
         "geopolitica",
         "negocios"
       ],
-      "score": 11.37,
+      "score": 8.16,
       "relevance": 14
     },
     {
-      "title": "Bloqueio de combustível, aumento das sanções, indiciamento: como Trump asfixiou Cuba antes de atacar a ilha",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/29/bloqueio-de-combustivel-aumento-das-sancoes-como-trump-asfixiou-cuba-antes-de-atacar-a-ilha.ghtml",
-      "source": "G1",
-      "publishedAt": "2026-12-29T12:34:34.000Z",
-      "summary": "Câmera de segurança flagra momento do bombardeio dos EUA em Cuba O ataque militar dos Estados Unidos contra Cuba, realizado na segunda-feira (28), ocorreu após quase um ano de pressão do presidente americano, Donald Trump, sobre o governo d",
-      "image": "https://s2-g1.glbimg.com/vq7AlxKtIzdA215V2tcXEV9x01s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/F/u/qJkcNsRiSC8hfywCGoiw/2024-10-17t204504z-143639246-rc2fmaatt0pl-rtrmadp-3-cuba-blackouts.jpg",
-      "topics": [
-        "geopolitica",
-        "negocios"
-      ],
-      "score": 10.09,
-      "relevance": 10.8
-    },
-    {
-      "title": "Bolsas: Ásia sobe com recuperação da tecnologia, Wall Street sinaliza cautela e Ibovespa oscila perto da estabilidade",
-      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQbTVhbWJxa3dSc0t3ZnVINWdDOVdvV1EyVUdheEs4SENUcndnMWhCdC02ZEVfYjZsLWtDNU1HWndxQ2tUWG5KQzhnMnVVRi1hQVV4eXhuZzBzb005U3BLdnNJRHhKSjl0V1dicng4dnJ4VzdCQWRxTGxLQWwzd2IxVnVBbG5qRFFyNmFONFVldE45QkVfQUFSdVNVb094amgyTXJKNDF6QVZ6a2hBbHFzZFpvQ0lhcjU1QlhNOHYxZlk3SXg2UG9YTXRJVnFBVEloS2FuTzRHZXpZSUlRSXAwR2kyRUg2OVI3c1ByLUdqeHRzanFDRnVQTTFXa1NoLXZWQlJnWl9ydGM3TU9TS1dmMFlkNGNSS2VqWmln?oc=5",
-      "source": "Portal do Agronegócio",
-      "publishedAt": "2026-12-29T14:00:00.000Z",
-      "summary": "Bolsas: Ásia sobe com recuperação da tecnologia, Wall Street sinaliza cautela e Ibovespa oscila perto da estabilidade Portal do Agronegócio",
-      "image": null,
+      "title": "BB confirma indicação de Rossano Maranhão como novo CEO do banco",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQmRUQnhWYlN0OFJXUGtEaGlDeHRyQzI2SFpXcjgxX2hpZ2pGck1KUmM5NFdEbUR1MWtiUFVrVm42R2pnUzZsUEpEaXlJWUczMnpBTWNTUG05X2hhNXRPVE5MRXVRNExuUlV4VVdfRUhWQkxsYy1fa0dBN1k1OHhzd0lhZ2lOTll2WThSMGFSOXRTbWJ0VTA1b2VJZVdfX2IwZ2fSAacBQVVfeXFMUGVQelhHUkdQczg5eTE4QkZUX3lfUFlwTWxqRXotQVdsYXBfT2llVnJ3Znc4Q3VWYXp0Sm4zTWtvRjhQbDM3X2NLOXVWWDN4aVpqY09ZNnVYcnlicUpTTUtuRzRRU3BhMjlSTGtKS01qYnQ0R1VLZFNGRXNZdzZ5ZWZSMldaYTFfNzF6LS15S1pHMm9uRXZUOXc4dWFjSFVjMk03ZlliZ1U?oc=5",
+      "source": "InvestNews",
+      "publishedAt": "2026-12-29T19:58:59.000Z",
+      "summary": "BB confirma indicação de Rossano Maranhão como novo CEO do banco InvestNews",
+      "image": "https://s2-g1.glbimg.com/OtzJd_W8aiGxMfru67Szx17k27w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/h/3jafnBSJy4wmF0Boe3Mg/enem-11-.png",
       "topics": [
         "negocios"
       ],
-      "score": 9.67,
-      "relevance": 9.8
-    },
-    {
-      "title": "Com o mercado doméstico de ações ainda pouco favorável para IPOs no início do próximo ano, os investidores aguardando a agenda fiscal do novo governo e a taxa de juros ainda em patamar elevado, os bancos de investimento apostam que a retomada d",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VU3dUU0xKVTZJV25kV1dVRlNRZFNObzhrUW5UVmtKcFpxVGZRNUI2SnpGZUlReXRRQ0hnRkJpN3hzQnZwX3ZuSGlsSnExNERwaXc?oc=5",
-      "source": "Instagram",
-      "publishedAt": "2026-12-29T12:00:58.000Z",
-      "summary": "Com o mercado doméstico de ações ainda pouco favorável para IPOs no início do próximo ano, os investidores aguardando a agenda fiscal do novo governo e a taxa de juros ainda em patamar elevado, os bancos de investimento apostam que a retoma",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 8.23,
-      "relevance": 9
-    },
-    {
-      "title": "Cuba aposta na 'Guerra de Todo o Povo' contra uma invasão dos EUA",
-      "link": "https://g1.globo.com/mundo/blog/sandra-cohen/post/2026/12/29/cuba-aposta-na-guerra-de-todo-o-povo-contra-invasao-eua.ghtml",
-      "source": "G1",
-      "publishedAt": "2026-12-29T12:42:00.000Z",
-      "summary": "Entenda os três pilares que sustentam o poder em Cuba Na véspera do Natal, quando esquentavam as tensões com os EUA, Miguel Díaz-Canel advertiu que Cuba se tornaria um \"inferno na Terra\" para qualquer invasor. Após o ataque americano a uma ",
-      "image": "https://s2-g1.glbimg.com/tlKxQduQaW1l46hWwZQfbPLYyRQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/S/O8B8qvS5aiQMiZFgPAuQ/afp-20261228-e3ju9g2-v1-midres-cubausconflictattackprotest.jpg",
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 8.07,
+      "score": 7.67,
       "relevance": 8.6
     },
     {
-      "title": "O que o inédito ataque direto dos EUA a Cuba representa para o Brasil e a América Latina",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/29/o-que-o-inedito-ataque-direto-dos-eua-a-cuba-representa-para-o-brasil-e-a-america-latina.ghtml",
+      "title": "Na ONU, Rússia refuta argumento dos EUA para atacar Cuba; China pede respeito à soberania da ilha",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/29/na-onu-russia-critica-eua-por-ataque-a-cuba-premeditado-totalmente-nao-provocado-e-ilegal.ghtml",
       "source": "G1 Mundo",
-      "publishedAt": "2026-12-29T08:00:23.000Z",
-      "summary": "Departamento de Estado divulga alertas para embaixadas americanas por causa de protestos contra ataque a Cuba nos próximos dias Ao anunciar, nesta segunda-feira (28), que os Estados Unidos lançaram um ataque militar contra Cuba, o president",
-      "image": "https://s2-g1.glbimg.com/va9ZmJ5y3ZSmaMPr8IPKGkp3tdE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/Q/IuE5EKR2uiuomBAptcrA/2026-12-28t153945z-1941424303-rc23hpa2ndyr-rtrmadp-3-usa-trump.jpg",
-      "topics": [
-        "geopolitica",
-        "historia",
-        "negocios"
-      ],
-      "score": 7.83,
-      "relevance": 10
-    },
-    {
-      "title": "Em carta ao Conselho de Segurança da ONU, Lula diz que ataques dos EUA contra Cuba são 'inaceitáveis'",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/28/lula-carta-onu-ataques-eua-cuba.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-28T22:48:23.000Z",
-      "summary": "Lula divulga carta ao Conselho de Segurança da ONU O presidente Luiz Inácio Lula da Silva (PT) condenou, nesta segunda-feira (28), o ataque dos Estados Unidos contra Cuba. Em carta aos membros do Conselho de Segurança das Nações Unidas (ONU",
-      "image": "https://s2-g1.glbimg.com/Pvi8uYld2FDKo61-lvWI83S9roo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/b/diyRwHRaGDp9OzXleeRQ/2026-12-15t235519z-216226588-rc2n8payb77l-rtrmadp-3-g20-summit.jpg",
+      "publishedAt": "2026-12-29T15:44:26.000Z",
+      "summary": "Rússia diz que Cuba vive 'sob embargo injusto' e condena ataque dos EUA O representante russo, Vasily Nebenzya, condenou nesta terça-feira (20) o ataque dos EUA contra Cuba, durante a reunião de emergência para debater a crise no Conselho d",
+      "image": "https://s2-g1.glbimg.com/jsvsTCemh9v2IN3wiWM5toV0MeA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/2/9a1rIBRsuOL0KKlppyBw/2026-12-29t152640z-983301027-rc2rhpai6eb3-rtrmadp-3-cuba-crisis-usa-un.jpg",
       "topics": [
         "geopolitica"
       ],
-      "score": 7.81,
-      "relevance": 14.2
+      "score": 7.42,
+      "relevance": 9.8
+    },
+    {
+      "title": "Ações do Magazine Luiza tombam quase 20% após empresa negar negociações com gigante chinesa",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-magazine-luiza-despencam-mais-de-10percent-apos-empresa-negar-negociacoes-com-gigante-chinesa.ghtml",
+      "source": "G1 Economia",
+      "publishedAt": "2026-12-29T15:09:01.000Z",
+      "summary": "Imagem de arquivo mostra loja do Magazine Luiza em SP Daniel Teixeira/Estadão Conteúdo As ações do Magazine Luiza despencaram 19,76% nesta terça-feira (29), após a varejista negar que esteja negociando a venda de parte da empresa ao grupo c",
+      "image": "https://s2-g1.glbimg.com/5EfGow4mnPwRUvnYl3Z_c3T4X5k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2021/2/2/V4a6bKQKqkAwdW5Jgf9w/age20210715062.jpg",
+      "topics": [
+        "negocios"
+      ],
+      "score": 7.4,
+      "relevance": 10
     }
   ],
   "items": [
     {
-      "title": "Dólar recua e Ibovespa avança de olho no cenário externo e nos dados de desemprego no Brasil",
+      "title": "Trump recebeu alerta de Israel sobre possível ataque de drones iranianos a Mar-a-Lago a partir de Cuba, diz agência",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/29/trump-recebeu-alerta-de-israel-sobre-possivel-ataque-de-drones-iranianos-a-mar-a-lago-a-partir-de-cuba-diz-agencia.ghtml",
+      "source": "G1",
+      "publishedAt": "2026-12-29T22:01:33.000Z",
+      "summary": "Conselho de Segurança da ONU se reúne hoje para debater ataque dos EUA contra Cuba O presidente dos Estados Unidos, Donald Trump, foi alertado por Israel de que o Irã teria enviado drones a Cuba que poderiam ser usados em ataques contra o t",
+      "image": "https://s2-g1.glbimg.com/mno0YmtJL0b4wUnhmH1-D3hphq4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/d/A/BX1yySQUOnbBmS6QYaXg/2025-10-13t121503z-76277313-rc2zaha33jje-rtrmadp-3-israel-palestinians-trump.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 10.61,
+      "relevance": 11
+    },
+    {
+      "title": "Dólar tem leve queda e fecha a R$ 5,67; Ibovespa sobe com emprego recorde e mudança no BB no radar",
       "link": "https://g1.globo.com/economia/noticia/2026/12/29/dolar-ibovespa.ghtml",
       "source": "G1 Economia",
       "publishedAt": "2026-12-29T12:00:00.000Z",
@@ -151,8 +162,35 @@
         "negocios",
         "geopolitica"
       ],
-      "score": 14.44,
-      "relevance": 15.8
+      "score": 9.96,
+      "relevance": 15.2
+    },
+    {
+      "title": "Chefe da ONU diz que risco de escalada em Cuba é real; Rússia e China acusam EUA de minar a paz e buscar mudança de regime",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/29/conselho-seguranca-onu-reuniao-ataque-eua-cuba.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2026-12-29T15:06:31.000Z",
+      "summary": "Chefe da ONU diz que risco de escalada em Cuba é real e pede diálogo O secretário-geral da ONU, António Guterres, afirmou nesta terça-feira (29) no Conselho de Segurança das Nações Unidas que o risco de escalada em Cuba é real após um ataqu",
+      "image": "https://s2-g1.glbimg.com/NrHSeFv99Ac764cBwSyznDulneQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/D/XyJsj1QmeSmT9G40yTGQ/2026-12-29t161724z-1786385031-rc2shpa3hang-rtrmadp-3-cuba-crisis-usa-un-1-.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 9.01,
+      "relevance": 12.2
+    },
+    {
+      "title": "Três possíveis respostas de Cuba ao ataque dos EUA",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/29/tres-possiveis-respostas-de-cuba-ao-ataque-dos-eua.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2026-12-29T17:49:34.000Z",
+      "summary": "Três possíveis respostas de Cuba ao ataque dos EUA YAMIL LAGE/AFP via Getty Images via BBC Com o bombardeio desta segunda-feira (28/12), Cuba se une à Venezuela e ao Irã na lista de países que foram alvo de ataques militares dos Estados Uni",
+      "image": "https://s2-g1.glbimg.com/wqelpD3AxbxA0hf7S6DMCQ3cxkQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/a/0itGCzQSe1h8WABq6xSg/fotojet-45-.jpg",
+      "topics": [
+        "geopolitica",
+        "negocios"
+      ],
+      "score": 8.53,
+      "relevance": 10.4
     },
     {
       "title": "Como Rússia e China podem se beneficiar de ataque dos EUA a Cuba",
@@ -165,13 +203,52 @@
         "geopolitica",
         "negocios"
       ],
-      "score": 11.37,
+      "score": 8.16,
       "relevance": 14
+    },
+    {
+      "title": "BB confirma indicação de Rossano Maranhão como novo CEO do banco",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQmRUQnhWYlN0OFJXUGtEaGlDeHRyQzI2SFpXcjgxX2hpZ2pGck1KUmM5NFdEbUR1MWtiUFVrVm42R2pnUzZsUEpEaXlJWUczMnpBTWNTUG05X2hhNXRPVE5MRXVRNExuUlV4VVdfRUhWQkxsYy1fa0dBN1k1OHhzd0lhZ2lOTll2WThSMGFSOXRTbWJ0VTA1b2VJZVdfX2IwZ2fSAacBQVVfeXFMUGVQelhHUkdQczg5eTE4QkZUX3lfUFlwTWxqRXotQVdsYXBfT2llVnJ3Znc4Q3VWYXp0Sm4zTWtvRjhQbDM3X2NLOXVWWDN4aVpqY09ZNnVYcnlicUpTTUtuRzRRU3BhMjlSTGtKS01qYnQ0R1VLZFNGRXNZdzZ5ZWZSMldaYTFfNzF6LS15S1pHMm9uRXZUOXc4dWFjSFVjMk03ZlliZ1U?oc=5",
+      "source": "InvestNews",
+      "publishedAt": "2026-12-29T19:58:59.000Z",
+      "summary": "BB confirma indicação de Rossano Maranhão como novo CEO do banco InvestNews",
+      "image": "https://s2-g1.glbimg.com/OtzJd_W8aiGxMfru67Szx17k27w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/h/3jafnBSJy4wmF0Boe3Mg/enem-11-.png",
+      "topics": [
+        "negocios"
+      ],
+      "score": 7.67,
+      "relevance": 8.6
+    },
+    {
+      "title": "Na ONU, Rússia refuta argumento dos EUA para atacar Cuba; China pede respeito à soberania da ilha",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/29/na-onu-russia-critica-eua-por-ataque-a-cuba-premeditado-totalmente-nao-provocado-e-ilegal.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2026-12-29T15:44:26.000Z",
+      "summary": "Rússia diz que Cuba vive 'sob embargo injusto' e condena ataque dos EUA O representante russo, Vasily Nebenzya, condenou nesta terça-feira (20) o ataque dos EUA contra Cuba, durante a reunião de emergência para debater a crise no Conselho d",
+      "image": "https://s2-g1.glbimg.com/jsvsTCemh9v2IN3wiWM5toV0MeA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/2/9a1rIBRsuOL0KKlppyBw/2026-12-29t152640z-983301027-rc2rhpai6eb3-rtrmadp-3-cuba-crisis-usa-un.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 7.42,
+      "relevance": 9.8
+    },
+    {
+      "title": "Ações do Magazine Luiza tombam quase 20% após empresa negar negociações com gigante chinesa",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-magazine-luiza-despencam-mais-de-10percent-apos-empresa-negar-negociacoes-com-gigante-chinesa.ghtml",
+      "source": "G1 Economia",
+      "publishedAt": "2026-12-29T15:09:01.000Z",
+      "summary": "Imagem de arquivo mostra loja do Magazine Luiza em SP Daniel Teixeira/Estadão Conteúdo As ações do Magazine Luiza despencaram 19,76% nesta terça-feira (29), após a varejista negar que esteja negociando a venda de parte da empresa ao grupo c",
+      "image": "https://s2-g1.glbimg.com/5EfGow4mnPwRUvnYl3Z_c3T4X5k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2021/2/2/V4a6bKQKqkAwdW5Jgf9w/age20210715062.jpg",
+      "topics": [
+        "negocios"
+      ],
+      "score": 7.4,
+      "relevance": 10
     },
     {
       "title": "Bloqueio de combustível, aumento das sanções, indiciamento: como Trump asfixiou Cuba antes de atacar a ilha",
       "link": "https://g1.globo.com/mundo/noticia/2026/12/29/bloqueio-de-combustivel-aumento-das-sancoes-como-trump-asfixiou-cuba-antes-de-atacar-a-ilha.ghtml",
-      "source": "G1",
+      "source": "G1 Mundo",
       "publishedAt": "2026-12-29T12:34:34.000Z",
       "summary": "Câmera de segurança flagra momento do bombardeio dos EUA em Cuba O ataque militar dos Estados Unidos contra Cuba, realizado na segunda-feira (28), ocorreu após quase um ano de pressão do presidente americano, Donald Trump, sobre o governo d",
       "image": "https://s2-g1.glbimg.com/vq7AlxKtIzdA215V2tcXEV9x01s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/F/u/qJkcNsRiSC8hfywCGoiw/2024-10-17t204504z-143639246-rc2fmaatt0pl-rtrmadp-3-cuba-blackouts.jpg",
@@ -179,7 +256,7 @@
         "geopolitica",
         "negocios"
       ],
-      "score": 10.09,
+      "score": 7.24,
       "relevance": 10.8
     },
     {
@@ -192,8 +269,139 @@
       "topics": [
         "negocios"
       ],
-      "score": 9.67,
+      "score": 6.94,
       "relevance": 9.8
+    },
+    {
+      "title": "Na ONU, EUA compara Cuba com os Houthis e diz que 'Trump cumpriu seu dever' ao atacar",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/29/eua-defendem-ataque-a-cuba-durante-reuniao-na-onu.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2026-12-29T16:09:20.000Z",
+      "summary": "Na ONU, EUA comparam Cuba com os Houthis e dizem que 'Trump cumpriu seu dever' O embaixador dos Estados Unidos na ONU, Mike Waltz, defendeu nesta terça-feira (29) o ataque americano contra Cuba, durante uma reunião de emergência do Conselho",
+      "image": "https://s2-g1.glbimg.com/NrHSeFv99Ac764cBwSyznDulneQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/D/XyJsj1QmeSmT9G40yTGQ/2026-12-29t161724z-1786385031-rc2shpa3hang-rtrmadp-3-cuba-crisis-usa-un-1-.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 6.92,
+      "relevance": 9
+    },
+    {
+      "title": "Ações do Banco do Brasil sobem com confirmação de troca no comando da estatal",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaHB2VGE3VXlRUWpEZUpxa2M2aGhMVzkzaU9QaVhCMDg1TEd6TGdKZzV0NVlJMXh3WjNWd2xja2FJdFdhLXhRR0wyN3RxU3VnUmNzNnVsaUFRS2dZcHV2SmV4dFB6c0kxb0lfd1FCRWVmbUxucEZmOEhia1lTU0pkTU5JaHlVeE9IWDlMSGRIQ2lweHc0d0lEQWhhbkRZWTYzRzBNRm9ybmNJWGF3WU50bDZKNnlXRjBidVV3bFVxbnlEOFRLbzI4amhfd9IB0AFBVV95cUxQVXl3NEh5MTRCSkhlVkhFeDhoNWdiYzFVTVc4bmVoUjhRcWwtWnRpdVBMYmlKSzFNZnZvNHR4X1hWUmUya3lQYWFMYWNqTlZaRjNTc0gwVHdyN1RlYUFoWHQxaU9fUkdlN2xnQzZ4YnplVWtIVU1TT05hTnozMnlxWTBiakI5QVdIUTlDWFJxU2Q4TFdHX3daY3NOVE02b3ZzNllRZnNLQ1J6UmtwbVhUZnlNWXdtTFltcU96dTNlcXNkei1Odm1vbldZUDNiY3ps?oc=5",
+      "source": "Estadão",
+      "publishedAt": "2026-12-29T19:12:17.000Z",
+      "summary": "Ações do Banco do Brasil sobem com confirmação de troca no comando da estatal Estadão",
+      "image": "https://s2-g1.glbimg.com/OtzJd_W8aiGxMfru67Szx17k27w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/h/3jafnBSJy4wmF0Boe3Mg/enem-11-.png",
+      "topics": [
+        "negocios"
+      ],
+      "score": 6.75,
+      "relevance": 7.8
+    },
+    {
+      "title": "Cuba chama ataque dos EUA de 'agressão covarde' e diz que ele põe toda a América Latina em perigo",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/29/cuba-fala-sobre-ataque-dos-eua-em-reuniao-do-conselho-da-onu.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2026-12-29T16:59:47.000Z",
+      "summary": "Embaixador de Cuba no Conselho de Segurança da ONU, Ernesto Guzmán, durante sessão em 29 de dezembro de 2026. REUTERS/Eduardo Munoz O embaixador de Cuba na ONU, Ernesto Soberón Guzmán, afirmou nesta terça-feira (29) no Conselho de Segurança",
+      "image": "https://s2-g1.glbimg.com/SbpBBKOrabcJMpJyNClp81axsag=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/O/fXlsACQw2OHYZ76znqmw/2026-12-29t170743z-1980547240-rc2thpaigczn-rtrmadp-3-cuba-crisis-usa-un.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 6.67,
+      "relevance": 8.4
+    },
+    {
+      "title": "Governo cubano detém opositores após ataques dos Estados Unidos",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/29/governo-cubano-detem-opositores-apos-ataques-dos-estados-unidos.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2026-12-29T19:57:23.000Z",
+      "summary": "O presidente de Cuba, Miguel Díaz-Canel (ao centro), agita uma bandeira cubana durante uma manifestação na Praça Anti-Imperialista, em frente à Embaixada dos Estados Unidos, em Havana, em 28 de dezembro de 2026, após um ataque militar ameri",
+      "image": "https://s2-g1.glbimg.com/cmlBYsIXAWabH24W6_bPAL3BUtY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/L/YtMMzFRRaFxzqgPEGxvg/afp-20261228-e3jy767-v1-midres-cubausconflictattackprotest.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 6.59,
+      "relevance": 7.4
+    },
+    {
+      "title": "Justificativa dos EUA para ataque a Cuba � fic��o, diz Brasil na ONU",
+      "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/justificativa-dos-eua-para-ataque-a-cuba-e-ficcao-diz-brasil-na-onu.shtml",
+      "source": "Isabella Menon",
+      "publishedAt": "2026-12-29T18:02:00.000Z",
+      "summary": "O Brasil classificou nesta ter�a-feira (29) de \"uma fic��o\" a justificativa apresentada pelo governo de Donald Trump para bombardear Cuba e, numa aparente alus�o � invas�o do Iraque pelos Estados Unidos, em 2003, afirmou que o Conselho de S",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/GettyImages-460969654.jpg?w=200",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 6.29,
+      "relevance": 7.6
+    },
+    {
+      "title": "Posição do Brasil sobre Cuba pode provocar sanções dos EUA, avalia analista de política internacional",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVXpycW1TS2dTUVZPVUM3VnlDSDgyTGoyZ19mQlRLQmFXNHBUdlhhRUVXdGRVQzN5SHIzNUdRNWo5SVFHLXdLSmhIclJCV1FZUFhjY0VGS3NUR2RIbnkyeGV4MTVMbVdIS1ZNNXJrMHItRHhBd0Nzanl3V3BoSmZQWGRZbVl1MTZlYUh5dHVfaWNnTXl2VlctdA?oc=5",
+      "source": "Times Brasil | CNBC",
+      "publishedAt": "2026-12-29T19:55:00.000Z",
+      "summary": "Posição do Brasil sobre Cuba pode provocar sanções dos EUA, avalia analista de política internacional Times Brasil | CNBC",
+      "image": null,
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 6.22,
+      "relevance": 7
+    },
+    {
+      "title": "Contas do governo têm déficit de R$ 9 bilhões em novembro, melhor saldo para o mês em dois anos",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/29/contas-do-governo-tem-deficit-de-r-9-bilhoes-em-novembro-melhor-saldo-para-o-mes-em-dois-anos.ghtml",
+      "source": "G1 Economia",
+      "publishedAt": "2026-12-29T17:36:17.000Z",
+      "summary": "Fachada do Ministério da Fazenda, na Esplanada dos Ministérios Bianca Marinho/G1 As contas do governo registraram um déficit primário de R$ 9,06 bilhões em novembro, informou Tesouro Nacional nesta terça-feira (29). 🔎 O déficit primário oc",
+      "image": "https://s2-g1.glbimg.com/2tP3RB-Bpgsev-El2Cys8f9q3Os=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2017/R/4/xsxmbuQGmKif4eqPfkow/whatsapp-image-2017-09-04-at-09.31.38.jpeg",
+      "topics": [
+        "negocios",
+        "geopolitica"
+      ],
+      "score": 6.02,
+      "relevance": 7.4
+    },
+    {
+      "title": "Netflix: 5 filmes e séries de 2026 com cenas quentes para ver agora",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMXlEc0N4eG5JSmN1NmlzbE9RbXFsVC1YTy1fdmtvdWt4NlJZNVZNOVE5UWVsQmtXN05oRG40THk2LUItVEt4NjZDR2FtWS1OaG5WWGZNM29fOWFiUUtJTDRaaFFJaU9oRWtZblZ1bjRjTmt2UjJiaHA2YUFaS1RzYjZGeER0cmdxQXRVVTI2aFF1WlhBaGpxcnNfYnNPcElwYlhSUTlUMnl0RkZoRDc0?oc=5",
+      "source": "UOL",
+      "publishedAt": "2026-12-29T19:00:00.000Z",
+      "summary": "Netflix: 5 filmes e séries de 2026 com cenas quentes para ver agora UOL",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 6.01,
+      "relevance": 7
+    },
+    {
+      "title": "ECONOMIA | A taxa de desemprego no Brasil ficou em 5% no trimestre encerrado em novembro, segundo os dados da Pnad Contínua, do IBGE, divulgados nesta terça-feira, 29. Essa é a taxa mais baixa já registrada na série histórica da pesquisa, iniciada e",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43ejVDZ0VtaTA1WkhIQmtQNDlzSjVZSHN6NThXbGw3MXpRYVpMVjA5RW0wMTBrdlI4bmw5bWdkQnhuVm1fM0xzNXNZTDdfOXRjMmc?oc=5",
+      "source": "Instagram",
+      "publishedAt": "2026-12-29T18:34:00.000Z",
+      "summary": "ECONOMIA | A taxa de desemprego no Brasil ficou em 5% no trimestre encerrado em novembro, segundo os dados da Pnad Contínua, do IBGE, divulgados nesta terça-feira, 29. Essa é a taxa mais baixa já registrada na série histórica da pesquisa, i",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.91,
+      "relevance": 7
+    },
+    {
+      "title": "A5X: nova bolsa de derivativos avaliada em R$ 2,7 bilhões aguarda aval do Banco Central",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeTdvQXZid29sRzJqUnkydm1Bb0M4ZmNUcXhxT1JQbjJDWXFzU1RSRUhfOFhIWTFqYlVocjFJVkRfZUR3UEVWcnMwVUV6VnM4UU50cUlKQzZSVkhlWlM5bmxYcXRlR1RSOERfMjk2WUVGaEYyTVhEODFDTVJzaTI5V2QxNWM2amZIYlpZdGZzWVljQQ?oc=5",
+      "source": "BPMoney",
+      "publishedAt": "2026-12-29T15:04:39.000Z",
+      "summary": "A5X: nova bolsa de derivativos avaliada em R$ 2,7 bilhões aguarda aval do Banco Central BPMoney",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.9,
+      "relevance": 8
     },
     {
       "title": "Com o mercado doméstico de ações ainda pouco favorável para IPOs no início do próximo ano, os investidores aguardando a agenda fiscal do novo governo e a taxa de juros ainda em patamar elevado, os bancos de investimento apostam que a retomada d",
@@ -205,21 +413,152 @@
       "topics": [
         "negocios"
       ],
-      "score": 8.23,
+      "score": 5.9,
       "relevance": 9
+    },
+    {
+      "title": "ONU: Cuba defende socialismo e acusa EUA de ameaçarem a América Latina",
+      "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/onu-cuba-defende-socialismo-e-acusa-eua-de-ameacarem-america-latina",
+      "source": "Lucas Pordeus León - Repórter da Agência Brasil",
+      "publishedAt": "2026-12-29T20:29:00.000Z",
+      "summary": "O governo de Cuba reforçou, nesta terça-feira (29), em reunião do Conselho de Segurança das Nações Unidas (ONU), que continuará defendendo o país, o socialismo e a Revolução de 1959 frente às ameaças e à agressão militar dos Estados Unidos ",
+      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+      "topics": [
+        "geopolitica",
+        "negocios"
+      ],
+      "score": 5.82,
+      "relevance": 6.4
+    },
+    {
+      "title": "Inteligência Artificial em 2027: Entenda as 5 Lições de 2026 para as Empresas",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMEJHa0Y4T2dxWVhCYmNHWGp3Z3NwZ3VHU1BENzVWekw2bFVxdzNQMkFzZ3g0NVFxTnM2OEpPVnJzdkdJUUJ6NmlpZlhMMzdTdllvUXZBc1psQTBXZGdwRnNqaG5qc254Yl9kSVJPQWFXZTl4MjhXcGlIOWhQSDNGdHduUVMxZ1I2UjNVRkdvYWpIRml2LUhUVXNGejZLTU84M2NucnQwZklvd2tmWGZVbk1uWDFZOUlDWFdF?oc=5",
+      "source": "Forbes Brasil",
+      "publishedAt": "2026-12-29T18:09:31.000Z",
+      "summary": "Inteligência Artificial em 2027: Entenda as 5 Lições de 2026 para as Empresas Forbes Brasil",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.82,
+      "relevance": 7
     },
     {
       "title": "Cuba aposta na 'Guerra de Todo o Povo' contra uma invasão dos EUA",
       "link": "https://g1.globo.com/mundo/blog/sandra-cohen/post/2026/12/29/cuba-aposta-na-guerra-de-todo-o-povo-contra-invasao-eua.ghtml",
-      "source": "G1",
+      "source": "G1 Mundo",
       "publishedAt": "2026-12-29T12:42:00.000Z",
       "summary": "Entenda os três pilares que sustentam o poder em Cuba Na véspera do Natal, quando esquentavam as tensões com os EUA, Miguel Díaz-Canel advertiu que Cuba se tornaria um \"inferno na Terra\" para qualquer invasor. Após o ataque americano a uma ",
       "image": "https://s2-g1.glbimg.com/tlKxQduQaW1l46hWwZQfbPLYyRQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/S/O8B8qvS5aiQMiZFgPAuQ/afp-20261228-e3ju9g2-v1-midres-cubausconflictattackprotest.jpg",
       "topics": [
         "geopolitica"
       ],
-      "score": 8.07,
+      "score": 5.79,
       "relevance": 8.6
+    },
+    {
+      "title": "Ibovespa sobe 0,74% com Petrobras; Wall Street cai",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY0dxd012ang3OWlWVWExTWc4WE50MnUyYWJxeVlWM0FESzhfNndFdWJSaW9IUXZsbkRmOHhiWjNOTlhadUNQVVpzNkF5NWJDZmtSLUFSVU1pQ1pIcmx5eVVGSzNaMVdzeHpHdE5UdUw2d2JiZnlmdHNRQTlQa1M0UERnY20tQkU3OUF6S0JWanlqQVRMYk14b3hlSkI3Njg2VjA2cTR3aGU5elF0aEswWDlYRjZNaHV1a3BEajhObFBuTExIZS1VWFFR?oc=5",
+      "source": "Gazeta do Povo",
+      "publishedAt": "2026-12-29T22:01:00.000Z",
+      "summary": "Ibovespa sobe 0,74% com Petrobras; Wall Street cai Gazeta do Povo",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.78,
+      "relevance": 6
+    },
+    {
+      "title": "Já viu todos? Os filmes e séries que o Brasil mais procurou no streaming em 2026",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcncyc25EYzNsREhSQzdILWpERi1uR09lU2RHdlVLNHdpYjBobTVaN3oteVNsbFJBdzVFNGNxVXJuRkZIRFVFQ3doWGtCZUFhM1Vhb0ZReTRoSDlHQ0xadWNqZUdrbDNUX2JNODF6MkZudm5JeGRoYmNfbFhhdFNwVUhkUXFHOWliZ3JFWVFtMndtWWgtdDV4Z2pkNDRBU1VGS3FsRURrdw?oc=5",
+      "source": "Site GLP4",
+      "publishedAt": "2026-12-29T18:00:00.000Z",
+      "summary": "Já viu todos? Os filmes e séries que o Brasil mais procurou no streaming em 2026 Site GLP4",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 5.78,
+      "relevance": 7
+    },
+    {
+      "title": "Governo de Pernambuco divulga balanço de crescimento da economia em 12,1%",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZlRJZXRnZG40eW13ZGtfQS1xS0xrMUVWendpeGZFNHd4ZXZ1d1hYU0ZBMmhhU1BTMWxTc180VC1wR3NOYXJYNE9EdDVrMks4SXE1WTZPazhlU3RHd3RjUndkbnZKOWRaTmMtaXVyRGN5WkRycUtoYTFOV1EySVFxbDYxOENlQVQ0SUdaNkluZy1hMVVNcW5KOWpJcVVsYzNXTGJPWXcyWllyc0xxTklvedIBtAFBVV95cUxOTjlCRHFKRkwydmhRbDF0d2dHWWE2T1h6UGVHaTE2dnR0aWViSmJMY3FTTFE4cmtVNnBPcFlralkyMTJfel9NTU5QeVA4V0ZHTk5ua0xvZWtaTUl2QVEweVpYM25NS3M5Vm5LZDA0ZDVxNDBNZFZ5clFjUHJGVGtUYTFYdEt4XzdMUkNNWmFHUkJNU2d3bkZLakZua2FJUkJrQjJsX1Y1ZkxhdzhPZGF5M0NBRTA?oc=5",
+      "source": "Folha de Pernambuco",
+      "publishedAt": "2026-12-29T21:52:00.000Z",
+      "summary": "Governo de Pernambuco divulga balanço de crescimento da economia em 12,1% Folha de Pernambuco",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.75,
+      "relevance": 6
+    },
+    {
+      "title": "Fazenda de ostras aposta em inteligência artificial e economia circular",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc2VleHFoYm44bldJcmNNNm1BTUkyeFNqcEpYYjBqLVpLZGtoUGplUWhLRjYxcVV3VnJYZ1VwT1licHZYcGwtVm9VWmd3TVo3dDhpRVVsTTZ1b3lhRWRsUHFRV1RPc2IxMnRLZkNlWlhKTGJpemctZjhqRTZJaXJ3RHhiNzlRei1BOVVlLUhzT2lubU9oaEltcWlFbURjb09mT2c?oc=5",
+      "source": "Band",
+      "publishedAt": "2026-12-29T17:48:45.000Z",
+      "summary": "Fazenda de ostras aposta em inteligência artificial e economia circular Band",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.74,
+      "relevance": 7
+    },
+    {
+      "title": "Ibovespa fecha em alta de 0,74% com mudança de comando do Banco do Brasil (BBAS3) e indicadores econômicos",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaW1CRVk0YVhCeXJudXpySkN5LUFBZzdpcjVOcWFMdmJLc1B6ZFpCeXdlV21Ic1lCUTJPano3WUNmMkJNU1NSZVNOZEdEaXBhc2lndHZPZ053SEpWRzRPOE1XWWdlUDhWb2N2T0o2WWM1LVRBMVdoaEJoZWVTMHJrU3BmVnhJeVVTaExSd1JMcHR2eEJETk9ybFYxWFViekRFeEJGVUJoTnN5X2NkdDJLdU5HNzlPTkRLVFhLbG5MTGpTV2xsZTNPcWlINmhWaVBmSmgzcg?oc=5",
+      "source": "Money Times",
+      "publishedAt": "2026-12-29T21:47:00.000Z",
+      "summary": "Ibovespa fecha em alta de 0,74% com mudança de comando do Banco do Brasil (BBAS3) e indicadores econômicos Money Times",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.73,
+      "relevance": 6
+    },
+    {
+      "title": "Banco Central vai exigir autorização prévia para oferecer empréstimo no PIX",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/29/banco-central-vai-exigir-autorizacao-previa-para-oferecer-emprestimo-no-pix.ghtml",
+      "source": "G1 Economia",
+      "publishedAt": "2026-12-29T14:55:53.000Z",
+      "summary": "Agora no g1 O Banco Central (BC) divulgou nesta segunda-feira (28) novas regras para a oferta de empréstimos na hora de fazer um PIX. As instituições terão de pedir autorização antes de exibir essas ofertas e informar quanto o cliente vai p",
+      "image": "https://s2-g1.glbimg.com/Fbdi1EZYlpxXKkECEOKN4mKLPfE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/n/UJiD0QQWmthVHtos0Yww/0dc74ec0-3436-11f1-9d5c-8ba507d7dbde.jpg",
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.72,
+      "relevance": 7.8
+    },
+    {
+      "title": "Na shortlist do Oscar® 2027, Covarde estreia no Brasil: conheça cinco curiosidades sobre o filme belga",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOajlEVjJQYlRnbnBjUGd5U2tIeGQ4SGw5VGFxWHoxXzBLX19hbFZSb2taZW5NV25aQVBNRmhRcTFnX2Fad244bEZpQkN6RHRyRTJjQl90LURJOFZKQW9lajJPVUxVbDY0M1FkMWVZOUpqeUdXRHNTaHNDZEtTM25MdlQ5TEdQZjNWQjh6aFl3?oc=5",
+      "source": "ADMIRADORES DA SÉTIMA ARTE",
+      "publishedAt": "2026-12-29T21:29:00.000Z",
+      "summary": "Na shortlist do Oscar® 2027, Covarde estreia no Brasil: conheça cinco curiosidades sobre o filme belga ADMIRADORES DA SÉTIMA ARTE",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 5.67,
+      "relevance": 6
+    },
+    {
+      "title": "Melhores do ano: 6 filmes sci-fi de 2026 para assistir na HBO, Prime e Netflix hoje",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRnhrR0JNM1ZkSkt5bnZ3MzhoTWlPWmhDUmdLQVZhWW53ZDFDZGtlenJvSm1Gc1puTG16cE84MXhub1I2T2Z6cDh2eDl6VXBVbEQyUVdUOGpnN1pTOHlqSzdqZVJPQnpNRXlQVTBNaVE5NDM2YkgyQ2VMLWVVcS1WZmMxV19pclA1ZF83Q09pWXAyS21XSmNtcFl4WHdlLWJpa3F3dXM4V3RFR3pmSjNaU1hQRmtkTGhObjFXWm9neGlDZ0U?oc=5",
+      "source": "UOL",
+      "publishedAt": "2026-12-29T21:28:00.000Z",
+      "summary": "Melhores do ano: 6 filmes sci-fi de 2026 para assistir na HBO, Prime e Netflix hoje UOL",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 5.66,
+      "relevance": 6
     },
     {
       "title": "O que o inédito ataque direto dos EUA a Cuba representa para o Brasil e a América Latina",
@@ -233,7 +572,7 @@
         "historia",
         "negocios"
       ],
-      "score": 7.83,
+      "score": 5.62,
       "relevance": 10
     },
     {
@@ -246,13 +585,67 @@
       "topics": [
         "geopolitica"
       ],
-      "score": 7.81,
+      "score": 5.6,
       "relevance": 14.2
+    },
+    {
+      "title": "\"A Odisseia\" vence como Melhor Filme, e Inde Navarrette é Melhor Atriz por \"Obsessão\" no Georgia Film Critics Association Awards 2026! - Cinema é Tudo Isso! - Blog - Termômetro Oscar 2022",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNX2wtMjdxUEczNXloX01JVjlHbWRyQU96cVdoc0xKMjduOG5ZVWdNZnBlUkdKbjNaSjZqakh4NFEtUFRnWTlVZnBpQUlWanBwWTNvLTBvdGlMSXhmUDFCSUR1US14RjJXUUJHVGYyRjJzNzhnME9LbXdaRnRjQjRhcHhnUDVyZ3ZxRmpVenVXaGxfUDdCZ05qZG1JcjZTcTZCeV9sRHpJcmZRU2NSQ3drX0dNeG9RS2NKc1VjempXbjZYLUcxY3BYdWFXblJTSVZFcEtxMURJN3hrVTgzMDRXR3lRNm5rZy1HdVY0YVJoSnhLN2RpSV9reFpwZmlfdWtTal81VFF6Sm1xcUZiTGtSYkF5M0xNWi1YTXc0?oc=5",
+      "source": "Candidatos, Indicados e Vencedores",
+      "publishedAt": "2026-12-29T17:07:02.000Z",
+      "summary": "\"A Odisseia\" vence como Melhor Filme, e Inde Navarrette é Melhor Atriz por \"Obsessão\" no Georgia Film Critics Association Awards 2026! Cinema é Tudo Isso! - Blog - Termômetro Oscar 2022 - Candidatos, Indicados e Vencedores",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 5.59,
+      "relevance": 7
+    },
+    {
+      "title": "Donald Trump é o líder americano que mais atacou outras nações na história, com exceção do período da Segunda Guerra Mundial, na qual os EUA ingressaram após serem atacados pelo Japão em 1941. Uma análise mais detida mostra que as guerras de",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0UGM3UHJqX0FsZzlrOU9oVmNDRUNmUFlLUlBoc2g4LUZOVjhUZEFndXlCUTlwZjlDZlZKNEoySndESjJlc1VmSUpuOUtYWVhOeGc?oc=5",
+      "source": "Instagram",
+      "publishedAt": "2026-12-29T21:00:21.000Z",
+      "summary": "Donald Trump é o líder americano que mais atacou outras nações na história, com exceção do período da Segunda Guerra Mundial, na qual os EUA ingressaram após serem atacados pelo Japão em 1941. Uma análise mais detida mostra que as guerras d",
+      "image": null,
+      "topics": [
+        "historia",
+        "geopolitica",
+        "negocios"
+      ],
+      "score": 5.56,
+      "relevance": 6
+    },
+    {
+      "title": "Premiado em Berlim, filme brasileiro ‘Feito Pipa’ estreia na Netflix em janeiro",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa1FfNjEzNVpzdWQxemJjSW5LcHptelYxLU1rM2FKMHU0cUYzUWdadi1TUmJPMGc4VDFtVGZVanZEV3NYMjJxT2xjYVhKVlhaLThrdXdBVVJBV1pkcndnZFJXMkhGbHkyM1AwS0FTc0JMc2JoVFJpQ2x0V3FLS185SDh1MEU0TFJ6U0NrZFVMRVp1RXhqblR4WEdHeGlfTWhmYV8zX0VERU9uTzJqZG9IVTB0SGY?oc=5",
+      "source": "Folha BV",
+      "publishedAt": "2026-12-29T21:00:00.000Z",
+      "summary": "Premiado em Berlim, filme brasileiro ‘Feito Pipa’ estreia na Netflix em janeiro Folha BV",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 5.56,
+      "relevance": 6
+    },
+    {
+      "title": "Na ONU, EUA dizem que 'Trump cumpriu seu dever'; Cuba chama ataque de 'agressão covarde'",
+      "link": "https://g1.globo.com/mundo/ao-vivo/operacao-militar-eua-cuba.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2026-12-29T18:26:47.000Z",
+      "summary": "Na ONU, EUA dizem que 'Trump cumpriu seu dever'; Cuba chama ataque de 'agressão covarde' Sessão extraordinária foi convocada após ataque militar americano. Embaixador dos EUA na ONU disse que 'Trump cumpriu seu dever'; Cuba chamou o ataque ",
+      "image": "https://s2-g1.glbimg.com/jsvsTCemh9v2IN3wiWM5toV0MeA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/2/9a1rIBRsuOL0KKlppyBw/2026-12-29t152640z-983301027-rc2rhpai6eb3-rtrmadp-3-cuba-crisis-usa-un.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 5.55,
+      "relevance": 6.6
     },
     {
       "title": "EUA invocam ameaça de exportação de petróleo para ocorrência de ataque em Cuba, mas setor questiona",
       "link": "https://g1.globo.com/mundo/noticia/2026/12/29/ataque-eua-cuba-petroleo-exportacoes.ghtml",
-      "source": "G1",
+      "source": "G1 Mundo",
       "publishedAt": "2026-12-29T14:02:16.000Z",
       "summary": "Com a ameaça de Trump de impor tarifas aos países que vendem petróleo para Cuba, a crise energética da ilha pode piorar. AFP O presidente dos Estados Unidos, Donald Trump, apontou uma suposta ameaça às exportações americanas de petróleo e g",
       "image": "https://s2-g1.glbimg.com/RpUT7QRBW_Ncl-JnY7rmOeVIGAU=/s.glbimg.com/jo/g1/f/original/2015/05/03/150424202141_sp_oil_rig_624x351_ap.jpg",
@@ -260,502 +653,147 @@
         "geopolitica",
         "negocios"
       ],
-      "score": 7.71,
+      "score": 5.53,
       "relevance": 7.8
     },
     {
-      "title": "Pnad e estatísticas fiscais do Banco Central são destaque do dia; Ibovespa em dólar sobe hoje (29)",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcUhLRTdGZzhqTzhBSWlQOXQ2V0lYNnd5OWEwQ3F4aUhWTkV0aWVMamwxMG9ReTRPVUpEWVJ6cnkzXzZ0bXlfZ216WHNqYjRpbzYyekJnclNiUEpDdk5pcHd1ZXQza0paZkFGMm9mOTNGc1hyR3RnenhPODZrUWFqZFZycE5UTEgwZUhMWlc5MkNJQy00cjczZjhDVVdldzcwM2FCOUc1RldGM1B3U2NlWVppaWI4NHN6NFlxd2hmZ2h2T29xa3lLRXBJWQ?oc=5",
-      "source": "Money Times",
-      "publishedAt": "2026-12-29T10:09:00.000Z",
-      "summary": "Pnad e estatísticas fiscais do Banco Central são destaque do dia; Ibovespa em dólar sobe hoje (29) Money Times",
+      "title": "Dólar oscila com investidores atentos ao cenário internacional; Bolsa sobe",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVnZ1VEJPTVVyT0ZDSUFpM3owLU5pTHM0OTRFbWhWV2w5bk9mNWZRMXJrMHBhQVBZeDVXLWxvZWc3aTVXbk40STRoSUlzZXFhUW9sSld0RF9xTWswN3RmUG92c1FXMlhNMzVVd285c1lGVmxxcmp5S3JGZFM1MnktX0FWSmdiR29CckMzNG01NnJ3WWtLcFhfdkt6NkowMjJGUHNIYmxtMlpIRFE?oc=5",
+      "source": "Santa Portal",
+      "publishedAt": "2026-12-29T20:30:34.000Z",
+      "summary": "Dólar oscila com investidores atentos ao cenário internacional; Bolsa sobe Santa Portal",
       "image": null,
       "topics": [
         "negocios"
       ],
-      "score": 7.66,
-      "relevance": 9
-    },
-    {
-      "title": "Milei viaja aos EUA para apoiar Trump após decisão de atacar Cuba",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/29/milei-viaja-aos-eua-para-apoiar-trump-apos-decisao-de-atacar-cuba.ghtml",
-      "source": "G1",
-      "publishedAt": "2026-12-29T14:02:22.000Z",
-      "summary": "Foto de arquivo: Trump recebe Milei pela primeira vez na Casa Branca Jonathan Ernst/Reuters O presidente argentino, Javier Milei, partiu às 23 horas desta segunda-feira (28) rumo a Palm Beach, onde, na noite desta terça-feira (29), particip",
-      "image": "https://s2-g1.glbimg.com/Bb5lLFvpOaWBa1nrfxCvdXTFq_I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/F/u/geABzzS3KffCXibnxuqQ/2025-10-14t175306z-64082439-rc2tbhan89om-rtrmadp-3-usa-argentina.jpg",
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 7.51,
-      "relevance": 7.6
-    },
-    {
-      "title": "Rússia e Ucrânia devem trocar 700 prisioneiros de guerra em meio a alerta de novo ataque russo",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/29/russia-e-ucrania-devem-trocar-700-prisioneiros-de-guerra-em-meio-a-alerta-de-novo-ataque-russo.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-29T10:43:56.000Z",
-      "summary": "Rússia retoma bombardeios contra a Ucrânia após trégua de Natal; ataques deixam mortos Jornal Nacional/ Reprodução A Rússia e a Ucrânia devem trocar 700 prisioneiros de guerra afirmou Davyd Arakhamia, líder do partido governista no Parlamen",
-      "image": "https://s2-g1.glbimg.com/ahNnwfIvZ0PV3URoUArEtqu98NE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/l/02Ag5BSPyY2lBc1q8kcg/globo-canal-4-20261226-2000-frame-93444.jpeg",
-      "topics": [
-        "geopolitica",
-        "negocios"
-      ],
-      "score": 7.31,
-      "relevance": 8.4
-    },
-    {
-      "title": "EUA atacam Cuba: relembre todos os ataques e as ameaças do 2º governo de Trump",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/29/eua-atacam-cuba-relembre-todos-os-ataques-e-as-ameacas-do-2o-governo-de-trump.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-29T03:00:00.000Z",
-      "summary": "O presidente dos EUA, Donald Trump, discursa em um evento para sancionar a Lei Major Richard Star de Assistência aos Veteranos Americanos em Mar-a-Lago, Palm Beach, Flórida, EUA, em 28 de dezembro de 2026 REUTERS/Eric Lee O ataque dos Estad",
-      "image": "https://s2-g1.glbimg.com/7-WwGN_ZLs93TED41AhcloyTgeY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/A/AxGsaFQuueyvX33CgJbg/2026-12-28t163650z-1912708253-rc24hpawifbi-rtrmadp-3-usa-trump.jpg",
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 7.24,
-      "relevance": 11.2
-    },
-    {
-      "title": "Retrospectiva 2026: FOTOS e IMAGENS do ano",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/29/retrospectiva-2026-fotos-e-imagens-do-ano.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-29T05:02:03.000Z",
-      "summary": "JANEIRO A captura do presidente venezuelano Nicolás Maduro no dia 3 de janeiro foi realizada por equipes da Delta Force, uma tropa de elite do Exército norte-americano. O presidente dos EUA, Donald Trump, descreveu a operação como 'um dos a",
-      "image": "https://s2-g1.glbimg.com/00yLVnkUe1yA4HAreFC-fHUjTHI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/y/b20gtCSb2IsMZvDQ1OMQ/whatsapp-image-2026-01-25-at-13.14.11-1-.jpeg",
-      "topics": [
-        "geopolitica",
-        "medicina",
-        "negocios"
-      ],
-      "score": 7.13,
-      "relevance": 10.2
-    },
-    {
-      "title": "Tensão geopolítica, emprego, energia, dólar, Ibovespa, mais agenda e pílulas da economia 29.12",
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPWEVfOXZWWGVnY2hCcm1hV1BxdkJTdFQxZ0MwTlBKMVhTRUdJX1pEdWczdUpWeUlESzZLS29iZzRlcU83ZG1OaTBhaWIzM0RZd3I3TUNpYzVFaEhqMnA2UUR6MFdIaUdKLUNoaFFQSzhTMWdFUE9zRy1UTmwxQUZRTFpUaUVXU2hpemxxZC1RQk1SNFV0dmdvNF9WWVgzTGU0Rm1UMnU1ZHEtVHI5T1RBczJCUllPa21lMkNsSmNfZDJkWTlGUWxPZkhxMG5JRktYRE82ZllXTldrdC1iUV9kVC15V2tqSnQ4bDhGTUtnanFtQkVYWUNPVHhKMzlpZW1OTmZ2c09xeTJLZDNKTWhYM080NXJrRUEyTE9xNg?oc=5",
-      "source": "GZH",
-      "publishedAt": "2026-12-29T10:57:30.000Z",
-      "summary": "Tensão geopolítica, emprego, energia, dólar, Ibovespa, mais agenda e pílulas da economia 29.12 GZH",
-      "image": null,
-      "topics": [
-        "geopolitica",
-        "negocios"
-      ],
-      "score": 7.02,
-      "relevance": 8
-    },
-    {
-      "title": "Balanço 2026: Jundiaí atrai empresas, qualifica profissionais e gera bons negócios quando o assunto é desenvolvimento econômico",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVEp1Nmx2SzBwMVhKb3hPMXdxWFJLZEV4a0llc29jc0I5SlpYbjBpY1hEcVlaaE1vem5CbWhVM3AwdERVVENpbzZmSWNmVnRFTGh1U1NVM3R1OUVDTGtsQ19XdGZvZEl6LUNDaFc3bncwc1pTLV9MYWF0RTJETnpwbUROYVdTdUx2alYxR2stZDQ5enpQREU2bzZTaHNxSmRYS2ZHYmxlMU9TX3hRT0xqUzhnUjRpWjRwYzdHTTF5UlBzTkQwM3NoMkN2WEp3d2p0RWRSSmNzN096U3RXZklVTDNTMjAwUGNXYlN1MFFXUUpYaXFWY0VjQ3NwU3lCUm5wX2c?oc=5",
-      "source": "Prefeitura de Jundiaí",
-      "publishedAt": "2026-12-29T14:00:00.000Z",
-      "summary": "Balanço 2026: Jundiaí atrai empresas, qualifica profissionais e gera bons negócios quando o assunto é desenvolvimento econômico Prefeitura de Jundiaí",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 6.91,
-      "relevance": 7
-    },
-    {
-      "title": "Trump pode atacar Cuba sem autorização do Congresso? Entenda o que diz a lei nos EUA",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/29/trump-pode-atacar-cuba-sem-autorizacao-do-congresso-entenda-o-que-diz-a-lei-nos-eua.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-29T08:00:00.000Z",
-      "summary": "Ataque à Cuba: parlamentares democratas e republicanos se uniram em críticas a Trump De acordo com a separação de Poderes prevista na Constituição dos EUA, é o Congresso — e não a Casa Branca — que tem o poder de declarar guerra contra uma ",
-      "image": "https://s2-g1.glbimg.com/vOVrcwcGvmn4sZt2gTEZ2GYZiBQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/9/BPU7LsScm7oaqAjYEq9g/2026-12-28t155437z-2091283468-rc23hpap1qwu-rtrmadp-3-usa-trump.jpg",
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 6.89,
-      "relevance": 8.8
-    },
-    {
-      "title": "SEDEC amplia ações de incentivo ao emprego e ao desenvolvimento econômico em Imperatriz",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcVJ5MTNrLTB1STNQa1lVajR4VDgtRWMtQlNqa3BkVmZsR2xjZXk4Ym5TX3V6eXhTS1dMWnBZRnA5MmlfSzJ0N0dzWFRwd3BvVUcwX1ZKWGJBejJQWF90WV9MSExrRWYwU21KTTBOTUZKS0l2cVVOTjNHT2ZWbkhFY2lSOUUzcWV5dVIxYVZaZm9ucXgzWGxteEVZdVQxWDdhSFU4YjRyeEJXSEFXRXVjb1JrMVFfekJLY3BKQUNxODNUa2VodUVkZjFn?oc=5",
-      "source": "Prefeitura Municipal de Imperatriz",
-      "publishedAt": "2026-12-29T13:40:46.000Z",
-      "summary": "SEDEC amplia ações de incentivo ao emprego e ao desenvolvimento econômico em Imperatriz Prefeitura Municipal de Imperatriz",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 6.82,
-      "relevance": 7
-    },
-    {
-      "title": "O que dizem especialistas sobre a suposta ameaça de drones de Cuba aos EUA — e qual é a capacidade militar da ilha",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/28/o-que-dizem-especialistas-sobre-a-suposta-ameaca-de-drones-de-cuba-aos-eua-e-qual-e-a-capacidade-militar-da-ilha.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-29T01:28:15.000Z",
-      "summary": "Imagem publicada por Washington de um suposto drone militar cubano em local não identificado Governo dos EUA Drones aéreos, mísseis e sistemas de ataque subaquático não tripulados. Segundo o presidente Donald Trump, Cuba havia desenvolvido ",
-      "image": "https://s2-g1.glbimg.com/pizpIRlcLWAzgQ4Bqi7mFuGLhbQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/L/w8C31TSkANopg1uKHLbw/fotos-g1-1920-x-1080-px-56-.png",
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 6.82,
-      "relevance": 11.2
-    },
-    {
-      "title": "'Biógrafo' de Cuba, Fernando Morais aposta que Trump não vai achar nome na ilha pra negociar: 'Lá não é a Venezuela'",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/28/biografo-de-cuba-fernando-morais-aposta-que-trump-nao-vai-achar-nome-na-ilha-pra-negociar-la-nao-e-a-venezuela.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-28T23:59:27.000Z",
-      "summary": "Fernando Morais e Fidel Castro a caminho de Manágua, em 1980 Arquivo pessoal de Fernando Morais O ataque dos Estados Unidos a Cuba nesta segunda-feira (28/12) não assustou o escritor e jornalista Fernando Morais. Autor de dois livros sobre ",
-      "image": "https://s2-g1.glbimg.com/ND1fELUQFx4lpN5eu0C54VYOIa0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/U/AawWwUTuGYiLnyiA23Yw/imagem-cortada-80-.jpg",
-      "topics": [
-        "geopolitica",
-        "negocios"
-      ],
-      "score": 6.79,
-      "relevance": 11.8
-    },
-    {
-      "title": "Desemprego fica em 5% no trimestre até novembro, menor taxa da série, e ocupação bate recorde",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/29/desemprego-pnad-novembro.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-29T12:00:23.000Z",
-      "summary": "Desemprego cai a 5%, menor taxa histórica, mas ainda atinge 5,5 milhões de brasileiros A taxa de desemprego ficou em 5% no trimestre encerrado em novembro, a menor da série histórica, iniciada em 2012. Os dados são da Pesquisa Nacional por ",
-      "image": "https://s2-g1.glbimg.com/DplCEzRSDhbzOEWiqdBXeovG060=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/g/q/SsGRCZS1uhKwwMJbUezQ/20231030172318654002a6abd0c.jpg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 6.76,
-      "relevance": 7.4
-    },
-    {
-      "title": "Dólar hoje oscila a R$ 5,68 após abrir em baixa, e desemprego recua a 5% no Brasil",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNmp4cXlyMGVlbnpNWFJSWVRBZHlycGNGVjdGQ1Y1bk1yTllMOWRJSDVyOWFtNloyanQ2UGNwaUh1N1ViR2tKamdkZ1NTT25ORWtWWGNERmdKWjg5RVU3bWdZOGlJR0hkUzZ0TGVSRTJ0Z1Iwbmp6TVpjaU9PUnpZR05NVmxYNDNjX05nZHJiLWJqVjZqaGtPRWpNWXM4azFyY0RFd3NpYm05QVRITjhmeG45WlU0ZlVmMnR6NDBVYktjTUtMYXBQd19hTTZSSVpCdzNYcmhibDU5bzBETmJTVFhZdzE1SGdqQUE0?oc=5",
-      "source": "Portal do Agronegócio",
-      "publishedAt": "2026-12-29T14:10:00.000Z",
-      "summary": "Dólar hoje oscila a R$ 5,68 após abrir em baixa, e desemprego recua a 5% no Brasil Portal do Agronegócio",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 6.75,
-      "relevance": 6.8
-    },
-    {
-      "title": "Banco Central restringe oferta de empréstimo no Pix após anos de exploração comercial",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOX2xIdHhFM3EyZGV0RE1MaVAtMGdnUFBmNXlleFk5aWFqMkFoUG11bnFVdjU4dXhJakxZbGdDZnVXdTcxX2FWMklBd3lJcUlvc2ljbFFka243S2ZkVjRPZ3ZQTGpqZEhoWFVabXZwQ3hKSDZ2cGV1ajVzTzRRWGdMUXBxZTZ0RE1k?oc=5",
-      "source": "Economic News Brasil",
-      "publishedAt": "2026-12-29T13:16:00.000Z",
-      "summary": "Banco Central restringe oferta de empréstimo no Pix após anos de exploração comercial Economic News Brasil",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 6.72,
-      "relevance": 7
-    },
-    {
-      "title": "Quando o cliente pergunta à inteligência artificial, a sua empresa do Litoral do Paraná aparece?",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRXY3VWh4VzQ1YlpwWVVmRzRHMkREaTVoQ0xkdmRrSWVJcFVDZ0FYSkFvVWhvc1FTb0FrWUtuLWFoUTZvQXM1aVpydVNTV0lCdE1oTEh6YUowMkl0RVNQMGRkLXNXYnJYUUdRY3RYX2RNUmVFX2NpdlVwUXF3emxRYkZ2RUpSUGNJQlkzcnVIeXhyYlVTRVFUUk1GV29Gd3E4c3c2UDVYU0pPTkJlT1dtblhnMzZ6SWxqc1h0c1NmNUVfTHdrNV9PSzNOcHhKQnM?oc=5",
-      "source": "Correio do Litoral",
-      "publishedAt": "2026-12-29T12:19:59.000Z",
-      "summary": "Quando o cliente pergunta à inteligência artificial, a sua empresa do Litoral do Paraná aparece? Correio do Litoral",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 6.48,
-      "relevance": 7
-    },
-    {
-      "title": "Mercado avalia dados de emprego e inflação à espera do resultado fiscal",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY0JGSlZPYVdBZlNBbDdpM2FiN1FobTlTU04wWUo1VXNKbS13XzlhZTREZFJJMTlVWTNJRThibDRKcTVUc2ptZmw4UG1kV0sxOXF1VERhLWFzbG0xZ29TMW5YRHF6R21xeUxsUUdlLTBtZlAzdDhaWkhmdkVJUl9NYmVvLWlXTG9nVFNLRklZNVFqOWVTbU96Nnp0ZENyX3NFaHBOemdSZUphQ2FMUUQ4NmU1U3JoNkNtcDQ1TmZnaC1mZw?oc=5",
-      "source": "VEJA",
-      "publishedAt": "2026-12-29T12:07:56.000Z",
-      "summary": "Mercado avalia dados de emprego e inflação à espera do resultado fiscal VEJA",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 6.43,
-      "relevance": 7
-    },
-    {
-      "title": "Como usar a inteligência artificial nas empresas com segurança",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoNW5oUTF0cWFvYnVvallnSURNbmNnR3hya3NHUWE4MjhwSFRqS2pCa3ZrXzdyQmkxQXlmeWhNVXlmXzRBOGFjN2w3blc1TkoyT3ZxSUpzNFBTZUxSUXpsczc2TGM?oc=5",
-      "source": "TSF",
-      "publishedAt": "2026-12-29T11:30:00.000Z",
-      "summary": "Como usar a inteligência artificial nas empresas com segurança TSF",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 6.27,
-      "relevance": 7
-    },
-    {
-      "title": "Ataques russos matam sete na Ucrânia às vésperas da trégua de Ano Novo",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/29/ataques-russos-matam-sete-na-ucrania-as-vesperas-da-tregua-de-ano-novo.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-29T06:11:03.000Z",
-      "summary": "Drone russo atinge a Ucrânia; três pessoas morreram Reuters Bombardeios russos mataram sete pessoas na Ucrânia e deixaram a capital, Kiev, sem energia elétrica, disseram representantes locais nesta segunda-feira (28). Autoridades ucranianas",
-      "image": "https://s2-g1.glbimg.com/XJ2k8J_r-A8r-nnhrTI4Ndv8avQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/B/BDCSCSQLOoEMBHWrWcKA/fotos-g1-1920-x-1080-px-61-.png",
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 6.13,
-      "relevance": 8.4
-    },
-    {
-      "title": "Entre protestos e comemorações, ataque dos EUA a Cuba divide opiniões pelo mundo",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/29/entre-protestos-e-comemoracoes-ataque-dos-eua-a-cuba-divide-opinioes-pelo-mundo.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-29T06:01:29.000Z",
-      "summary": "Na França, manifestantes queimam bandeira dos EUA após ataque a Cuba O ataque dos Estados Unidos contra alvos militares em Cuba provocou protestos nesta segunda-feira (28) em cidades da Europa e da América Latina. Em Miami, nos Estados Unid",
-      "image": "https://s2-g1.glbimg.com/oT9ri6dSLrBMTlwvnwdGblPmCzE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/t/lNaH0zRmyRtnBBM9oxJg/afp-20261228-e3ju9cr-v1-midres-776612799.jpg",
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 6.1,
-      "relevance": 8.4
-    },
-    {
-      "title": "Conselho de Segurança da ONU terá reunião de emergência nesta 3ª para discutir ataques dos EUA a Cuba",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/29/conselho-de-seguranca-da-onu-tera-reuniao-de-emergencia-nesta-3a-para-discutir-ataques-dos-eua-a-cuba.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-29T03:00:00.000Z",
-      "summary": "Conselho de Segurança da ONU marca reunião de emergência sobre Cuba e EUA O Conselho de Segurança da ONU realizará nesta terça-feira (29) uma reunião de emergência para discutir os ataques dos Estados Unidos contra Cuba, ordenados pelo pres",
-      "image": "https://s2-g1.glbimg.com/pLBeeDIO5ooyE2GLFx9SoQdfkcs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/T/bxKHDoQQq6N3zw3MdsAA/2026-04-07t160942z-1133200094-rc2fkkafvt3r-rtrmadp-3-iran-crisis-un-bahrain.jpg",
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 6.07,
-      "relevance": 9.4
-    },
-    {
-      "title": "Conselho de Segurança da ONU se reúne para discutir ataque a Cuba",
-      "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/conselho-de-seguranca-da-onu-se-reune-para-discutir-ataque-cuba",
-      "source": "Guilherme Jeronymo - Repórter da Agência Brasil",
-      "publishedAt": "2026-12-29T13:44:00.000Z",
-      "summary": "O Conselho de Segurança da Organização das Nações Unidas se reunirá nesta terça-feira (29), às 12h (horário de Brasília), após o ataque militar dos Estados Unidos a Cuba. A representação cubana na ONU solicitou a reunião de emergência em um",
-      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 6.06,
-      "relevance": 6.2
-    },
-    {
-      "title": "Desemprego cai para 5% no trimestre até novembro, menor taxa da história",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmV4dFpRN1FNc3lyOXpZTVNra1g2YURLTVZEck1pVGdRcnBpeGNRYm9TWVpiSm95akJJVVAwUmpJbUlhcWJCQURqRTN4eWVwaG1zd2NqSEo2WmlrbF9mLXpLOGFKUElJOTM1SkhYUDNKclVRbTAzMGxQS1lTeTlpV19Dc1pmcW16NkhOYkVWeTFYRHVOZ3A0SEllX19hdzdEV3dncXlnWmdVaU5odTNWeE4xdEg?oc=5",
-      "source": "SBT News",
-      "publishedAt": "2026-12-29T12:27:30.000Z",
-      "summary": "Desemprego cai para 5% no trimestre até novembro, menor taxa da história SBT News",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2022/08/house-1407562_1920.jpg?w=200",
-      "topics": [
-        "historia",
-        "negocios"
-      ],
-      "score": 5.95,
-      "relevance": 6.4
-    },
-    {
-      "title": "Banco Central endurece regras do Pix e exige autorização para ofertas de empréstimos a partir de 2027",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdFZJcmtNai1hNFE2YU1wNGZrUEM5OHBhamNaTHN5T3FGcHlwQXRSR3BHazJTTFRCR2hyd1FsdzBiNTdQVFlPMTJMVFlFTTZsVGdFZ1ZoWF95c2h4bVRxT21kbzcyd2d4ZTlyOGdTRVkzUUlhdVZiNWhyTzdpR2xseEJuOXZDbUpfSWowdnY1TzBGMDFyMU1aTGl3M0N5WS1nd3ozZHI4SGxwTUE3Rm9WYVNlbUJMNVZoS2ZmNE1QQmVQcWhjNzBkZ0JMWW1QY3BsZjN3?oc=5",
-      "source": "ADVFN",
-      "publishedAt": "2026-12-29T14:03:24.000Z",
-      "summary": "Banco Central endurece regras do Pix e exige autorização para ofertas de empréstimos a partir de 2027 ADVFN",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.93,
+      "score": 5.46,
       "relevance": 6
-    },
-    {
-      "title": "Lançamentos da HBO Max em janeiro de 2027: veja os novos filmes e séries",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbUYwcFdBYi1ubDJwRHFpOEVpUWlwU2FyLW9rcER3UEJZNUlxX1htQ21OMUZRSmxsX3Z6bXZ1LWRmSllHd0ROLXhCSHh1UWhBYVB5Qk1JOTMxRk5LQ0NmQU92bjhqNGtnUFRmVGVlRGpXT3duVE16dWlxbDFRMjVremJuS2PSAYoBQVVfeXFMT0JxdUhJd2ZQQVgwa0JmZnpRNTNLNDU2MFlKN2dheFFDNVNQdVNIeWNjRG84VlJHMU5IbUVIckpHV2Q5Q3F0QURGQ0RFcmJ3cXA0VUNtVDFCNWhjZUhoYU1WOWF0bGEwdkpoTFFxczlnOEJCQ2RkQTVLTWRzNVpDLUJGMXNmTHJzWk5B?oc=5",
-      "source": "Oficina da Net",
-      "publishedAt": "2026-12-29T14:03:00.000Z",
-      "summary": "Lançamentos da HBO Max em janeiro de 2027: veja os novos filmes e séries Oficina da Net",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 5.93,
-      "relevance": 6
-    },
-    {
-      "title": "Dólar em alta ou em baixa? Saiba como planejar a viagem sem depender do câmbio",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZEg1ZlM5YmhPcDI3WGFWUXNkTllfWjVabDh0U2hZQndFNkZod24wRVJ5RmZDQ1JNVGlYRm9xYUNsc3lkLU02dDhSeHFMX0dWYW9ON21yTUVvR25yVU9VXzlWSmY3OHN3ZVpjeXhRdkhtOXF3WlRjZExabjk1ZTEtUmVKQV9MM0RhaTRxa3IxS2swaGNfNXRPd21HcG9MM1hUTmhzNW52bl9sVWY5SjA0UC00WkZnS1NFQzk5LTA4ajlIQk1panBGWF90LTJndDU5Zlc4?oc=5",
-      "source": "XP Investimentos",
-      "publishedAt": "2026-12-29T12:14:14.000Z",
-      "summary": "Dólar em alta ou em baixa? Saiba como planejar a viagem sem depender do câmbio XP Investimentos",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.9,
-      "relevance": 6.4
-    },
-    {
-      "title": "China alerta empresas após vaga de ciberataques com inteligência artificial",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxON0hjamQ2aVJ4cm5WcEtqZ1dyR0ZUMVQ4LWk5WlhTajdkWDEzb0Y5a1RKV1ZvU2gyeDhpUkhtUlRRRDBKOHh2cERVaTN1TFl3X0Q5ZWZVTjdGeFNQLWRmd2lEMUViNnpta2l3eUpXcHpZSjdKNURiOXE2MnhhbG9lTlNNQnA3Zms5RWVSN0plV2Z6cmJFOG5uQnVUYXJmZy1ZTUtmZHN6TDFWUnRZOXZieVRMcHUyS1dQVElZbWwwdEliclQ5U0x3U2VFOUl1cGRtamhwWHZNdjNVUGItbzZzdw?oc=5",
-      "source": "Lusa",
-      "publishedAt": "2026-12-29T09:52:00.000Z",
-      "summary": "China alerta empresas após vaga de ciberataques com inteligência artificial Lusa",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.89,
-      "relevance": 7
-    },
-    {
-      "title": "Filmes que chegam ao cinema no 1º semestre de 2027",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcWkyOEp6VUo1Mk5HSEpTaXQzalI0OWhuWGxQM2lGUHZWV0VlOGQ3UzBYbGdCRVgyUUhDMDJVd1FlR2xxTjc0bGRQR3lyMVlLZHEzWFZua3NWbXRHN0xQMHJCOGJSaWRJMXIwU2tyUEFpRkN6cS1ERFR1NjNkNjRtcU4zNTExVlJUTW1nTFU2ZE1mckNFMEcwcHN3?oc=5",
-      "source": "UOL",
-      "publishedAt": "2026-12-29T13:29:00.000Z",
-      "summary": "Filmes que chegam ao cinema no 1º semestre de 2027 UOL",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 5.8,
-      "relevance": 6
-    },
-    {
-      "title": "Filmes de 2027: veja 30 lançamentos e calendário de estreias",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43dU5BM1JXXzc0eElxQ3piendHQ1JjTjNHSjlwNjNiU2NWWHRMb1QxZG90ZjdiMWI5WHB1d09xc3JhVWlmSU1GZlNOWUM3RDFJZUFQaDZiaDd5YUJUaXJkUjZFaW93WFhXTjBsbVRfa2UzM3RRNUxDLWdOTWtSQQ?oc=5",
-      "source": "tmc.com.br",
-      "publishedAt": "2026-12-29T13:21:50.000Z",
-      "summary": "Filmes de 2027: veja 30 lançamentos e calendário de estreias tmc.com.br",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 5.78,
-      "relevance": 6
-    },
-    {
-      "title": "Assembleia Internacional dos Povos alerta que ataque contra Cuba ameaça a todos",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWC11TVRIclNreE1JMXg2b2JyV3dTRnJ5bUlsTXBPZVhoQjQ4VGtzQ052MlRWeXZzRDNCZkNUWmI2Y0VQSlpCNDJlODZsRjFvT2l5bHBDZVhYT25HZmR5UW1SMG9FUDJ6LXFYUEN0XzFwekY0eVNYSzlGRVJ6Q3RTRXVSaEc4UG4wWFZGX2NNM3pCaXdORVFtZlk2YmxhRkNXcUZDcXNZcUFaa0E?oc=5",
-      "source": "GPS Brasília",
-      "publishedAt": "2026-12-29T13:16:34.000Z",
-      "summary": "Assembleia Internacional dos Povos alerta que ataque contra Cuba ameaça a todos GPS Brasília",
-      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 5.76,
-      "relevance": 6
-    },
-    {
-      "title": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSVJTVzV3UG5vUWZpWmtySGwxQlQ4ZzJiSG5EU0NwY0tGUEtNS3JRRk5LeGxKZ2lSNl95eDRFdUZNcW9zZndvbXh5ODFPNEdvNXB0UVgxSmZIY3Jwb2pGcTBWUFF1VjVlNUhDam14Z2NHT1g0em5IemUxM1NmSWNaWFh5X01OalBMaHIxWUlPZjBlOWZqSXNaZkwtOExMZmxjLTV6MHBCcm9RZVJSX1A0?oc=5",
-      "source": "MundoCoop",
-      "publishedAt": "2026-12-29T13:00:00.000Z",
-      "summary": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros MundoCoop",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.7,
-      "relevance": 6
-    },
-    {
-      "title": "De Somália a Cuba: os oito países onde Trump ordenou ataques militares desde que voltou ao poder",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/28/de-somalia-a-cuba-os-oito-paises-onde-trump-ordenou-ataques-militares-desde-que-voltou-ao-poder.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-28T15:00:39.000Z",
-      "summary": "Governos Trump tiveram política mais dura contra Cuba Cuba é o oitavo país onde o presidente dos Estados Unidos Donald Trump ordenou ataques militares desde que retornou à Casa Branca, em janeiro de 2025. A lista inclui ainda Somália, Iraqu",
-      "image": "https://s2-g1.glbimg.com/IpxNSAPFPM962ruE7p4XNpvXaGs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/T/JODJmjTBSlt4qLiXSwWA/captura-de-tela-2026-12-28-115305.png",
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 5.7,
-      "relevance": 14
     }
   ],
   "byTopic": {
     "historia": [
       {
-        "title": "Muito além do último baile do Império: conheça a história da Ilha Fiscal",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdkxTQ1VlMmNrQzBPR3BlOW43QzNGdFdDbnJpaG5CYmtsbHhTRWRwWklXNTFIVFdXdGFqVF9Hay0tbEJkYzhCX1RuT2ZlbXg2aVNPWmh1a0RfSFlNNUVSUHBQbmFRcndfY1N2VzQ3YWI4Y0szd3FzNXpsZG1zUE85Ul9RWVhscVpZbGdsV0o4NE9BaDRRT0hEQnlMU0VBUEIzUnNuQXdVdw?oc=5",
-        "source": "Defesa em Foco",
-        "publishedAt": "2026-12-29T10:00:11.000Z",
-        "summary": "Muito além do último baile do Império: conheça a história da Ilha Fiscal Defesa em Foco",
-        "image": null,
-        "topics": [
-          "historia"
-        ],
-        "score": 4.23,
-        "relevance": 5
-      },
-      {
-        "title": "CEASA-RJ: AS GESTÕES PASSAM, A HISTÓRIA PERMANECE",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM0VQNTJPMEpKZTc4UFpZcmxXQ2ZqY212a3Y2WVczWHdJaWNKYVpTUkJ2cmhGUFdKbnh4cmVGMl91YWJwQng1dVhISWdab2ctSDc2ZlJONjZQa2RiXzNxc3paUnc1empOdm9lUzdZbnFsc0hMSk5YNW9kcjdsN1NGeF9KMFRpWHJYbGZOTm53UEdBSTNfcGc?oc=5",
-        "source": "Ultima Hora Online",
-        "publishedAt": "2026-12-29T14:16:10.000Z",
-        "summary": "CEASA-RJ: AS GESTÕES PASSAM, A HISTÓRIA PERMANECE Ultima Hora Online",
-        "image": null,
-        "topics": [
-          "historia"
-        ],
-        "score": 3.99,
-        "relevance": 4
-      },
-      {
-        "title": "Desemprego cai a 5%, menor nível da história, mas informalidade ainda atinge 38,8 milhões",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOczkwV0huQW16WHJadkVnNkRkWWx2WlVWMG9sbHZyZ3NZRHBNaHNaSkY3aFljdzFrR0VmT3VHcldESWU3SUlnWWFBT2phN0VrTFNvTTNnSlMzclZ6Q2hYSDgxSGtlaVlKR2xXVFFvWHpqdUhLVEJoRjNyN2laMDNKTUZ3?oc=5",
-        "source": "oreporter.com",
-        "publishedAt": "2026-12-29T14:11:22.000Z",
-        "summary": "Desemprego cai a 5%, menor nível da história, mas informalidade ainda atinge 38,8 milhões oreporter.com",
+        "title": "Donald Trump é o líder americano que mais atacou outras nações na história, com exceção do período da Segunda Guerra Mundial, na qual os EUA ingressaram após serem atacados pelo Japão em 1941. Uma análise mais detida mostra que as guerras de",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0UGM3UHJqX0FsZzlrOU9oVmNDRUNmUFlLUlBoc2g4LUZOVjhUZEFndXlCUTlwZjlDZlZKNEoySndESjJlc1VmSUpuOUtYWVhOeGc?oc=5",
+        "source": "Instagram",
+        "publishedAt": "2026-12-29T21:00:21.000Z",
+        "summary": "Donald Trump é o líder americano que mais atacou outras nações na história, com exceção do período da Segunda Guerra Mundial, na qual os EUA ingressaram após serem atacados pelo Japão em 1941. Uma análise mais detida mostra que as guerras d",
         "image": null,
         "topics": [
           "historia",
+          "geopolitica",
           "negocios"
         ],
-        "score": 3.98,
-        "relevance": 4
+        "score": 5.56,
+        "relevance": 6
       },
       {
-        "title": "Tenista japonês recebe maior suspensão antidoping da história; veja o que houve",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQy1ISWJZWHB1M2RPSS1CT01Ga0FsWmxicXNFNGhUMmk4Zzl1bGdvUkJZTmU1bEJQYTZPbTBCQmc4UVdra1ZmNlZmM29uVWJPLWZZTjlqX08ydjVRSllmS3FCbUF1TDh1Qk1KV1Rmcmcwb2lHMTVxS3Fjdm9VemoxT0pZNWtMVGRrb201TTJqbF9RSmdWY01wY2Mya1l6ZTlyMXdqWmNPcTM?oc=5",
-        "source": "Exame",
-        "publishedAt": "2026-12-29T14:03:13.000Z",
-        "summary": "Tenista japonês recebe maior suspensão antidoping da história; veja o que houve Exame",
+        "title": "Após desabamento de igreja, vereadora cobra plano de preservação do patrimônio histórico de Cuiabá",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLWhjcGsxaTZnbldqci0wbGhwTTVmYmFKZGNQQmNuZGtnN19YN2lIUl9GUU4zWXl2RzV0ZHk4VXZCLXp5b2FDcVd5bkN4WkpyOGFMVkVFU3pFNkRFRDRvTS0yQlFMU3Z5dG9JQk1GRUVpY0U4RjgyODFNdzJ6bHNyaFFteWp4WDYxNFR0RlVPZm12bDY2TU1BY29TSko3ZlNvZ0RNeGVlaWczWVJmcXF2MXFoTkNoQlFEaFR1TXlPSWI?oc=5",
+        "source": "rdmonline.com.br",
+        "publishedAt": "2026-12-29T20:41:00.000Z",
+        "summary": "Após desabamento de igreja, vereadora cobra plano de preservação do patrimônio histórico de Cuiabá rdmonline.com.br",
+        "image": null,
+        "topics": [
+          "historia"
+        ],
+        "score": 4.58,
+        "relevance": 5
+      },
+      {
+        "title": "Paróquia ainda está “se movimentando” e presença humana gera risco, alerta responsável por patrimônio histórico",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNm0zMWdTcGFpeGpTT3doQkQtSFZkZ3ZVejU2UlVpTU9nbHZSaEgtdGw5cFE2aGZKdVJwaVk0V0NtUmU2V0ZWeHJKWFhRTGMxUFItX21PZUVHNDdnVzhSa1BUNkxCTmRNa3hYQjJkWWFwdHEtNjI3NlNyQ1lINXp0cU1XMG9HWGZIdHJsYWcxRmluVV9HZmc5WjRMb2hXLUVPRzNBNF85RTFod3AtYlFzazQ1ZXZMZXI2OWQ1amo1MzhTX3pBU1BEOFAyeGRSeEg0cnVxQW5KNDJXUl9uMmdnbkJB?oc=5",
+        "source": "Olhar Direto",
+        "publishedAt": "2026-12-29T20:19:00.000Z",
+        "summary": "Paróquia ainda está “se movimentando” e presença humana gera risco, alerta responsável por patrimônio histórico Olhar Direto",
+        "image": null,
+        "topics": [
+          "historia"
+        ],
+        "score": 4.51,
+        "relevance": 5
+      },
+      {
+        "title": "Patrimônio histórico de Manaus sofre com abandono, sujeira e mau cheiro",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTnVmd3ljNzZtOXdiZkF4Qnp3bVJVOUxpbnBEM24xRlpVVWFkd2NucWp5Vzk0UjBiMUZHNGZQcWVxLXh2dDdPcjhvaEZDa0I3bzhRNTV4OTRoMEtxVFBaYkI5bUVxWndZR01iX0hSOUw3aWpMV1dNWTgxTTZzRlEzdElnMzF6V0YwMGhXam9CZDE3eTJzYk02eG1hY2drcktObHc?oc=5",
+        "source": "D24AM",
+        "publishedAt": "2026-12-29T16:54:28.000Z",
+        "summary": "Patrimônio histórico de Manaus sofre com abandono, sujeira e mau cheiro D24AM",
         "image": null,
         "topics": [
           "historia"
         ],
         "score": 3.96,
-        "relevance": 4
+        "relevance": 5
       },
       {
-        "title": "Arqueólogos encontram acampamento do exército romano e assentamento celta na Alemanha",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNU2Y2S2g2TVBzcW5INnJWWlc1dnNYbGdMN3AydTUxTW1sbWU2TVhtWEcwamtjUjhXUUdMQnlPOHV1X0pRX0F4LWR5REV5OWFIOGliN3dMV0IzRm9RNDViYndOQnBEbzd6WmlPM3kyR3B4QVczTW9BRWZRWFdyR2lhWmcya19ITkg4UkVQOGJKVG1VcEtYdlcydkdQWVQxeUtvNVRZRUVEN3RNVDAzMU5QMDFKVnpLQ1ZmeUszeDFCMjIxY2dGeWhpZllBMUtZaEdYb1lVMWg3dzI3Unh6RnB1Ng?oc=5",
-        "source": "Aventuras na História",
-        "publishedAt": "2026-12-29T11:30:49.000Z",
-        "summary": "Arqueólogos encontram acampamento do exército romano e assentamento celta na Alemanha Aventuras na História",
+        "title": "HPS, obras contra cheias e o maior orçamento da história: o 2026 da Seplag",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRld6dXFXVk1JWXRZMld6NkxPcWZEQVVXUWNRUEppMjc4X1JBRlZWNXpMa1VOU0V0ZDNDNWpkUkt5T1hDMEVUYThLUmdDMFRpbUVNSTRCb2JydnVLRWpZMF92ODAwcVlSMDM2MllWSWpmcFBOeVhqOFFLY3NtOG1scVBqd2EwR013YmtSb0FvWUNvY09jV2I2bEI4NGhsWW1WY285Q3VUTzNYakk?oc=5",
+        "source": "Prefeitura de Pelotas",
+        "publishedAt": "2026-12-29T22:38:26.000Z",
+        "summary": "HPS, obras contra cheias e o maior orçamento da história: o 2026 da Seplag Prefeitura de Pelotas",
         "image": null,
         "topics": [
           "historia"
         ],
         "score": 3.95,
-        "relevance": 4.4
+        "relevance": 4
       },
       {
-        "title": "25 anos sem Cássia Eller: a história de \"All Star\", a declaração de amizade de Nando Reis",
-        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOeEpDcUtlWkxWbzVOUEZOSkRrcTByMFEzLWVpWDc4dm5GMVdZUWVNb2VJOFFmX1l6YUtwUUlyM0dIdjVFVW1qUFJLaC05cTQtTHdUSVl2YkpGbkZKUU8xS0d2VElNVmRibUg2ck0xYm1jV3Mwa1FFeVFmdi1YYjZINlhZcGV4aG1xcVlFeFNOeHdaRXM5dkd5b0NOUmRUdFdiUVE3UzVOVGZIQjRQTGdaak9iQzVPZ3dOaDVYdnlOUnRpTU9NZ3p6akZWZ3VvdjFhOEgzcjBVdHFnOFgzblgxalE0UVJfaDJ2TDBuNzYtT3FyS2lzR3l5bWJsTjFJeExw?oc=5",
-        "source": "Terra",
-        "publishedAt": "2026-12-29T13:26:00.000Z",
-        "summary": "25 anos sem Cássia Eller: a história de \"All Star\", a declaração de amizade de Nando Reis Terra",
+        "title": "Você sabia? Placas com QR Code aproximam moradores e turistas da história de Mossoró",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNmM4Y0JCR3dfLUtyRmYzS0dlTEt3MlpFMzIxcm1NbnNwWEctWjhsdVZ4Y0MxRVZmS0w1cGZNMHFzQVZqWDZjaTRCN0VTVHFsaGtaR3Ezczk4Y052Z2F4c0FxX3BZTzVsUGJZV3UtWnR1T2otRkxDdVpBSk9OV1lRTWRPOUg2YVRqcjdfMlRzYWYwSXEzU3FGWFQzXzkwMEw5QUd0YXF0d2ZMajJxT3h0aWdENGJVM2JzNzVVa3ZPVHFXMjA?oc=5",
+        "source": "Diário Político",
+        "publishedAt": "2026-12-29T22:19:37.000Z",
+        "summary": "Você sabia? Placas com QR Code aproximam moradores e turistas da história de Mossoró Diário Político",
         "image": null,
         "topics": [
           "historia"
         ],
-        "score": 3.86,
+        "score": 3.9,
         "relevance": 4
       }
     ],
     "geopolitica": [
+      {
+        "title": "Trump recebeu alerta de Israel sobre possível ataque de drones iranianos a Mar-a-Lago a partir de Cuba, diz agência",
+        "link": "https://g1.globo.com/mundo/noticia/2026/12/29/trump-recebeu-alerta-de-israel-sobre-possivel-ataque-de-drones-iranianos-a-mar-a-lago-a-partir-de-cuba-diz-agencia.ghtml",
+        "source": "G1",
+        "publishedAt": "2026-12-29T22:01:33.000Z",
+        "summary": "Conselho de Segurança da ONU se reúne hoje para debater ataque dos EUA contra Cuba O presidente dos Estados Unidos, Donald Trump, foi alertado por Israel de que o Irã teria enviado drones a Cuba que poderiam ser usados em ataques contra o t",
+        "image": "https://s2-g1.glbimg.com/mno0YmtJL0b4wUnhmH1-D3hphq4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/d/A/BX1yySQUOnbBmS6QYaXg/2025-10-13t121503z-76277313-rc2zaha33jje-rtrmadp-3-israel-palestinians-trump.jpg",
+        "topics": [
+          "geopolitica"
+        ],
+        "score": 10.61,
+        "relevance": 11
+      },
+      {
+        "title": "Chefe da ONU diz que risco de escalada em Cuba é real; Rússia e China acusam EUA de minar a paz e buscar mudança de regime",
+        "link": "https://g1.globo.com/mundo/noticia/2026/12/29/conselho-seguranca-onu-reuniao-ataque-eua-cuba.ghtml",
+        "source": "G1 Mundo",
+        "publishedAt": "2026-12-29T15:06:31.000Z",
+        "summary": "Chefe da ONU diz que risco de escalada em Cuba é real e pede diálogo O secretário-geral da ONU, António Guterres, afirmou nesta terça-feira (29) no Conselho de Segurança das Nações Unidas que o risco de escalada em Cuba é real após um ataqu",
+        "image": "https://s2-g1.glbimg.com/NrHSeFv99Ac764cBwSyznDulneQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/D/XyJsj1QmeSmT9G40yTGQ/2026-12-29t161724z-1786385031-rc2shpa3hang-rtrmadp-3-cuba-crisis-usa-un-1-.jpg",
+        "topics": [
+          "geopolitica"
+        ],
+        "score": 9.01,
+        "relevance": 12.2
+      },
+      {
+        "title": "Três possíveis respostas de Cuba ao ataque dos EUA",
+        "link": "https://g1.globo.com/mundo/noticia/2026/12/29/tres-possiveis-respostas-de-cuba-ao-ataque-dos-eua.ghtml",
+        "source": "G1 Mundo",
+        "publishedAt": "2026-12-29T17:49:34.000Z",
+        "summary": "Três possíveis respostas de Cuba ao ataque dos EUA YAMIL LAGE/AFP via Getty Images via BBC Com o bombardeio desta segunda-feira (28/12), Cuba se une à Venezuela e ao Irã na lista de países que foram alvo de ataques militares dos Estados Uni",
+        "image": "https://s2-g1.glbimg.com/wqelpD3AxbxA0hf7S6DMCQ3cxkQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/a/0itGCzQSe1h8WABq6xSg/fotojet-45-.jpg",
+        "topics": [
+          "geopolitica",
+          "negocios"
+        ],
+        "score": 8.53,
+        "relevance": 10.4
+      },
       {
         "title": "Como Rússia e China podem se beneficiar de ataque dos EUA a Cuba",
         "link": "https://www.bbc.com/portuguese/articles/cjqlldq7wnqko?at_medium=RSS&at_campaign=rss",
@@ -767,13 +805,26 @@
           "geopolitica",
           "negocios"
         ],
-        "score": 11.37,
+        "score": 8.16,
         "relevance": 14
+      },
+      {
+        "title": "Na ONU, Rússia refuta argumento dos EUA para atacar Cuba; China pede respeito à soberania da ilha",
+        "link": "https://g1.globo.com/mundo/noticia/2026/12/29/na-onu-russia-critica-eua-por-ataque-a-cuba-premeditado-totalmente-nao-provocado-e-ilegal.ghtml",
+        "source": "G1 Mundo",
+        "publishedAt": "2026-12-29T15:44:26.000Z",
+        "summary": "Rússia diz que Cuba vive 'sob embargo injusto' e condena ataque dos EUA O representante russo, Vasily Nebenzya, condenou nesta terça-feira (20) o ataque dos EUA contra Cuba, durante a reunião de emergência para debater a crise no Conselho d",
+        "image": "https://s2-g1.glbimg.com/jsvsTCemh9v2IN3wiWM5toV0MeA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/2/9a1rIBRsuOL0KKlppyBw/2026-12-29t152640z-983301027-rc2rhpai6eb3-rtrmadp-3-cuba-crisis-usa-un.jpg",
+        "topics": [
+          "geopolitica"
+        ],
+        "score": 7.42,
+        "relevance": 9.8
       },
       {
         "title": "Bloqueio de combustível, aumento das sanções, indiciamento: como Trump asfixiou Cuba antes de atacar a ilha",
         "link": "https://g1.globo.com/mundo/noticia/2026/12/29/bloqueio-de-combustivel-aumento-das-sancoes-como-trump-asfixiou-cuba-antes-de-atacar-a-ilha.ghtml",
-        "source": "G1",
+        "source": "G1 Mundo",
         "publishedAt": "2026-12-29T12:34:34.000Z",
         "summary": "Câmera de segurança flagra momento do bombardeio dos EUA em Cuba O ataque militar dos Estados Unidos contra Cuba, realizado na segunda-feira (28), ocorreu após quase um ano de pressão do presidente americano, Donald Trump, sobre o governo d",
         "image": "https://s2-g1.glbimg.com/vq7AlxKtIzdA215V2tcXEV9x01s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/F/u/qJkcNsRiSC8hfywCGoiw/2024-10-17t204504z-143639246-rc2fmaatt0pl-rtrmadp-3-cuba-blackouts.jpg",
@@ -781,68 +832,13 @@
           "geopolitica",
           "negocios"
         ],
-        "score": 10.09,
+        "score": 7.24,
         "relevance": 10.8
-      },
-      {
-        "title": "Cuba aposta na 'Guerra de Todo o Povo' contra uma invasão dos EUA",
-        "link": "https://g1.globo.com/mundo/blog/sandra-cohen/post/2026/12/29/cuba-aposta-na-guerra-de-todo-o-povo-contra-invasao-eua.ghtml",
-        "source": "G1",
-        "publishedAt": "2026-12-29T12:42:00.000Z",
-        "summary": "Entenda os três pilares que sustentam o poder em Cuba Na véspera do Natal, quando esquentavam as tensões com os EUA, Miguel Díaz-Canel advertiu que Cuba se tornaria um \"inferno na Terra\" para qualquer invasor. Após o ataque americano a uma ",
-        "image": "https://s2-g1.glbimg.com/tlKxQduQaW1l46hWwZQfbPLYyRQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/S/O8B8qvS5aiQMiZFgPAuQ/afp-20261228-e3ju9g2-v1-midres-cubausconflictattackprotest.jpg",
-        "topics": [
-          "geopolitica"
-        ],
-        "score": 8.07,
-        "relevance": 8.6
-      },
-      {
-        "title": "O que o inédito ataque direto dos EUA a Cuba representa para o Brasil e a América Latina",
-        "link": "https://g1.globo.com/mundo/noticia/2026/12/29/o-que-o-inedito-ataque-direto-dos-eua-a-cuba-representa-para-o-brasil-e-a-america-latina.ghtml",
-        "source": "G1 Mundo",
-        "publishedAt": "2026-12-29T08:00:23.000Z",
-        "summary": "Departamento de Estado divulga alertas para embaixadas americanas por causa de protestos contra ataque a Cuba nos próximos dias Ao anunciar, nesta segunda-feira (28), que os Estados Unidos lançaram um ataque militar contra Cuba, o president",
-        "image": "https://s2-g1.glbimg.com/va9ZmJ5y3ZSmaMPr8IPKGkp3tdE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/Q/IuE5EKR2uiuomBAptcrA/2026-12-28t153945z-1941424303-rc23hpa2ndyr-rtrmadp-3-usa-trump.jpg",
-        "topics": [
-          "geopolitica",
-          "historia",
-          "negocios"
-        ],
-        "score": 7.83,
-        "relevance": 10
-      },
-      {
-        "title": "Em carta ao Conselho de Segurança da ONU, Lula diz que ataques dos EUA contra Cuba são 'inaceitáveis'",
-        "link": "https://g1.globo.com/politica/noticia/2026/12/28/lula-carta-onu-ataques-eua-cuba.ghtml",
-        "source": "G1 Mundo",
-        "publishedAt": "2026-12-28T22:48:23.000Z",
-        "summary": "Lula divulga carta ao Conselho de Segurança da ONU O presidente Luiz Inácio Lula da Silva (PT) condenou, nesta segunda-feira (28), o ataque dos Estados Unidos contra Cuba. Em carta aos membros do Conselho de Segurança das Nações Unidas (ONU",
-        "image": "https://s2-g1.glbimg.com/Pvi8uYld2FDKo61-lvWI83S9roo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/b/diyRwHRaGDp9OzXleeRQ/2026-12-15t235519z-216226588-rc2n8payb77l-rtrmadp-3-g20-summit.jpg",
-        "topics": [
-          "geopolitica"
-        ],
-        "score": 7.81,
-        "relevance": 14.2
-      },
-      {
-        "title": "EUA invocam ameaça de exportação de petróleo para ocorrência de ataque em Cuba, mas setor questiona",
-        "link": "https://g1.globo.com/mundo/noticia/2026/12/29/ataque-eua-cuba-petroleo-exportacoes.ghtml",
-        "source": "G1",
-        "publishedAt": "2026-12-29T14:02:16.000Z",
-        "summary": "Com a ameaça de Trump de impor tarifas aos países que vendem petróleo para Cuba, a crise energética da ilha pode piorar. AFP O presidente dos Estados Unidos, Donald Trump, apontou uma suposta ameaça às exportações americanas de petróleo e g",
-        "image": "https://s2-g1.glbimg.com/RpUT7QRBW_Ncl-JnY7rmOeVIGAU=/s.glbimg.com/jo/g1/f/original/2015/05/03/150424202141_sp_oil_rig_624x351_ap.jpg",
-        "topics": [
-          "geopolitica",
-          "negocios"
-        ],
-        "score": 7.71,
-        "relevance": 7.8
       }
     ],
     "negocios": [
       {
-        "title": "Dólar recua e Ibovespa avança de olho no cenário externo e nos dados de desemprego no Brasil",
+        "title": "Dólar tem leve queda e fecha a R$ 5,67; Ibovespa sobe com emprego recorde e mudança no BB no radar",
         "link": "https://g1.globo.com/economia/noticia/2026/12/29/dolar-ibovespa.ghtml",
         "source": "G1 Economia",
         "publishedAt": "2026-12-29T12:00:00.000Z",
@@ -852,8 +848,34 @@
           "negocios",
           "geopolitica"
         ],
-        "score": 14.44,
-        "relevance": 15.8
+        "score": 9.96,
+        "relevance": 15.2
+      },
+      {
+        "title": "BB confirma indicação de Rossano Maranhão como novo CEO do banco",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQmRUQnhWYlN0OFJXUGtEaGlDeHRyQzI2SFpXcjgxX2hpZ2pGck1KUmM5NFdEbUR1MWtiUFVrVm42R2pnUzZsUEpEaXlJWUczMnpBTWNTUG05X2hhNXRPVE5MRXVRNExuUlV4VVdfRUhWQkxsYy1fa0dBN1k1OHhzd0lhZ2lOTll2WThSMGFSOXRTbWJ0VTA1b2VJZVdfX2IwZ2fSAacBQVVfeXFMUGVQelhHUkdQczg5eTE4QkZUX3lfUFlwTWxqRXotQVdsYXBfT2llVnJ3Znc4Q3VWYXp0Sm4zTWtvRjhQbDM3X2NLOXVWWDN4aVpqY09ZNnVYcnlicUpTTUtuRzRRU3BhMjlSTGtKS01qYnQ0R1VLZFNGRXNZdzZ5ZWZSMldaYTFfNzF6LS15S1pHMm9uRXZUOXc4dWFjSFVjMk03ZlliZ1U?oc=5",
+        "source": "InvestNews",
+        "publishedAt": "2026-12-29T19:58:59.000Z",
+        "summary": "BB confirma indicação de Rossano Maranhão como novo CEO do banco InvestNews",
+        "image": "https://s2-g1.glbimg.com/OtzJd_W8aiGxMfru67Szx17k27w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/h/3jafnBSJy4wmF0Boe3Mg/enem-11-.png",
+        "topics": [
+          "negocios"
+        ],
+        "score": 7.67,
+        "relevance": 8.6
+      },
+      {
+        "title": "Ações do Magazine Luiza tombam quase 20% após empresa negar negociações com gigante chinesa",
+        "link": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-magazine-luiza-despencam-mais-de-10percent-apos-empresa-negar-negociacoes-com-gigante-chinesa.ghtml",
+        "source": "G1 Economia",
+        "publishedAt": "2026-12-29T15:09:01.000Z",
+        "summary": "Imagem de arquivo mostra loja do Magazine Luiza em SP Daniel Teixeira/Estadão Conteúdo As ações do Magazine Luiza despencaram 19,76% nesta terça-feira (29), após a varejista negar que esteja negociando a venda de parte da empresa ao grupo c",
+        "image": "https://s2-g1.glbimg.com/5EfGow4mnPwRUvnYl3Z_c3T4X5k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2021/2/2/V4a6bKQKqkAwdW5Jgf9w/age20210715062.jpg",
+        "topics": [
+          "negocios"
+        ],
+        "score": 7.4,
+        "relevance": 10
       },
       {
         "title": "Bolsas: Ásia sobe com recuperação da tecnologia, Wall Street sinaliza cautela e Ibovespa oscila perto da estabilidade",
@@ -865,89 +887,64 @@
         "topics": [
           "negocios"
         ],
-        "score": 9.67,
+        "score": 6.94,
         "relevance": 9.8
       },
       {
-        "title": "Com o mercado doméstico de ações ainda pouco favorável para IPOs no início do próximo ano, os investidores aguardando a agenda fiscal do novo governo e a taxa de juros ainda em patamar elevado, os bancos de investimento apostam que a retomada d",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VU3dUU0xKVTZJV25kV1dVRlNRZFNObzhrUW5UVmtKcFpxVGZRNUI2SnpGZUlReXRRQ0hnRkJpN3hzQnZwX3ZuSGlsSnExNERwaXc?oc=5",
-        "source": "Instagram",
-        "publishedAt": "2026-12-29T12:00:58.000Z",
-        "summary": "Com o mercado doméstico de ações ainda pouco favorável para IPOs no início do próximo ano, os investidores aguardando a agenda fiscal do novo governo e a taxa de juros ainda em patamar elevado, os bancos de investimento apostam que a retoma",
-        "image": null,
+        "title": "Ações do Banco do Brasil sobem com confirmação de troca no comando da estatal",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaHB2VGE3VXlRUWpEZUpxa2M2aGhMVzkzaU9QaVhCMDg1TEd6TGdKZzV0NVlJMXh3WjNWd2xja2FJdFdhLXhRR0wyN3RxU3VnUmNzNnVsaUFRS2dZcHV2SmV4dFB6c0kxb0lfd1FCRWVmbUxucEZmOEhia1lTU0pkTU5JaHlVeE9IWDlMSGRIQ2lweHc0d0lEQWhhbkRZWTYzRzBNRm9ybmNJWGF3WU50bDZKNnlXRjBidVV3bFVxbnlEOFRLbzI4amhfd9IB0AFBVV95cUxQVXl3NEh5MTRCSkhlVkhFeDhoNWdiYzFVTVc4bmVoUjhRcWwtWnRpdVBMYmlKSzFNZnZvNHR4X1hWUmUya3lQYWFMYWNqTlZaRjNTc0gwVHdyN1RlYUFoWHQxaU9fUkdlN2xnQzZ4YnplVWtIVU1TT05hTnozMnlxWTBiakI5QVdIUTlDWFJxU2Q4TFdHX3daY3NOVE02b3ZzNllRZnNLQ1J6UmtwbVhUZnlNWXdtTFltcU96dTNlcXNkei1Odm1vbldZUDNiY3ps?oc=5",
+        "source": "Estadão",
+        "publishedAt": "2026-12-29T19:12:17.000Z",
+        "summary": "Ações do Banco do Brasil sobem com confirmação de troca no comando da estatal Estadão",
+        "image": "https://s2-g1.glbimg.com/OtzJd_W8aiGxMfru67Szx17k27w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/h/3jafnBSJy4wmF0Boe3Mg/enem-11-.png",
         "topics": [
           "negocios"
         ],
-        "score": 8.23,
-        "relevance": 9
+        "score": 6.75,
+        "relevance": 7.8
       },
       {
-        "title": "Pnad e estatísticas fiscais do Banco Central são destaque do dia; Ibovespa em dólar sobe hoje (29)",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcUhLRTdGZzhqTzhBSWlQOXQ2V0lYNnd5OWEwQ3F4aUhWTkV0aWVMamwxMG9ReTRPVUpEWVJ6cnkzXzZ0bXlfZ216WHNqYjRpbzYyekJnclNiUEpDdk5pcHd1ZXQza0paZkFGMm9mOTNGc1hyR3RnenhPODZrUWFqZFZycE5UTEgwZUhMWlc5MkNJQy00cjczZjhDVVdldzcwM2FCOUc1RldGM1B3U2NlWVppaWI4NHN6NFlxd2hmZ2h2T29xa3lLRXBJWQ?oc=5",
-        "source": "Money Times",
-        "publishedAt": "2026-12-29T10:09:00.000Z",
-        "summary": "Pnad e estatísticas fiscais do Banco Central são destaque do dia; Ibovespa em dólar sobe hoje (29) Money Times",
-        "image": null,
+        "title": "Contas do governo têm déficit de R$ 9 bilhões em novembro, melhor saldo para o mês em dois anos",
+        "link": "https://g1.globo.com/economia/noticia/2026/12/29/contas-do-governo-tem-deficit-de-r-9-bilhoes-em-novembro-melhor-saldo-para-o-mes-em-dois-anos.ghtml",
+        "source": "G1 Economia",
+        "publishedAt": "2026-12-29T17:36:17.000Z",
+        "summary": "Fachada do Ministério da Fazenda, na Esplanada dos Ministérios Bianca Marinho/G1 As contas do governo registraram um déficit primário de R$ 9,06 bilhões em novembro, informou Tesouro Nacional nesta terça-feira (29). 🔎 O déficit primário oc",
+        "image": "https://s2-g1.glbimg.com/2tP3RB-Bpgsev-El2Cys8f9q3Os=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2017/R/4/xsxmbuQGmKif4eqPfkow/whatsapp-image-2017-09-04-at-09.31.38.jpeg",
         "topics": [
-          "negocios"
+          "negocios",
+          "geopolitica"
         ],
-        "score": 7.66,
-        "relevance": 9
-      },
-      {
-        "title": "Tensão geopolítica, emprego, energia, dólar, Ibovespa, mais agenda e pílulas da economia 29.12",
-        "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPWEVfOXZWWGVnY2hCcm1hV1BxdkJTdFQxZ0MwTlBKMVhTRUdJX1pEdWczdUpWeUlESzZLS29iZzRlcU83ZG1OaTBhaWIzM0RZd3I3TUNpYzVFaEhqMnA2UUR6MFdIaUdKLUNoaFFQSzhTMWdFUE9zRy1UTmwxQUZRTFpUaUVXU2hpemxxZC1RQk1SNFV0dmdvNF9WWVgzTGU0Rm1UMnU1ZHEtVHI5T1RBczJCUllPa21lMkNsSmNfZDJkWTlGUWxPZkhxMG5JRktYRE82ZllXTldrdC1iUV9kVC15V2tqSnQ4bDhGTUtnanFtQkVYWUNPVHhKMzlpZW1OTmZ2c09xeTJLZDNKTWhYM080NXJrRUEyTE9xNg?oc=5",
-        "source": "GZH",
-        "publishedAt": "2026-12-29T10:57:30.000Z",
-        "summary": "Tensão geopolítica, emprego, energia, dólar, Ibovespa, mais agenda e pílulas da economia 29.12 GZH",
-        "image": null,
-        "topics": [
-          "geopolitica",
-          "negocios"
-        ],
-        "score": 7.02,
-        "relevance": 8
-      },
-      {
-        "title": "Balanço 2026: Jundiaí atrai empresas, qualifica profissionais e gera bons negócios quando o assunto é desenvolvimento econômico",
-        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVEp1Nmx2SzBwMVhKb3hPMXdxWFJLZEV4a0llc29jc0I5SlpYbjBpY1hEcVlaaE1vem5CbWhVM3AwdERVVENpbzZmSWNmVnRFTGh1U1NVM3R1OUVDTGtsQ19XdGZvZEl6LUNDaFc3bncwc1pTLV9MYWF0RTJETnpwbUROYVdTdUx2alYxR2stZDQ5enpQREU2bzZTaHNxSmRYS2ZHYmxlMU9TX3hRT0xqUzhnUjRpWjRwYzdHTTF5UlBzTkQwM3NoMkN2WEp3d2p0RWRSSmNzN096U3RXZklVTDNTMjAwUGNXYlN1MFFXUUpYaXFWY0VjQ3NwU3lCUm5wX2c?oc=5",
-        "source": "Prefeitura de Jundiaí",
-        "publishedAt": "2026-12-29T14:00:00.000Z",
-        "summary": "Balanço 2026: Jundiaí atrai empresas, qualifica profissionais e gera bons negócios quando o assunto é desenvolvimento econômico Prefeitura de Jundiaí",
-        "image": null,
-        "topics": [
-          "negocios"
-        ],
-        "score": 6.91,
-        "relevance": 7
+        "score": 6.02,
+        "relevance": 7.4
       }
     ],
     "filosofia": [
       {
-        "title": "Clube dos Estoicos promove workshop online sobre resoluções para 2027",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOUliUjh3Y3J2VFJRcVNNY2t4UGdFRmloeHgyYk85UUZZeU8xNlUyYjdYT0N5Rm4yOTNKMXVTRWJwbUdXMlNOQlkyZXptLWRXLUtrODg5b2pva1lBQUsxREFsTmJqX3p4dl8wRmxyVGFCVWptR3djM09rMGQyTFZZTWFlbkEyem1pN2Fmc0NmR0t5Zw?oc=5",
-        "source": "Agência Incomparáveis",
-        "publishedAt": "2026-12-29T02:08:25.000Z",
-        "summary": "Clube dos Estoicos promove workshop online sobre resoluções para 2027 Agência Incomparáveis",
+        "title": "Seleção Brasileira conhece os primeiros adversários de amistosos para 2027: \"manter a filosofia\"",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUnNWWjRBWV9wdkVjcVVuV2E2bHdBWmVjLTU4M2wydDZ0NV9YbTBjaGgyNERkT3pSa3RJV0pMZ09ObEZXMGhmUm1WdFA2aUhTdUh3RUtlcDBjTFU4NnZWYVlBX2FuQkVOT0RacHR6SDB3d1J6SFZWRHVESjZKNzNBeE4xOEhCcWpjUUo5NjFNTzd2QTlpdzB0SUEwVGZteVpTODU3b1Mya1l3RXlYNVRRU0w1ajlqbDhwLURlZXMzb3lRbWs4T3FiRDRR?oc=5",
+        "source": "NSC Total",
+        "publishedAt": "2026-12-29T17:36:54.000Z",
+        "summary": "Seleção Brasileira conhece os primeiros adversários de amistosos para 2027: \"manter a filosofia\" NSC Total",
         "image": null,
         "topics": [
           "filosofia"
         ],
-        "score": 2.5,
+        "score": 3.26,
         "relevance": 4
       },
       {
-        "title": "UEM anuncia novos cursos para 2027 em Maringá",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaTVqeXVSRjNtRTdUdGNlV25NOXdKZmVLOHlNQ2I4a3lQeEp6T2xpS1YwTnJfMjg1WG5NcUNHbWN3UE9qMzV3LUk2TEZaWVpPRklTYk45SUdrTmlRb2VNRDdVNTFHTDZ5WUxpRWRUazd1UWpfTGhnbERzMVIzWDFPaE5GQ1JLamk4YkJBTw?oc=5",
-        "source": "Maringá Post",
-        "publishedAt": "2026-12-28T23:09:00.000Z",
-        "summary": "UEM anuncia novos cursos para 2027 em Maringá Maringá Post",
+        "title": "Justiça concede liberdade: médico acusado de importunação sexual paga 10 salários mínimos de fiança e também poderá continuar exercendo a medicina",
+        "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPUkVBREdtOEVSdkxtMzFzM1FjZXg2WkwxRzBndHh4Qi0zUGIwZkY5NHpzUlBfRFhaUzRzZzZKUmIxQy1uaDV4OVNtdDBudzlEN3pRUXE5TkUyT1dHaEFRRzQwZHBpWTJYZ1ZJWmZMdkYwUGl6Y0x1SXpVUG9RaEpQOUdKeVBDMGhDUkljXzRDSGZIdFB4TlpERFVxcHV4ZjN0ZU54c1I4TS01RXZ5RjJpWTl1X0JOdGxGWTNlQlExMzhJMk9lTE8zeFFkeDZwRk81V3BucWFWVFVSM1F0WlpwZ212YUJTdXdPRzV5WjQyYUo3YmZGTmJEYlFrbXVlLVRCZjJRVGc0NWJ1MXc0UmxZ0gGPAkFVX3lxTE94WGJWYW8weGp5R1ozTmkwaE1oZVVJZVZZLVRtZHhFZ2JlSUlTT0VneGZZVFJiX3hZUUlnTjlCQVNRcU9uMF94Q2lBVVR4bDRZdV83NWdwRG5kOGZCUEJlTF9ZdGJaZTVaY2MtQzEyblppbXZvNnhFZWl5Rk5pS1lPY1U4d2VDM2djRVhTUEE3dGExWFJyX1lXSkpld1VvZG1zQzZKNXk1QTNvSkFFVlBuMmczeHlZMl9NX251NXlzVWtNZEF5cHhaWXZGRGhHUHJjMnlBSldLQVJSbG1WNnd5eXFMWmJiWGlFYm5YT3BfT0Z3ckE2R1NjRDRmVHZyRkliS1R2NEJzeldEZmFrY1U?oc=5",
+        "source": "Rondoniagora.com",
+        "publishedAt": "2026-12-29T18:36:00.000Z",
+        "summary": "Justiça concede liberdade: médico acusado de importunação sexual paga 10 salários mínimos de fiança e também poderá continuar exercendo a medicina Rondoniagora.com",
         "image": null,
         "topics": [
+          "medicina",
           "filosofia"
         ],
-        "score": 1.67,
-        "relevance": 3
+        "score": 4.23,
+        "relevance": 5
       },
       {
         "title": "Frase do dia da Filosofia: 'Enquanto você não aprender a ser feliz sozinho, sua liberdade continuará dependendo da disponibilidade dos outros' - reflexão inspirada em Arthur Schopenhauer",
@@ -959,124 +956,151 @@
         "topics": [
           "filosofia"
         ],
-        "score": 1.29,
+        "score": 0.93,
         "relevance": 5
-      },
-      {
-        "title": "Stanisław Brzozowski – a potência do trabalho -",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSeDhVT3ZLV05NM3hpdlFXNWFad1ZZX3ZudjJPYU9ZMkN5YkRkRXNrUlNXOVpKMlppWGZDdXNFUEE3bldVMmFHU0RaS0Q2bXlTNFdEVkRoOEFYd0lUN184YjFmM2YzODA3Rl9GTGxnVEJzSzh5RXVVV3A1Y0I1ZEU?oc=5",
-        "source": "A Terra e Redonda",
-        "publishedAt": "2026-12-27T14:46:33.000Z",
-        "summary": "Stanisław Brzozowski – a potência do trabalho - A Terra e Redonda",
-        "image": null,
-        "topics": [
-          "filosofia"
-        ],
-        "score": 0.48,
-        "relevance": 3
       }
     ],
     "cinema": [
       {
-        "title": "Lançamentos da HBO Max em janeiro de 2027: veja os novos filmes e séries",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbUYwcFdBYi1ubDJwRHFpOEVpUWlwU2FyLW9rcER3UEJZNUlxX1htQ21OMUZRSmxsX3Z6bXZ1LWRmSllHd0ROLXhCSHh1UWhBYVB5Qk1JOTMxRk5LQ0NmQU92bjhqNGtnUFRmVGVlRGpXT3duVE16dWlxbDFRMjVremJuS2PSAYoBQVVfeXFMT0JxdUhJd2ZQQVgwa0JmZnpRNTNLNDU2MFlKN2dheFFDNVNQdVNIeWNjRG84VlJHMU5IbUVIckpHV2Q5Q3F0QURGQ0RFcmJ3cXA0VUNtVDFCNWhjZUhoYU1WOWF0bGEwdkpoTFFxczlnOEJCQ2RkQTVLTWRzNVpDLUJGMXNmTHJzWk5B?oc=5",
-        "source": "Oficina da Net",
-        "publishedAt": "2026-12-29T14:03:00.000Z",
-        "summary": "Lançamentos da HBO Max em janeiro de 2027: veja os novos filmes e séries Oficina da Net",
-        "image": null,
-        "topics": [
-          "cinema"
-        ],
-        "score": 5.93,
-        "relevance": 6
-      },
-      {
-        "title": "Filmes que chegam ao cinema no 1º semestre de 2027",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcWkyOEp6VUo1Mk5HSEpTaXQzalI0OWhuWGxQM2lGUHZWV0VlOGQ3UzBYbGdCRVgyUUhDMDJVd1FlR2xxTjc0bGRQR3lyMVlLZHEzWFZua3NWbXRHN0xQMHJCOGJSaWRJMXIwU2tyUEFpRkN6cS1ERFR1NjNkNjRtcU4zNTExVlJUTW1nTFU2ZE1mckNFMEcwcHN3?oc=5",
+        "title": "Netflix: 5 filmes e séries de 2026 com cenas quentes para ver agora",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMXlEc0N4eG5JSmN1NmlzbE9RbXFsVC1YTy1fdmtvdWt4NlJZNVZNOVE5UWVsQmtXN05oRG40THk2LUItVEt4NjZDR2FtWS1OaG5WWGZNM29fOWFiUUtJTDRaaFFJaU9oRWtZblZ1bjRjTmt2UjJiaHA2YUFaS1RzYjZGeER0cmdxQXRVVTI2aFF1WlhBaGpxcnNfYnNPcElwYlhSUTlUMnl0RkZoRDc0?oc=5",
         "source": "UOL",
-        "publishedAt": "2026-12-29T13:29:00.000Z",
-        "summary": "Filmes que chegam ao cinema no 1º semestre de 2027 UOL",
+        "publishedAt": "2026-12-29T19:00:00.000Z",
+        "summary": "Netflix: 5 filmes e séries de 2026 com cenas quentes para ver agora UOL",
         "image": null,
         "topics": [
           "cinema"
         ],
-        "score": 5.8,
-        "relevance": 6
+        "score": 6.01,
+        "relevance": 7
       },
       {
-        "title": "Filmes de 2027: veja 30 lançamentos e calendário de estreias",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43dU5BM1JXXzc0eElxQ3piendHQ1JjTjNHSjlwNjNiU2NWWHRMb1QxZG90ZjdiMWI5WHB1d09xc3JhVWlmSU1GZlNOWUM3RDFJZUFQaDZiaDd5YUJUaXJkUjZFaW93WFhXTjBsbVRfa2UzM3RRNUxDLWdOTWtSQQ?oc=5",
-        "source": "tmc.com.br",
-        "publishedAt": "2026-12-29T13:21:50.000Z",
-        "summary": "Filmes de 2027: veja 30 lançamentos e calendário de estreias tmc.com.br",
+        "title": "Já viu todos? Os filmes e séries que o Brasil mais procurou no streaming em 2026",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcncyc25EYzNsREhSQzdILWpERi1uR09lU2RHdlVLNHdpYjBobTVaN3oteVNsbFJBdzVFNGNxVXJuRkZIRFVFQ3doWGtCZUFhM1Vhb0ZReTRoSDlHQ0xadWNqZUdrbDNUX2JNODF6MkZudm5JeGRoYmNfbFhhdFNwVUhkUXFHOWliZ3JFWVFtMndtWWgtdDV4Z2pkNDRBU1VGS3FsRURrdw?oc=5",
+        "source": "Site GLP4",
+        "publishedAt": "2026-12-29T18:00:00.000Z",
+        "summary": "Já viu todos? Os filmes e séries que o Brasil mais procurou no streaming em 2026 Site GLP4",
         "image": null,
         "topics": [
           "cinema"
         ],
         "score": 5.78,
-        "relevance": 6
+        "relevance": 7
       },
       {
-        "title": "Homenagem a Clint Eastwood: três filmes cultuados em versão restaurada no cinema L’Hélios, em Colombes",
-        "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNbTE5OHNvbGljQnJpT0xGWmJ5U3dFQlFORnhfZUJKbzR3cDc3UTNMYnJoWWtuMUkzMEE4cWZhRzNYZDhpb3FJS20zcnFoc3AwV0RvRGE4enE0cHRPYWQ2eF9WSXpiQzhseTlzakU1Vkd5WkZYRnIyaUFIZGgxUUhIUDlxbzhNS0x6TkV3VG13RjlwSmNmUW5rQ01kLVFIYUJRWENST3JTb19pSVdoUTlsQkhJY25iY1lhM1VvUVNRZ2RnYzFWdWJqUWI0bEZLZ1hCb3VhSDBSQklQRFFTRlpIVXZlOHFNRE1IcVh3Tng2T3V6X3N4NXk2VFNQckMtVFlCdjZ3VVVCVDFoNUtjbXNF?oc=5",
-        "source": "Sortir à Paris",
-        "publishedAt": "2026-12-29T12:00:02.000Z",
-        "summary": "Homenagem a Clint Eastwood: três filmes cultuados em versão restaurada no cinema L’Hélios, em Colombes Sortir à Paris",
+        "title": "Na shortlist do Oscar® 2027, Covarde estreia no Brasil: conheça cinco curiosidades sobre o filme belga",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOajlEVjJQYlRnbnBjUGd5U2tIeGQ4SGw5VGFxWHoxXzBLX19hbFZSb2taZW5NV25aQVBNRmhRcTFnX2Fad244bEZpQkN6RHRyRTJjQl90LURJOFZKQW9lajJPVUxVbDY0M1FkMWVZOUpqeUdXRHNTaHNDZEtTM25MdlQ5TEdQZjNWQjh6aFl3?oc=5",
+        "source": "ADMIRADORES DA SÉTIMA ARTE",
+        "publishedAt": "2026-12-29T21:29:00.000Z",
+        "summary": "Na shortlist do Oscar® 2027, Covarde estreia no Brasil: conheça cinco curiosidades sobre o filme belga ADMIRADORES DA SÉTIMA ARTE",
         "image": null,
         "topics": [
           "cinema"
         ],
-        "score": 5.48,
+        "score": 5.67,
         "relevance": 6
       },
       {
-        "title": "Estamos de olho: 14 filmes de 2027 que já queremos ver nos cinemas",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNnZVbVlfZVJJZHRCLTZrOTczZHhOTHY3WkFESTQ3YkcwNUltVXVaT3BhWVlpS2x2ZlB2WmJlRmdmRGtUc2Ytd09yUm1NcThULUUzNGwtRC1hMVJJUE1JNV91T3JpeC1xZXlwZFp5M1pnMVJtQkJvOG5RWmZ0WmxaV0RaTmVtcG03Qzd3cm9qYkFNeDdKZXhER2QyaFhLc0pOR2lnZmRsb9IBrAFBVV95cUxNZHVmMFlaeGN5NXl5bldHNzdqbDlKejIxMjlCNzNTUENDOVlXSDdodXQxY0ZoSVdZZ2twNVJzbm1MN29lTUNtSkRvRl9RMUpUOVJVN1FPTWJGYXhTcFZBc0tWTm55YVk5WHhOb0Jtdng0bnFxQW1hODctTmVTdklLcEoyamNfZUhaWEhKYzRHQnBVMS10ckRyNW95ZmRtRHNBOHVzbUc5OHZrcGt4?oc=5",
-        "source": "TodaTeen",
-        "publishedAt": "2026-12-29T12:00:00.000Z",
-        "summary": "Estamos de olho: 14 filmes de 2027 que já queremos ver nos cinemas TodaTeen",
+        "title": "Melhores do ano: 6 filmes sci-fi de 2026 para assistir na HBO, Prime e Netflix hoje",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRnhrR0JNM1ZkSkt5bnZ3MzhoTWlPWmhDUmdLQVZhWW53ZDFDZGtlenJvSm1Gc1puTG16cE84MXhub1I2T2Z6cDh2eDl6VXBVbEQyUVdUOGpnN1pTOHlqSzdqZVJPQnpNRXlQVTBNaVE5NDM2YkgyQ2VMLWVVcS1WZmMxV19pclA1ZF83Q09pWXAyS21XSmNtcFl4WHdlLWJpa3F3dXM4V3RFR3pmSjNaU1hQRmtkTGhObjFXWm9neGlDZ0U?oc=5",
+        "source": "UOL",
+        "publishedAt": "2026-12-29T21:28:00.000Z",
+        "summary": "Melhores do ano: 6 filmes sci-fi de 2026 para assistir na HBO, Prime e Netflix hoje UOL",
         "image": null,
         "topics": [
           "cinema"
         ],
-        "score": 5.48,
+        "score": 5.66,
         "relevance": 6
       },
       {
-        "title": "De blockbuster a documentário que ganhou a crítica: confira os melhores filmes de 2026",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNWdVeHlQVGNQRUxDLUpJNDlzbl90TDZLbnVnX0RNM2xBMF95bDAyZDlTa2N0bWJOMFlGLXR0bWRLdzNYWGF2c2VIUlNITTJUcmM3cEVrN2ZibUhEQU5TME92ZEhnT2pmVXRycTZPQkFZVnhDQlo0LXpqYWM2RUQ0dDJBRnRpLTlveUt1aGdpUmFxeUs1QkNvTVd3U0dqLXVqMlFjczVGVDA2cFk3YlB3bmhDV3BLMFBwYndERzVubXJjdkk1bzVV?oc=5",
-        "source": "NSC Total",
-        "publishedAt": "2026-12-29T11:13:21.000Z",
-        "summary": "De blockbuster a documentário que ganhou a crítica: confira os melhores filmes de 2026 NSC Total",
+        "title": "\"A Odisseia\" vence como Melhor Filme, e Inde Navarrette é Melhor Atriz por \"Obsessão\" no Georgia Film Critics Association Awards 2026! - Cinema é Tudo Isso! - Blog - Termômetro Oscar 2022",
+        "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNX2wtMjdxUEczNXloX01JVjlHbWRyQU96cVdoc0xKMjduOG5ZVWdNZnBlUkdKbjNaSjZqakh4NFEtUFRnWTlVZnBpQUlWanBwWTNvLTBvdGlMSXhmUDFCSUR1US14RjJXUUJHVGYyRjJzNzhnME9LbXdaRnRjQjRhcHhnUDVyZ3ZxRmpVenVXaGxfUDdCZ05qZG1JcjZTcTZCeV9sRHpJcmZRU2NSQ3drX0dNeG9RS2NKc1VjempXbjZYLUcxY3BYdWFXblJTSVZFcEtxMURJN3hrVTgzMDRXR3lRNm5rZy1HdVY0YVJoSnhLN2RpSV9reFpwZmlfdWtTal81VFF6Sm1xcUZiTGtSYkF5M0xNWi1YTXc0?oc=5",
+        "source": "Candidatos, Indicados e Vencedores",
+        "publishedAt": "2026-12-29T17:07:02.000Z",
+        "summary": "\"A Odisseia\" vence como Melhor Filme, e Inde Navarrette é Melhor Atriz por \"Obsessão\" no Georgia Film Critics Association Awards 2026! Cinema é Tudo Isso! - Blog - Termômetro Oscar 2022 - Candidatos, Indicados e Vencedores",
         "image": null,
         "topics": [
           "cinema"
         ],
-        "score": 5.32,
+        "score": 5.59,
+        "relevance": 7
+      },
+      {
+        "title": "Premiado em Berlim, filme brasileiro ‘Feito Pipa’ estreia na Netflix em janeiro",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa1FfNjEzNVpzdWQxemJjSW5LcHptelYxLU1rM2FKMHU0cUYzUWdadi1TUmJPMGc4VDFtVGZVanZEV3NYMjJxT2xjYVhKVlhaLThrdXdBVVJBV1pkcndnZFJXMkhGbHkyM1AwS0FTc0JMc2JoVFJpQ2x0V3FLS185SDh1MEU0TFJ6U0NrZFVMRVp1RXhqblR4WEdHeGlfTWhmYV8zX0VERU9uTzJqZG9IVTB0SGY?oc=5",
+        "source": "Folha BV",
+        "publishedAt": "2026-12-29T21:00:00.000Z",
+        "summary": "Premiado em Berlim, filme brasileiro ‘Feito Pipa’ estreia na Netflix em janeiro Folha BV",
+        "image": null,
+        "topics": [
+          "cinema"
+        ],
+        "score": 5.56,
         "relevance": 6
       }
     ],
     "medicina": [
       {
-        "title": "Análise de bactérias intestinais com IA pode ajudar a detectar câncer colorretal",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNGpTeGREUVhkRUxyd3MyU1hUNy00WG1HS203SVRpbkhzWnlBay00Wm9mUFZ5RFYxSkQ2SjNKdnh4emFZSmdGLTJwcjFMNGxNVjlIVWdSam1GVUJ0MUlhNUhCa3EzZ1JPQXFOWV9CWkw1R2Y0ZVJ5YW5YSkstajFuaDFFdi1NV09IYU04ck9sMk9QWk45YTBnSHdUUEllb2VBVkd4b1ZadTB6VUZlQ001QU4xMUdOOHBsblUyUzJSVk9aclRnWUxQLXdaRXhtMnlQeThwLVlmb0Y?oc=5",
-        "source": "Folha de S.Paulo",
-        "publishedAt": "2026-12-29T14:00:00.000Z",
-        "summary": "Análise de bactérias intestinais com IA pode ajudar a detectar câncer colorretal Folha de S.Paulo",
+        "title": "2026 foi um ano histórico para a medicina, com avanços que vão da cura de tumores a novos tratamentos contra a obesidade",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYjUteWVORzA1dnJ6em9oc2VfaVhiZWQ0ZXY0c0c2T2JfZzFiekg0SVJaT044YTQ2NkJab2dmbzA2N09oWEJ4US14b2JNbTR6VVRycU5TY055eXNpSy14Z3J0MzVGLWlISWNucV9yZTg0S3VadjFEVXNSaVNFMGNud3lOX2VWb0ZzSmczci1SaHo1S1NYNEtuMGIyTmtNNzZ3SDlGaTM2RHpuWEI2akVSWUpUSmgtWTJNR0MwUTlJY2hhRnRyTlpOYzVwYkN2WnJZVU83VElhbE0xX0V1LTdsSE02c1BTQQ?oc=5",
+        "source": "Gente Seguradora",
+        "publishedAt": "2026-12-29T14:21:37.000Z",
+        "summary": "2026 foi um ano histórico para a medicina, com avanços que vão da cura de tumores a novos tratamentos contra a obesidade Gente Seguradora",
         "image": null,
         "topics": [
           "medicina"
         ],
-        "score": 4.93,
+        "score": 5.03,
+        "relevance": 7
+      },
+      {
+        "title": "Paraíba recebe nova remessa com 150 frascos da vacina contra Mpox",
+        "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/29/paraiba-recebe-nova-remessa-com-150-frascos-da-vacina-contra-mpox.ghtml",
+        "source": "G1",
+        "publishedAt": "2026-12-29T20:57:24.000Z",
+        "summary": "Paraíba recebe vacina contra a mpox Bia Farias A Paraíba recebeu, nesta terça-feira (29), mais 150 frascos da vacina contra a Mpox. A última remessa havia sido enviada ao estado em novembro, também com 150 frascos. ✅ Clique aqui para seguir",
+        "image": "https://s2-g1.glbimg.com/QotOAUJ0BzySBTrTLm6p0VWxl6o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/n/YWAk1eROe8v5FBI068CQ/rj2-limpo-20261114-1830-frame-104790.jpeg",
+        "topics": [
+          "medicina"
+        ],
+        "score": 4.63,
         "relevance": 5
       },
       {
-        "title": "Covid-19 em SE: Lacen identifica novas linhagens do vírus e reforça alerta para vacinação",
-        "link": "https://g1.globo.com/se/sergipe/noticia/2026/12/29/covid-19-lacen-novas-linhagens-sergipe.ghtml",
+        "title": "Médico preso suspeito de tentar beijar paciente à força é solto após pagar fiança de 10 salários mínimos em RO",
+        "link": "https://g1.globo.com/ro/rondonia/noticia/2026/12/29/medico-preso-por-importunacao-sexual-e-solto-apos-pagar-fianca.ghtml",
         "source": "G1",
-        "publishedAt": "2026-12-29T13:51:53.000Z",
-        "summary": "Lacen identifica novas linhagens da Covid-19 e reforça alerta para vacinação O Laboratório Central de Saúde Pública de Sergipe (Lacen) identificou a circulação de quatro novas linhagens da variante Ômicron da Covid-19 no estado. Em entrevis",
-        "image": "https://s2-g1.glbimg.com/vXarLgZeKgLYNQu3sWF7q5Pcba8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2021/Q/x/B8DlKjT12NHuoC9jAmYQ/virus-molecula-covid-19-coronavirus-cred-peter-linforth-pixabay.jpg",
+        "publishedAt": "2026-12-29T21:59:59.000Z",
+        "summary": "O médico cardiologista José Carlos Couri, preso em Porto Velho por suspeita de beijar uma paciente à força, foi liberado nesta terça-feira (29), após passar por audiência de custódia e pagar fiança de 10 salários mínimos. O caso aconteceu n",
+        "image": "https://s2-g1.glbimg.com/FfbW03OMH2e8vMSIUNU-BwZJqdg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/q/Uo01WgRiaJUh1kg4wedQ/texto-do-seu-paragrafo-12-.jpg",
+        "topics": [
+          "medicina"
+        ],
+        "score": 4.43,
+        "relevance": 4.6
+      },
+      {
+        "title": "Justiça concede liberdade: médico acusado de importunação sexual paga 10 salários mínimos de fiança e também poderá continuar exercendo a medicina",
+        "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPUkVBREdtOEVSdkxtMzFzM1FjZXg2WkwxRzBndHh4Qi0zUGIwZkY5NHpzUlBfRFhaUzRzZzZKUmIxQy1uaDV4OVNtdDBudzlEN3pRUXE5TkUyT1dHaEFRRzQwZHBpWTJYZ1ZJWmZMdkYwUGl6Y0x1SXpVUG9RaEpQOUdKeVBDMGhDUkljXzRDSGZIdFB4TlpERFVxcHV4ZjN0ZU54c1I4TS01RXZ5RjJpWTl1X0JOdGxGWTNlQlExMzhJMk9lTE8zeFFkeDZwRk81V3BucWFWVFVSM1F0WlpwZ212YUJTdXdPRzV5WjQyYUo3YmZGTmJEYlFrbXVlLVRCZjJRVGc0NWJ1MXc0UmxZ0gGPAkFVX3lxTE94WGJWYW8weGp5R1ozTmkwaE1oZVVJZVZZLVRtZHhFZ2JlSUlTT0VneGZZVFJiX3hZUUlnTjlCQVNRcU9uMF94Q2lBVVR4bDRZdV83NWdwRG5kOGZCUEJlTF9ZdGJaZTVaY2MtQzEyblppbXZvNnhFZWl5Rk5pS1lPY1U4d2VDM2djRVhTUEE3dGExWFJyX1lXSkpld1VvZG1zQzZKNXk1QTNvSkFFVlBuMmczeHlZMl9NX251NXlzVWtNZEF5cHhaWXZGRGhHUHJjMnlBSldLQVJSbG1WNnd5eXFMWmJiWGlFYm5YT3BfT0Z3ckE2R1NjRDRmVHZyRkliS1R2NEJzeldEZmFrY1U?oc=5",
+        "source": "Rondoniagora.com",
+        "publishedAt": "2026-12-29T18:36:00.000Z",
+        "summary": "Justiça concede liberdade: médico acusado de importunação sexual paga 10 salários mínimos de fiança e também poderá continuar exercendo a medicina Rondoniagora.com",
+        "image": null,
+        "topics": [
+          "medicina",
+          "filosofia"
+        ],
+        "score": 4.23,
+        "relevance": 5
+      },
+      {
+        "title": "Mpox: crianças internadas no Amapá recebem alta, diz Secretaria Municipal de Saúde",
+        "link": "https://g1.globo.com/ap/amapa/noticia/2026/12/29/mpox-criancas-internadas-no-amapa-recebem-alta-diz-secretaria-municipal-de-saude.ghtml",
+        "source": "G1",
+        "publishedAt": "2026-12-29T22:27:58.000Z",
+        "summary": "Novos casos de Mpox são confirmados no Amapá Um boletim médico divulgado pela Secretaria Municipal de Vigilância em Saúde no fim da tarde desta terça-feira (29) informou que as duas crianças internadas no Hospital da Criança e do Adolescent",
+        "image": "https://s2-g1.glbimg.com/4dQsjFbgjyGzB8ojHei477yceIo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/x/u/VuNnu2ReeWklzj4n8o7Q/whatsapp-image-2023-05-15-at-11.42.55.jpeg",
         "topics": [
           "medicina"
         ],
@@ -1084,56 +1108,17 @@
         "relevance": 4.2
       },
       {
-        "title": "Aproveite as férias sem se preocupar com o vestibular de medicina",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVzc0QkFPZjBCSHFqOUpkNXRRT1pvcXRLUUd5Sm5wc0VEVU9waFhQLXRzV0N3cmNvVkpNQjAzaWNzU08tdndUelpiYmQ3bk1XVWpZVWhuSnB6NjRKcTg2VFlyMWtRdHJjRVF6TkU0blJNRlROcXplNjRaYVRUcTJ0SWU0dTdPNTJ2SkVYSnBqNGNyRGdGRmdKcnFVZHpfeDVzcEJZVGozYlB4X25zRFNad2ZsNVpRZG9MRGE0WVJB?oc=5",
-        "source": "www.band.com.br",
-        "publishedAt": "2026-12-29T14:00:00.000Z",
-        "summary": "Aproveite as férias sem se preocupar com o vestibular de medicina www.band.com.br",
-        "image": null,
-        "topics": [
-          "medicina"
-        ],
-        "score": 3.95,
-        "relevance": 4
-      },
-      {
-        "title": "Judicialização e problemas de qualidade pressionam mercado de cursos de medicina em 2026",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSksyVzVUX0x2YjA4aElMYmtjU3BuTDI3YkE5ek9HZkxaU3ppa2hILXY1OGs4RWJ1dDBkTF93VmlON25ma2s4OHRrVUptUVFiZEFPdDlQcWdkbUtoc2MtYXpKaVh6UGZrYXNIcDRhX1MwVEoxanpfWG5DbzlNd0lIUDhPVHlnelBXeWtjMk1lTEEzSEpTdU1xdlZJbzB2QWR5LW9va09zUFd6M2EwM1ZNYUVZOU5iaFhMT1JHX1REQlhPSUpGRG1RRExqSWItS2RvOEY0Q1B4QnVONkV1TUpF0gHuAUFVX3lxTFAzcTB5T3BZWWw3S20yMjk5UWVKbV9DNmpFZHNOLUEwODg3akdzUXRXWlh2SkVSb0FFa3FZdnlRTHM1b2RlcWJobHpBT1RieGJiSlp6YzIxa21yZk5WNXBJY1QzSmpGN3VlV2Jld0tGYndXMlFfeGRWbmFqclFMZTg2V1lVeFhDRzdTLU5pYTFET2JrSGNxNzhZS0JodkRHUjMtX1BRVkw5eUNMS1VjQ1paUkZ6eGl5QmxUakQwVzZRX3dKNkxRZXljWTU5bEE4MWNXTGxMSFowUV9tOU9LVnM3enM3LUU3M2pFc1lac2c?oc=5",
-        "source": "Valor Econômico",
-        "publishedAt": "2026-12-29T13:58:30.000Z",
-        "summary": "Judicialização e problemas de qualidade pressionam mercado de cursos de medicina em 2026 Valor Econômico",
+        "title": "Univasf oficializa alterações em cargos de coordenação no curso de Medicina",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVXFIcEFEUmczSzhTckY1aE9RNVdHZjRGNHBtU3g4MTZPSUxaMUVQdkZFa1RjYVctZi1FM3d2bFpVS1BhMlVVSExROVRnUTZYRFNXd1VDaUdBdFd3aFloR1p5aEJsVmcxZGhkYk1hVV9PTkxUVWw0bWx3TFpyQW95blJmMTBEMW9fTVhBT3ZudldnX3Fqb3hGMm0zQThmcDlHLTBzeEQ2YktySDhUY1Z6czVESjVDTUU2dzIybll3?oc=5",
+        "source": "O Tempo",
+        "publishedAt": "2026-12-29T21:32:18.000Z",
+        "summary": "Univasf oficializa alterações em cargos de coordenação no curso de Medicina O Tempo",
         "image": null,
         "topics": [
           "medicina",
           "negocios"
         ],
-        "score": 3.94,
-        "relevance": 4
-      },
-      {
-        "title": "Jovem tatua volante da Mega-Sena com números ligados ao tempo que viveu com o pai: 'Maior que qualquer prêmio'",
-        "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/29/jovem-tatua-volante-da-mega-sena-com-numeros-ligados-ao-tempo-que-viveu-com-o-pai.ghtml",
-        "source": "G1",
-        "publishedAt": "2026-12-29T13:45:38.000Z",
-        "summary": "Jovem tatua volante da Mega-Sena com números ligados ao tempo que viveu com o pai Com a chegada do Ano Novo e da Mega da Virada — sorteio que costuma reunir famílias em torno de palpites —, a ausência de quem sempre puxava a aposta pesa mai",
-        "image": "https://s2-g1.glbimg.com/MZqoEzdMWZTHBYdGBeGTm6SUcA0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/j/upR7LwQNS4li5wGAHnJw/tatuagem-1-.jpg",
-        "topics": [
-          "medicina"
-        ],
-        "score": 3.91,
-        "relevance": 4
-      },
-      {
-        "title": "UFNT oferece 419 vagas pelo Exato, incluindo Medicina e Direito; inscrições gratuitas até dia 4",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOb1BnbFNYMHJ0LTRJVVJkbElnT1RVRmpxZWJqc2tvNldrWHF2Um8tdVBUZWwyQV8wei1BdmFtMFVsYjZWb1g3S21zQ2NaMHlwODlVX0pQRnFoaDJOeWtheVJVcGxUaE8xZTVVa1F0ZkRXQk94SDZOZ1pub2ZzMFBtQldtNTJneVkwY3lPdHdvUlRtdk5EczF5TUl1Y05PUnFoNjI4YlNtTUYxblVzeHU2czJ5dzNZUVA0V2FGTm96bFBpTmxnTFFnUkxudGpqRmFJRlAyT1VuRktwWlZaX0E?oc=5",
-        "source": "AF Notícias",
-        "publishedAt": "2026-12-29T13:20:00.000Z",
-        "summary": "UFNT oferece 419 vagas pelo Exato, incluindo Medicina e Direito; inscrições gratuitas até dia 4 AF Notícias",
-        "image": null,
-        "topics": [
-          "medicina"
-        ],
-        "score": 3.85,
+        "score": 3.79,
         "relevance": 4
       }
     ]
