@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:29:23.750Z",
+  "generatedAt": "2026-12-30T23:09:20.867Z",
   "site": "TSP.MMIII — tspmmiii.com",
   "count": 40,
   "topics": [
@@ -30,33 +30,59 @@
   ],
   "highlights": [
     {
-      "title": "Dólar abre em alta de olho em ata do Fed e tensões entre EUA e Cuba",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tMDVzc3JDdkdtdDV4dXN4bTljTUFTMWhoNHBkRFBEYTFwM0hxNXVYTDBSdGNJdk1VblpndVhHTmNPTG5LOXMyR2hndFlNcEpiMlhSRXVLN20xVFNKOTBja25NLWVualJjX0prQml6a2Z2RE10akJ5UdIBhwFBVV95cUxQTlZmT1hYZUpWS2JZbXRsaEs5QjRBUzJCVV9RTWIyaU1ZbXlOcTRTSGhlaWV2MG44NG9YdUpWRXNFV2pfTHBadzRjWDE0MnRtOGQ4Q296NlNMSXNHeUVoY2FodE9QamU0X2NZbmVPbmxyUlZLb05LQmI1UndZOVBnTnNVck1rTVk?oc=5",
-      "source": "G1",
-      "publishedAt": "2026-12-30T12:00:11.000Z",
-      "summary": "Dólar abre em alta de olho em ata do Fed e tensões entre EUA e Cuba G1",
-      "image": "https://s2-g1.glbimg.com/5b3No2jzOqlFV_iL1WjQlBxTNwQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/f/D/MS4yEaTkqIFoMjdGfx3A/2025-12-31t181616z-716243511-rc2tria44ux8-rtrmadp-3-usa-moneymarket-liquidity.jpg",
-      "topics": [
-        "negocios",
-        "geopolitica"
-      ],
-      "score": 13.98,
-      "relevance": 14.8
-    },
-    {
       "title": "O conglomerado secreto que domina a economia de Cuba",
-      "link": "https://www.bbc.com/portuguese/articles/cmn889x61ldqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Brasil",
-      "publishedAt": "2026-12-30T10:51:29.000Z",
-      "summary": "Integrada às Forças Armadas, holding Gaesa gerencia cerca de 40% do PIB e constrói luxuosos hotéis, em contraste com extrema escassez e apagões. Mas para onde vão os lucros da empresa?",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Yek5vNE5DdkRuamxFVnFwWjFvaThPVkZGZkstZ0lLaFdZbHgzRHhlZWJELVBrTVJHakNpTy05RTlxbDNndzhZNW9uNTdNNHp0c2F3aTVlUmE4d21tVHNORC1zONIBaEFVX3lxTFBwX1lnWWJpSmtlVG54NmxvcmNEcVh5YXVEcjlrMTJUUE5KdTZUT25jX3pHb0pfZmN2UWNHVjI2c1Z3M3VPM2tTYUdvXzhKUENnMWZsT3dnR1ZtOV8tQ1JJWDMwREtPdUlU?oc=5",
+      "source": "BBC",
+      "publishedAt": "2026-12-30T10:56:10.000Z",
+      "summary": "O conglomerado secreto que domina a economia de Cuba BBC",
       "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cad1/live/3d7b88e0-03a5-11f2-9391-51c9875fea60.jpg",
       "topics": [
         "negocios",
         "geopolitica",
         "medicina"
       ],
-      "score": 12.11,
+      "score": 8.37,
       "relevance": 13.4
+    },
+    {
+      "title": "Dólar sobe mais de 4% em 2026 e fecha a R$ 5,72; Ibovespa também avança acima de 4% no ano",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/30/dolar-ibovespa.ghtml",
+      "source": "G1 Economia",
+      "publishedAt": "2026-12-30T12:00:11.000Z",
+      "summary": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força ",
+      "image": "https://s2-g1.glbimg.com/5b3No2jzOqlFV_iL1WjQlBxTNwQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/f/D/MS4yEaTkqIFoMjdGfx3A/2025-12-31t181616z-716243511-rc2tria44ux8-rtrmadp-3-usa-moneymarket-liquidity.jpg",
+      "topics": [
+        "negocios",
+        "geopolitica"
+      ],
+      "score": 8.2,
+      "relevance": 12.6
+    },
+    {
+      "title": "Kim Jong-un admite que posicionou mísseis balísticos intercontinentais com alcance para atingir os EUA",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/30/kim-jong-un-admite-posicionou-misseis-balisticos-intercontinentais.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2026-12-30T16:58:40.000Z",
+      "summary": "O líder norte-coreano Kim Jong-un e sua filha, Kim Ju-ae, participam da cerimônia de inauguração do \"Museu da Revolução da Defesa Nacional\", na Coreia do Norte, em 11 de outubro de 2026. KCNA via Reuters O presidente da Coreia do Norte, Kim",
+      "image": "https://s2-g1.glbimg.com/SRokg9yElXlWuO7kL5C93cSfdS4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/l/AVUymHTnA9kXSx7HQoEA/2026-10-12t230804z-1512920560-rc2x1oa6l3ub-rtrmadp-3-northkorea-military.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 7.88,
+      "relevance": 10
+    },
+    {
+      "title": "Como Marco Rubio, filho de imigrantes cubanos, influi na dura política de Trump na América Latina",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/30/como-marco-rubio-filho-de-imigrantes-cubanos-influi-na-dura-politica-de-trump-na-america-latina.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2026-12-30T18:32:36.000Z",
+      "summary": "Marco Rubio é o rosto da política externa de Trump como seu secretário de Estado. Reuters Marco Rubio já foi um crítico ferrenho de Donald Trump. Durante a campanha das primárias republicanas de 2016, que ele perdeu, Rubio constantemente ch",
+      "image": "https://s2-g1.glbimg.com/qgi2GfCebZAqIzwnW6IqvPJNMtg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/2/KWAR9kTbmbAnTbfI0hZQ/imagem-cortada-89-.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 7.54,
+      "relevance": 9
     },
     {
       "title": "Contas públicas têm déficit de R$ 12,4 bilhões em novembro; dívida sobe para 83,6% do PIB, maior nível em quase seis anos",
@@ -68,105 +94,104 @@
       "topics": [
         "negocios"
       ],
-      "score": 10.05,
+      "score": 6.93,
       "relevance": 10.8
     },
     {
-      "title": "EUA violaram direito internacional ao atacar Cuba? E quais podem ser as consequências para Trump",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/30/eua-violaram-direito-internacional-ao-atacar-cuba-e-quais-podem-ser-as-consequencias-para-trump.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-30T08:00:00.000Z",
-      "summary": "Trump afirmou que Cuba possuía armas que representavam \"uma ameaça direta\" aos Estados Unidos. Joe Raedle/Getty Images O Conselho de Segurança da ONU realiza nesta terça-feira (29/12) às 12h de Brasília (10h no horário de Nova York) uma reu",
-      "image": "https://s2-g1.glbimg.com/ghZTYzfgcDFv9clAvU27suGRLhY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/P/TPvsCUSray9myiS64LTg/imagem-cortada-84-.jpg",
-      "topics": [
-        "geopolitica",
-        "negocios"
-      ],
-      "score": 9.07,
-      "relevance": 11.2
-    },
-    {
-      "title": "As 10 séries mais aguardadas de 2027 (e quando estreiam no streaming) | Filmes e Séries - Por Mattheus Goto",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUVV2dFBha1pkajZXd2puR1h4ZXJsX29Ua1pRa2pJckhWb2NuazVrZWk4TDRJU2tVMHRQbWxDOXZRQ2RkZGlvMXkzQXgzbWlJS0M0bmMwVks0ajhuUFlpeTBteTdNU2xockF2LS1DblZKTjVSVGJLZFBWUElWVU9yNjNZMHRObTVsRnkwZVFfRlp3UVBCaTk4ak1kcm5xajhRaldES3Q0cVRyaDJTTTFOY3l6VkgtV19JT1ZaOTZhbG12bktl?oc=5",
-      "source": "VEJA SÃO PAULO",
-      "publishedAt": "2026-12-30T12:00:00.000Z",
-      "summary": "As 10 séries mais aguardadas de 2027 (e quando estreiam no streaming) | Filmes e Séries - Por Mattheus Goto VEJA SÃO PAULO",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 7.55,
-      "relevance": 8
-    },
-    {
-      "title": "Cubanos relatam ansiedade e medo sobre futuro da ilha após ataque dos EUA",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/30/cubanos-relatam-ansiedade-e-medo-sobre-futuro-da-ilha-apos-ataque-dos-eua.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-30T10:01:58.000Z",
-      "summary": "BBC conversou com cubanos após ataque do EUA; alguns — como os que participaram de manifestação em praça de Havana contra ação militar de Washington na segunda-feira (foto) — continuam apoiando o governo; outros, torcem por fim do regime. A",
-      "image": "https://s2-g1.glbimg.com/glHwrvuKeqWpuMeUElxmmWakbJ8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/G/c9tLKITpS27rbu6RqAQg/design-sem-nome-2026-12-30t061917.547.jpg",
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 7.35,
-      "relevance": 8.4
-    },
-    {
-      "title": "Estatais federais acumulam déficit recorde de R$ 11,8 bilhões até novembro, mais que o dobro de todo ano passado",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORDNtNkVYNjZsc1VsUXBRX3pMVFpBbjRzV29YYWw5Vzg1SHZqaE1PM0xvM0dvZ19sQ3RvMGNaeXkzYWJERGR4SlZUd082OUVOM0tVQ01VLVo3Unk5Vm14SGFjTkVxTDlJY0pOcGNSZFFmYUt1LWNRRlBPbVI2VTJOM1hDdDMzdTZPR2g5N1RvajE5eXFfRGVGUDJVLV9oNzNQaVRjSGNUb19PS1A1VGUyZW9jSDF5eE1xMnlHeFN3b0J2bWRIUHFrR0k3NS1MMkVmVUZYWkF1bHhvVy1CYzFjOFVSUVMtVmpScHhLWTVuVllnN3lOWmZR0gGGAkFVX3lxTE1adzFoeUFQNFVUdFRfTlhNZEZtdEI2OFVFcjJkbXhJWEN1MGVoZWFoUm1PU0M5MHVYdXdEblJTU1BCbVRtTVhfVEMtbXh3OEdubEdWWmtKRGd3ME8tcW1sOGNBVHd3elNqeGZzRldjSFFOVnppZXF6VE8teDdac3RIdzNEX2YyRVZHVTJwdXU5NGxnWGVLZ3pCdm9ZSEJzWlJEYTI4SU5wQjZneVRiM0NjRXpkcmc1dDE5NWsxaTVIY1Z2UVczd01BNnlFQVMyamtQOGRsaFBhTjduOEZyYzd2QUhGZDJsREFKRVp4dkxHWTkyR181cjJOWk5xUzN6YlNzOVdzYkE?oc=5",
+      "title": "Anunciado para compor Fazenda, Bráulio Borges desiste de cargo; e futuro secretário assina artigo com crítica à gestão Dilma",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOUGFhT3NPNHFPdUh2V1NlendzdFdVNlItSVB3dmR3cTBEZExmOGFRX0xHX3lRbTEwWnlRWllYeTlxRWZGRDF3UHphVkw1dW8wbnluRlFiNHhJM3hHMTRnOTgxRDBJV1NvUE9EMGkwZUVHMU1xQ0N2RUQ3TUZLMjNpay1QVHBrbFhWRXU2UnZDVDBRTVdicU50a0FOZk9rZERkbVhvdkdxS0w2NTJOTkd3YUxKTXBNRFNDcjRnYm9FQUpPd3Eyclc5djFkSVZ1Wjk5UWFmazl5bTljOGtCeDVRaE9IZmRmQklvZzhxYnVyNEdpM1Z1bFE3ZWdDd255aGdVOV9iUmlENUwwMjFPUnfSAZwCQVVfeXFMTXpzbW9rTGhQcEVoNkJGbVZQZmh5ZlR6a2NIV18wYXc3WXlEeUNnQVJsa1JGWjRpOFJBcTBYZmlwQjZYczh4aG9aUnJPZU5yTDBnWUZULW8weFBYak1BdU5oaDBhbUJodGhQdGFERHFRR0Z1R056cXJMR3FjMEl4WXoyWWVKS3lfMTlKa2ZWajJvcFAxOGVvd19HNGRnelM4NVdWa1FMckVjRGp0b0RnYnJkVENjbWJNckdzcXJ5OFRMemxXV1ZEaEdTY19reENnNmUzaG1wc0M4bzkzZHlVZGUyMlFTbnJrRTJVOVlCQUV1blZ4Q2xKQjFlQkxkdnl6bEVBNlZPb1RpX0tVR2RlejVzd19OSmN3Q3U4LXA?oc=5",
       "source": "G1",
-      "publishedAt": "2026-12-30T12:11:14.000Z",
-      "summary": "Estatais federais acumulam déficit recorde de R$ 11,8 bilhões até novembro, mais que o dobro de todo ano passado G1",
-      "image": "https://s2-g1.glbimg.com/AK0WmhEu422G-Q7lHWVuRY8aUAc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/3/DbtBwhSleSjXepGnoPNQ/correios-coleta.jpg",
+      "publishedAt": "2026-12-30T15:20:55.000Z",
+      "summary": "Anunciado para compor Fazenda, Bráulio Borges desiste de cargo; e futuro secretário assina artigo com crítica à gestão Dilma G1",
+      "image": "https://s2-g1.glbimg.com/9GhKe4GRprHaN8SXuWxpMjAPYv0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/3/LDRdTPQSeA6viHAFUDBQ/montagem-horizontal-1280x720px-53-.jpg",
       "topics": [
         "negocios"
       ],
-      "score": 7.23,
-      "relevance": 7.6
+      "score": 6.81,
+      "relevance": 9.2
     },
     {
-      "title": "Mercados asiáticos fecharam sem direção única. Queda das ações de tecnologia marcou o encerramento dos negócios de 2026",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZEFGaTNIb0k3Qk0yZlczMF91dUJNTWQzcEFYa2J0anRISVlpblpwa1BHNnE5aGlEdUI2X0Z4Rm5nSWlqZWdaX2FHNXk4S1BCMDQzOHRudWRKN2doTUM3VG1TcnBOVmFmQmVVXzBLOFI3a3RoZlVZNVNzcDRvZnkwOHd4OW5YOTF1ZEtidzZqc1FDbGVQNHZIZG9KODNYMHdrSWo4NnVyckJDR3hGZkhFQlIxbUFJczgyMVNielVkYWo0UzdaN1Vzd0RrdUs5dUdVRkxXYVpBRmZFWmRLUHQ2LWVRRHdDLTZEWnc?oc=5",
-      "source": "ADVFN",
-      "publishedAt": "2026-12-30T09:50:33.000Z",
-      "summary": "Mercados asiáticos fecharam sem direção única. Queda das ações de tecnologia marcou o encerramento dos negócios de 2026 ADVFN",
+      "title": "Economia em 2027: um ano de crescimento limitado e juros firmes",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV2d4NTdDVl82R1ZwNnB5c2ZrNVFia05lX01OaU5vdndpWkJPcGozbGdNcnVPd0pKek00QzJSUElOR2NtTkNsbk5PNXg0aDRLMmdXdkNsYzBvWDN2WTlST01oZFo4eXBxeTA4T2hNb2Q5VXFEQm9nSWZMRVdLUmpkZS1aaHRXREJ3RXBPeFlfOA?oc=5",
+      "source": "Acionista.com.br",
+      "publishedAt": "2026-12-30T21:32:02.000Z",
+      "summary": "Economia em 2027: um ano de crescimento limitado e juros firmes Acionista.com.br",
       "image": null,
       "topics": [
         "negocios"
       ],
-      "score": 6.95,
-      "relevance": 8
+      "score": 6.58,
+      "relevance": 7
+    },
+    {
+      "title": "Wall Street perde cerca de US$ 1 trilhão em valor de mercado com temor de mais juros em 2027",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmNXZUtTVGRhSmdPS1R5MVZreTNBTU9Bek5NbTZWVy1BVW0xQXl3MlVud3BmWk8yRTlISFJKX3JrekpKaW51bTVJT2FFdUR1RlVEQm5VUnJFRVIwTEljbVhzNUFTek5CWWxiQmlIQkQ5bld0Y1pnemdhZU5DM19LZU9kNnZXNVh6cmpJYUtIVVJPcW8?oc=5",
+      "source": "BPMoney",
+      "publishedAt": "2026-12-30T20:45:47.000Z",
+      "summary": "Wall Street perde cerca de US$ 1 trilhão em valor de mercado com temor de mais juros em 2027 BPMoney",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 6.38,
+      "relevance": 7
     }
   ],
   "items": [
     {
-      "title": "Dólar abre em alta de olho em ata do Fed e tensões entre EUA e Cuba",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tMDVzc3JDdkdtdDV4dXN4bTljTUFTMWhoNHBkRFBEYTFwM0hxNXVYTDBSdGNJdk1VblpndVhHTmNPTG5LOXMyR2hndFlNcEpiMlhSRXVLN20xVFNKOTBja25NLWVualJjX0prQml6a2Z2RE10akJ5UdIBhwFBVV95cUxQTlZmT1hYZUpWS2JZbXRsaEs5QjRBUzJCVV9RTWIyaU1ZbXlOcTRTSGhlaWV2MG44NG9YdUpWRXNFV2pfTHBadzRjWDE0MnRtOGQ4Q296NlNMSXNHeUVoY2FodE9QamU0X2NZbmVPbmxyUlZLb05LQmI1UndZOVBnTnNVck1rTVk?oc=5",
-      "source": "G1",
-      "publishedAt": "2026-12-30T12:00:11.000Z",
-      "summary": "Dólar abre em alta de olho em ata do Fed e tensões entre EUA e Cuba G1",
-      "image": "https://s2-g1.glbimg.com/5b3No2jzOqlFV_iL1WjQlBxTNwQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/f/D/MS4yEaTkqIFoMjdGfx3A/2025-12-31t181616z-716243511-rc2tria44ux8-rtrmadp-3-usa-moneymarket-liquidity.jpg",
-      "topics": [
-        "negocios",
-        "geopolitica"
-      ],
-      "score": 13.98,
-      "relevance": 14.8
-    },
-    {
       "title": "O conglomerado secreto que domina a economia de Cuba",
-      "link": "https://www.bbc.com/portuguese/articles/cmn889x61ldqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Brasil",
-      "publishedAt": "2026-12-30T10:51:29.000Z",
-      "summary": "Integrada às Forças Armadas, holding Gaesa gerencia cerca de 40% do PIB e constrói luxuosos hotéis, em contraste com extrema escassez e apagões. Mas para onde vão os lucros da empresa?",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Yek5vNE5DdkRuamxFVnFwWjFvaThPVkZGZkstZ0lLaFdZbHgzRHhlZWJELVBrTVJHakNpTy05RTlxbDNndzhZNW9uNTdNNHp0c2F3aTVlUmE4d21tVHNORC1zONIBaEFVX3lxTFBwX1lnWWJpSmtlVG54NmxvcmNEcVh5YXVEcjlrMTJUUE5KdTZUT25jX3pHb0pfZmN2UWNHVjI2c1Z3M3VPM2tTYUdvXzhKUENnMWZsT3dnR1ZtOV8tQ1JJWDMwREtPdUlU?oc=5",
+      "source": "BBC",
+      "publishedAt": "2026-12-30T10:56:10.000Z",
+      "summary": "O conglomerado secreto que domina a economia de Cuba BBC",
       "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cad1/live/3d7b88e0-03a5-11f2-9391-51c9875fea60.jpg",
       "topics": [
         "negocios",
         "geopolitica",
         "medicina"
       ],
-      "score": 12.11,
+      "score": 8.37,
       "relevance": 13.4
+    },
+    {
+      "title": "Dólar sobe mais de 4% em 2026 e fecha a R$ 5,72; Ibovespa também avança acima de 4% no ano",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/30/dolar-ibovespa.ghtml",
+      "source": "G1 Economia",
+      "publishedAt": "2026-12-30T12:00:11.000Z",
+      "summary": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força ",
+      "image": "https://s2-g1.glbimg.com/5b3No2jzOqlFV_iL1WjQlBxTNwQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/f/D/MS4yEaTkqIFoMjdGfx3A/2025-12-31t181616z-716243511-rc2tria44ux8-rtrmadp-3-usa-moneymarket-liquidity.jpg",
+      "topics": [
+        "negocios",
+        "geopolitica"
+      ],
+      "score": 8.2,
+      "relevance": 12.6
+    },
+    {
+      "title": "Kim Jong-un admite que posicionou mísseis balísticos intercontinentais com alcance para atingir os EUA",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/30/kim-jong-un-admite-posicionou-misseis-balisticos-intercontinentais.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2026-12-30T16:58:40.000Z",
+      "summary": "O líder norte-coreano Kim Jong-un e sua filha, Kim Ju-ae, participam da cerimônia de inauguração do \"Museu da Revolução da Defesa Nacional\", na Coreia do Norte, em 11 de outubro de 2026. KCNA via Reuters O presidente da Coreia do Norte, Kim",
+      "image": "https://s2-g1.glbimg.com/SRokg9yElXlWuO7kL5C93cSfdS4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/l/AVUymHTnA9kXSx7HQoEA/2026-10-12t230804z-1512920560-rc2x1oa6l3ub-rtrmadp-3-northkorea-military.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 7.88,
+      "relevance": 10
+    },
+    {
+      "title": "Como Marco Rubio, filho de imigrantes cubanos, influi na dura política de Trump na América Latina",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/30/como-marco-rubio-filho-de-imigrantes-cubanos-influi-na-dura-politica-de-trump-na-america-latina.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2026-12-30T18:32:36.000Z",
+      "summary": "Marco Rubio é o rosto da política externa de Trump como seu secretário de Estado. Reuters Marco Rubio já foi um crítico ferrenho de Donald Trump. Durante a campanha das primárias republicanas de 2016, que ele perdeu, Rubio constantemente ch",
+      "image": "https://s2-g1.glbimg.com/qgi2GfCebZAqIzwnW6IqvPJNMtg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/2/KWAR9kTbmbAnTbfI0hZQ/imagem-cortada-89-.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 7.54,
+      "relevance": 9
     },
     {
       "title": "Contas públicas têm déficit de R$ 12,4 bilhões em novembro; dívida sobe para 83,6% do PIB, maior nível em quase seis anos",
@@ -178,8 +203,60 @@
       "topics": [
         "negocios"
       ],
-      "score": 10.05,
+      "score": 6.93,
       "relevance": 10.8
+    },
+    {
+      "title": "Anunciado para compor Fazenda, Bráulio Borges desiste de cargo; e futuro secretário assina artigo com crítica à gestão Dilma",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOUGFhT3NPNHFPdUh2V1NlendzdFdVNlItSVB3dmR3cTBEZExmOGFRX0xHX3lRbTEwWnlRWllYeTlxRWZGRDF3UHphVkw1dW8wbnluRlFiNHhJM3hHMTRnOTgxRDBJV1NvUE9EMGkwZUVHMU1xQ0N2RUQ3TUZLMjNpay1QVHBrbFhWRXU2UnZDVDBRTVdicU50a0FOZk9rZERkbVhvdkdxS0w2NTJOTkd3YUxKTXBNRFNDcjRnYm9FQUpPd3Eyclc5djFkSVZ1Wjk5UWFmazl5bTljOGtCeDVRaE9IZmRmQklvZzhxYnVyNEdpM1Z1bFE3ZWdDd255aGdVOV9iUmlENUwwMjFPUnfSAZwCQVVfeXFMTXpzbW9rTGhQcEVoNkJGbVZQZmh5ZlR6a2NIV18wYXc3WXlEeUNnQVJsa1JGWjRpOFJBcTBYZmlwQjZYczh4aG9aUnJPZU5yTDBnWUZULW8weFBYak1BdU5oaDBhbUJodGhQdGFERHFRR0Z1R056cXJMR3FjMEl4WXoyWWVKS3lfMTlKa2ZWajJvcFAxOGVvd19HNGRnelM4NVdWa1FMckVjRGp0b0RnYnJkVENjbWJNckdzcXJ5OFRMemxXV1ZEaEdTY19reENnNmUzaG1wc0M4bzkzZHlVZGUyMlFTbnJrRTJVOVlCQUV1blZ4Q2xKQjFlQkxkdnl6bEVBNlZPb1RpX0tVR2RlejVzd19OSmN3Q3U4LXA?oc=5",
+      "source": "G1",
+      "publishedAt": "2026-12-30T15:20:55.000Z",
+      "summary": "Anunciado para compor Fazenda, Bráulio Borges desiste de cargo; e futuro secretário assina artigo com crítica à gestão Dilma G1",
+      "image": "https://s2-g1.glbimg.com/9GhKe4GRprHaN8SXuWxpMjAPYv0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/3/LDRdTPQSeA6viHAFUDBQ/montagem-horizontal-1280x720px-53-.jpg",
+      "topics": [
+        "negocios"
+      ],
+      "score": 6.81,
+      "relevance": 9.2
+    },
+    {
+      "title": "Economia em 2027: um ano de crescimento limitado e juros firmes",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV2d4NTdDVl82R1ZwNnB5c2ZrNVFia05lX01OaU5vdndpWkJPcGozbGdNcnVPd0pKek00QzJSUElOR2NtTkNsbk5PNXg0aDRLMmdXdkNsYzBvWDN2WTlST01oZFo4eXBxeTA4T2hNb2Q5VXFEQm9nSWZMRVdLUmpkZS1aaHRXREJ3RXBPeFlfOA?oc=5",
+      "source": "Acionista.com.br",
+      "publishedAt": "2026-12-30T21:32:02.000Z",
+      "summary": "Economia em 2027: um ano de crescimento limitado e juros firmes Acionista.com.br",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 6.58,
+      "relevance": 7
+    },
+    {
+      "title": "Wall Street perde cerca de US$ 1 trilhão em valor de mercado com temor de mais juros em 2027",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmNXZUtTVGRhSmdPS1R5MVZreTNBTU9Bek5NbTZWVy1BVW0xQXl3MlVud3BmWk8yRTlISFJKX3JrekpKaW51bTVJT2FFdUR1RlVEQm5VUnJFRVIwTEljbVhzNUFTek5CWWxiQmlIQkQ5bld0Y1pnemdhZU5DM19LZU9kNnZXNVh6cmpJYUtIVVJPcW8?oc=5",
+      "source": "BPMoney",
+      "publishedAt": "2026-12-30T20:45:47.000Z",
+      "summary": "Wall Street perde cerca de US$ 1 trilhão em valor de mercado com temor de mais juros em 2027 BPMoney",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 6.38,
+      "relevance": 7
+    },
+    {
+      "title": "Guterres agradece colegas em 'último dia de trabalho' como secretário-geral da ONU e deseja sucesso a Catherine Pollard",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/30/guterres-agradece-colegas-em-ultimo-dia-de-trabalho-como-secretario-geral-da-onu-e-deseja-sucesso-a-catherine-pollard.ghtml",
+      "source": "G1",
+      "publishedAt": "2026-12-30T21:22:22.000Z",
+      "summary": "António Guterres deixa comando da ONU após uma década Em um breve discurso no saguão do quartel-general das Nações Unidas em Nova York, o secretário-geral António Guterres, agradeceu seus colegas em seu \"último dia de trabalho\", nesta quart",
+      "image": "https://s2-g1.glbimg.com/ySRrAQmYBX8oAMuQHUpiT6dpd2I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/q/Tt5egBTXu6CnKTxuyxLA/2026-12-16t175438z-1820028267-rc259papwba6-rtrmadp-3-un-secretarygeneral.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 6.35,
+      "relevance": 6.8
     },
     {
       "title": "EUA violaram direito internacional ao atacar Cuba? E quais podem ser as consequências para Trump",
@@ -192,8 +269,164 @@
         "geopolitica",
         "negocios"
       ],
-      "score": 9.07,
+      "score": 6.25,
       "relevance": 11.2
+    },
+    {
+      "title": "Governo dá mais seis meses para biometria no Bolsa Família, no seguro-desemprego e em benefícios do INSS",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWC1SZFdMUEVib1l2M1FjN0xGeXJJTEtUaEtRMGVZb1p4b2FHX2V1Ulp3ZGFDRTc1VTd1MlNDNzZweUZPQlFtenY2djF0UXYwNEQ3Y3Rudzl6RGpJNUlybFBqckdlWXBZNXc4VXlNT0NUbEw3WkdZWm5FRDUwdXBSRTB4YTVUQi1la0tfMUNoeWY3VzlfREZpeDB3ejhyaktMOVB0X204anpYdDFsei1fRjdpYlg4eW9NNHpXY3pfbnNfT2twN2sydlJSZjA2dG1GUUZCdDNiTEFscmRIdFJyTWJqYzB1WlZabmp4YUNtcGZpWFZY0gGDAkFVX3lxTE0waUpfS3ZhdXYxWHIyaG41TVg2NUEzTXNTd2NTN1ZWQ0hPYWlIdmlsRUl0RDRHb2lTVGJNY25Ma0VnLW5Fb0NPVVl2azhIUmtpTFhwU3oyc2Q0RkNkTTN1S1FQTTlhNGtmOGszV2tiamlLUEhUcmJobFRfTlMtZVVReVFMeFhGWF9yU3BIM2xPN3Fkb3lwRGRhSlJ5T0UyUmQxMTNLYzdKN2p5TG16b19lZVU3NUppLWdjeDRieUctODZOdFVHYXVZTjlzSXZiRVVwNFVaMmowbkJ5S2s2RHN5OXRtV3NsOTZRUWNiaFBNOWFNTUV5U3doTGJXMU9jT2hEaW8?oc=5",
+      "source": "O GLOBO",
+      "publishedAt": "2026-12-30T19:40:24.000Z",
+      "summary": "Governo dá mais seis meses para biometria no Bolsa Família, no seguro-desemprego e em benefícios do INSS O GLOBO",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 6.12,
+      "relevance": 7
+    },
+    {
+      "title": "Inteligência dos EUA avalia que regime cubano segue firme e sem risco de colapsar, diz TV",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/30/inteligencia-dos-eua-avalia-que-regime-cubano-segue-fortalecido-apesar-de-um-ano-de-pressao-de-trump-diz-tv.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2026-12-30T18:24:15.000Z",
+      "summary": "O presidente de Cuba, Miguel Díaz-Canel (ao centro), agita uma bandeira cubana durante uma manifestação na Praça Anti-Imperialista, em frente à Embaixada dos Estados Unidos, em Havana, em 28 de dezembro de 2026, após um ataque militar ameri",
+      "image": "https://s2-g1.glbimg.com/cmlBYsIXAWabH24W6_bPAL3BUtY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/L/YtMMzFRRaFxzqgPEGxvg/afp-20261228-e3jy767-v1-midres-cubausconflictattackprotest.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 6,
+      "relevance": 7.2
+    },
+    {
+      "title": "\"A Odisseia\" vence como Melhor Filme, Julianne Moore e Paul Giamatti vencem por \"A Grande Estreia\", no Dallas-Ft. Worth Critics Association Awards 2026! - Cinema é Tudo Isso! - Blog - Termômetro Oscar 2022",
+      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNLTQyMTMzMjJLQUtncnEyaDE2a2NJbFE0QXd4bUl5UkcxRW5tNjNqNHhzczNMNUtpUmRqdXR0Y2FVZGM4VlpETDBrZDhwYUNBcEp6U0F4dTh5VFUyMVdIT0tpbDdmU045TGJ6MVJ0Wl9Wb056RE5NUlZPYUNubXVqX2VmZjJ3THFQYWYtcmNkQkcwVlVjMjA4ODJQT0RWR2otLWtIRXc2SGF6RG9WVEM2T2pJeG1QQ2otdFYtcE85RzFnMmxXbGtfZGNDMXhhZDlxUmZhOVQzaDJBQi15Y2hlUHFDOVNCWDVwQkV1UmxBSHNwdXFqLXIwTUJWNVluWG14cTVRTE5wQThHODN6ZU1MUTl6YzkwbVNIcmNNQjdmREtfdXpkX1NiOEVNaDVuZVZI?oc=5",
+      "source": "Candidatos, Indicados e Vencedores",
+      "publishedAt": "2026-12-30T19:02:07.000Z",
+      "summary": "\"A Odisseia\" vence como Melhor Filme, Julianne Moore e Paul Giamatti vencem por \"A Grande Estreia\", no Dallas-Ft. Worth Critics Association Awards 2026! Cinema é Tudo Isso! - Blog - Termômetro Oscar 2022 - Candidatos, Indicados e Vencedores",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 5.97,
+      "relevance": 7
+    },
+    {
+      "title": "Indústria extrativa cresce 28,5% e acelera economia do ES",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfMHFxMVhIcWZjWjdxejRYODhjZzJhNVRGb1ZJQ2w5YnJURFBtLXFEY01Odm5mTTZ1eFozbWxiaWZQZE16V3RoVE91eHBXWVRUUzBlb01OZi1tN0N4VXR2SVp1OXc3clFrNHpmWU5tU0s?oc=5",
+      "source": "ES Brasil",
+      "publishedAt": "2026-12-30T22:35:22.000Z",
+      "summary": "Indústria extrativa cresce 28,5% e acelera economia do ES ES Brasil",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.87,
+      "relevance": 6
+    },
+    {
+      "title": "Brasil perde 12,7 mil empregos formais no pior novembro desde 2020",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcUp4dmFHa3NjVkswVVo1QzJwLXlFQ3EtQWNIcmk3MDBoSnp1eXpGNmN4Q3AySmJlZ0hHS29jclpxVUdOQTFzYU8tZGkxS3dpRGY1dGNYRl9DMlBJZlNicjVHZzlZVUxjWGtHcUd1SXFzOGU3bTFCT3dZZmxOUlVYWkZpX25DLVRPX0g3NzR6RjdCUE1ESGQ3T1p5TnhEM012SFRmaE02bHNuU0RHajNkUTdtVng3MFplVmV0dUJVZ1A?oc=5",
+      "source": "UOL Economia",
+      "publishedAt": "2026-12-30T18:37:35.000Z",
+      "summary": "Brasil perde 12,7 mil empregos formais no pior novembro desde 2020 UOL Economia",
+      "image": "https://s2-g1.glbimg.com/SXweUQh9NTS1e9VJx023w1Zfqgo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/r/Y5FlrbSceHP4RI1Vu8nw/carteira-4.jpg",
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.71,
+      "relevance": 6.8
+    },
+    {
+      "title": "TV estatal de Cuba mostra danos causados por ataque dos EUA; VÍDEO",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/30/video-tv-estatal-cuba-mostra-danos-ataque-eua.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2026-12-30T16:56:37.000Z",
+      "summary": "TV estatal de Cuba mostra extensão dos danos de ataque dos EUA A televisão estatal de Cuba exibiu imagens dos danos causados ao complexo industrial-militar Granma, no porto de Havana, após o ataque aéreo dos Estados Unidos realizado na madr",
+      "image": "https://s2-g1.glbimg.com/Pq9QYgp0lI3o8HEjgIZfDcmQruw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/Q/9VkETLQGaODrBockbm7g/afp-20261228-e3hv29e-v1-highres-cubauspoliticsattack-1-.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 5.67,
+      "relevance": 7.2
+    },
+    {
+      "title": "Quais são os filmes mais aguardados nos cinemas em 2027? Confira a lista",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSnBUNDJmSW1HczRoT21MMy14SDN4TzZPam05MGgyZWFfcHIyLXdKQ2RJTXhJajFWZm9tN2ZodEdHSGVIS1dGYnVtaFB2MlBSakRjYXV6S2k1Zml6YVNpRkxXalc0Rm5FSURyS1Z6RHJyS3lnbjVwSDRkZkdDOEdHRVZZekVkQQ?oc=5",
+      "source": "Ingresso.com",
+      "publishedAt": "2026-12-30T17:17:30.000Z",
+      "summary": "Quais são os filmes mais aguardados nos cinemas em 2027? Confira a lista Ingresso.com",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 5.59,
+      "relevance": 7
+    },
+    {
+      "title": "Recorde de recuperações judiciais aponta para problemas na economia real",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcUJEWG02X3BUeVdSVWxlcmtTM2RFLXJrRVVfVWh0MHRtdWtCMGt6OG5jek54aDdRWFlzYXdiWWlURlJZcUo5cURfdlNzMl9kSGZPdlBqdm5hX2tBLUZFd0FQVlpORnFmSElQY09vc0ozUlJhaWlEaTBrYklQcmZKeU0ySVZXNWN0Slh2ZmhyQ1ZpX3dBeENHUC1GRXRzenFDb0xPeWlWYlgzZGZfNWNOSTZnbw?oc=5",
+      "source": "Gazeta do Povo",
+      "publishedAt": "2026-12-30T21:00:00.000Z",
+      "summary": "Recorde de recuperações judiciais aponta para problemas na economia real Gazeta do Povo",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.52,
+      "relevance": 6
+    },
+    {
+      "title": "Síndrome dos juros altos: uma patologia da economia brasileira",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc2tDZ0pzcjZpY0VoWUxpNmhuVC00T1BGZVJKaHdvQjZLVTFjOVZzdm55UFo3ZElFdV9iNy1nekw2NzZqc0xRbF9CcDVXb3ZLY21qWUxBeGVQeFZOVk4xYzJjdVdYTEJhc2pmakswd3lLR3BhM0FMTmZaTW85TDlJdjNrd0JZZF90MDJMcXZQbzlZMFFY?oc=5",
+      "source": "AEPET",
+      "publishedAt": "2026-12-30T20:54:27.000Z",
+      "summary": "Síndrome dos juros altos: uma patologia da economia brasileira AEPET",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.5,
+      "relevance": 6
+    },
+    {
+      "title": "Maioria dos membros do Fed considera necessária a continuidade da alta de juros nos EUA em 2027",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOd09lVmgtWEZHZWd0VVJacHNTRUZCb0k2QkdnM3M5UFJ5X3JQTkhCTV9XMHlYQm5EUVFtTktibEZ4TTlzMEViZWRyZkl5cHpBbVFQQWRpam9SMlpCQjJONXcxUVkyMHBfcXBuQ2tmWkdMYWpsLXJTYm5MQVFDVzEwbG95NmdDOXRtdUNOM0lIeXYweW0takhTUjRzZkVJUEswX0twczQ1QWdIcjJvTEEzNHRWclpOQ2htRmltbWF5S1V6OW9uQWtDZGcyRUVPUjZCbkhwZW5yWGVtaDA4Z2Fmcw?oc=5",
+      "source": "Folha de S.Paulo",
+      "publishedAt": "2026-12-30T20:40:00.000Z",
+      "summary": "Maioria dos membros do Fed considera necessária a continuidade da alta de juros nos EUA em 2027 Folha de S.Paulo",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEM060JA-BASEIMAGE-e1798655196116.jpg?w=200",
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.45,
+      "relevance": 6
+    },
+    {
+      "title": "Cabo Frio encerra 2026 entre os destinos mais procurados do Brasil, com expansão de negócios e fortalecimento da economia",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSzFSMzk2TnY1QnlZWUtOeTZpSDYtWk1CSWRiaWpoM0JUeDFERVJ0QVRHRHFhVWRLaUEzNzMzX1Y4TWxnaVJ6SlQ4ZlMxTGthNTA5UDlfTVJZWDBDak11QWpHdUczMnR0U1FIa0dVSHRpNU85Z1k3SnpjRWZmZmhjVjRYMHhmdnpZcWNxTm9ZdlZ0Y3IwcmprZnJ4aTQ2X04wN3BfSXpQYjhlanNrdEFhcmt1WnlielNOcjkxZFVYdEVDN2VfUDU3MWU4QWdFOHlTZEJHZHpncm84YkcxcER1QnA1emdvR2cyaUxKZkdR?oc=5",
+      "source": "Prefeitura de Cabo Frio",
+      "publishedAt": "2026-12-30T20:15:56.000Z",
+      "summary": "Cabo Frio encerra 2026 entre os destinos mais procurados do Brasil, com expansão de negócios e fortalecimento da economia Prefeitura de Cabo Frio",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.37,
+      "relevance": 6
+    },
+    {
+      "title": "Dólar abre último pregão do ano em queda, com mercado à espera de ata do Fed",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVDdLQThUWkhfTGVkai0yM3BQcklGdVowVmFIT2MwbXBJTjlGNG1TVFVQeF9KLUNWal9vM0VMcWNmZDVCX1RvaEZIX3kteWRZNGYwamY4Z0N2MjJxakZwenBzMDZaZUdPd1pyNjkzNzBwSDBYWjI4V2RNQ3pUdWw3MllRQzVWN2pXMFRLcWIyd1gyY0xrM3BBOElBQkk3RnV2WXAwODJCVVF3MExvZUVOTWlxaXNtcmRPZExUeXJrR19MQ3JkR3U4dlZReXBSSmVYZWVTVg?oc=5",
+      "source": "Jornal do Comércio",
+      "publishedAt": "2026-12-30T17:49:27.000Z",
+      "summary": "Dólar abre último pregão do ano em queda, com mercado à espera de ata do Fed Jornal do Comércio",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.21,
+      "relevance": 6.4
     },
     {
       "title": "As 10 séries mais aguardadas de 2027 (e quando estreiam no streaming) | Filmes e Séries - Por Mattheus Goto",
@@ -205,8 +438,73 @@
       "topics": [
         "cinema"
       ],
-      "score": 7.55,
+      "score": 5.21,
       "relevance": 8
+    },
+    {
+      "title": "Resumo semanal da Bolsa | Ibovespa sobe na última semana do ano",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNTVKLUJaeXQ3ZW9kWXVqbnJYemJJWjRlQVpoZGdOcktIaXgyVmN2M3pHRkdGbmk0WmJjWExSS3FtaGFMTkptbnJmemZqNkl0MEE4bGtXaFBUakczdmVfTG9PVVkzQ2hXZUpqVEFHYlFXaDV5UVowX1JaWjFjalZiaURRM2tZZWdYeU5pdWtvYlhaVVY5Qm93cVMycktyZHJya2lYN2NXQUhGbFBGZ3huV1BwU2xoaVBMLTJUSHpEaFpFQkZxa1dMbQ?oc=5",
+      "source": "XP Investimentos",
+      "publishedAt": "2026-12-30T21:59:02.000Z",
+      "summary": "Resumo semanal da Bolsa | Ibovespa sobe na última semana do ano XP Investimentos",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.16,
+      "relevance": 5.4
+    },
+    {
+      "title": "A economia do bem-estar já é quase quatro vezes maior que a indústria farmacêutica",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ3huSmplNVk0c2oyRTJUR2NIeXEwVkl2UjFVWl9zUElYZk1uWUphamgxaGdrSUJ1OVgwaGVKbGltbm1qSkVkcEJKLXZKYno4MjlKUDRpaFZ5aTFqVGRlMW93NDJ4bUVjR255aVlzMkM5R21IYUJ1VjBFdXF4UHJFOWFLVEpDYTJqWkdTYjh1bUN2TTNEYVhvbEMweWFtVGxlcEw5dW9HVWdPYjhNT2c?oc=5",
+      "source": "Exame",
+      "publishedAt": "2026-12-30T19:12:26.000Z",
+      "summary": "A economia do bem-estar já é quase quatro vezes maior que a indústria farmacêutica Exame",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.15,
+      "relevance": 6
+    },
+    {
+      "title": "Mostra de Cinema Vozes e Marés exibe filmes maranhenses em janeiro de 2027",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUXRkWFZ3TzZua3hpSXlsZmgyVXBhVTVjRzhETnJyN05TbURpR0dLUWFBZnJpU2t3NHhTd2luQWlLbDBsSkZMM2pBZFpLS1oxRzFaRlVyaVk3UmJvTDV0ZnVaMmVTOVNfLTdZTzJvQVdNYTI1MFh2VlRVd1Q4dGszYmhwaGczVGVoejhnN0tIZk9JaHR0RDVvSTlFb1oyVjk2MUVvZDJKYW9ZdjYxbmZhVUNSNnl4RTBwVFE?oc=5",
+      "source": "Jornal Imperatriz",
+      "publishedAt": "2026-12-30T17:29:00.000Z",
+      "summary": "Mostra de Cinema Vozes e Marés exibe filmes maranhenses em janeiro de 2027 Jornal Imperatriz",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 5.14,
+      "relevance": 6.4
+    },
+    {
+      "title": "Mais de 100 especialistas dos EUA chamam ataque à Cuba de ilegal",
+      "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/mais-de-100-especialistas-dos-eua-chamam-ataque-cuba-de-ilegal",
+      "source": "Lucas Pordeus León - Repórter da Agência Brasil  ",
+      "publishedAt": "2026-12-30T21:38:00.000Z",
+      "summary": "Mais de 100 especialistas em direito internacional sediados nos Estados Unidos (EUA) classificaram a agressão militar do governo Donald Trump contra Cuba como “ilegal” e uma violação da Carta das Nações Unidas (ONU). “O recurso da força pel",
+      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 5.09,
+      "relevance": 5.4
+    },
+    {
+      "title": "Inteligência artificial muda exigências do mercado de trabalho",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMEJOdEItY2RYRkRIaVI2a0FfTFFKVVFZTmRvbUFfVXBkYlBVeDlyeHd4dTF4WWtUaTBObmVGcXc2WVVJbWRIVDFhbVF0TWNLbDJLU0dDbzhkdjdNQnM3Zlo5UHBncGU0VlZlbDV5WnJBSGgxdzI1QmZEOHItQjVjNTBkUVhKcnZocmgxY0pxMFd4T1VncEFJLXVqdy05QQ?oc=5",
+      "source": "Catve",
+      "publishedAt": "2026-12-30T14:48:00.000Z",
+      "summary": "Inteligência artificial muda exigências do mercado de trabalho Catve",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.07,
+      "relevance": 7
     },
     {
       "title": "Cubanos relatam ansiedade e medo sobre futuro da ilha após ataque dos EUA",
@@ -218,8 +516,47 @@
       "topics": [
         "geopolitica"
       ],
-      "score": 7.35,
+      "score": 5.07,
       "relevance": 8.4
+    },
+    {
+      "title": "Cinco big techs contra o resto de Wall Street na corrida dos investimentos",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeDZYZzAxdzQtdUVMcl9jZ3YtUkJjWW5jYUduSFFXWWxQRDBGMmQ4RW5tTUcydGtQNThWS2hrRWlfbFdwYklXYmR4X1hxWllMVjA4RWNta2VnR3Rka1IxemxpdldHend0Sk1hSE5BZ052dlRhR3E4cEFGenpIYy1sRkppYndjNFJtajZtLTVxdHFXbUVhREZzTXAwTktLTmFySGFsSWdkS0ZZMmc?oc=5",
+      "source": "NeoFeed",
+      "publishedAt": "2026-12-30T18:35:00.000Z",
+      "summary": "Cinco big techs contra o resto de Wall Street na corrida dos investimentos NeoFeed",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.03,
+      "relevance": 6
+    },
+    {
+      "title": "Brasil termina 2026 com emprego recorde, dívida em alta e economia em desaceleração",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWmRvUzVYMkoyajA2NnRhLXJRdGFVTjE4NEFTTW5fSzZnLVpqN2lQQklUV1JTTE91eW52czFlX2tCcTFPRHdWWEtZRGFSSll3cU9iUnpFZlJMTDd3X0dNcDVaR1JBemxrOG5rRGVIdzl5bDY5ZXZGcnQtNDFkb3BhV3Y5VUlDS3dtTVgySjhaYTlfUU82R25kc0lDV29jckk3ZjJCT3RsT18wXzlTUm5ua2ZYbnlLcTBSZEVqMA?oc=5",
+      "source": "Gazeta do Paraná",
+      "publishedAt": "2026-12-30T18:33:32.000Z",
+      "summary": "Brasil termina 2026 com emprego recorde, dívida em alta e economia em desaceleração Gazeta do Paraná",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.03,
+      "relevance": 6
+    },
+    {
+      "title": "Paraíba prorroga vacinação contra HPV para adolescentes de 15 a 19 anos até julho de 2027; veja mudanças",
+      "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/30/paraiba-prorroga-vacinacao-contra-hpv-para-adolescentes-de-15-a-19-anos-ate-julho-de-2027-veja-mudancas.ghtml",
+      "source": "G1",
+      "publishedAt": "2026-12-30T22:07:16.000Z",
+      "summary": "Paraíba prorroga vacinação contra HPV para adolescentes de 15 a 19 anos até julho de 2027; veja mudanças Instituto Butantan/Divulgação A Secretaria de Estado de Saúde da Paraíba (SES-PB) prorrogou o prazo de vacinação contra Papilomavírus H",
+      "image": "https://s2-g1.glbimg.com/j8HI5tk-L-fxMmpBY1ak0jbr8e0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/Y/1/Mp4rX0SrCzBm68s54tZQ/vacina.jpeg",
+      "topics": [
+        "medicina"
+      ],
+      "score": 5,
+      "relevance": 5.2
     },
     {
       "title": "Estatais federais acumulam déficit recorde de R$ 11,8 bilhões até novembro, mais que o dobro de todo ano passado",
@@ -231,21 +568,86 @@
       "topics": [
         "negocios"
       ],
-      "score": 7.23,
+      "score": 4.98,
       "relevance": 7.6
     },
     {
-      "title": "Mercados asiáticos fecharam sem direção única. Queda das ações de tecnologia marcou o encerramento dos negócios de 2026",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZEFGaTNIb0k3Qk0yZlczMF91dUJNTWQzcEFYa2J0anRISVlpblpwa1BHNnE5aGlEdUI2X0Z4Rm5nSWlqZWdaX2FHNXk4S1BCMDQzOHRudWRKN2doTUM3VG1TcnBOVmFmQmVVXzBLOFI3a3RoZlVZNVNzcDRvZnkwOHd4OW5YOTF1ZEtidzZqc1FDbGVQNHZIZG9KODNYMHdrSWo4NnVyckJDR3hGZkhFQlIxbUFJczgyMVNielVkYWo0UzdaN1Vzd0RrdUs5dUdVRkxXYVpBRmZFWmRLUHQ2LWVRRHdDLTZEWnc?oc=5",
-      "source": "ADVFN",
-      "publishedAt": "2026-12-30T09:50:33.000Z",
-      "summary": "Mercados asiáticos fecharam sem direção única. Queda das ações de tecnologia marcou o encerramento dos negócios de 2026 ADVFN",
+      "title": "Tempestade, filme francês ambientado durante desastre de 1999, estreia no Prime Video",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTFVwZVMxdURCbjZoclhmOENyRy1seUlZQWdFTHlsN19HMDBPVFdkWmZ3dmV1NmdFRjY3RlZIX1ZrQjZvODhzTWFUbldCVmJjNHFWZHctZ1dKSVlYb3NFT3dVRjJSZFYtOFlPUUc0Y0YwdXJaVEFFdExrMk0zcm9FSTZjOHNuYllob0lRMXcwNGZTYlVReGtFeU83aFp3bjFsZ0pNejZ1MVFZOVY3RHEwTUE1bS1IRDJG?oc=5",
+      "source": "www.jwave.com.br",
+      "publishedAt": "2026-12-30T22:56:06.000Z",
+      "summary": "Tempestade, filme francês ambientado durante desastre de 1999, estreia no Prime Video www.jwave.com.br",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 4.96,
+      "relevance": 5
+    },
+    {
+      "title": "Turismo internacional bate recorde de receita e movimenta economia brasileira",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNa0liUTlsaVdWSmYtV2NhdHd3em9xU1cwY1JpSkVYLUFUdGZmOGdIX3h0Tzhac1N1MzRFbmlzc3EtVFEzRTFFOEx5MzQtMjRRXzZlNTZWZUFnRVZqQXVDZ0NHdUIzV2lzZFl4S3Y1WF94NHg5RktTRjlMXzRHakctNDJjbWZSZ3pZcE9iNU9Ib3NZSWFuRVdLSmo0WU9BcnJ6TUJDRThfNzVYR1dKMU5lTk1EZVVKV3pvTjZ6QWw1bndtRjJOTWdVYUZWcThRR3VhUzhvc0dUMWQxd3hKeXR4UDBHX2JSVDNZQWfSAfgBQVVfeXFMTTE1NmRYWTlvbF91RHBUTU9EWl9YeDBtTVB1Z0E0MWszMmx4SG5nQjQ2Q1ZpeElzeUVycmZ4ZUR3SEs1eDdNekFkUTZ1b3Z1b1ptZmRsZ1o2TmpyMVNqZWRKUVltN2djWW4yZUEtSi1kMEtIU0dBcWs3dHBXRXNHVUdQaHk2ajJjWVBEcU1zLUJnclJFYVpESVRuVG11c1QzdGJOcDRTZWZKQVFWTWtySW5zMWpKQWI2YnAtOEwzZk5Ma1QzR1ZJY2VVMDF5NHhqdzN6RGhwZUJoN0E5dm02UHd1RndVUUxzM3V3Q2JQMUFyRi1PcjNBeW0?oc=5",
+      "source": "O GLOBO",
+      "publishedAt": "2026-12-30T18:14:03.000Z",
+      "summary": "Turismo internacional bate recorde de receita e movimenta economia brasileira O GLOBO",
       "image": null,
       "topics": [
         "negocios"
       ],
-      "score": 6.95,
-      "relevance": 8
+      "score": 4.96,
+      "relevance": 6
+    },
+    {
+      "title": "Consumo e alta tecnologia devem impulsionar economia da China em 2027",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN0xMckZDamNaUkxBTV92RTZyVVdUVUdrMDRFTVpaYmVGR2xzQ19IZ0ltLU5HWWVZZTJVdXR1eEY0R2pEdUtfU09JQlRVU0ZhNnFMSFJwS0tmWXdheWZFc3d1YjJleEpud25lNXkzN0hyRXdmbDJPWUlKbjZjNkh6V2xhQkVEYkNvcHpIcFI2bVEzNDhFa180WmF3dENXOE1PZjJlMHBjalgtT2dyQmc?oc=5",
+      "source": "Brasil 247",
+      "publishedAt": "2026-12-30T18:08:41.000Z",
+      "summary": "Consumo e alta tecnologia devem impulsionar economia da China em 2027 Brasil 247",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 4.95,
+      "relevance": 6
+    },
+    {
+      "title": "Lobby das big techs adia regulação da inteligência artificial",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOVcwczZoT1VzTkNXeGtrTkcxWV9uNVBCR2VqTkpTa0R2RFc2R2tMTldhcjJ0VWdacUtaaFp3aHpZQ08tNW9MM2cxX0tycnBjbXJkUVhUc2FIVEw2YmN3NmloWjFxRFZpRzJvUm9WdnZUUWdtSUxkY3pEY0s3ekRXbkVVUFJGc3NxTjFFU3FNaFEyVU1kUnA4dWhrWWxrQndXS21VeDJxOERGeDgzVF9B?oc=5",
+      "source": "Extra Classe",
+      "publishedAt": "2026-12-30T17:59:06.000Z",
+      "summary": "Lobby das big techs adia regulação da inteligência artificial Extra Classe",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 4.92,
+      "relevance": 6
+    },
+    {
+      "title": "Mostra de cinema reúne filmes maranhenses, oficinas e rodas de conversa em janeiro",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWFZuMTM4MmpxNEh2UWlKaUZkYXhKanBBQVNuT3VIdVJHQnZiWEJ2NlRIVGMwSFUzVHpDdnRQWml1d3RUS3NTLXZkSjZKTlFDZ1lLWEZWUGRfRW85ZUxZSWZkemIzNkR0WElxX09FQXh0Q293dVpFajdoaVg5QmFya2FrdjBOdUU2OHhXZW4xZm5wVnJWWVBvcU5NS0VoZlZ5LTlvNVc2T2VCWDRBRkV3ZVJsYTdXTFI4dy1LVmFJNkxEU0RMWjRQYmlBYl9Ubi1mQ21lT1Zn0gHkAUFVX3lxTE9LQUg1bHpIUzF2Vkc0MnZ3UVdEcWhseUZoa3g0Zzk2Q21tZlQ0UG01UmVZZXVYT3FoVmJFb0JoTmVBNEpnYWgtREZjYzRCNHVsclZ6NmNUSk1XejFVRlNnbjNsWmlxUVlEOUJOZi11bFplV1c3dzFGZDlXT1NOQlZYaVMwczkwOS16eVlpenZTWGRIU18yRHdFeGNkaVdyR2trLTgwR1h5aWppcWVRQlk3U0JhVWhGQ1BYNUpuTjRlTG5lVUFuZEViOUNXelVaVWdjZ0RqakNJeERSaUZBU2ZNekZjSQ?oc=5",
+      "source": "G1",
+      "publishedAt": "2026-12-30T17:24:17.000Z",
+      "summary": "Mostra de cinema reúne filmes maranhenses, oficinas e rodas de conversa em janeiro G1",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 4.81,
+      "relevance": 6
+    },
+    {
+      "title": "Antes de Robert Downey Jr., ele vestiu a máscara do Doutor Destino: Ator inicia campanha por filme da Marvel perdido há mais de 30 anos",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ra21VSHFPNzc3dzZpTVdvSXdsWUhpVHRCeUl2N1gtNC14NDFOM19fekt4WmZmcjkwUWxzRmtGZlBOb19ST3NtazhzeVBud25UaEFXb2RKYXBDVnlUV2hMOUZMSV9ZQjBDMXdSN2lZUXHSAXZBVV95cUxNUEFoNDFvUm1mQnpsOXdESkhVeTFSMzFqRlJYbnNzY0lfSWVRcUlLUFh4WHNSZ2NiN3NjNUdrUWxBa0xGc1Fad2JmS090UTZaVUpRWkNaYzVaaEJwcmtDVS1GMHFxajVxdHJTcXFlaU5QRUUwOU93?oc=5",
+      "source": "AdoroCinema",
+      "publishedAt": "2026-12-30T20:01:31.000Z",
+      "summary": "Antes de Robert Downey Jr., ele vestiu a máscara do Doutor Destino: Ator inicia campanha por filme da Marvel perdido há mais de 30 anos AdoroCinema",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 4.79,
+      "relevance": 5.4
     },
     {
       "title": "Banco do Brasil troca comando em meio à crise de inadimplência no agronegócio",
@@ -257,421 +659,26 @@
       "topics": [
         "negocios"
       ],
-      "score": 6.94,
+      "score": 4.79,
       "relevance": 7
-    },
-    {
-      "title": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda",
-      "source": "Wellton Máximo – Repórter da Agência Brasil",
-      "publishedAt": "2026-12-30T11:06:00.000Z",
-      "summary": "A partir desta sexta-feira (1º), quem investir em novas Letras de Crédito Imobiliário (LCI), Letras de Crédito do Agronegócio (LCA) e outros títulos de renda fixa terá de pagar 5% de Imposto de Renda (IR) sobre os rendimentos. A alíquota ta",
-      "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 6.57,
-      "relevance": 7.2
-    },
-    {
-      "title": "Juro sob ataque de Trump, ferrovias, Cuba, aluguel, dólar, Ibovespa, mais agenda e pílulas da economia 30.12",
-      "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPYkxrNHlQbVZfdDlPVkc4eEdFNGxHNURmNVYtdGxSVlhpcHlGdzdZeWE1RVBrb1dpZFlyN2w5UndObTdrMVp1a2FHdzFuWHZkdDRUYWg3cndheW1RemtCWmJpeVVaSVpXaWwxb29ReUZRUWxycjAtMnEyNE5mekoxR1kzX29BeExNVHpVSTlrQWdWMy1iNi1TTDRIYzd5SzN2cURsY1g4VGV2SmduNHBSc01WNnJCYW5uN29iSUczSTAzSlU4VXV1M0RBOFRZaThINHNQRWsxanNyb2dPYUFzVjNVNWc0am9kWWxSSHpCM3BjUnUxeGFLOE1aa1pDWXY2M3hjZjBETjE4SVVKTXlPYnl3OEl2emtEWndQVVRrSDR0NHVlTDFOMTM0SVZKdw?oc=5",
-      "source": "GZH",
-      "publishedAt": "2026-12-30T11:41:14.000Z",
-      "summary": "Juro sob ataque de Trump, ferrovias, Cuba, aluguel, dólar, Ibovespa, mais agenda e pílulas da economia 30.12 GZH",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 6.53,
-      "relevance": 7
-    },
-    {
-      "title": "Ao lado de Bukele e Milei, Trump promete 'Cuba livre' e 'eliminar o comunismo' do Hemisfério Ocidental",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/30/ao-lado-de-bukele-e-milei-trump-promete-cuba-livre-eliminar-comunismo-hemisferio-ocidental.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-30T10:13:42.000Z",
-      "summary": "Trump defende ataque a Cuba em discurso para aliados no Escudo das Américas O presidente dos Estados Unidos, Donald Trump, prometeu \"libertar\" Cuba e \"eliminar o comunismo\" do Hemisfério Ocidental a aliados latino-americanos do Escudo das A",
-      "image": "https://s2-g1.glbimg.com/pc_vvnb_iz3bKurb85lkUCCzdcg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/d/b5J1XuQCCPjeaIZxIgbg/2026-12-30t084812z-1-lynxmpembt0f2-rtroptp-4-cuba-crisis-trump-security.jpg",
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 6.53,
-      "relevance": 7.4
-    },
-    {
-      "title": "Peritos da ONU e mais de 100 especialistas rejeitam argumento de Trump para atacar Cuba: 'Sem fundamento'",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/30/mais-de-100-especialistas-em-direito-internacional-condenam-ataque-dos-eua-contra-cuba.ghtml",
-      "source": "G1",
-      "publishedAt": "2026-12-30T12:09:13.000Z",
-      "summary": "Especialistas e parlamentares americanos cobram de Trump explicações sobre o ataque a Cuba Dez especialistas independentes das Nações Unidas condenaram nesta quarta-feira (30) os ataques dos Estados Unidos contra Cuba, classificando-os como",
-      "image": "https://s2-g1.glbimg.com/vOVrcwcGvmn4sZt2gTEZ2GYZiBQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/9/BPU7LsScm7oaqAjYEq9g/2026-12-28t155437z-2091283468-rc23hpap1qwu-rtrmadp-3-usa-trump.jpg",
-      "topics": [
-        "geopolitica",
-        "negocios"
-      ],
-      "score": 6.46,
-      "relevance": 6.8
-    },
-    {
-      "title": "Aumento no faturamento, perdão das dívidas e mais: veja tudo o que muda para o MEI em 2027",
-      "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/30/tudo-o-que-muda-para-o-mei-em-2027.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-30T06:00:00.000Z",
-      "summary": "O MEI deve fazer a declaração Anual do Simples Nacional (DASN-SIMEI) Divulgação/Sebrae O ano de 2027 trará mudanças para os microempreendedores individuais (MEIs). A partir de 1º de janeiro, entram em vigor novas regras que aumentam o limit",
-      "image": "https://s2-g1.glbimg.com/DIILVism1SSwTaUd3ZW9V52Hylw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/e/hiO7y9SXKi0oruhw3PBA/prazo-dasn-mei-2022-1170x780.jpg-p28303-cover-image-resized-1-.jpg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 6.45,
-      "relevance": 8.6
-    },
-    {
-      "title": "Kim Jong-un critica ataque dos EUA contra Cuba, mas diz ter 'bons sentimentos' em relação a Trump",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/30/kim-jong-un-critica-ataque-dos-eua-contra-cuba-mas-diz-ter-bons-sentimentos-em-relacao-a-trump.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-30T05:20:42.000Z",
-      "summary": "O presidente dos EUA, Donald Trump, se reuniu com o líder norte-coreano Kim Jong-un em 30 de junho de 2019 Kevin Lamarque/Reuters O líder norte-coreano Kim Jong-un disse que o ataque militar dos EUA a Cuba foi uma \"violação agressiva\", mas ",
-      "image": "https://s2-g1.glbimg.com/hMCHDgVxtSU09IJiXIeYdxoCGz4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/J/zLV9D2QsO9DsCXpg49AQ/fotos-g1-1920-x-1080-px-63-.png",
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 6.43,
-      "relevance": 8.8
-    },
-    {
-      "title": "Todos os filmes e séries que chegam à Netflix em janeiro de 2027",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdnZQUDd1TmdkNDU2M050bmppNGhMOFdtTWNBUHlnLVpLdEE3cFlPT0xiT2IwWUh1VHBQeFUtMnpVQjJPZlozemxkOC12VmNWdlpwR1lwV2M4dHhEbG1zaWtyTWdjc29rTUN6ZktTWUZuOG1XVVJaRWxrd0pfang4S3UtRG4tUEFsZ041RjNiQ1I4akU?oc=5",
-      "source": "Eurogamer.pt",
-      "publishedAt": "2026-12-30T11:10:10.000Z",
-      "summary": "Todos os filmes e séries que chegam à Netflix em janeiro de 2027 Eurogamer.pt",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 6.4,
-      "relevance": 7
-    },
-    {
-      "title": "Papa Leão XIV pede diálogo entre EUA e Cuba: 'É mais urgente do que nunca'",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/30/papa-leao-xiv-eua-cuba.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-30T10:24:53.000Z",
-      "summary": "Papa Leão XIV durante audiência geral semanal na Sala Paulo VI, no Vaticano, na quarta-feira, 30 de dezembro de 2026. Andrew Medichini / AP Photo/Andrew Medichini O papa Leão XIV pediu nesta quarta-feira (30) que os Estados Unidos e Cuba in",
-      "image": "https://s2-g1.glbimg.com/Dq4LhIWkNfo-tfJaQ5zz7ALEHlY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/q/BHt8QSTdiWQprK9BpFbw/ap26364351567245.jpg",
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 6.4,
-      "relevance": 7.2
-    },
-    {
-      "title": "'Loucos' e 'vacas': críticas de CEO a clientes da Gucci ampliam crise e pressionam ações do grupo",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/30/criticas-de-ceo-a-clientes-da-gucci-ampliam-crise-e-pressionam-acoes-do-grupo.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-30T11:04:06.000Z",
-      "summary": "Logotipo da grife Gucci na fachada de uma loja em Paris, França, em 23 de dezembro de 2026 REUTERS/Sarah Meyssonnier As ações do grupo francês de luxo Kering, dono da Gucci, caíam quase 4% nesta quarta-feira (30), em meio à repercussão de v",
-      "image": "https://s2-g1.glbimg.com/iVP4RfCtUTdCRUTZmpbYJLRellY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/4/9Ll12iQj2NvVBWZggovg/2026-12-30t091757z-1-lynxmpembt0g1-rtroptp-4-kering-gucci-ceo-1-.jpg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 6.38,
-      "relevance": 7
-    },
-    {
-      "title": "Por onde começar com inteligência artificial na empresa: a decisão vem antes",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMnZyaTB4YkFJQmV1NUlKOUJxVk1YeW1XSmhSbk1fNWhjcEFZSTV6S0NIdGN1QWFLVjBjLWtTTUlVYzA5Y1lvQm1qempRNmlmQ05YeHJWSHRhMXQ5blF3T2gwa1B3RW5RX0k0NGtFZjlYVVI0UVhxWHozMnJNcEJUeDhQVzh2YldaS0p2LWZmRmx3RWtucEs4MmNkd2QxOWhaZnFDa3NpMG5WMHZCR0tNS2laU3ZEUk1yaV91eVBiQ3RXMmlidFFhUUlrU2hsQWg3VVBSc1RTc9IB3AFBVV95cUxQSnRHUWZyd25VbTh3UXZGWXZ2SUZVT2NFTWZfamFhRzg5dVQ0NkQwdjhEb05MZTlRYW9LZDllY25qVVRLX0x0U2dwR3NuNjJodk8wN1RyWVd4MjFYSjFDSEFzYVFGel9UVmpJVnV0X2N3SEx0U2FrdkhadmVudXlfOUdFWHM0dDMyT25zakFlN1FCbmE2UlNjTGxXOEVxRjVpWEpwSzZ2OFFzalVEbS1lVlZyQU80clhfRnNyaDlKSVhYRnVBaVBscnBGOHJwN200N3BGLXgzdlBncllf?oc=5",
-      "source": "Estado de Minas",
-      "publishedAt": "2026-12-30T11:01:00.000Z",
-      "summary": "Por onde começar com inteligência artificial na empresa: a decisão vem antes Estado de Minas",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 6.36,
-      "relevance": 7
-    },
-    {
-      "title": "Como a inteligência artificial vai impactar os negócios em 2027? Veja 5 tendências",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYzhUWmoyUWJoWmlFQk5DbXVEUmlaMzFIa3k4SlVfTFlOeVBhdkxiS29aU0Y0Vm1JT0laZWx2ZGZJTWhBaDNXUWdMcFlldkl2RTF6RlhITEdUcS10MmZfRjNneUdQZlE1TUdVSy1PQ1ZCMUdEdDZDQ2FPVDRkQ1FKZWhDZmUxYU9qdHVUQlFuOHFpZ19PTmNkRWl1Zk1tcmZoaXZfS2tQNEtRQkk5NWlLWlFzZFZTcXBoQzRLZDllbjRVT0w3RUtTWERrU1RDWnhnVFhvWFRMRHRIOGph0gHrAUFVX3lxTFAwV1ZMQVpFRFlFR214bExhU0J1czB3WGJjLTZZbWRCaWlTWFdXUnFKMW9BZzZmcWRqTFA5aFdHRFA1ckFEMmg5dmg4OGZjaU1QZjEtNUNFb0tTMWFxUHZaQmpDZGxFOUVDTW53WktzVE1Qam9fdWFUUWxjQXVNdG9uNjhHOTBRamk3MnBwMjQxWVpsT0ZLcXNld2JCX0dDRlFHc0VUTlVnSjdhQmtDczdxNUtRdlFJYW5mQjB5T1NVeFdITGN4Tlg4LXRYSVltcHRyYXpBQUlBcDJaMFJsNUloUlB0dnNjZjJuYU0?oc=5",
-      "source": "Pequenas Empresas & Grandes Negócios",
-      "publishedAt": "2026-12-30T09:00:00.000Z",
-      "summary": "Como a inteligência artificial vai impactar os negócios em 2027? Veja 5 tendências Pequenas Empresas & Grandes Negócios",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 6.23,
-      "relevance": 7.4
-    },
-    {
-      "title": "Trump recebeu alerta de Israel sobre possível ataque de drones iranianos a Mar-a-Lago a partir de Cuba, diz agência",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/29/trump-recebeu-alerta-de-israel-sobre-possivel-ataque-de-drones-iranianos-a-mar-a-lago-a-partir-de-cuba-diz-agencia.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-29T22:01:33.000Z",
-      "summary": "Conselho de Segurança da ONU se reúne hoje para debater ataque dos EUA contra Cuba O presidente dos Estados Unidos, Donald Trump, foi alertado por Israel de que o Irã teria enviado drones a Cuba que poderiam ser usados em ataques contra o t",
-      "image": "https://s2-g1.glbimg.com/mno0YmtJL0b4wUnhmH1-D3hphq4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/d/A/BX1yySQUOnbBmS6QYaXg/2025-10-13t121503z-76277313-rc2zaha33jje-rtrmadp-3-israel-palestinians-trump.jpg",
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 6.06,
-      "relevance": 11
-    },
-    {
-      "title": "Bolsas e dólar devem pressionar mercado brasileiro de café",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMnNuUnYxemh6VDJSLVl5YndibUhOVVZsdnJqSjJ2bEdBRlUta1hfMHRUeERSQ05qT1FKSHhES0I1Z2hBbFVVUUlzdi1aT0Z6Um8wa3hKMlQ3SDl5LUp0ODFkVm05ZnZMYWxMcTVhQllsT2UtZnZUWjJuVDhlWXFiNFoyVHBWMnAz?oc=5",
-      "source": "SAFRAS & Mercado",
-      "publishedAt": "2026-12-30T13:04:41.000Z",
-      "summary": "Bolsas e dólar devem pressionar mercado brasileiro de café SAFRAS & Mercado",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.91,
-      "relevance": 6
-    },
-    {
-      "title": "Amaury Jr - Cinema em 2027: os filmes mais esperados do ano",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ1lzZThNZV9MaVNWWVJWOVk3UzRBR3RfaHItSlZGeUJMbUpWVkNRd3p3dVhfLV9iQl9UcnZ4UTFoWnBLYkRsZkVqdFNac055ejZwWDlwaTRMeGc1aDF5RGh4NElBU3FUT1Q5NGdmRVBiQnhrQTcxSVU0R1pIQWIwQWxZTS1CZEF3cnhZRENyR01jRzBKRmQwWkR5LUFVaU5NWGtoX1VFdnZvVFdyOEE?oc=5",
-      "source": "UOL",
-      "publishedAt": "2026-12-30T13:00:00.000Z",
-      "summary": "Amaury Jr - Cinema em 2027: os filmes mais esperados do ano UOL",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 5.89,
-      "relevance": 6
-    },
-    {
-      "title": "Dólar abre último pregão do ano em queda, com mercado à espera de ata do Fed",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNblA4dlZ6RExFSmRlbUp1QjViandvdkR6VG5UYzVqb3lKRXNWWUZQSzZYTEg0RG00Y3lCdU5wU2ZjNEZLYXF0di1CczVwQ2hkTFkxZjlYdG9wRGRZWG9ucEMyeDlraWdZZlFFMHFkUHgxZUplQ01tT01QdHQ0Y0oydjdYWXdUNmNHcTktWEFIQml5ZmE5RXRGSkVFZDV1QjF1eWE0V3ZnOWw2Y1JCV0tzc3NfVFo4M2YtRzVOTWg3U05oalJoZEE?oc=5",
-      "source": "Folha de S.Paulo",
-      "publishedAt": "2026-12-30T12:54:00.000Z",
-      "summary": "Dólar abre último pregão do ano em queda, com mercado à espera de ata do Fed Folha de S.Paulo",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.87,
-      "relevance": 6
-    },
-    {
-      "title": "\"A Odisseia\" lidera as indicações no North Texas Film Critics Awards 2026, e Renate Reinsve volta a ser indicada em Melhor Atriz por \"Fjord\"! - Cinema é Tudo Isso! - Blog - Termômetro Oscar 2022",
-      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNTkxqY19iV0R2RXB1LVIwRm5VcS1sbHpiZmdDY3V4cWkzMUZwSmtvM1ZXY3lyWUZ3OUhXTmhZQzUtbHVVZ0tfcHhvUHJTUWc4cFRYWnBlR2c2RE1WbzBjVloyamszaTkyY0doSklzZHJzWTRsSHdwak9LSUxfMFNlc0JLMGFqYk8wcllCQVVaU1VlYkRHMERwNk84dlZoY0Y1ejFBUjZocTllZFRwRS1OVm5rTzBoVmkwc1BsS1d4eWlCaFpGaUtsWXNDVjdjOUc1aDBsY29KTFd3ZVJIZnBIQUdVZUZGQlREUmhOOXgxOGtNYkN4THhDd0g3bGJJRV9GS0dXd2hRYWpZaHpBb1p5ZTk2aDZQeVlRYmJGXzZrYkNhVGtx?oc=5",
-      "source": "Candidatos, Indicados e Vencedores",
-      "publishedAt": "2026-12-30T12:32:46.000Z",
-      "summary": "\"A Odisseia\" lidera as indicações no North Texas Film Critics Awards 2026, e Renate Reinsve volta a ser indicada em Melhor Atriz por \"Fjord\"! Cinema é Tudo Isso! - Blog - Termômetro Oscar 2022 - Candidatos, Indicados e Vencedores",
-      "image": null,
-      "topics": [
-        "cinema",
-        "negocios"
-      ],
-      "score": 5.79,
-      "relevance": 6
-    },
-    {
-      "title": "Alzheimer, câncer, obesidade: 11 pesquisas que podem chacoalhar a medicina em 2027",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYjF5MkxZSlc1YzcxN0dpckxuLVJzVzFQeTdmbzZSYTU2b1ZpUjFwS2FQSUtMMDgwX3BpV2pxVXpKYkFFVlBMZTI0eXFkT3B1OUF2Q2tJTXpYMmh4WG9ZYmUxOVZ6azlScWdlaEM0dTJfcHdpM1lZZWRUVWZHUjVUeFEzQVZObFF1UGNrQWprcmFFa1FaQ2NKa3JsOWJyVVRmWndZUjVvZU9nd1V2TjRBcjRiYjZEZVBRemE1UGtYdnB0dWE2N1J3OFVNOVnSAdIBQVVfeXFMUFBMeHB6NzFBUmhWWm5ia21LUzJqWGNRMjVDckxhcEJsOHNGUGN1YkZOUjFudlBQbWNCVVRuYWhEc1VXM1R6b1h1aFV1dERuZHZrMWs1M1pMZVg3dnZmQ1U5dThsYnVxbjB3OGlTY21GYWpFTXljWlZ2ZGlIcjBwYmxuV0xYNTlJSlpQVEdXTHlKY1Y3VGJvR1BnemRXUngwZEZBdVZlZjgxX01yR3g4MEFxdG8yMlItcHBiWG1YMlpXU2hoVmFXemd5b1lwUy0zX0NR?oc=5",
-      "source": "Estadão",
-      "publishedAt": "2026-12-30T08:30:00.000Z",
-      "summary": "Alzheimer, câncer, obesidade: 11 pesquisas que podem chacoalhar a medicina em 2027 Estadão",
-      "image": null,
-      "topics": [
-        "medicina"
-      ],
-      "score": 5.78,
-      "relevance": 7
-    },
-    {
-      "title": "Dólar tem leve queda e fecha a R$ 5,67; Ibovespa sobe com emprego recorde e mudança no BB no radar",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/29/dolar-ibovespa.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "summary": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força ",
-      "image": "https://s2-g1.glbimg.com/5b3No2jzOqlFV_iL1WjQlBxTNwQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/f/D/MS4yEaTkqIFoMjdGfx3A/2025-12-31t181616z-716243511-rc2tria44ux8-rtrmadp-3-usa-moneymarket-liquidity.jpg",
-      "topics": [
-        "negocios",
-        "geopolitica"
-      ],
-      "score": 5.7,
-      "relevance": 15.2
-    },
-    {
-      "title": "Irã acusa Israel de assassinar cientista iraniano",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/30/ira-acusa-israel-de-assassinar-cientista-iraniano.ghtml",
-      "source": "G1",
-      "publishedAt": "2026-12-30T12:54:08.000Z",
-      "summary": "Um cientista iraniano que morreu na explosão de uma caminhonete em 20 de dezembro foi assassinado por Israel, afirmou nesta quarta-feira (30) a agência de notícias semioficial iraniana Tasnim. ✅ Siga o canal de notícias internacionais do g1",
-      "image": null,
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 5.67,
-      "relevance": 5.8
-    },
-    {
-      "title": "2026: o Banco Central fechou as portas. A pergunta agora é quem responde",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVUpOeWswbVB3bzc3dG1Ta2Y3TjEtQ0R4emVveXpNbFVDeldpNHcxejBsMTNBU3ZMc1N1VFFOQ1M0eC1FVllNVEJRY096Q3hwZkxCQ2ozVVpLbVZyR2ZaN1ZMRkl1TFJIRlRCZ0UwNFY2MjZsVkw1QzJScEttdmY0SGZwVXIxVF9OYUo1ek11MzYwa2xsdmo2RHNjX3FtOUpQZ2tyR3VR?oc=5",
-      "source": "NeoFeed",
-      "publishedAt": "2026-12-30T12:00:00.000Z",
-      "summary": "2026: o Banco Central fechou as portas. A pergunta agora é quem responde NeoFeed",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.67,
-      "relevance": 6
-    },
-    {
-      "title": "Cinemas terão novas regras para exibir filmes brasileiros em 2027; entenda",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNlF1WG8yWndnV3dOTVlBSkJ4dkJTalJXb1FIYkJjSWRObmRsNnVWTU5HV2tLSDRSTVhoWGdmWVB5ZmxJRm5nbkxPWFFPelJ3VzBSaWotbnR1LU5PQ20ycFNtQUllRkxwRjlpNjlUc0s3dmtaZHpRZ09vLWZteE84MFhNTTlRUi1POGloZ1g4cVRMUlVqaEJVUnpsVQ?oc=5",
-      "source": "Primeira Página",
-      "publishedAt": "2026-12-30T11:51:12.000Z",
-      "summary": "Cinemas terão novas regras para exibir filmes brasileiros em 2027; entenda Primeira Página",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 5.63,
-      "relevance": 6
-    },
-    {
-      "title": "Lei antidesmatamento da UE começa a valer nesta quarta; veja o que muda para o agro brasileiro",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/30/lei-antidesmatamento-da-ue-comeca-a-valer-nesta-quarta-veja-o-que-muda-para-o-agro-brasileiro.ghtml",
-      "source": "G1 Economia",
-      "publishedAt": "2026-12-30T03:00:01.000Z",
-      "summary": "Soja é um dos principais produtos de exportação do Brasil para a UE que será atingido pela nova legislaçã Divulgação Após dois anos de adiamento, a União Europeia começa a proibir, nesta quarta-feira (30), a importação de produtos vindos de",
-      "image": "https://s2-g1.glbimg.com/F3831qCZPYN5kd1ZtBM9tZCRNWM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/m/hjRqvUSDi3CSQ74AYbpg/canva-82-.png",
-      "topics": [
-        "negocios",
-        "geopolitica"
-      ],
-      "score": 5.61,
-      "relevance": 8.4
-    },
-    {
-      "title": "‘Somos uns retardados’: chefe da Meta AI diz que inteligência artificial substituirá humanos",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYUFMNU5LUk5PQnNuVzZuYnpCLXg4bTNXSk1XcFRiT0ZHdlBJelE0Z1lfU2FZamFpbFVObHpoMC1IZF9NbTRHazV3cEJxTnkwTGtoTkJ5T1lQcmVBTll6VU1Ld2RvdFpFcmVJbmxIYURHME9ScEJuZlJWcERoSFlObG81WHlVemxHNmJPOGFSWE4yZTBuc0lTUDFOLXV3VHRUdUhCeDRGcDF4a2NhRTA4azdMTkJXQ0twUWcwc3ZnZHpkRVJxN1d1OXBHTmNSVnE5aGfSAdcBQVVfeXFMT0ZXdUU4amlULXhnUzBMTzN0TGcxLW5UTkdaWldNaHdHaVEwbURjYjNvYTM5Smo5Q0RuSjNGcE1iV2FlSmJpVFFVMWw1QnlOSTBFVDVUbmFSNlFTRi1DcFBTcVJSeUppeWZZNGU4QW5JdktsbFlWM2lwbWxJdjBHTkl2V0JIZ1lpQmJhaWJFVWR4RmN0S2NrT0JBcnBEOEVQR2FVenR4X3lMZXZsYVMyUFZvYnJGVGJwck9LRWZadjlVbWI0Z1pmRVdJd1VyZ0pyWVl1RVpTTEk?oc=5",
-      "source": "Estadão",
-      "publishedAt": "2026-12-30T11:37:58.000Z",
-      "summary": "‘Somos uns retardados’: chefe da Meta AI diz que inteligência artificial substituirá humanos Estadão",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.59,
-      "relevance": 6
-    },
-    {
-      "title": "PIB do Paraná supera R$ 800 bilhões em 12 meses e cresce acima da média nacional no terceiro trimestre de 2026",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQb2lyNEV3TnFmY0I1aEJ4RjNoZTJUd1dEdHVMS1ZZQlYySWxtVWhkMUZ0cXlGTVVobHRfX09kSzlDZWtoc3F3QlB0TTUyVERBY2lQVEd5T25XU2F6NHJHWDVfOHRhcEdQUExVZHozdnBWaXVkMGJfdDFiMEVySWVfZzNSVm14WV9YeVZmQnVLQXcyUF92SUZwRTJkT3RQRjVZLV9jR0lDanZjUV91MFMwSy1MbnVOcWN4N0lwZ0VValcxTld1QW1yWnA4emx1V0E4T0FXZnJqZWREVnZHUVE5VXE0UFVVM2h2dkpMbGw2MzBCWVVZbm5CWkJmdWZJYUNHb2JV?oc=5",
-      "source": "Portal do Agronegócio",
-      "publishedAt": "2026-12-30T12:30:00.000Z",
-      "summary": "PIB do Paraná supera R$ 800 bilhões em 12 meses e cresce acima da média nacional no terceiro trimestre de 2026 Portal do Agronegócio",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.58,
-      "relevance": 5.8
-    },
-    {
-      "title": "Espelho chinês raro é encontrado em sítio arqueológico no Japão",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYXZvV3ZGR2huVzlkMFJtbW5XWGk5a243YXpuOG5Rb2lVdHFfcmV4enpsZ3J0MHNneWY1VmtoZ2hucC16Y1JEd043NUJ0NnRjZkJCN3d6NVdvT0lMbE5DWTZpRjRhNm41UnlWOEs0QVhpd1hieTNLbWNNV2d5QWdDWXdjbUJwaFQwVXltZnVCdjliZmlRTTZxRGtobXFZS01qVi15V2dCNVgzSnJLWTZlR1dxVy1JSi02cGY0RkNvVlhsUQ?oc=5",
-      "source": "Tribuna do Agreste",
-      "publishedAt": "2026-12-30T11:37:00.000Z",
-      "summary": "Espelho chinês raro é encontrado em sítio arqueológico no Japão Tribuna do Agreste",
-      "image": null,
-      "topics": [
-        "historia"
-      ],
-      "score": 5.58,
-      "relevance": 6
-    },
-    {
-      "title": "Bombardeio russo deixa mais de 220 mineiros presos na Ucrânia antes da trégua de Ano Novo",
-      "link": "https://g1.globo.com/mundo/ucrania-russia/noticia/2026/12/30/bombardeio-russo-220-mineiros-presos-ucrania-antes-da-tregua-de-ano-novo.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-30T09:33:56.000Z",
-      "summary": "Equipes de resgate vasculham escombros após ataque aéreo russo em Kiev, na Ucrânia, em 30 de dezembro de 2026. Serviço de emergência estatal de Kiev via Reuters Uma série de ataques russos com mísseis e drones em várias partes da Ucrânia de",
-      "image": "https://s2-g1.glbimg.com/QRxxlX_cD7hOYxuDRk3QeEjYFU0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/9/NyJvVaTTyANIvMNbfc8w/2026-12-30t074238z-1777446932-rc27ipa98n84-rtrmadp-3-ukraine-crisis-attack-kyiv.jpg",
-      "topics": [
-        "geopolitica",
-        "negocios"
-      ],
-      "score": 5.5,
-      "relevance": 6.4
-    },
-    {
-      "title": "Três maneiras pelas quais as criptomoedas podem estreitar seus laços com Wall Street em 2027",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jd1dJODMwcUtyUkdraTl4djBBdWk3R3BYbUNGeDlJY2ZhVXJqLU1fVjVmZHA3Y1ExYW9raUQzS3ZOelBjaW5LQVVhOTcxX3R1LWllQ0pkTkJYWlJHOVZGV3FfM2l0UkFpZlNUTExDTQ?oc=5",
-      "source": "TradingView",
-      "publishedAt": "2026-12-30T11:00:00.000Z",
-      "summary": "Três maneiras pelas quais as criptomoedas podem estreitar seus laços com Wall Street em 2027 TradingView",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.45,
-      "relevance": 6
-    },
-    {
-      "title": "7 filmes subestimados deste ano que você precisa ver no streaming",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeERJUHNTRzBkSDFVdFBGUlJxenk0RkZPR2FBdW1WYlc1Q3owWjE5b1pVc0FhS0lhVVpZakhpLXNxTXhmZmJlSHlUZGlsMUJDazZBNkVqcFphZHpORVBvazdRM3VtVTZ5NzNBZi1Vb2F4N0xUTDFRRm9WX0lkTk5Zc2JzM09zc0UyWk4xMUl2Z3VwaWQ3RW92Z2hlSktILUhFdWp1S1BlQURoR1c4MGc?oc=5",
-      "source": "UOL",
-      "publishedAt": "2026-12-30T11:00:00.000Z",
-      "summary": "7 filmes subestimados deste ano que você precisa ver no streaming UOL",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 5.45,
-      "relevance": 6
-    },
-    {
-      "title": "Mais de 60 contas recém-criadas em plataforma apostaram em ataque dos EUA a Cuba horas antes de ação militar, diz empresa",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/30/mais-de-60-contas-recem-criadas-em-plataforma-apostaram-em-ataque-dos-eua-a-cuba-horas-antes-de-acao-militar-diz-empresa.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2026-12-30T06:00:00.000Z",
-      "summary": "Cuba: imagens de satélite mostram danos causados após ataque dos EUA Um total de 61 contas recém-criadas na plataforma Polymarket fizeram apostas em um ataque dos EUA a Cuba poucas horas antes de Washington bombardear a região portuária de ",
-      "image": "https://s2-g1.glbimg.com/B0drgSL-lzu9dDHyc1m-_x7CY54=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/f/R5qNBlRHyJG0oJRzynhA/captura-de-tela-2026-12-28-210252.png",
-      "topics": [
-        "geopolitica",
-        "negocios"
-      ],
-      "score": 5.4,
-      "relevance": 7.2
-    },
-    {
-      "title": "O Ministério da Ciência e Tecnologia anuncia soluções financeiras para empresas de inovação tecnológica.",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaXZQUi0tVFdodGhZNTRmcnoxUTJsWUk0Z1RWSE9pODFlNEZiRkRBdkdpaExqcDR6eVBUemdSY3N2alVXaG9YVUJXdEppVTR0UnpQejF4alRiRWZsT0RnSGtUalVmLUF4UjNRMVgtbUtBMHBqdm81UWdoNVE4dVdUaWJqOVdZTGozVVcxU2dZWTl2djg1S1B1SGxaem83ZWJuLUlJQlBhVnR0Qi1MWS14Q3Q1dw?oc=5",
-      "source": "Vietnam.vn",
-      "publishedAt": "2026-12-30T10:20:04.000Z",
-      "summary": "O Ministério da Ciência e Tecnologia anuncia soluções financeiras para empresas de inovação tecnológica. Vietnam.vn",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.31,
-      "relevance": 6
-    },
-    {
-      "title": "Dia 31 de dezembro é feriado? Entenda o que diz a lei",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/30/dia-31-de-dezembro-e-feriado-entenda-o-que-diz-a-lei.ghtml",
-      "source": "G1",
-      "publishedAt": "2026-12-30T12:03:26.000Z",
-      "summary": "Por que algumas pessoas trabalham e outras folgam no dia 31 de dezembro Já está em clima de virada? Atenção: dia 31 de dezembro não é um feriado. A data, no entanto, é considerada ponto facultativo a partir das 14h. O ponto facultativo ocor",
-      "image": "https://s2-g1.glbimg.com/k7BUnRpuh6-wkDqDDrob9jVjxzs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/I/K/LI6cOiQjKR4AoB8nAAAA/brinde-ano-novo.jpg",
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.3,
-      "relevance": 5.6
     }
   ],
   "byTopic": {
     "historia": [
+      {
+        "title": "'É impressionante a capacidade de inventar história que os Estados Unidos têm', diz Lula",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRWtfUHQ3cTNxbl9mWGtJV21PLWhRU0JlOFA1Ynl6R1hHUUd0THRpWWtVTjZQOHUtaDhlTmtDeml0RVZKMTNONDVQX1RFdk4ycXJzZmZsSkk4SFNVeEQydnNWWlVPSVBCV0ZuZXNuZDZrMkxwM0NmNV9NZXJTemNsRmNVUkJsNEZVUXZVYVF3Nmh4TTVjNW1SazBXcGMzbnNMRVF1NGphYTBxTzZYeDJYNUVZbEl0TTJGaUZ6MkpkT3V6UlJ4M09lc1pYSXBFd211eERuQmtXQdIB5gFBVV95cUxNY1VmQ1VHbmFMYUZuOXpxckJ0aDNOSS1JTmNJdnlXdWtHTUVweC0xTFNZemZ1d2pnQzBtZG9xc3g5bTBRUTNRakNKSmR6Qmc1d2Z2N3lHMWh4VE9FNnBZLVFmQzRCMTk4eHB0QVNxNUVxN1BmTlBjRFdnM2k4U0drS0dhdjZkWlVFRUVJY2x4UDdfUDFfdzlCVlVhX2hCQjNSZ0QzUVF1RjR1MHBSY0VYWmtma0F1dS1UaE5EUHhSVVVqcHBDVFBsOGNBUGJfMlZ2SDktd0V5T3NrZE5uMEpRVmxvQkg5dw?oc=5",
+        "source": "G1",
+        "publishedAt": "2026-12-30T22:24:24.000Z",
+        "summary": "'É impressionante a capacidade de inventar história que os Estados Unidos têm', diz Lula G1",
+        "image": "https://s2-g1.glbimg.com/Pvi8uYld2FDKo61-lvWI83S9roo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/b/diyRwHRaGDp9OzXleeRQ/2026-12-15t235519z-216226588-rc2n8payb77l-rtrmadp-3-g20-summit.jpg",
+        "topics": [
+          "historia",
+          "geopolitica"
+        ],
+        "score": 3.89,
+        "relevance": 4
+      },
       {
         "title": "Espelho chinês raro é encontrado em sítio arqueológico no Japão",
         "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYXZvV3ZGR2huVzlkMFJtbW5XWGk5a243YXpuOG5Rb2lVdHFfcmV4enpsZ3J0MHNneWY1VmtoZ2hucC16Y1JEd043NUJ0NnRjZkJCN3d6NVdvT0lMbE5DWTZpRjRhNm41UnlWOEs0QVhpd1hieTNLbWNNV2d5QWdDWXdjbUJwaFQwVXltZnVCdjliZmlRTTZxRGtobXFZS01qVi15V2dCNVgzSnJLWTZlR1dxVy1JSi02cGY0RkNvVlhsUQ?oc=5",
@@ -682,76 +689,102 @@
         "topics": [
           "historia"
         ],
-        "score": 5.58,
+        "score": 3.85,
         "relevance": 6
       },
       {
-        "title": "Prefeitura de Cuiabá destina R$ 84 mil a projetos de preservação do patrimônio histórico",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY0dsRFo1dHRZblRPOFJWczBtX3ptZ0NIWFFmYm9fYTk4WF9PWm5wZ29yR2d6aWZSQTNiMkMwX2Z6ZjUwVmFweDFTY21YNU1pWUwwdTdGeFNnbEV1TDAzMG43STZlcUJBVlcySmh3WTBmUFhfTl9wX0ZxYmloQTFPSUIzUjZURW5oTG5DY3lzZGpEazBKWnpEeW9kZDBHLWJhRkR2ZmpPV0pSMGZ3NVl6clNJZw?oc=5",
-        "source": "rdmonline.com.br",
-        "publishedAt": "2026-12-30T12:04:53.000Z",
-        "summary": "Prefeitura de Cuiabá destina R$ 84 mil a projetos de preservação do patrimônio histórico rdmonline.com.br",
+        "title": "Mulher tatua Pippo's no braço e eterniza história de amor em Natal",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTG5Fb2ZzYW1nTXFDdWx4cmMzdGZYSTRMWGNGVjJuV3BLTDJjSWNkbmhlWkZRU0wxcGI4RWhrVXExbE9MaFdMU3hnSWdxeWF5NUpjdVVCWkxoNmE3bTl6SHd3OWhuM3ozdWh3YmVxWThVaDZ5bVg0c3d5ZUEtcTNUX3g2dm9HVlFqdEl0WGd6Y1VjWE1Ta01CcjFMcFhKVjNRa1AyVg?oc=5",
+        "source": "Tribuna do Norte",
+        "publishedAt": "2026-12-30T22:06:56.000Z",
+        "summary": "Mulher tatua Pippo's no braço e eterniza história de amor em Natal Tribuna do Norte",
         "image": null,
         "topics": [
           "historia"
         ],
-        "score": 4.74,
-        "relevance": 5
-      },
-      {
-        "title": "Presidente do Santos lamenta morte de Diógenes: 'História nunca será esquecida'",
-        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSnNXSHRkSTVOaFdMSUJCX0YzN1hTdzI4SXBJbFMxTldZME5wXzc3bmp0UmVXSzVQS0lIMDJOb194VkZ1Q1lfUzF4Mno2XzYxZUFGNlRJQzlDMGlBTmxncG01MjRnQmE1SE5Wb1J1QmdXQlhKd2FvN3lEMThGZEdjaW5DNnFfODlDRS1ZZTNwWldnQ1U0Vm1sNVpXajBfWU5Eek5pVjJkX1l0VldvcXg3V1YwTGt3MGdRRi1tLUlWUjRDSU5TYWFBN1ZwWXdoQzJYMEpiY05YZkZCT2owLXk3WG9wY3I2WEZjMGxEU0VXa1NyMjVwaWc?oc=5",
-        "source": "Rádio Itatiaia",
-        "publishedAt": "2026-12-30T13:19:33.000Z",
-        "summary": "Presidente do Santos lamenta morte de Diógenes: 'História nunca será esquecida' Rádio Itatiaia",
-        "image": null,
-        "topics": [
-          "historia"
-        ],
-        "score": 3.97,
+        "score": 3.84,
         "relevance": 4
       },
       {
-        "title": "Casarão da Nossa História promove sarau gratuito sobre a paz mundial em Guarulhos",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUEVoVHhxaDN6YUg5ODdDVkx3c29VaVRDYTVhQlo1aV9Nd3pZSXFfVEw4M3VhcGFNZ19QRUthVHFxdUZEazNNRFA4ZXMyQUs4clU3VTI1S2tudGVGaHZEY3VwMC1aMG5tSXJWSTltRkxJQnNXTmlfSE5Wa1BoME00MVd1QTNPM3NJbE5wNkZ3UC1yWXBNaGhndU55eXNPTnRkdkRHZWpISl9GUEgwcURXUGRn?oc=5",
-        "source": "Rede Cidade Live",
-        "publishedAt": "2026-12-30T13:16:52.000Z",
-        "summary": "Casarão da Nossa História promove sarau gratuito sobre a paz mundial em Guarulhos Rede Cidade Live",
+        "title": "T-Cross passa de 100 mil emplacamentos em um ano, faz história e fica muito perto do tetra",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQU1g2NklfQWZsR3NDYVpYRy1mcmRzTFNHOEF5MG82UllHbUFtRXhfRUhfSFVVZDFHNE5IcFFCQ3ZJQWpCcWE2VFdjdU16RTdoMjNzblcyaDY0RmFOeW4wM01EemtJUkhwdThVcnY3RWlhck9PSHl1bVZtcjJGem1kWA?oc=5",
+        "source": "Webmotors",
+        "publishedAt": "2026-12-30T22:06:11.000Z",
+        "summary": "T-Cross passa de 100 mil emplacamentos em um ano, faz história e fica muito perto do tetra Webmotors",
         "image": null,
         "topics": [
           "historia"
         ],
-        "score": 3.97,
+        "score": 3.84,
         "relevance": 4
       },
       {
-        "title": "Mogi Basquete estabelece recorde de pontuação sem prorrogação na história do NBB CAIXA",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNU5DR0Jyd2dwcWxWYThDeDRSX1dSTFd4WnNORDJCd0ZRQ2JZQlYxcmpiYWJMMTUtUmxsYkxvX2N3SWJvZ1U1Qi1ZWHRabS1SMDk4aFU3dUVacmlRR1B1MlB2a1ZnMHNjaGgtTHlMQ3kzbWpRZVBVY2NvR1BSM0hDdUlqdk13RXN2OGgtQUthTmhwZDBkRlE4LVI4SE9oQjRxVU44VHU1Mlp0MGVJeGI2RW1TbkdDUQ?oc=5",
-        "source": "Liga Nacional de Basquete",
-        "publishedAt": "2026-12-30T13:16:00.000Z",
-        "summary": "Mogi Basquete estabelece recorde de pontuação sem prorrogação na história do NBB CAIXA Liga Nacional de Basquete",
+        "title": "Série sobre os 200 anos de Limeira contou a história de 15 personalidades; saiba como assistir",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVTJvZ05EU05QNy1wN1Q5VEw2WWw1V2pvZXlHeDJVV0ZiQzhBN2JRWjZnbUFKU3g2c2VQbXJpTmlEMjl5S1FYekFpRklFVGFiSEJIU05qakdiQzRqTjI2V2JoczBFWEZweEZwNlM2T0RLZ0EtYlI2Uy14OHJWTHFpSWdMSGlsVWxCclNqMmRITEQzZ3VIV05SN1k2NXpXMmdpeFozNlhSaktJOXBTNWltYzgtS0djQmJBeWE5LWpFbFZaUkhIZk1qRVMwRUhrRjJISjYw?oc=5",
+        "source": "Notícia de Limeira",
+        "publishedAt": "2026-12-30T22:02:41.000Z",
+        "summary": "Série sobre os 200 anos de Limeira contou a história de 15 personalidades; saiba como assistir Notícia de Limeira",
         "image": null,
         "topics": [
           "historia"
         ],
-        "score": 3.97,
+        "score": 3.83,
         "relevance": 4
       },
       {
-        "title": "OPINIÃO: Lucas Moura foi exemplo de dignidade na volta ao São Paulo, renovar contrato é outra história",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOR05XVkkzb0lvQl9rX0cyQjl3TUNoUTBwUVhic1BqeXJWenVEMGN5dWJneWgxdVJJSlBYNFRnaVByU3NGMURfUTlFeDRfakNPNVo2aFB2VDdNX1V0aVdneHhrdENJRGVYbHpWMGtmMFJxTzlaekpyUnNwQWxvQ284aDNCdEdQX1FpNVhGUnhDNjdqT2hKR3lDVnNYT29pc1ZoYjh4T1lTSjVxcE5COURWYXZXeFVoeDRNQ1FFb3NmMkNnSFdocHBrQVQ5S2xDa3R2cWJpeTE0ZUhvN1FJaS01SFp3?oc=5",
-        "source": "ESPN Brasil",
-        "publishedAt": "2026-12-30T12:43:25.000Z",
-        "summary": "OPINIÃO: Lucas Moura foi exemplo de dignidade na volta ao São Paulo, renovar contrato é outra história ESPN Brasil",
+        "title": "Roteiro Paraty: cinco dias entre praias, história, cachoeiras e boa gastronomia",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWE1IYmQ1NFNjUUN5dS1fWTdMV0l6akFTQ1ZkNk9UZnJsNkFWbFBRSy14dXpURzJIanFpcGh4a3d2NnVTUFc2Rkx4NGdSMmlVQk1FeUZzRXBmdnk3b0hKOTlLcTdaSFFueWl6U1RCNUcwSzZENE5QWHNCRGRHQml5aVByZlIxaFJqVk5nNGFJNkM3MFpNTlNONkhzNEVIVmktRWdubl9VeTB2S0lnVjROQ1JuRTFWaktsdUpjQ240dnJlNmtUNHUxX19UclhacS1ndW4yVGhZSXJPeEZ0RTZ4Vw?oc=5",
+        "source": "R7 Entretenimento",
+        "publishedAt": "2026-12-30T21:32:38.000Z",
+        "summary": "Roteiro Paraty: cinco dias entre praias, história, cachoeiras e boa gastronomia R7 Entretenimento",
         "image": null,
         "topics": [
           "historia"
         ],
-        "score": 3.88,
+        "score": 3.76,
         "relevance": 4
       }
     ],
     "geopolitica": [
+      {
+        "title": "Kim Jong-un admite que posicionou mísseis balísticos intercontinentais com alcance para atingir os EUA",
+        "link": "https://g1.globo.com/mundo/noticia/2026/12/30/kim-jong-un-admite-posicionou-misseis-balisticos-intercontinentais.ghtml",
+        "source": "G1 Mundo",
+        "publishedAt": "2026-12-30T16:58:40.000Z",
+        "summary": "O líder norte-coreano Kim Jong-un e sua filha, Kim Ju-ae, participam da cerimônia de inauguração do \"Museu da Revolução da Defesa Nacional\", na Coreia do Norte, em 11 de outubro de 2026. KCNA via Reuters O presidente da Coreia do Norte, Kim",
+        "image": "https://s2-g1.glbimg.com/SRokg9yElXlWuO7kL5C93cSfdS4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/l/AVUymHTnA9kXSx7HQoEA/2026-10-12t230804z-1512920560-rc2x1oa6l3ub-rtrmadp-3-northkorea-military.jpg",
+        "topics": [
+          "geopolitica"
+        ],
+        "score": 7.88,
+        "relevance": 10
+      },
+      {
+        "title": "Como Marco Rubio, filho de imigrantes cubanos, influi na dura política de Trump na América Latina",
+        "link": "https://g1.globo.com/mundo/noticia/2026/12/30/como-marco-rubio-filho-de-imigrantes-cubanos-influi-na-dura-politica-de-trump-na-america-latina.ghtml",
+        "source": "G1 Mundo",
+        "publishedAt": "2026-12-30T18:32:36.000Z",
+        "summary": "Marco Rubio é o rosto da política externa de Trump como seu secretário de Estado. Reuters Marco Rubio já foi um crítico ferrenho de Donald Trump. Durante a campanha das primárias republicanas de 2016, que ele perdeu, Rubio constantemente ch",
+        "image": "https://s2-g1.glbimg.com/qgi2GfCebZAqIzwnW6IqvPJNMtg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/2/KWAR9kTbmbAnTbfI0hZQ/imagem-cortada-89-.jpg",
+        "topics": [
+          "geopolitica"
+        ],
+        "score": 7.54,
+        "relevance": 9
+      },
+      {
+        "title": "Guterres agradece colegas em 'último dia de trabalho' como secretário-geral da ONU e deseja sucesso a Catherine Pollard",
+        "link": "https://g1.globo.com/mundo/noticia/2026/12/30/guterres-agradece-colegas-em-ultimo-dia-de-trabalho-como-secretario-geral-da-onu-e-deseja-sucesso-a-catherine-pollard.ghtml",
+        "source": "G1",
+        "publishedAt": "2026-12-30T21:22:22.000Z",
+        "summary": "António Guterres deixa comando da ONU após uma década Em um breve discurso no saguão do quartel-general das Nações Unidas em Nova York, o secretário-geral António Guterres, agradeceu seus colegas em seu \"último dia de trabalho\", nesta quart",
+        "image": "https://s2-g1.glbimg.com/ySRrAQmYBX8oAMuQHUpiT6dpd2I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/q/Tt5egBTXu6CnKTxuyxLA/2026-12-16t175438z-1820028267-rc259papwba6-rtrmadp-3-un-secretarygeneral.jpg",
+        "topics": [
+          "geopolitica"
+        ],
+        "score": 6.35,
+        "relevance": 6.8
+      },
       {
         "title": "EUA violaram direito internacional ao atacar Cuba? E quais podem ser as consequências para Trump",
         "link": "https://g1.globo.com/mundo/noticia/2026/12/30/eua-violaram-direito-internacional-ao-atacar-cuba-e-quais-podem-ser-as-consequencias-para-trump.ghtml",
@@ -763,105 +796,65 @@
           "geopolitica",
           "negocios"
         ],
-        "score": 9.07,
+        "score": 6.25,
         "relevance": 11.2
       },
       {
-        "title": "Cubanos relatam ansiedade e medo sobre futuro da ilha após ataque dos EUA",
-        "link": "https://g1.globo.com/mundo/noticia/2026/12/30/cubanos-relatam-ansiedade-e-medo-sobre-futuro-da-ilha-apos-ataque-dos-eua.ghtml",
+        "title": "Inteligência dos EUA avalia que regime cubano segue firme e sem risco de colapsar, diz TV",
+        "link": "https://g1.globo.com/mundo/noticia/2026/12/30/inteligencia-dos-eua-avalia-que-regime-cubano-segue-fortalecido-apesar-de-um-ano-de-pressao-de-trump-diz-tv.ghtml",
         "source": "G1 Mundo",
-        "publishedAt": "2026-12-30T10:01:58.000Z",
-        "summary": "BBC conversou com cubanos após ataque do EUA; alguns — como os que participaram de manifestação em praça de Havana contra ação militar de Washington na segunda-feira (foto) — continuam apoiando o governo; outros, torcem por fim do regime. A",
-        "image": "https://s2-g1.glbimg.com/glHwrvuKeqWpuMeUElxmmWakbJ8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/G/c9tLKITpS27rbu6RqAQg/design-sem-nome-2026-12-30t061917.547.jpg",
+        "publishedAt": "2026-12-30T18:24:15.000Z",
+        "summary": "O presidente de Cuba, Miguel Díaz-Canel (ao centro), agita uma bandeira cubana durante uma manifestação na Praça Anti-Imperialista, em frente à Embaixada dos Estados Unidos, em Havana, em 28 de dezembro de 2026, após um ataque militar ameri",
+        "image": "https://s2-g1.glbimg.com/cmlBYsIXAWabH24W6_bPAL3BUtY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/L/YtMMzFRRaFxzqgPEGxvg/afp-20261228-e3jy767-v1-midres-cubausconflictattackprotest.jpg",
         "topics": [
           "geopolitica"
         ],
-        "score": 7.35,
-        "relevance": 8.4
+        "score": 6,
+        "relevance": 7.2
       },
       {
-        "title": "Ao lado de Bukele e Milei, Trump promete 'Cuba livre' e 'eliminar o comunismo' do Hemisfério Ocidental",
-        "link": "https://g1.globo.com/mundo/noticia/2026/12/30/ao-lado-de-bukele-e-milei-trump-promete-cuba-livre-eliminar-comunismo-hemisferio-ocidental.ghtml",
+        "title": "TV estatal de Cuba mostra danos causados por ataque dos EUA; VÍDEO",
+        "link": "https://g1.globo.com/mundo/noticia/2026/12/30/video-tv-estatal-cuba-mostra-danos-ataque-eua.ghtml",
         "source": "G1 Mundo",
-        "publishedAt": "2026-12-30T10:13:42.000Z",
-        "summary": "Trump defende ataque a Cuba em discurso para aliados no Escudo das Américas O presidente dos Estados Unidos, Donald Trump, prometeu \"libertar\" Cuba e \"eliminar o comunismo\" do Hemisfério Ocidental a aliados latino-americanos do Escudo das A",
-        "image": "https://s2-g1.glbimg.com/pc_vvnb_iz3bKurb85lkUCCzdcg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/d/b5J1XuQCCPjeaIZxIgbg/2026-12-30t084812z-1-lynxmpembt0f2-rtroptp-4-cuba-crisis-trump-security.jpg",
+        "publishedAt": "2026-12-30T16:56:37.000Z",
+        "summary": "TV estatal de Cuba mostra extensão dos danos de ataque dos EUA A televisão estatal de Cuba exibiu imagens dos danos causados ao complexo industrial-militar Granma, no porto de Havana, após o ataque aéreo dos Estados Unidos realizado na madr",
+        "image": "https://s2-g1.glbimg.com/Pq9QYgp0lI3o8HEjgIZfDcmQruw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/Q/9VkETLQGaODrBockbm7g/afp-20261228-e3hv29e-v1-highres-cubauspoliticsattack-1-.jpg",
         "topics": [
           "geopolitica"
         ],
-        "score": 6.53,
-        "relevance": 7.4
-      },
-      {
-        "title": "Peritos da ONU e mais de 100 especialistas rejeitam argumento de Trump para atacar Cuba: 'Sem fundamento'",
-        "link": "https://g1.globo.com/mundo/noticia/2026/12/30/mais-de-100-especialistas-em-direito-internacional-condenam-ataque-dos-eua-contra-cuba.ghtml",
-        "source": "G1",
-        "publishedAt": "2026-12-30T12:09:13.000Z",
-        "summary": "Especialistas e parlamentares americanos cobram de Trump explicações sobre o ataque a Cuba Dez especialistas independentes das Nações Unidas condenaram nesta quarta-feira (30) os ataques dos Estados Unidos contra Cuba, classificando-os como",
-        "image": "https://s2-g1.glbimg.com/vOVrcwcGvmn4sZt2gTEZ2GYZiBQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/9/BPU7LsScm7oaqAjYEq9g/2026-12-28t155437z-2091283468-rc23hpap1qwu-rtrmadp-3-usa-trump.jpg",
-        "topics": [
-          "geopolitica",
-          "negocios"
-        ],
-        "score": 6.46,
-        "relevance": 6.8
-      },
-      {
-        "title": "Kim Jong-un critica ataque dos EUA contra Cuba, mas diz ter 'bons sentimentos' em relação a Trump",
-        "link": "https://g1.globo.com/mundo/noticia/2026/12/30/kim-jong-un-critica-ataque-dos-eua-contra-cuba-mas-diz-ter-bons-sentimentos-em-relacao-a-trump.ghtml",
-        "source": "G1 Mundo",
-        "publishedAt": "2026-12-30T05:20:42.000Z",
-        "summary": "O presidente dos EUA, Donald Trump, se reuniu com o líder norte-coreano Kim Jong-un em 30 de junho de 2019 Kevin Lamarque/Reuters O líder norte-coreano Kim Jong-un disse que o ataque militar dos EUA a Cuba foi uma \"violação agressiva\", mas ",
-        "image": "https://s2-g1.glbimg.com/hMCHDgVxtSU09IJiXIeYdxoCGz4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/J/zLV9D2QsO9DsCXpg49AQ/fotos-g1-1920-x-1080-px-63-.png",
-        "topics": [
-          "geopolitica"
-        ],
-        "score": 6.43,
-        "relevance": 8.8
-      },
-      {
-        "title": "Papa Leão XIV pede diálogo entre EUA e Cuba: 'É mais urgente do que nunca'",
-        "link": "https://g1.globo.com/mundo/noticia/2026/12/30/papa-leao-xiv-eua-cuba.ghtml",
-        "source": "G1 Mundo",
-        "publishedAt": "2026-12-30T10:24:53.000Z",
-        "summary": "Papa Leão XIV durante audiência geral semanal na Sala Paulo VI, no Vaticano, na quarta-feira, 30 de dezembro de 2026. Andrew Medichini / AP Photo/Andrew Medichini O papa Leão XIV pediu nesta quarta-feira (30) que os Estados Unidos e Cuba in",
-        "image": "https://s2-g1.glbimg.com/Dq4LhIWkNfo-tfJaQ5zz7ALEHlY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/q/BHt8QSTdiWQprK9BpFbw/ap26364351567245.jpg",
-        "topics": [
-          "geopolitica"
-        ],
-        "score": 6.4,
+        "score": 5.67,
         "relevance": 7.2
       }
     ],
     "negocios": [
       {
-        "title": "Dólar abre em alta de olho em ata do Fed e tensões entre EUA e Cuba",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tMDVzc3JDdkdtdDV4dXN4bTljTUFTMWhoNHBkRFBEYTFwM0hxNXVYTDBSdGNJdk1VblpndVhHTmNPTG5LOXMyR2hndFlNcEpiMlhSRXVLN20xVFNKOTBja25NLWVualJjX0prQml6a2Z2RE10akJ5UdIBhwFBVV95cUxQTlZmT1hYZUpWS2JZbXRsaEs5QjRBUzJCVV9RTWIyaU1ZbXlOcTRTSGhlaWV2MG44NG9YdUpWRXNFV2pfTHBadzRjWDE0MnRtOGQ4Q296NlNMSXNHeUVoY2FodE9QamU0X2NZbmVPbmxyUlZLb05LQmI1UndZOVBnTnNVck1rTVk?oc=5",
-        "source": "G1",
-        "publishedAt": "2026-12-30T12:00:11.000Z",
-        "summary": "Dólar abre em alta de olho em ata do Fed e tensões entre EUA e Cuba G1",
-        "image": "https://s2-g1.glbimg.com/5b3No2jzOqlFV_iL1WjQlBxTNwQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/f/D/MS4yEaTkqIFoMjdGfx3A/2025-12-31t181616z-716243511-rc2tria44ux8-rtrmadp-3-usa-moneymarket-liquidity.jpg",
-        "topics": [
-          "negocios",
-          "geopolitica"
-        ],
-        "score": 13.98,
-        "relevance": 14.8
-      },
-      {
         "title": "O conglomerado secreto que domina a economia de Cuba",
-        "link": "https://www.bbc.com/portuguese/articles/cmn889x61ldqo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Brasil",
-        "publishedAt": "2026-12-30T10:51:29.000Z",
-        "summary": "Integrada às Forças Armadas, holding Gaesa gerencia cerca de 40% do PIB e constrói luxuosos hotéis, em contraste com extrema escassez e apagões. Mas para onde vão os lucros da empresa?",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Yek5vNE5DdkRuamxFVnFwWjFvaThPVkZGZkstZ0lLaFdZbHgzRHhlZWJELVBrTVJHakNpTy05RTlxbDNndzhZNW9uNTdNNHp0c2F3aTVlUmE4d21tVHNORC1zONIBaEFVX3lxTFBwX1lnWWJpSmtlVG54NmxvcmNEcVh5YXVEcjlrMTJUUE5KdTZUT25jX3pHb0pfZmN2UWNHVjI2c1Z3M3VPM2tTYUdvXzhKUENnMWZsT3dnR1ZtOV8tQ1JJWDMwREtPdUlU?oc=5",
+        "source": "BBC",
+        "publishedAt": "2026-12-30T10:56:10.000Z",
+        "summary": "O conglomerado secreto que domina a economia de Cuba BBC",
         "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cad1/live/3d7b88e0-03a5-11f2-9391-51c9875fea60.jpg",
         "topics": [
           "negocios",
           "geopolitica",
           "medicina"
         ],
-        "score": 12.11,
+        "score": 8.37,
         "relevance": 13.4
+      },
+      {
+        "title": "Dólar sobe mais de 4% em 2026 e fecha a R$ 5,72; Ibovespa também avança acima de 4% no ano",
+        "link": "https://g1.globo.com/economia/noticia/2026/12/30/dolar-ibovespa.ghtml",
+        "source": "G1 Economia",
+        "publishedAt": "2026-12-30T12:00:11.000Z",
+        "summary": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força ",
+        "image": "https://s2-g1.glbimg.com/5b3No2jzOqlFV_iL1WjQlBxTNwQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/f/D/MS4yEaTkqIFoMjdGfx3A/2025-12-31t181616z-716243511-rc2tria44ux8-rtrmadp-3-usa-moneymarket-liquidity.jpg",
+        "topics": [
+          "negocios",
+          "geopolitica"
+        ],
+        "score": 8.2,
+        "relevance": 12.6
       },
       {
         "title": "Contas públicas têm déficit de R$ 12,4 bilhões em novembro; dívida sobe para 83,6% do PIB, maior nível em quase seis anos",
@@ -873,50 +866,89 @@
         "topics": [
           "negocios"
         ],
-        "score": 10.05,
+        "score": 6.93,
         "relevance": 10.8
       },
       {
-        "title": "Estatais federais acumulam déficit recorde de R$ 11,8 bilhões até novembro, mais que o dobro de todo ano passado",
-        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORDNtNkVYNjZsc1VsUXBRX3pMVFpBbjRzV29YYWw5Vzg1SHZqaE1PM0xvM0dvZ19sQ3RvMGNaeXkzYWJERGR4SlZUd082OUVOM0tVQ01VLVo3Unk5Vm14SGFjTkVxTDlJY0pOcGNSZFFmYUt1LWNRRlBPbVI2VTJOM1hDdDMzdTZPR2g5N1RvajE5eXFfRGVGUDJVLV9oNzNQaVRjSGNUb19PS1A1VGUyZW9jSDF5eE1xMnlHeFN3b0J2bWRIUHFrR0k3NS1MMkVmVUZYWkF1bHhvVy1CYzFjOFVSUVMtVmpScHhLWTVuVllnN3lOWmZR0gGGAkFVX3lxTE1adzFoeUFQNFVUdFRfTlhNZEZtdEI2OFVFcjJkbXhJWEN1MGVoZWFoUm1PU0M5MHVYdXdEblJTU1BCbVRtTVhfVEMtbXh3OEdubEdWWmtKRGd3ME8tcW1sOGNBVHd3elNqeGZzRldjSFFOVnppZXF6VE8teDdac3RIdzNEX2YyRVZHVTJwdXU5NGxnWGVLZ3pCdm9ZSEJzWlJEYTI4SU5wQjZneVRiM0NjRXpkcmc1dDE5NWsxaTVIY1Z2UVczd01BNnlFQVMyamtQOGRsaFBhTjduOEZyYzd2QUhGZDJsREFKRVp4dkxHWTkyR181cjJOWk5xUzN6YlNzOVdzYkE?oc=5",
+        "title": "Anunciado para compor Fazenda, Bráulio Borges desiste de cargo; e futuro secretário assina artigo com crítica à gestão Dilma",
+        "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOUGFhT3NPNHFPdUh2V1NlendzdFdVNlItSVB3dmR3cTBEZExmOGFRX0xHX3lRbTEwWnlRWllYeTlxRWZGRDF3UHphVkw1dW8wbnluRlFiNHhJM3hHMTRnOTgxRDBJV1NvUE9EMGkwZUVHMU1xQ0N2RUQ3TUZLMjNpay1QVHBrbFhWRXU2UnZDVDBRTVdicU50a0FOZk9rZERkbVhvdkdxS0w2NTJOTkd3YUxKTXBNRFNDcjRnYm9FQUpPd3Eyclc5djFkSVZ1Wjk5UWFmazl5bTljOGtCeDVRaE9IZmRmQklvZzhxYnVyNEdpM1Z1bFE3ZWdDd255aGdVOV9iUmlENUwwMjFPUnfSAZwCQVVfeXFMTXpzbW9rTGhQcEVoNkJGbVZQZmh5ZlR6a2NIV18wYXc3WXlEeUNnQVJsa1JGWjRpOFJBcTBYZmlwQjZYczh4aG9aUnJPZU5yTDBnWUZULW8weFBYak1BdU5oaDBhbUJodGhQdGFERHFRR0Z1R056cXJMR3FjMEl4WXoyWWVKS3lfMTlKa2ZWajJvcFAxOGVvd19HNGRnelM4NVdWa1FMckVjRGp0b0RnYnJkVENjbWJNckdzcXJ5OFRMemxXV1ZEaEdTY19reENnNmUzaG1wc0M4bzkzZHlVZGUyMlFTbnJrRTJVOVlCQUV1blZ4Q2xKQjFlQkxkdnl6bEVBNlZPb1RpX0tVR2RlejVzd19OSmN3Q3U4LXA?oc=5",
         "source": "G1",
-        "publishedAt": "2026-12-30T12:11:14.000Z",
-        "summary": "Estatais federais acumulam déficit recorde de R$ 11,8 bilhões até novembro, mais que o dobro de todo ano passado G1",
-        "image": "https://s2-g1.glbimg.com/AK0WmhEu422G-Q7lHWVuRY8aUAc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/3/DbtBwhSleSjXepGnoPNQ/correios-coleta.jpg",
+        "publishedAt": "2026-12-30T15:20:55.000Z",
+        "summary": "Anunciado para compor Fazenda, Bráulio Borges desiste de cargo; e futuro secretário assina artigo com crítica à gestão Dilma G1",
+        "image": "https://s2-g1.glbimg.com/9GhKe4GRprHaN8SXuWxpMjAPYv0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/3/LDRdTPQSeA6viHAFUDBQ/montagem-horizontal-1280x720px-53-.jpg",
         "topics": [
           "negocios"
         ],
-        "score": 7.23,
-        "relevance": 7.6
+        "score": 6.81,
+        "relevance": 9.2
       },
       {
-        "title": "Mercados asiáticos fecharam sem direção única. Queda das ações de tecnologia marcou o encerramento dos negócios de 2026",
-        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZEFGaTNIb0k3Qk0yZlczMF91dUJNTWQzcEFYa2J0anRISVlpblpwa1BHNnE5aGlEdUI2X0Z4Rm5nSWlqZWdaX2FHNXk4S1BCMDQzOHRudWRKN2doTUM3VG1TcnBOVmFmQmVVXzBLOFI3a3RoZlVZNVNzcDRvZnkwOHd4OW5YOTF1ZEtidzZqc1FDbGVQNHZIZG9KODNYMHdrSWo4NnVyckJDR3hGZkhFQlIxbUFJczgyMVNielVkYWo0UzdaN1Vzd0RrdUs5dUdVRkxXYVpBRmZFWmRLUHQ2LWVRRHdDLTZEWnc?oc=5",
-        "source": "ADVFN",
-        "publishedAt": "2026-12-30T09:50:33.000Z",
-        "summary": "Mercados asiáticos fecharam sem direção única. Queda das ações de tecnologia marcou o encerramento dos negócios de 2026 ADVFN",
+        "title": "Economia em 2027: um ano de crescimento limitado e juros firmes",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV2d4NTdDVl82R1ZwNnB5c2ZrNVFia05lX01OaU5vdndpWkJPcGozbGdNcnVPd0pKek00QzJSUElOR2NtTkNsbk5PNXg0aDRLMmdXdkNsYzBvWDN2WTlST01oZFo4eXBxeTA4T2hNb2Q5VXFEQm9nSWZMRVdLUmpkZS1aaHRXREJ3RXBPeFlfOA?oc=5",
+        "source": "Acionista.com.br",
+        "publishedAt": "2026-12-30T21:32:02.000Z",
+        "summary": "Economia em 2027: um ano de crescimento limitado e juros firmes Acionista.com.br",
         "image": null,
         "topics": [
           "negocios"
         ],
-        "score": 6.95,
-        "relevance": 8
+        "score": 6.58,
+        "relevance": 7
       },
       {
-        "title": "Banco do Brasil troca comando em meio à crise de inadimplência no agronegócio",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdk5qUllqLUh1WnB1Mk1ySHFXVFBxcDNYcVdDWEZhdFNFUXN4bE5lMG84Y0NkTXI3YU5JNkViVzhiRG5HM05pRnJ0cmJVRzUzZk5Ya3ZfWXdEX3BieWpTN29vblhFUDlnb3pveFZVRldaTFFjWUlKUkFUbXE4Ujh4YXVsb0I3eklwTUZaR2UtMV9aQTRMMGdRbFhDRGxGUQ?oc=5",
-        "source": "ADVFN",
-        "publishedAt": "2026-12-30T13:16:59.000Z",
-        "summary": "Banco do Brasil troca comando em meio à crise de inadimplência no agronegócio ADVFN",
+        "title": "Wall Street perde cerca de US$ 1 trilhão em valor de mercado com temor de mais juros em 2027",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmNXZUtTVGRhSmdPS1R5MVZreTNBTU9Bek5NbTZWVy1BVW0xQXl3MlVud3BmWk8yRTlISFJKX3JrekpKaW51bTVJT2FFdUR1RlVEQm5VUnJFRVIwTEljbVhzNUFTek5CWWxiQmlIQkQ5bld0Y1pnemdhZU5DM19LZU9kNnZXNVh6cmpJYUtIVVJPcW8?oc=5",
+        "source": "BPMoney",
+        "publishedAt": "2026-12-30T20:45:47.000Z",
+        "summary": "Wall Street perde cerca de US$ 1 trilhão em valor de mercado com temor de mais juros em 2027 BPMoney",
         "image": null,
         "topics": [
           "negocios"
         ],
-        "score": 6.94,
+        "score": 6.38,
         "relevance": 7
       }
     ],
     "filosofia": [
+      {
+        "title": "Pensamento de Alfred North Whitehead revela “A arte do progresso é preservar a ordem em meio à mudança”, a lição atemporal sobre renovação",
+        "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPcm1fUk0zeWxOTGJMUkpoMGstNDVTQ1loSzNGWnlKc2pQcW5tdnRRSlJnSEZvQWRRSnJTYmVRQ3Utay05M2dUYzlCcU5ubE9xNHVaVkQtVUNZTzRUdHpCYjkyR25ZTzhQb1lxYThzQm5fbXVYd01ZTm4yVm12WW5GbFdXQlBQNXhkblVvMjdUMmRab28tdlFTbFRBTHNBdXdMVzBST0lLMFBCS202Z3o1bDlpREtxN3R2MGhQdDcwZDlOQzVsNzhXd3c2OUt0QUdtWUM1NFA4UmxuLU1VRTZ6VHFhYXZsM2E1NmwyZzVubHAyam9ZakQ4cmVVSWh1aFJiNmduaVF2Rmx5Y0Y3REJHakV3?oc=5",
+        "source": "Brasil 247",
+        "publishedAt": "2026-12-30T16:15:00.000Z",
+        "summary": "Pensamento de Alfred North Whitehead revela “A arte do progresso é preservar a ordem em meio à mudança”, a lição atemporal sobre renovação Brasil 247",
+        "image": null,
+        "topics": [
+          "filosofia"
+        ],
+        "score": 3.07,
+        "relevance": 4
+      },
+      {
+        "title": "Eu Sou Porque Nós Somos: Como a sabedoria ancestral Ubuntu pode transformar uma sociedade individualista neste fim de ano",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOU0t3RkRNNXNmVnc4MV9kVWVtOGw1YVFWcl9HMFdrdFFkSlM2THBVWU4xVkZIQzFFbmFvWm1HNDRlY3d1ejVMS1JMNkcxVjZIY2dhLTR6TU5JME5DTmpsWXVTVzdKWTJldU16NFZwZjJfcDlzT21idWZ6WWJfUEtOaUp0TFdSS2NfNzdtakd1UkMyUjZyRnFYZWx1ZlF3Si1UdmJBNnNTSHhEOXh2LXBLNnYyb1VVcEhCYVlDQzR6QS1QYmpvanVhY044aE1iWS1SWkNCQlVlNTc?oc=5",
+        "source": "Agazeta.net",
+        "publishedAt": "2026-12-30T21:12:49.000Z",
+        "summary": "Eu Sou Porque Nós Somos: Como a sabedoria ancestral Ubuntu pode transformar uma sociedade individualista neste fim de ano Agazeta.net",
+        "image": null,
+        "topics": [
+          "filosofia"
+        ],
+        "score": 2.78,
+        "relevance": 3
+      },
+      {
+        "title": "Marca do interior gaúcho transforma bonés em manifesto por uma rotina sem pressa",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZ0ptZVJydUh2MHhEeURnUHZQTVhVeEFpbnUybGIzcXNEU2FKR1lxekpjc2sweFg5WFNEdE1Tb1BOUXQ3dGlBZ0l5cVJwSmg3MVN1QldLTTM4NDdIVEtwVVIxU1JMVlV0eW4tR3VzR2h2b3RsU3RWdnFhOTNYTFJhd1ZyekU2NWhLVHNvWlV6Zy1TZFM1eEVqRVJKZFJtTUI3eFFsdWVQMGNvVjJSNFdObEVHM1RoaFRkY3NnbWdsT2g3S1VhLThSNk9xNmtwSVN1b3VLS2ZZb1JDZ000MUgycw?oc=5",
+        "source": "Jornal do Comércio",
+        "publishedAt": "2026-12-30T14:09:27.000Z",
+        "summary": "Marca do interior gaúcho transforma bonés em manifesto por uma rotina sem pressa Jornal do Comércio",
+        "image": null,
+        "topics": [
+          "filosofia"
+        ],
+        "score": 2.12,
+        "relevance": 3
+      },
       {
         "title": "Educação de brio -",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Tem94QVJwTU42anV3cE8tZDBBaHoyZUFXNWJwZGVJQ0d6M3lrYkRYaU1iMUdQV2ZBWE9jWnpackNtdHJ5aXBPa3hoREJNeWU2anoxUHRYcVNSemM?oc=5",
@@ -927,21 +959,8 @@
         "topics": [
           "filosofia"
         ],
-        "score": 2.98,
+        "score": 2.05,
         "relevance": 3
-      },
-      {
-        "title": "Patrimônio Cultural Antigo 5: Difundindo o espírito de erudição e a filosofia educacional vietnamita",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbXhpM3E4aFJvbkk1LUlJOVdNOHgtMTE2aUkzNjU3cFNGSS1oQWNiMnlIUEhldGJmZHU5N085dHJZQ05hajNnX1N3amh6SlRvc09sSjlfd2xtV01oUl9Vc2hrajVuRnpZcEl1ZVBZX0NCUms2enAtcEdyQW1vaFBOdEFiLVgwS2NMMkFFTG5jN1gtV2UtTGhwTWFBRWZxRnV2aUFkMg?oc=5",
-        "source": "Vietnam.vn",
-        "publishedAt": "2026-12-29T19:06:40.000Z",
-        "summary": "Patrimônio Cultural Antigo 5: Difundindo o espírito de erudição e a filosofia educacional vietnamita Vietnam.vn",
-        "image": null,
-        "topics": [
-          "filosofia"
-        ],
-        "score": 1.97,
-        "relevance": 4
       },
       {
         "title": "Seleção Brasileira conhece os primeiros adversários de amistosos para 2027: \"manter a filosofia\"",
@@ -953,24 +972,37 @@
         "topics": [
           "filosofia"
         ],
-        "score": 1.86,
-        "relevance": 4
-      },
-      {
-        "title": "UEM anuncia novos cursos de Filosofia e Engenharia em Maringá para 2027",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVGk1eWtuTlBhNmxlYnVvajdCWVJnVUQ3WVpRdkE0Z2hmTFh5eHVpTmlYUmpsWWtXdkxXemtadkJxd1JRMl9oRHlhVHlUYW9SZ0lxcWNVSkVaOFgyWlkwcmx6N3ZYcWlPa1RWeXRlQkpvVEJPNkktc2syLXdSb3Ezc2JnSWQyWEFNclVTQmdKeTlHbWFpM0d3bHBzS3doWC1jTE80OC05TjhqSWd3Yzc4?oc=5",
-        "source": "Maringá Post",
-        "publishedAt": "2026-12-28T23:09:00.000Z",
-        "summary": "UEM anuncia novos cursos de Filosofia e Engenharia em Maringá para 2027 Maringá Post",
-        "image": null,
-        "topics": [
-          "filosofia"
-        ],
-        "score": 0.91,
+        "score": 1.28,
         "relevance": 4
       }
     ],
     "cinema": [
+      {
+        "title": "\"A Odisseia\" vence como Melhor Filme, Julianne Moore e Paul Giamatti vencem por \"A Grande Estreia\", no Dallas-Ft. Worth Critics Association Awards 2026! - Cinema é Tudo Isso! - Blog - Termômetro Oscar 2022",
+        "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNLTQyMTMzMjJLQUtncnEyaDE2a2NJbFE0QXd4bUl5UkcxRW5tNjNqNHhzczNMNUtpUmRqdXR0Y2FVZGM4VlpETDBrZDhwYUNBcEp6U0F4dTh5VFUyMVdIT0tpbDdmU045TGJ6MVJ0Wl9Wb056RE5NUlZPYUNubXVqX2VmZjJ3THFQYWYtcmNkQkcwVlVjMjA4ODJQT0RWR2otLWtIRXc2SGF6RG9WVEM2T2pJeG1QQ2otdFYtcE85RzFnMmxXbGtfZGNDMXhhZDlxUmZhOVQzaDJBQi15Y2hlUHFDOVNCWDVwQkV1UmxBSHNwdXFqLXIwTUJWNVluWG14cTVRTE5wQThHODN6ZU1MUTl6YzkwbVNIcmNNQjdmREtfdXpkX1NiOEVNaDVuZVZI?oc=5",
+        "source": "Candidatos, Indicados e Vencedores",
+        "publishedAt": "2026-12-30T19:02:07.000Z",
+        "summary": "\"A Odisseia\" vence como Melhor Filme, Julianne Moore e Paul Giamatti vencem por \"A Grande Estreia\", no Dallas-Ft. Worth Critics Association Awards 2026! Cinema é Tudo Isso! - Blog - Termômetro Oscar 2022 - Candidatos, Indicados e Vencedores",
+        "image": null,
+        "topics": [
+          "cinema"
+        ],
+        "score": 5.97,
+        "relevance": 7
+      },
+      {
+        "title": "Quais são os filmes mais aguardados nos cinemas em 2027? Confira a lista",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSnBUNDJmSW1HczRoT21MMy14SDN4TzZPam05MGgyZWFfcHIyLXdKQ2RJTXhJajFWZm9tN2ZodEdHSGVIS1dGYnVtaFB2MlBSakRjYXV6S2k1Zml6YVNpRkxXalc0Rm5FSURyS1Z6RHJyS3lnbjVwSDRkZkdDOEdHRVZZekVkQQ?oc=5",
+        "source": "Ingresso.com",
+        "publishedAt": "2026-12-30T17:17:30.000Z",
+        "summary": "Quais são os filmes mais aguardados nos cinemas em 2027? Confira a lista Ingresso.com",
+        "image": null,
+        "topics": [
+          "cinema"
+        ],
+        "score": 5.59,
+        "relevance": 7
+      },
       {
         "title": "As 10 séries mais aguardadas de 2027 (e quando estreiam no streaming) | Filmes e Séries - Por Mattheus Goto",
         "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUVV2dFBha1pkajZXd2puR1h4ZXJsX29Ua1pRa2pJckhWb2NuazVrZWk4TDRJU2tVMHRQbWxDOXZRQ2RkZGlvMXkzQXgzbWlJS0M0bmMwVks0ajhuUFlpeTBteTdNU2xockF2LS1DblZKTjVSVGJLZFBWUElWVU9yNjNZMHRObTVsRnkwZVFfRlp3UVBCaTk4ak1kcm5xajhRaldES3Q0cVRyaDJTTTFOY3l6VkgtV19JT1ZaOTZhbG12bktl?oc=5",
@@ -981,77 +1013,102 @@
         "topics": [
           "cinema"
         ],
-        "score": 7.55,
+        "score": 5.21,
         "relevance": 8
       },
       {
-        "title": "Todos os filmes e séries que chegam à Netflix em janeiro de 2027",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdnZQUDd1TmdkNDU2M050bmppNGhMOFdtTWNBUHlnLVpLdEE3cFlPT0xiT2IwWUh1VHBQeFUtMnpVQjJPZlozemxkOC12VmNWdlpwR1lwV2M4dHhEbG1zaWtyTWdjc29rTUN6ZktTWUZuOG1XVVJaRWxrd0pfang4S3UtRG4tUEFsZ041RjNiQ1I4akU?oc=5",
-        "source": "Eurogamer.pt",
-        "publishedAt": "2026-12-30T11:10:10.000Z",
-        "summary": "Todos os filmes e séries que chegam à Netflix em janeiro de 2027 Eurogamer.pt",
+        "title": "Mostra de Cinema Vozes e Marés exibe filmes maranhenses em janeiro de 2027",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUXRkWFZ3TzZua3hpSXlsZmgyVXBhVTVjRzhETnJyN05TbURpR0dLUWFBZnJpU2t3NHhTd2luQWlLbDBsSkZMM2pBZFpLS1oxRzFaRlVyaVk3UmJvTDV0ZnVaMmVTOVNfLTdZTzJvQVdNYTI1MFh2VlRVd1Q4dGszYmhwaGczVGVoejhnN0tIZk9JaHR0RDVvSTlFb1oyVjk2MUVvZDJKYW9ZdjYxbmZhVUNSNnl4RTBwVFE?oc=5",
+        "source": "Jornal Imperatriz",
+        "publishedAt": "2026-12-30T17:29:00.000Z",
+        "summary": "Mostra de Cinema Vozes e Marés exibe filmes maranhenses em janeiro de 2027 Jornal Imperatriz",
         "image": null,
         "topics": [
           "cinema"
         ],
-        "score": 6.4,
-        "relevance": 7
+        "score": 5.14,
+        "relevance": 6.4
       },
       {
-        "title": "Amaury Jr - Cinema em 2027: os filmes mais esperados do ano",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ1lzZThNZV9MaVNWWVJWOVk3UzRBR3RfaHItSlZGeUJMbUpWVkNRd3p3dVhfLV9iQl9UcnZ4UTFoWnBLYkRsZkVqdFNac055ejZwWDlwaTRMeGc1aDF5RGh4NElBU3FUT1Q5NGdmRVBiQnhrQTcxSVU0R1pIQWIwQWxZTS1CZEF3cnhZRENyR01jRzBKRmQwWkR5LUFVaU5NWGtoX1VFdnZvVFdyOEE?oc=5",
-        "source": "UOL",
-        "publishedAt": "2026-12-30T13:00:00.000Z",
-        "summary": "Amaury Jr - Cinema em 2027: os filmes mais esperados do ano UOL",
+        "title": "Tempestade, filme francês ambientado durante desastre de 1999, estreia no Prime Video",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTFVwZVMxdURCbjZoclhmOENyRy1seUlZQWdFTHlsN19HMDBPVFdkWmZ3dmV1NmdFRjY3RlZIX1ZrQjZvODhzTWFUbldCVmJjNHFWZHctZ1dKSVlYb3NFT3dVRjJSZFYtOFlPUUc0Y0YwdXJaVEFFdExrMk0zcm9FSTZjOHNuYllob0lRMXcwNGZTYlVReGtFeU83aFp3bjFsZ0pNejZ1MVFZOVY3RHEwTUE1bS1IRDJG?oc=5",
+        "source": "www.jwave.com.br",
+        "publishedAt": "2026-12-30T22:56:06.000Z",
+        "summary": "Tempestade, filme francês ambientado durante desastre de 1999, estreia no Prime Video www.jwave.com.br",
         "image": null,
         "topics": [
           "cinema"
         ],
-        "score": 5.89,
-        "relevance": 6
+        "score": 4.96,
+        "relevance": 5
       },
       {
-        "title": "\"A Odisseia\" lidera as indicações no North Texas Film Critics Awards 2026, e Renate Reinsve volta a ser indicada em Melhor Atriz por \"Fjord\"! - Cinema é Tudo Isso! - Blog - Termômetro Oscar 2022",
-        "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNTkxqY19iV0R2RXB1LVIwRm5VcS1sbHpiZmdDY3V4cWkzMUZwSmtvM1ZXY3lyWUZ3OUhXTmhZQzUtbHVVZ0tfcHhvUHJTUWc4cFRYWnBlR2c2RE1WbzBjVloyamszaTkyY0doSklzZHJzWTRsSHdwak9LSUxfMFNlc0JLMGFqYk8wcllCQVVaU1VlYkRHMERwNk84dlZoY0Y1ejFBUjZocTllZFRwRS1OVm5rTzBoVmkwc1BsS1d4eWlCaFpGaUtsWXNDVjdjOUc1aDBsY29KTFd3ZVJIZnBIQUdVZUZGQlREUmhOOXgxOGtNYkN4THhDd0g3bGJJRV9GS0dXd2hRYWpZaHpBb1p5ZTk2aDZQeVlRYmJGXzZrYkNhVGtx?oc=5",
-        "source": "Candidatos, Indicados e Vencedores",
-        "publishedAt": "2026-12-30T12:32:46.000Z",
-        "summary": "\"A Odisseia\" lidera as indicações no North Texas Film Critics Awards 2026, e Renate Reinsve volta a ser indicada em Melhor Atriz por \"Fjord\"! Cinema é Tudo Isso! - Blog - Termômetro Oscar 2022 - Candidatos, Indicados e Vencedores",
-        "image": null,
-        "topics": [
-          "cinema",
-          "negocios"
-        ],
-        "score": 5.79,
-        "relevance": 6
-      },
-      {
-        "title": "Cinemas terão novas regras para exibir filmes brasileiros em 2027; entenda",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNlF1WG8yWndnV3dOTVlBSkJ4dkJTalJXb1FIYkJjSWRObmRsNnVWTU5HV2tLSDRSTVhoWGdmWVB5ZmxJRm5nbkxPWFFPelJ3VzBSaWotbnR1LU5PQ20ycFNtQUllRkxwRjlpNjlUc0s3dmtaZHpRZ09vLWZteE84MFhNTTlRUi1POGloZ1g4cVRMUlVqaEJVUnpsVQ?oc=5",
-        "source": "Primeira Página",
-        "publishedAt": "2026-12-30T11:51:12.000Z",
-        "summary": "Cinemas terão novas regras para exibir filmes brasileiros em 2027; entenda Primeira Página",
+        "title": "Mostra de cinema reúne filmes maranhenses, oficinas e rodas de conversa em janeiro",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWFZuMTM4MmpxNEh2UWlKaUZkYXhKanBBQVNuT3VIdVJHQnZiWEJ2NlRIVGMwSFUzVHpDdnRQWml1d3RUS3NTLXZkSjZKTlFDZ1lLWEZWUGRfRW85ZUxZSWZkemIzNkR0WElxX09FQXh0Q293dVpFajdoaVg5QmFya2FrdjBOdUU2OHhXZW4xZm5wVnJWWVBvcU5NS0VoZlZ5LTlvNVc2T2VCWDRBRkV3ZVJsYTdXTFI4dy1LVmFJNkxEU0RMWjRQYmlBYl9Ubi1mQ21lT1Zn0gHkAUFVX3lxTE9LQUg1bHpIUzF2Vkc0MnZ3UVdEcWhseUZoa3g0Zzk2Q21tZlQ0UG01UmVZZXVYT3FoVmJFb0JoTmVBNEpnYWgtREZjYzRCNHVsclZ6NmNUSk1XejFVRlNnbjNsWmlxUVlEOUJOZi11bFplV1c3dzFGZDlXT1NOQlZYaVMwczkwOS16eVlpenZTWGRIU18yRHdFeGNkaVdyR2trLTgwR1h5aWppcWVRQlk3U0JhVWhGQ1BYNUpuTjRlTG5lVUFuZEViOUNXelVaVWdjZ0RqakNJeERSaUZBU2ZNekZjSQ?oc=5",
+        "source": "G1",
+        "publishedAt": "2026-12-30T17:24:17.000Z",
+        "summary": "Mostra de cinema reúne filmes maranhenses, oficinas e rodas de conversa em janeiro G1",
         "image": null,
         "topics": [
           "cinema"
         ],
-        "score": 5.63,
-        "relevance": 6
-      },
-      {
-        "title": "7 filmes subestimados deste ano que você precisa ver no streaming",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeERJUHNTRzBkSDFVdFBGUlJxenk0RkZPR2FBdW1WYlc1Q3owWjE5b1pVc0FhS0lhVVpZakhpLXNxTXhmZmJlSHlUZGlsMUJDazZBNkVqcFphZHpORVBvazdRM3VtVTZ5NzNBZi1Vb2F4N0xUTDFRRm9WX0lkTk5Zc2JzM09zc0UyWk4xMUl2Z3VwaWQ3RW92Z2hlSktILUhFdWp1S1BlQURoR1c4MGc?oc=5",
-        "source": "UOL",
-        "publishedAt": "2026-12-30T11:00:00.000Z",
-        "summary": "7 filmes subestimados deste ano que você precisa ver no streaming UOL",
-        "image": null,
-        "topics": [
-          "cinema"
-        ],
-        "score": 5.45,
+        "score": 4.81,
         "relevance": 6
       }
     ],
     "medicina": [
+      {
+        "title": "Paraíba prorroga vacinação contra HPV para adolescentes de 15 a 19 anos até julho de 2027; veja mudanças",
+        "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/30/paraiba-prorroga-vacinacao-contra-hpv-para-adolescentes-de-15-a-19-anos-ate-julho-de-2027-veja-mudancas.ghtml",
+        "source": "G1",
+        "publishedAt": "2026-12-30T22:07:16.000Z",
+        "summary": "Paraíba prorroga vacinação contra HPV para adolescentes de 15 a 19 anos até julho de 2027; veja mudanças Instituto Butantan/Divulgação A Secretaria de Estado de Saúde da Paraíba (SES-PB) prorrogou o prazo de vacinação contra Papilomavírus H",
+        "image": "https://s2-g1.glbimg.com/j8HI5tk-L-fxMmpBY1ak0jbr8e0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/Y/1/Mp4rX0SrCzBm68s54tZQ/vacina.jpeg",
+        "topics": [
+          "medicina"
+        ],
+        "score": 5,
+        "relevance": 5.2
+      },
+      {
+        "title": "Guillermo Ignacio Zambrano Pantoja alia medicina, ciência e inovação em saúde",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRGV1MkhRNi00SUtyY1hPNklYVDBBODI5S1AtS2JUQURfZ3lpMllpM3VYbUtCdEhNZ0RmYnpVOTl3NmlwNDZnc1dTR2VZM1hRQmphcG9yVWl3U09TWnozSy1RZk5qNEthb2xMRmJxQUh2a0JyZjZSd3ppajZFeUZGbmg1RGl4elJ5SmRNNW9WbmktYm1ZTlJ4a2NxTEQ3ZUtWV3hWQTh1QTl3dGZOaTV2NG1NeHRFaTh6UE1hVmJaODlfdFVkb1RQSmtmQ3ZFWHpKOWNENnpjZEhrQ1IydHoxLUtHNUFzQzTSAfYBQVVfeXFMTmxQVUQ0MFNMSWZuZWxpaWtjRGlzME1SdUFrSFY3c0t0Q2xwbzEtclVXNDk4T2ZON3FJRVlXdGE4cWowTHZsVzJQMzU3NjNFek9nbldhWDl2dU1xWFBTeXlsb3lXLU1yMEI2bGNRZGpvckFRbzlUd2IxTFNvYl9YVmhfc3BLZ1ppUmFZSkg5azRrdG9GdWgyalhBYmU4eDd1VXNSQ3BORDAwTjU4RUY2MHBSX3FlVUoyZHlGUXJVRGpSa1VVcHpob0NyX0dkVWl3OWM3Y2EteHhJM2xBY2cxdzhxajZfZVJvZ1VNWHVBdlRoLUl1aG13?oc=5",
+        "source": "O GLOBO",
+        "publishedAt": "2026-12-30T19:59:52.000Z",
+        "summary": "Guillermo Ignacio Zambrano Pantoja alia medicina, ciência e inovação em saúde O GLOBO",
+        "image": null,
+        "topics": [
+          "medicina"
+        ],
+        "score": 4.43,
+        "relevance": 5
+      },
+      {
+        "title": "Goiás emite alerta sanitário a unidades de saúde após mortes de bebês que receberam alimentação parenteral",
+        "link": "https://g1.globo.com/go/goias/noticia/2026/12/30/goias-emite-alerta-sanitario-a-unidades-de-saude-apos-mortes-de-bebes.ghtml",
+        "source": "G1",
+        "publishedAt": "2026-12-30T22:55:48.000Z",
+        "summary": "Secretaria Estadual de Saúde, em Goiás Divulgação / SES A Secretaria de Saúde do Estado de Goiás (SES-GO) emitiu nesta quarta-feira (30) um comunicado de alerta sanitário a unidades de saúde referente às infecções da corrente sanguínea por ",
+        "image": "https://s2-g1.glbimg.com/A883i7Y6D8Bb5lJkhi798aF0Ftc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/t/I/bxJk2kTEGwL4iUhABdvQ/fachada-ses-1024x664.jpeg",
+        "topics": [
+          "medicina"
+        ],
+        "score": 4.16,
+        "relevance": 4.2
+      },
+      {
+        "title": "Tumores do aparelho digestivo: avanços no tratamento em 2026 são marcados por medicina de precisão",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQa2k4S1ZOLUltRF9sY29kSmZxVDlzMU5ZZEVvZ09lRGZpcVhMVDdXc0ZDclhqWWxZc1d2YjZIOUMyeVFpenlRQ19CSGRUSEJMSG5ZR0xpcFM2NjFuN1Q5UjcxRl9BZnpGVklORWtmTi1CSUllc0ljaWc1UnBvRmpGYVZIY3NRX2Q1c0hkcldMQW5JaVNxalc3WmhxTGMwck00UVFCbWxCS0JjVEFwcmx3NHY3Rkp1a2lnTWZCV1RFYmZQMWs4Tk1jcjM3M1VteFMwQnpHeDVVcWhZV3hSS19GYdIB5gFBVV95cUxQN0NhRWZmT3YtbVdYdnlETFhOTGpZQ19lQ3BUamctV0hHN3NtUTQtcGg4NWU5UjhNSEJEclBkdWc0VjlZQ3VnanlxOTEwNWxFSnhJTG1KMFRTLVQtU3U5TGJQekh6T2wxQ2ZQZkxHbTgzMXZCdnRIaS1POUxRZHFZRmZBOGxUM0d3bzhGMkQwQTdBc1NIUUw4NGs4bDRkaXRueWE5X3owMVA1RWtRTlVqejA1alQ5dGh6MzFMT0k2VzBENVc3aUljSE9yZkpMc3BGQ1NzeEJlOFltZGlHejRYVDdiblFXUQ?oc=5",
+        "source": "Estadão",
+        "publishedAt": "2026-12-30T18:00:00.000Z",
+        "summary": "Tumores do aparelho digestivo: avanços no tratamento em 2026 são marcados por medicina de precisão Estadão",
+        "image": null,
+        "topics": [
+          "medicina"
+        ],
+        "score": 4.1,
+        "relevance": 5
+      },
       {
         "title": "Alzheimer, câncer, obesidade: 11 pesquisas que podem chacoalhar a medicina em 2027",
         "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYjF5MkxZSlc1YzcxN0dpckxuLVJzVzFQeTdmbzZSYTU2b1ZpUjFwS2FQSUtMMDgwX3BpV2pxVXpKYkFFVlBMZTI0eXFkT3B1OUF2Q2tJTXpYMmh4WG9ZYmUxOVZ6azlScWdlaEM0dTJfcHdpM1lZZWRUVWZHUjVUeFEzQVZObFF1UGNrQWprcmFFa1FaQ2NKa3JsOWJyVVRmWndZUjVvZU9nd1V2TjRBcjRiYjZEZVBRemE1UGtYdnB0dWE2N1J3OFVNOVnSAdIBQVVfeXFMUFBMeHB6NzFBUmhWWm5ia21LUzJqWGNRMjVDckxhcEJsOHNGUGN1YkZOUjFudlBQbWNCVVRuYWhEc1VXM1R6b1h1aFV1dERuZHZrMWs1M1pMZVg3dnZmQ1U5dThsYnVxbjB3OGlTY21GYWpFTXljWlZ2ZGlIcjBwYmxuV0xYNTlJSlpQVEdXTHlKY1Y3VGJvR1BnemRXUngwZEZBdVZlZjgxX01yR3g4MEFxdG8yMlItcHBiWG1YMlpXU2hoVmFXemd5b1lwUy0zX0NR?oc=5",
@@ -1062,72 +1119,20 @@
         "topics": [
           "medicina"
         ],
-        "score": 5.78,
+        "score": 3.98,
         "relevance": 7
       },
       {
-        "title": "Médico se comove ao ouvir choro de filha que perdeu a mãe: 'Medicina nem sempre nos prepara para a morte'",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbXpUSTB0YlBvY2NwVllha2hBOExGSXFUZE5UUGZzSnoyX0RxYVoxRmh4dVFIQl9rSDlyQ2Y1SXlIakoxd0FCcGViaWdVb01ZWkZuUzBjWWk3VEVCc1hWYnhuTzBnQ0VmYVVGU0hFM2hXc1d0ZGxUZW9sNXVKMWxRR0hodUc4aURmdHBuWTQzaXJHLUZjNmxBUkNTVkpjdHk4V2s2ZkpjczBPcjF6ZVJGekdWM3lBbWdLOUlhNDNLbUNSWUZxNEljN09FS25jVERmMmhGTFIzWDhuQVBWOTJxVlNOb2FaeEnSAfYBQVVfeXFMT3FMZHl5WGFHcjVJeGNqVzhpM19FZ1kzOTVLeHoyYVRTMW9YRmZ6LUo0SlNIMUZiX0dtZkJiNTVfVFpTR1dLQ0hnV0hsczdEV1dGQUMxV3JzRnNnVXNyMnRlbHlRLVpxbXVjX3VaX25Ya0FsVXRYaUFLalJZZGpyYXR0UzZfN21uZy15NDBZMFluOHI5STY0ZzQwdFVSa2FmMFNxa0dVdkU5Sl9zOFMxaFBxWnVWNnF3Vng3ZVJXS0tQTXpKMHFLb2tiV2kycHdZOWNDVEdiUG84ZW1vMnNQeG0wQXlzR2pOYTJOLWktb2ZpRDRfVmp3?oc=5",
-        "source": "G1",
-        "publishedAt": "2026-12-30T13:18:41.000Z",
-        "summary": "Médico se comove ao ouvir choro de filha que perdeu a mãe: 'Medicina nem sempre nos prepara para a morte' G1",
-        "image": "https://s2-g1.glbimg.com/ek6AyoangGqz8xUyCNkDZI6Db-o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/M/126BMuQxOf0EoPKT7EAA/imagens-g1-12-.png",
-        "topics": [
-          "medicina"
-        ],
-        "score": 4.97,
-        "relevance": 5
-      },
-      {
-        "title": "Polícia Civil investiga mortes de médico e estudante de medicina achados em flat de Manaíra",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN0hiMkFva0xVRVlaYjN2WE1jS08xandBb1VDOTRWaHQ3dUR1eHZ2V3V1U2RncmpYVHNnVXlNVkNqTnpONDlZaDF5LUxvMXowdXdILWJ4NWRZcTVMdzdUUHk1VkdBSFpwR3g3UFF3elo4NFNJWWxNV21rQU1yTGxRS1BNMnRTSnh4YW91ejI5YkxsQ1hYR3RVNFl4eUszSXZLWnRUQ3R2ME1vZzdPQVpQd3c2YzhkUk5KTVpfTA?oc=5",
-        "source": "Poder Paraíba",
-        "publishedAt": "2026-12-30T11:36:08.000Z",
-        "summary": "Polícia Civil investiga mortes de médico e estudante de medicina achados em flat de Manaíra Poder Paraíba",
+        "title": "Pedro Felippo concilia medicina e música e comanda Réveillon Baía em Salvador",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRFRPd3VkTzM3SDlwVDNUWmV5WmFPVU1lYWE1OXA0X2x5Nm5aYjlfV194UTg3dDMwMVFIR1A1Qk0wanlQM1ZBMmo3aVJXN2JuUFFRa0gwNmpZTE1sRktBQjMwakFmS041UTMtTWZ5amMzVFljZVVTUWFoc3dKUDBCS2NsNkJBMzhlWGk1XzZpcUxNUEhCcUdoNzZWYmZHLU1ZcUJIbA?oc=5",
+        "source": "Site GLP4",
+        "publishedAt": "2026-12-30T22:22:31.000Z",
+        "summary": "Pedro Felippo concilia medicina e música e comanda Réveillon Baía em Salvador Site GLP4",
         "image": null,
         "topics": [
           "medicina"
         ],
-        "score": 4.65,
-        "relevance": 5
-      },
-      {
-        "title": "Médico e esposa estudante de medicina são encontrados mortos dentro de flat em João Pessoa",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbVA0dllGRjN3X1BBYkhFRjF0d3IwemIyRlRVTk4xZ3QxT3lHbEZFZHhNU3hvbWRaZFdZa0JZT1dVeWY2VUNseDhqQTBzQVcwcndmYjdzTll0RG1tSGIzUG13WTNnSkNmcm4wdnl4a0o0SkZYMFdFLWwzc3FmVVBrU2lKX0hXb24yWG5XYUNsLV8wbnV2cWlXTFJFTHRvQWpkamxsRDVVWUFMb0RXWHpGZ0sxelltSzBCWGhZbFFHYW01ZDBqVjFFTW04d2E5Z1N6ZXc?oc=5",
-        "source": "Jornal Correio",
-        "publishedAt": "2026-12-30T10:48:14.000Z",
-        "summary": "Médico e esposa estudante de medicina são encontrados mortos dentro de flat em João Pessoa Jornal Correio",
-        "image": null,
-        "topics": [
-          "medicina"
-        ],
-        "score": 4.51,
-        "relevance": 5
-      },
-      {
-        "title": "Polícia investiga morte de médico e estudante de medicina em apartamento de João Pessoa",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNllWeFpRQXVFcjRMdHctaFcxdlhRZFJCZk1OQ3puSkpUQ1hBNGc4ZGF0dVhpU2tyU21CWnUxM2dLV21NNjJ2SURXVHlPWTdCMnYzSFlLNVdqRFJ5dTE1bUh5T0JkMkhJelRPMHdmNWdYcUtwT2pkakpYTnk0bS1ZWHExTTZWZWZFcE5Cb1RUaHpUS2ZJWXljSFhkT0pRNFlEbXp2OHhaT3Y1NmJjRThKamZGZlItS012SFE?oc=5",
-        "source": "WSCOM",
-        "publishedAt": "2026-12-30T10:16:47.000Z",
-        "summary": "Polícia investiga morte de médico e estudante de medicina em apartamento de João Pessoa WSCOM",
-        "image": null,
-        "topics": [
-          "medicina"
-        ],
-        "score": 4.42,
-        "relevance": 5
-      },
-      {
-        "title": "Conheça o trabalho desenvolvido no Centro de Medicina dos Idosos",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOFlmcGx3eURLRk9vOWZtVUhSX1Z3WTRfOXo3NXBRSFBpOGlyYWlxQ2l4Tnd6cXpEOV90RURERzFqWmJzMmw1NVdZMmJSRWdTZDFBMjN0Zmc0Y0hZN24zTGVXWHlfRi04eExLc25RaDV3cndVZDdyZWZRZDYwaHZ1Zl9uNjlmQWgtM01CWGs1QkwzQ1owVzRXWVJGU29DSFpNYmVadWk1OWxmWml0OEJ3Z0cyc3QyZDItLTdPbFRLWnpMYlVmZVRwdHdzMHFzNXJlT2lv0gHiAUFVX3lxTE85a0Q1Z0lmaVRZdDI3aW5UNW1DNks5Z0xNcGRaS0pfUmJfR1dEYkNXVWVIR3plMEJTY3ZwaG5QMTBWMnNKd3hBaUdvNTMxdUx6VVlmVlBOU0tzTlRwblpKck9mVkk5MV9QU0pYenNOcy1peElMVjBQR2FadVZiWGZXNWhPTTBZTUxSRDRCOHB4T2VPaE1BVTJQaFppV0JEZHYtczYzZDVfMFhVOWYtX0RTVXg0b2pvX0o5XzBCN1c3cFJWazNXMXFlT2Y0VEJuS04wS20tZXNHOVB5VEdjWE5NU0E?oc=5",
-        "source": "G1",
-        "publishedAt": "2026-12-30T11:42:15.000Z",
-        "summary": "Conheça o trabalho desenvolvido no Centro de Medicina dos Idosos G1",
-        "image": null,
-        "topics": [
-          "medicina"
-        ],
-        "score": 3.73,
+        "score": 3.88,
         "relevance": 4
       }
     ]
