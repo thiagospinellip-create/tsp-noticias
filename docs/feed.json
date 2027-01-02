@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:04:47.206Z",
+  "generatedAt": "2027-01-02T04:21:34.765Z",
   "site": "TSP.MMIII — tspmmiii.com",
   "count": 40,
   "topics": [
@@ -30,6 +30,45 @@
   ],
   "highlights": [
     {
+      "title": "SIGA: EUA e Israel retomam ataques de larga escala contra o Irã",
+      "link": "https://g1.globo.com/mundo/ao-vivo/eua-ataque-ira.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2027-01-01T23:57:36.000Z",
+      "summary": "SIGA: EUA e Israel retomam ataques de larga escala contra o Irã Teerã e demais cidades iranianas registraram bombardeio. Exército israelense afirma ter detectado mísseis iranianos no território. Estados Unidos e Israel retomaram nesta sexta",
+      "image": "https://s2-g1.glbimg.com/jj0GJyRSCBPRxYsZZ3L8v4zS_0o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/F/e/fkTOxuS0GQFDUPBNp4SQ/2027-01-01t232355z-156052137-rc2zjpapc5t5-rtrmadp-3-iran-crisis-usa-israel.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 8.95,
+      "relevance": 10.6
+    },
+    {
+      "title": "Trump confirma ataque dos EUA ao Irã: 'Ofensiva como poucas vezes se viu na era militar moderna'",
+      "link": "https://g1.globo.com/mundo/noticia/2027/01/01/trump-ataque-eua-ira.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2027-01-01T23:20:34.000Z",
+      "summary": "Correspondente em Israel mostra mísseis sendo interceptados no país Mojtaba Khamenei, novo líder supremo do Irã, estava entre os alvos de alguns dos ataques, segundo dois funcionários israelenses ouvidos pelo \"The New York Times\". De acordo",
+      "image": "https://s2-g1.glbimg.com/7-WwGN_ZLs93TED41AhcloyTgeY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/A/AxGsaFQuueyvX33CgJbg/2026-12-28t163650z-1912708253-rc24hpawifbi-rtrmadp-3-usa-trump.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 8.9,
+      "relevance": 10.8
+    },
+    {
+      "title": "Ex-negociador nuclear do Irã foi morto por bombardeio de Israel e EUA, diz mídia estatal iraniana",
+      "link": "https://g1.globo.com/mundo/noticia/2027/01/01/ex-negociador-nuclear-do-ira-foi-morto-em-ataques-diz-midia-estatal-iraniana.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2027-01-02T02:07:01.000Z",
+      "summary": "Ex-negociador nuclear do Irã acena para população em comício Yalda Moayeri / Reuters A emissora estatal iraniana Press TV informou que Saeed Jalili, conselheiro sênior do líder supremo do Irã e ex-negociador nuclear, e sua família foram mor",
+      "image": "https://s2-g1.glbimg.com/GjPsaK3ifrf2Ujl4dizrOc9uyYY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/1/x/MNu6M2TpGFL0BNdq59dg/2027-01-02t021848z-1165665986-rc22kpatrund-rtrmadp-3-iran-crisis-saeed-jalili-death.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 8.62,
+      "relevance": 9.4
+    },
+    {
       "title": "Rubio x Vance: o que o ataque a Cuba projeta para a sucessão de Trump",
       "link": "https://g1.globo.com/mundo/noticia/2027/01/01/rubio-x-vance-o-que-o-ataque-a-cuba-projeta-para-a-sucessao-de-trump.ghtml",
       "source": "G1 Mundo",
@@ -39,13 +78,13 @@
       "topics": [
         "geopolitica"
       ],
-      "score": 9.03,
+      "score": 7.37,
       "relevance": 10.6
     },
     {
       "title": "EUA se preparam para novos ataques a Cuba, diz jornal",
       "link": "https://g1.globo.com/mundo/noticia/2027/01/01/eua-se-preparam-para-novos-ataques-a-cuba-diz-jornal.ghtml",
-      "source": "G1",
+      "source": "G1 Mundo",
       "publishedAt": "2027-01-01T21:15:53.000Z",
       "summary": "Soldados e veículos militares posicionados em Havana, capital de Cuba, em 31 de dezembro de 2026. Norlys Perez / Reuters Os Estados Unidos se preparam para uma possível segunda rodada de ataques contra Cuba e renovaram amplas exigências aos",
       "image": "https://s2-g1.glbimg.com/tEIdO68Etfobkf6P0K-XnB90SFE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/D/XeuAIbRJqr0l3FHmIS8w/design-sem-nome-2026-12-31t133318.016.jpg",
@@ -53,90 +92,90 @@
         "geopolitica",
         "negocios"
       ],
-      "score": 8.58,
+      "score": 7,
       "relevance": 9.2
     },
     {
-      "title": "Brl Educação debate inteligência artificial e processos em pequenas empresas brasileiras",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM3dzdjJpNTdxdFlQLW9NTzAtb1gtdjZ4UDNZN1VJOXlnSmpaSkVKS29QQVkyR0w3OXFGX1NTWU5RQ3A0TTIzbUtFZ0FnbFhqQnc3S1BFWTRFeFFMT3VrVjQzVzBhLXB1LXo2cWJzWGI3c1Jfd3RTUW9OaERQc1BMTG9fWkJDUDRsQjZSdS1Sd01DaVhQT0VIbEFiMkZ0U2NsWjVfcGRnaENTMXdzanZxM2QwdUJVVFBZZWxZ?oc=5",
-      "source": "Brasil Inovador",
-      "publishedAt": "2027-01-01T21:10:12.000Z",
-      "summary": "Brl Educação debate inteligência artificial e processos em pequenas empresas brasileiras Brasil Inovador",
-      "image": null,
+      "title": "Abono salarial PIS/Pasep 2027: veja calendário, quem tem direito e as regras para receber",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/02/abono-salarial-pispasep-2027-calendario-de-pagamentos.ghtml",
+      "source": "G1 Economia",
+      "publishedAt": "2027-01-02T03:00:00.000Z",
+      "summary": "Antigo PIS/Pasep: novo lote de dinheiro esquecido começa a ser pago nesta sexta (25) Quem trabalhou com carteira assinada em 2025 pode ter direito a receber o abono salarial em 2027. Os pagamentos começam em 15 de fevereiro e seguem até 16 ",
+      "image": "https://s2-g1.glbimg.com/UqNHyGRPY92QmbqHk9ke5bpTwpU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/d/v/hfKVQUQaaJzXq5MEANiA/saque-do-pis-foto-jose-cruz-agencia-brasil.jpg",
       "topics": [
         "negocios"
       ],
-      "score": 6.5,
-      "relevance": 7
+      "score": 6.83,
+      "relevance": 7.2
     },
     {
-      "title": "Mercado: B3 reabre segunda com Focus e IPCA no radar Bolsa ficou fechada no dia 31 e no feriado desta sexta (1º) e volta na segunda (4), às 10h; janeiro tem IPCA no dia 12 e reuniões do Copom e do Fed nos dias 26 e 27",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUEF6YnEzbFFEeGpzWlBCbEVLOWhuQS1zTENPYWtPeEs3LTMyNXZ5cWpiRkZWTG5pTVIwYjhPdGp4el9yUDdnXzdNaEdvcGQwWW56ZGM3MlFXNGk5NE5WcDk0cE9ZZ25fN1lvUDVXTkc4ZmZOSlFucnNGTUJrVnV4cFFmQWhtQl82aEJodjJydGk0eDl5bC16Q0dMdk5nVGN6V1VGeg?oc=5",
-      "source": "Portal Terra da Luz",
-      "publishedAt": "2027-01-01T16:35:40.000Z",
-      "summary": "Mercado: B3 reabre segunda com Focus e IPCA no radar Bolsa ficou fechada no dia 31 e no feriado desta sexta (1º) e volta na segunda (4), às 10h; janeiro tem IPCA no dia 12 e reuniões do Copom e do Fed nos dias 26 e 27 Portal Terra da Luz",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 6.23,
-      "relevance": 8
-    },
-    {
-      "title": "Perspectiva 2027: tecnologia e nova rotina de trabalho redesenham o comércio e os negócios no Piauí",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOb2pLMC1KWDR6NlVPOWM3R2M5UXJEMDZEbnJramxHZkNINkVvbERXR1RlQWQtTGhsNG9OaDk2a0k5WFZiNTRhbUxkcUNhckwyMGpmYnBES2RaT0Q3NFNGX1hhZ2c1eWoxSDlVWkFKVGF3X25paWRITW1CVUw5enUxQnpBbUQ2ODhoQ0F2bzRWUzdpYVVmcEp4eFg3dzd5Y2pBZF9JSUV1OWN1ZDBXM2FvQVQ4eC1Xd3ZqYlVyUDA0U2g3M2hjd3V6SEdrV2E1Y2JBZTUzTzZwYWtUSGhfaEdtN252S3BEdEtxOWtN?oc=5",
-      "source": "Portal O Dia",
-      "publishedAt": "2027-01-01T19:00:00.000Z",
-      "summary": "Perspectiva 2027: tecnologia e nova rotina de trabalho redesenham o comércio e os negócios no Piauí Portal O Dia",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.98,
-      "relevance": 7
-    },
-    {
-      "title": "De A Odisseia a O Convite: filmes favoritos ao Oscar 2027",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM0FKOEkyR0p5Y1htYlh2STNfcW9STnF6V3VKVDVxdGJkektDS0MyVFJkUVJpTTlsY0VHZV9rOWpEWnV5WXhHbGFibW5ONlg0SXhNSFBkMUE3QUdwRHpOX3VXWDA1WWVkMFRGTFE0T25XdkQ5VXFmeklYNXdsTU1Iem5YNFo1R2p3Q050OFVNVWE3ZXFrVlFnNDVSX3llYVJJYmI0Rlh6eWJONGFQU3lsYUtlUHJPZXPSAbwBQVVfeXFMUDhMamxUYTYxcnlvcUZ0YV82R3ZLbmY1Qm44QlVQMW1kMDluR3pjTUQ0QlhpbVFGT2dKMUlCazFwZ0x5anhvWnBEbkNhUDB1OWo2NnB1S1RFTU1jcm9jWXJoOHBjcTl5N21qQUg4UmRMN2t2bHlFZzFGYlpmc044UXUtdlk1dWlzcy1iSWxGU183RU5OX0JJQjlHVTRLUWhWX2N3cnFxZEZKc09uYTVaZjYtNUR6Yi1kbXlBazg?oc=5",
-      "source": "NaTelinha",
-      "publishedAt": "2027-01-01T22:40:00.000Z",
-      "summary": "De A Odisseia a O Convite: filmes favoritos ao Oscar 2027 NaTelinha",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 5.91,
-      "relevance": 6
-    },
-    {
-      "title": "Ataques de Israel matam 15 pessoas em Gaza, entre elas duas crianças, dizem autoridades palestinas",
-      "link": "https://g1.globo.com/mundo/noticia/2027/01/01/ataques-de-israel-matam-12-pessoas-em-gaza-entre-elas-duas-criancas-dizem-autoridades-palestinas.ghtml",
+      "title": "Irã diz já ter começado resposta 'esmagadora' contra ataques de Israel e UA",
+      "link": "https://g1.globo.com/mundo/noticia/2027/01/01/ira-diz-ja-ter-comecado-resposta-esmagadora-contra-ataques-de-israel-e-eua.ghtml",
       "source": "G1 Mundo",
-      "publishedAt": "2027-01-01T10:30:01.000Z",
-      "summary": "Funeral dos membros da família al-Khalili, mortos em ataques israelenses, segundo o Ministério da Saúde palestino, na cidade de Gaza Dawoud Abu Alkas / REUTERS Ataques de Israel mataram 15 pessoas na Faixa de Gaza nesta sexta-feira (1º), en",
-      "image": "https://s2-g1.glbimg.com/YsXE3_oiI1vW_9kSjQYyrdc26kc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/R/G/2deStKS0ivQ1kOIbvibQ/2027-01-01t093314z-1973887034-rc2ijpahaxqz-rtrmadp-3-israel-palestinians-gaza.jpg",
+      "publishedAt": "2027-01-02T00:16:27.000Z",
+      "summary": "Porta-voz do Comando Militar do Irã em pronunciamento na Tv estatal Telegram / Reprodução O alto comando militar conjunto do Irã confirmou, por meio de comunicado, que os Estados Unidos e Israel realizaram ataques contra alvos em território",
+      "image": "https://s2-g1.glbimg.com/kYEOxXjSZ_36v1BCjSUp1gxF3JY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/I/LXTwA1TC2wS9y4rHslRw/ira.jpg",
       "topics": [
         "geopolitica"
       ],
-      "score": 5.91,
-      "relevance": 9.6
+      "score": 6.49,
+      "relevance": 7.6
     },
     {
-      "title": "Dicas de filmes e séries para o fim de semana | Confira as estreias da Netflix, HBO Max, Prime Video e Disney+",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORkhNSzd5SVVGa3NRcFBrOUhzRFFzcHQ2YzBrbjhQWXpHZ2ZpRmVMOU5DV1d1bHFZT05wVU5VdHhUMllXcUN0RkVidmpacFF2dVVGMzZNVV9LZGhmRlNuU2RhQkRsVDlfVkVRT3lxQm02bHBxRm9odzdnZHlMOEpXNG82VWFER0phMmVsajN5WXViajY2Y2FFb2theklOdW5FVnZQOG5LLS1GdXJsRE14ak9ZWi1pNjZFcEpPc01CY1czY191RWszeHBKSUVHUTltTGc?oc=5",
-      "source": "CinePOP Cinema",
-      "publishedAt": "2027-01-01T13:39:41.000Z",
-      "summary": "Dicas de filmes e séries para o fim de semana | Confira as estreias da Netflix, HBO Max, Prime Video e Disney+ CinePOP Cinema",
-      "image": null,
+      "title": "EUA usam 'mãe de todas as bombas' contra o Irã: saiba detalhes sobre a arma",
+      "link": "https://g1.globo.com/mundo/noticia/2027/01/01/eua-usam-mae-de-todas-as-bombas-contra-o-ira-saiba-detalhes-sobre-a-arma.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2027-01-02T02:47:16.000Z",
+      "summary": "EUA usam 'mãe de todas as bombas' contra o Irã Os Estados Unidos usaram a bomba GBU-43/B, conhecida como \"mãe de todas as bombas\", no ataque contra o Irã nesta sexta-feira (1º). A informação foi confirmada pelo Exército dos EUA. ✅ Siga o ca",
+      "image": "https://s2-g1.glbimg.com/aJChQPJZLVrzZerxEPnHzKuGgoQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2017/N/3/zurtIPS2OhCbmX9gDmwA/moab.jpg",
       "topics": [
-        "cinema"
+        "geopolitica"
       ],
-      "score": 5.84,
-      "relevance": 8.4
+      "score": 6.4,
+      "relevance": 6.8
     }
   ],
   "items": [
     {
+      "title": "SIGA: EUA e Israel retomam ataques de larga escala contra o Irã",
+      "link": "https://g1.globo.com/mundo/ao-vivo/eua-ataque-ira.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2027-01-01T23:57:36.000Z",
+      "summary": "SIGA: EUA e Israel retomam ataques de larga escala contra o Irã Teerã e demais cidades iranianas registraram bombardeio. Exército israelense afirma ter detectado mísseis iranianos no território. Estados Unidos e Israel retomaram nesta sexta",
+      "image": "https://s2-g1.glbimg.com/jj0GJyRSCBPRxYsZZ3L8v4zS_0o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/F/e/fkTOxuS0GQFDUPBNp4SQ/2027-01-01t232355z-156052137-rc2zjpapc5t5-rtrmadp-3-iran-crisis-usa-israel.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 8.95,
+      "relevance": 10.6
+    },
+    {
+      "title": "Trump confirma ataque dos EUA ao Irã: 'Ofensiva como poucas vezes se viu na era militar moderna'",
+      "link": "https://g1.globo.com/mundo/noticia/2027/01/01/trump-ataque-eua-ira.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2027-01-01T23:20:34.000Z",
+      "summary": "Correspondente em Israel mostra mísseis sendo interceptados no país Mojtaba Khamenei, novo líder supremo do Irã, estava entre os alvos de alguns dos ataques, segundo dois funcionários israelenses ouvidos pelo \"The New York Times\". De acordo",
+      "image": "https://s2-g1.glbimg.com/7-WwGN_ZLs93TED41AhcloyTgeY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/A/AxGsaFQuueyvX33CgJbg/2026-12-28t163650z-1912708253-rc24hpawifbi-rtrmadp-3-usa-trump.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 8.9,
+      "relevance": 10.8
+    },
+    {
+      "title": "Ex-negociador nuclear do Irã foi morto por bombardeio de Israel e EUA, diz mídia estatal iraniana",
+      "link": "https://g1.globo.com/mundo/noticia/2027/01/01/ex-negociador-nuclear-do-ira-foi-morto-em-ataques-diz-midia-estatal-iraniana.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2027-01-02T02:07:01.000Z",
+      "summary": "Ex-negociador nuclear do Irã acena para população em comício Yalda Moayeri / Reuters A emissora estatal iraniana Press TV informou que Saeed Jalili, conselheiro sênior do líder supremo do Irã e ex-negociador nuclear, e sua família foram mor",
+      "image": "https://s2-g1.glbimg.com/GjPsaK3ifrf2Ujl4dizrOc9uyYY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/1/x/MNu6M2TpGFL0BNdq59dg/2027-01-02t021848z-1165665986-rc22kpatrund-rtrmadp-3-iran-crisis-saeed-jalili-death.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 8.62,
+      "relevance": 9.4
+    },
+    {
       "title": "Rubio x Vance: o que o ataque a Cuba projeta para a sucessão de Trump",
       "link": "https://g1.globo.com/mundo/noticia/2027/01/01/rubio-x-vance-o-que-o-ataque-a-cuba-projeta-para-a-sucessao-de-trump.ghtml",
       "source": "G1 Mundo",
@@ -146,13 +185,13 @@
       "topics": [
         "geopolitica"
       ],
-      "score": 9.03,
+      "score": 7.37,
       "relevance": 10.6
     },
     {
       "title": "EUA se preparam para novos ataques a Cuba, diz jornal",
       "link": "https://g1.globo.com/mundo/noticia/2027/01/01/eua-se-preparam-para-novos-ataques-a-cuba-diz-jornal.ghtml",
-      "source": "G1",
+      "source": "G1 Mundo",
       "publishedAt": "2027-01-01T21:15:53.000Z",
       "summary": "Soldados e veículos militares posicionados em Havana, capital de Cuba, em 31 de dezembro de 2026. Norlys Perez / Reuters Os Estados Unidos se preparam para uma possível segunda rodada de ataques contra Cuba e renovaram amplas exigências aos",
       "image": "https://s2-g1.glbimg.com/tEIdO68Etfobkf6P0K-XnB90SFE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/D/XeuAIbRJqr0l3FHmIS8w/design-sem-nome-2026-12-31t133318.016.jpg",
@@ -160,8 +199,125 @@
         "geopolitica",
         "negocios"
       ],
-      "score": 8.58,
+      "score": 7,
       "relevance": 9.2
+    },
+    {
+      "title": "Abono salarial PIS/Pasep 2027: veja calendário, quem tem direito e as regras para receber",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/02/abono-salarial-pispasep-2027-calendario-de-pagamentos.ghtml",
+      "source": "G1 Economia",
+      "publishedAt": "2027-01-02T03:00:00.000Z",
+      "summary": "Antigo PIS/Pasep: novo lote de dinheiro esquecido começa a ser pago nesta sexta (25) Quem trabalhou com carteira assinada em 2025 pode ter direito a receber o abono salarial em 2027. Os pagamentos começam em 15 de fevereiro e seguem até 16 ",
+      "image": "https://s2-g1.glbimg.com/UqNHyGRPY92QmbqHk9ke5bpTwpU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/d/v/hfKVQUQaaJzXq5MEANiA/saque-do-pis-foto-jose-cruz-agencia-brasil.jpg",
+      "topics": [
+        "negocios"
+      ],
+      "score": 6.83,
+      "relevance": 7.2
+    },
+    {
+      "title": "Irã diz já ter começado resposta 'esmagadora' contra ataques de Israel e UA",
+      "link": "https://g1.globo.com/mundo/noticia/2027/01/01/ira-diz-ja-ter-comecado-resposta-esmagadora-contra-ataques-de-israel-e-eua.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2027-01-02T00:16:27.000Z",
+      "summary": "Porta-voz do Comando Militar do Irã em pronunciamento na Tv estatal Telegram / Reprodução O alto comando militar conjunto do Irã confirmou, por meio de comunicado, que os Estados Unidos e Israel realizaram ataques contra alvos em território",
+      "image": "https://s2-g1.glbimg.com/kYEOxXjSZ_36v1BCjSUp1gxF3JY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/I/LXTwA1TC2wS9y4rHslRw/ira.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 6.49,
+      "relevance": 7.6
+    },
+    {
+      "title": "EUA usam 'mãe de todas as bombas' contra o Irã: saiba detalhes sobre a arma",
+      "link": "https://g1.globo.com/mundo/noticia/2027/01/01/eua-usam-mae-de-todas-as-bombas-contra-o-ira-saiba-detalhes-sobre-a-arma.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2027-01-02T02:47:16.000Z",
+      "summary": "EUA usam 'mãe de todas as bombas' contra o Irã Os Estados Unidos usaram a bomba GBU-43/B, conhecida como \"mãe de todas as bombas\", no ataque contra o Irã nesta sexta-feira (1º). A informação foi confirmada pelo Exército dos EUA. ✅ Siga o ca",
+      "image": "https://s2-g1.glbimg.com/aJChQPJZLVrzZerxEPnHzKuGgoQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2017/N/3/zurtIPS2OhCbmX9gDmwA/moab.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 6.4,
+      "relevance": 6.8
+    },
+    {
+      "title": "Bunker onde estava líder supremo do Irã foi atingido por ataque de EUA e Israel, diz jornal",
+      "link": "https://g1.globo.com/mundo/noticia/2027/01/01/israel-diz-que-os-ataques-miraram-comandantes-militares-do-ira-e-bases-de-lancamentos-de-misseis.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2027-01-01T23:46:45.000Z",
+      "summary": "Estados Unidos e Israel atacam Irã no primeiro dia do ano O líder supremo do Irã, Mojtaba Khamenei, estava em um bunker atingido por um dos ataques lançados por Estados Unidos e Israel contra o país nesta sexta-feira (1), segundo o jornal \"",
+      "image": "https://s2-g1.glbimg.com/vFkUAU-R_UG907GIi-2BzDGb_oU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/g/eDYx6yS9qtXJ7Vd43ASA/mojtaba-khamenei.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 6.2,
+      "relevance": 7.4
+    },
+    {
+      "title": "Filme live-action City Hunter 2 estreia na Netflix em 10 de abril de 2027",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaDg1R2ttdkdjOFRISWRVQ05GUTN1RUlfVU11TVh4RGZpd0NOb0t3U1ZjNmxhSlhvTTFIUGdwMXhjSER0a3Z5V2wwT3dsbkM4azdvb1BETmpBM0k3eF9jZnItRHBtXzdjMmNRU1ZyUmJaQTc0VEZhcnRTTDNQbWxtM1pZMmdwbmp2Z0Y3dXVLdko0WjdIenVpUjNwTlZMdWNBd0FrYjgwZzZqbjlpMFhjVmNoR3pPajZqVmJkSzR3?oc=5",
+      "source": "Anime United",
+      "publishedAt": "2027-01-02T03:49:31.000Z",
+      "summary": "Filme live-action City Hunter 2 estreia na Netflix em 10 de abril de 2027 Anime United",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 5.88,
+      "relevance": 6
+    },
+    {
+      "title": "Entidades cobram ações em saúde, educação e economia para 2027",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdnRzZjliYW5YMDczdnpXTllHYW5oeG1QZ3p5b3JBbVpoN3FHY09FeVNHdUJldHMyVUh6Vzk0Nnk3clRRRE5kMjNfelFoYmtTU3ptcEd1M1N4YkJCUktqclhTSWpiUEV4V2pkajFMWTM5ZTFyRVFOa0JjX21qOTAySkFtYUNxN1J6Xy16UmhnOHE1dTN4bmM0LVdka1ppUzl4Z1AtU0hNdkVnalpIbEJCVQ?oc=5",
+      "source": "Diário da Região",
+      "publishedAt": "2027-01-02T03:40:00.000Z",
+      "summary": "Entidades cobram ações em saúde, educação e economia para 2027 Diário da Região",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.84,
+      "relevance": 6
+    },
+    {
+      "title": "Exército israelense diz que detectou mísseis do Irã disparados contra o país",
+      "link": "https://g1.globo.com/mundo/noticia/2027/01/01/israel-sirenes-alerta.ghtml",
+      "source": "G1 Mundo",
+      "publishedAt": "2027-01-01T23:10:35.000Z",
+      "summary": "Um foguete iraniano visto sobre Jerusalém, em 2 de janeiro de 2027 Ronen Zvulun/Reuters As Forças Armadas israelenses detectaram mísseis lançados pelo Irã contra Jerusalém nesta sexta-feira (1º), segundo a agência de notícias Reuters. No fu",
+      "image": "https://s2-g1.glbimg.com/Tue3XAXRcKYyUZezdkKPnv4Gmwo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/K/H/SyR385Rfyp00eRM1kVFA/2027-01-01t233935z-940470516-rc2zjpao6lxz-rtrmadp-3-iran-crisis-usa-israel.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 5.73,
+      "relevance": 7
+    },
+    {
+      "title": "Filmes de 2027: veja as principais estreias do ano nos cinemas",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVGhjWUxFSHZ6SGVuOWhfV3JDd2VydllUWEh3TkpZd0huSUU2V00zSEFTNmpneXZfMXZOMUU2YS1XUk1uRG5SNkpfMVdqczhrUUh1eUh4WlZlYklZZ0hWMnd5N0hDOWN2Q0lsTXNZRzFhOFBkLWF2MGx6YVZqZ0Q2RklTRVRFT093WEtOTWQtX1RpM1IwdXJ1cXRBZk5PeUtORzM0d09aOUl5clF0amRhYXEyUjIwbUtlRGoySTJETUvSAcYBQVVfeXFMUDRQRTYxdkJPaDZYX0pRdGIyQTM3UVFCTVN3Uzc3Mk1JQ1VUNTZ4SDY2TlJ4aXVqYk05ZTBhN1lKdlFieGZGLWVJdGJQaVNabWNPY3JpME5yRUEybTdSYXpodzBpUmhvekRkbWM3UEpIRm93R0V6Uy02bFBSeG9mLXFLQy15aTBScV9qLVdRWTZ2bVdZWjAxRGxBUFU0bjNMam1rd21SZ0JEYWd2TlhVSXJVOS1qRHJka05ORnB1RGs4RWk5cFhR?oc=5",
+      "source": "BNews SP",
+      "publishedAt": "2027-01-01T19:00:00.000Z",
+      "summary": "Filmes de 2027: veja as principais estreias do ano nos cinemas BNews SP",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 5.58,
+      "relevance": 8
+    },
+    {
+      "title": "Saiba que dia ‘Sonic 4 – O Filme’ estreia nos cinemas nacionais",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNnVLUVdUVzF1R05QeFJWdmJwUUxIUDJobU1xR0lvTlRJcWMzRHItdUhVQzBOcjhsb3JfQUdHUlJFU1NLSU5HTDlIR1JCa0lxV1B5ZHJHYUdscWdUNzVibk5pdjkxelc2emI4QzhtU0ZueVZMSlZEckVEMzVrcWtMaU5BTzhrcTJDZ0RhNUxwMHltQ25P?oc=5",
+      "source": "CinePOP Cinema",
+      "publishedAt": "2027-01-02T01:35:28.000Z",
+      "summary": "Saiba que dia ‘Sonic 4 – O Filme’ estreia nos cinemas nacionais CinePOP Cinema",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 5.39,
+      "relevance": 6
     },
     {
       "title": "Brl Educação debate inteligência artificial e processos em pequenas empresas brasileiras",
@@ -173,8 +329,74 @@
       "topics": [
         "negocios"
       ],
-      "score": 6.5,
+      "score": 5.31,
       "relevance": 7
+    },
+    {
+      "title": "+ ECONOMIA & MERCADOS",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ETTctOU1MZGhyQkVVR3F6Z0Rza18zLXZwYzlYcW0wckxORGN2N0d5MkdhZDhqNFVfeHNONzhPS3dIR2h1RllUTmg4dVBnSjNJXzVNWF83OG1vYjJu?oc=5",
+      "source": "Brasil Inovador",
+      "publishedAt": "2027-01-02T00:48:10.000Z",
+      "summary": "+ ECONOMIA & MERCADOS Brasil Inovador",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.23,
+      "relevance": 6
+    },
+    {
+      "title": "Chegou a hora de uma nova realidade no Oriente Médio, diz Eisenkot",
+      "link": "https://www.poder360.com.br/poder-internacional/chegou-a-hora-de-uma-nova-realidade-no-oriente-medio-diz-eisenkot/",
+      "source": "\n\t\t\t\t\tPoder360 · PODER360\n\t\t\t\t",
+      "publishedAt": "2027-01-02T01:34:27.000Z",
+      "summary": "Primeiro-ministro israelense afirma que retomada das operações militares contra o Irã “pode ser um esforço prolongado”",
+      "image": "https://i.ytimg.com/vi/-0Nf8UK_XZI/hqdefault.jpg",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 5.21,
+      "relevance": 5.8
+    },
+    {
+      "title": "Nova Cota de Tela: Entenda como a mudança vai favorecer os filmes nacionais nos cinemas brasileiros",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYjRNZjFIYU5KS0FIUjNtZGJhRkxkanBLekRRNU9SN0FieDB4bWdVZmxzN1Q2NGZMS0hKTktKdHhUSDdRT005UGxaSzRFUXE5SnltNWdxVENWdzdqc3VFZHliQmJUc1QyNENrYWVwY1ZyOGRUTXZ0MUtpcEpWbTJ3YnlMMDJ6aWh5X2VFM1d3a3IwQnBsWjlMRGVldHFlLU0zTHdzS0hXOVd2V05ieXBmZWRzNndlSThBcU1ORzBYb0J6VkxfLUR0Mg?oc=5",
+      "source": "CinePOP Cinema",
+      "publishedAt": "2027-01-02T00:41:51.000Z",
+      "summary": "Nova Cota de Tela: Entenda como a mudança vai favorecer os filmes nacionais nos cinemas brasileiros CinePOP Cinema",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 5.21,
+      "relevance": 6
+    },
+    {
+      "title": "Grandes economias devem resistir ao impacto da IA no emprego em 2027",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMWx6dmxVTmt5NEhBcmNhOG0ydHNydDVGZklCM3lycEJmOUhuVmdDRFVyYUEtaFIwbTVabnBrUWtFVlhUT1V3dVVhV2xPY3N2VjF3LV9RUzNaZnVyWm1UOHpMM1dpSUlMMmtmMEZnVEo5ZTBGRFN1eHl2Y2hiU3RCNTV5Y1dwWTlYVHNsTVpnNG1aSVlIY0RUZXlLRDhZYlFQZUgtY2ptakFabFB4eVNtaW93?oc=5",
+      "source": "Poder360",
+      "publishedAt": "2027-01-02T00:22:13.000Z",
+      "summary": "Grandes economias devem resistir ao impacto da IA no emprego em 2027 Poder360",
+      "image": null,
+      "topics": [
+        "negocios",
+        "geopolitica"
+      ],
+      "score": 5.15,
+      "relevance": 6
+    },
+    {
+      "title": "Diplomatas iranianos na ONU classificam ataques EUA-Israel como “flagrante violação do direito internacional”",
+      "link": "https://www.cnnbrasil.com.br/internacional/diplomatas-iranianos-na-onu-classificam-ataques-eua-israel-como-flagrante-violacao-do-direito-internacional/",
+      "source": "anabeatrizdias",
+      "publishedAt": "2027-01-02T00:58:07.000Z",
+      "summary": "Missão permanente do Irã junto ao órgão classificou os ataques como “um ataque descarado aos próprios princípios, normas e fundamentos que regem as relações internacionais”",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2027/01/ceu-israel-ataques-ira-e1798851404688.jpg?w=200",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 5.09,
+      "relevance": 5.8
     },
     {
       "title": "Mercado: B3 reabre segunda com Focus e IPCA no radar Bolsa ficou fechada no dia 31 e no feriado desta sexta (1º) e volta na segunda (4), às 10h; janeiro tem IPCA no dia 12 e reuniões do Copom e do Fed nos dias 26 e 27",
@@ -186,8 +408,21 @@
       "topics": [
         "negocios"
       ],
-      "score": 6.23,
+      "score": 5.09,
       "relevance": 8
+    },
+    {
+      "title": "Retrospectiva 2026: economia e emprego em Olímpia",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUXRoLTByLVJ6S1FDeVdPX2h5Q2o2ZUppN1NHcDRWZFEzX0lSRGFpVkMtWnU3YlBDNE50eFc3UE9oNVd3OUg0WGhuVUFWakdFc3IydUVmMVU5bk1iRXNFVmZ6X0x6UVRCZTVqV05CeGRJTW1JdHdGb3lJU0tMaDhmNE1wUm9kc0MzZ09J?oc=5",
+      "source": "Diário de Olímpia",
+      "publishedAt": "2027-01-02T00:02:09.000Z",
+      "summary": "Retrospectiva 2026: economia e emprego em Olímpia Diário de Olímpia",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 5.08,
+      "relevance": 6
     },
     {
       "title": "Perspectiva 2027: tecnologia e nova rotina de trabalho redesenham o comércio e os negócios no Piauí",
@@ -199,21 +434,8 @@
       "topics": [
         "negocios"
       ],
-      "score": 5.98,
+      "score": 4.88,
       "relevance": 7
-    },
-    {
-      "title": "De A Odisseia a O Convite: filmes favoritos ao Oscar 2027",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM0FKOEkyR0p5Y1htYlh2STNfcW9STnF6V3VKVDVxdGJkektDS0MyVFJkUVJpTTlsY0VHZV9rOWpEWnV5WXhHbGFibW5ONlg0SXhNSFBkMUE3QUdwRHpOX3VXWDA1WWVkMFRGTFE0T25XdkQ5VXFmeklYNXdsTU1Iem5YNFo1R2p3Q050OFVNVWE3ZXFrVlFnNDVSX3llYVJJYmI0Rlh6eWJONGFQU3lsYUtlUHJPZXPSAbwBQVVfeXFMUDhMamxUYTYxcnlvcUZ0YV82R3ZLbmY1Qm44QlVQMW1kMDluR3pjTUQ0QlhpbVFGT2dKMUlCazFwZ0x5anhvWnBEbkNhUDB1OWo2NnB1S1RFTU1jcm9jWXJoOHBjcTl5N21qQUg4UmRMN2t2bHlFZzFGYlpmc044UXUtdlk1dWlzcy1iSWxGU183RU5OX0JJQjlHVTRLUWhWX2N3cnFxZEZKc09uYTVaZjYtNUR6Yi1kbXlBazg?oc=5",
-      "source": "NaTelinha",
-      "publishedAt": "2027-01-01T22:40:00.000Z",
-      "summary": "De A Odisseia a O Convite: filmes favoritos ao Oscar 2027 NaTelinha",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 5.91,
-      "relevance": 6
     },
     {
       "title": "Ataques de Israel matam 15 pessoas em Gaza, entre elas duas crianças, dizem autoridades palestinas",
@@ -225,34 +447,60 @@
       "topics": [
         "geopolitica"
       ],
-      "score": 5.91,
+      "score": 4.83,
       "relevance": 9.6
     },
     {
-      "title": "Dicas de filmes e séries para o fim de semana | Confira as estreias da Netflix, HBO Max, Prime Video e Disney+",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORkhNSzd5SVVGa3NRcFBrOUhzRFFzcHQ2YzBrbjhQWXpHZ2ZpRmVMOU5DV1d1bHFZT05wVU5VdHhUMllXcUN0RkVidmpacFF2dVVGMzZNVV9LZGhmRlNuU2RhQkRsVDlfVkVRT3lxQm02bHBxRm9odzdnZHlMOEpXNG82VWFER0phMmVsajN5WXViajY2Y2FFb2theklOdW5FVnZQOG5LLS1GdXJsRE14ak9ZWi1pNjZFcEpPc01CY1czY191RWszeHBKSUVHUTltTGc?oc=5",
-      "source": "CinePOP Cinema",
-      "publishedAt": "2027-01-01T13:39:41.000Z",
-      "summary": "Dicas de filmes e séries para o fim de semana | Confira as estreias da Netflix, HBO Max, Prime Video e Disney+ CinePOP Cinema",
+      "title": "De A Odisseia a O Convite: filmes favoritos ao Oscar 2027",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM0FKOEkyR0p5Y1htYlh2STNfcW9STnF6V3VKVDVxdGJkektDS0MyVFJkUVJpTTlsY0VHZV9rOWpEWnV5WXhHbGFibW5ONlg0SXhNSFBkMUE3QUdwRHpOX3VXWDA1WWVkMFRGTFE0T25XdkQ5VXFmeklYNXdsTU1Iem5YNFo1R2p3Q050OFVNVWE3ZXFrVlFnNDVSX3llYVJJYmI0Rlh6eWJONGFQU3lsYUtlUHJPZXPSAbwBQVVfeXFMUDhMamxUYTYxcnlvcUZ0YV82R3ZLbmY1Qm44QlVQMW1kMDluR3pjTUQ0QlhpbVFGT2dKMUlCazFwZ0x5anhvWnBEbkNhUDB1OWo2NnB1S1RFTU1jcm9jWXJoOHBjcTl5N21qQUg4UmRMN2t2bHlFZzFGYlpmc044UXUtdlk1dWlzcy1iSWxGU183RU5OX0JJQjlHVTRLUWhWX2N3cnFxZEZKc09uYTVaZjYtNUR6Yi1kbXlBazg?oc=5",
+      "source": "NaTelinha",
+      "publishedAt": "2027-01-01T22:40:00.000Z",
+      "summary": "De A Odisseia a O Convite: filmes favoritos ao Oscar 2027 NaTelinha",
       "image": null,
       "topics": [
         "cinema"
       ],
-      "score": 5.84,
-      "relevance": 8.4
+      "score": 4.82,
+      "relevance": 6
     },
     {
       "title": "Netflix começa 2027 com novos filmes, séries e realities no catálogo",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUHpjYTFtWWNLQUlkMjhQaGNpdnAzdmVWZUJlT1ZmV0lLT2JIRmVNNEpWZDFDbmRMODhHanhRck5PTHpKclp1WkRKNWs3NlNFNVV5QU5kRHUtR1JEUDE2X015OFpzRjVsVVpIdlFRVWtpTEFEd0hLcEptYXF5UDBzeTdKVlJqQlNqYlY3bS1fUm5BN09CUmk3R1lB?oc=5",
       "source": "Fast Company Brasil",
-      "publishedAt": "2027-01-01T18:03:42.000Z",
+      "publishedAt": "2027-01-01T18:27:44.000Z",
       "summary": "Netflix começa 2027 com novos filmes, séries e realities no catálogo Fast Company Brasil",
       "image": null,
       "topics": [
         "cinema"
       ],
-      "score": 5.77,
+      "score": 4.78,
       "relevance": 7
+    },
+    {
+      "title": "Economia brasileira repete desafios de 2026 em 2027",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb3VkMVkxUDh3Y1VIaW5VeGZMYk1vZmxWZGRUSGFsZGRodWlpbHNNdTVCMVBmX3d5YjFNdUpFbEtIaFlRLThoMmN0MUxieHBKbDRjWjl2d29INk9OT3lqU19LdGV3TEFfZ2pXcV9oSlgwcS05V1g4bDZ6SjIyeE5tX0o4YTZBcWhLc3Z0S1FrZmllUnlPUEhRNW5SNUE1MDhR0gGmAUFVX3lxTE56T0VuRTRYa09Wa2xNb2l5Z19veWhGYlZNMDhsNjRUQjNnWHpDSk9jT0NjVjlWQXNrd3VpWmxxNFRDU29MTXZld0hsemNhS3ZCQU5rVlNpTlBTUXpycE5Bc01DZHpOUjg5NElnX21UN21DaE0wRm84aV9zcGpQZVZiYXpwMnh2eU9uUzlDMWJyTUNrcngxdkhCTTVhRUhieGNKNlB5Umc?oc=5",
+      "source": "Tribuna do Paraná",
+      "publishedAt": "2027-01-02T03:07:00.000Z",
+      "summary": "Economia brasileira repete desafios de 2026 em 2027 Tribuna do Paraná",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 4.77,
+      "relevance": 5
+    },
+    {
+      "title": "Dicas de filmes e séries para o fim de semana | Confira as estreias da Netflix, HBO Max, Prime Video e Disney+",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORkhNSzd5SVVGa3NRcFBrOUhzRFFzcHQ2YzBrbjhQWXpHZ2ZpRmVMOU5DV1d1bHFZT05wVU5VdHhUMllXcUN0RkVidmpacFF2dVVGMzZNVV9LZGhmRlNuU2RhQkRsVDlfVkVRT3lxQm02bHBxRm9odzdnZHlMOEpXNG82VWFER0phMmVsajN5WXViajY2Y2FFb2theklOdW5FVnZQOG5LLS1GdXJsRE14ak9ZWi1pNjZFcEpPc01CY1czY191RWszeHBKSUVHUTltTGc?oc=5",
+      "source": "CinePOP Cinema",
+      "publishedAt": "2027-01-01T13:39:41.000Z",
+      "summary": "Dicas de filmes e séries para o fim de semana | Confira as estreias da Netflix, HBO Max, Prime Video e Disney+ CinePOP Cinema",
+      "image": null,
+      "topics": [
+        "cinema"
+      ],
+      "score": 4.77,
+      "relevance": 8.4
     },
     {
       "title": "PIB cresce, mas indústria perde participação na economia brasileira em 2025",
@@ -264,8 +512,60 @@
       "topics": [
         "negocios"
       ],
-      "score": 5.76,
+      "score": 4.7,
       "relevance": 7
+    },
+    {
+      "title": "Médico e estudante de Medicina são encontrados mortos em apartamento em João Pessoa",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQUxfUTFndTItSldJbkRWczZYTG9PNWdYazVHamdXVmVKM0VyWlY1Z1FpeGhUSWxYWnlRYWFwYVBtbGRJWEpaWVByeFFiNW9IS0h2a0dHQUljZ19Sem5rSWxVdDhMd1dkVEstdjM2TlFidnBGOVh5ZE9HMDdIYUM1TEJOSThZWFRLaHZsWGVtX2p5aGFJdTdzMjBuM0Z3dzRiZldOeHRCZkp0UzV1UmdpNFV1TVdnaE8yVWd2d3RUbXItMmxPV25ILTNB?oc=5",
+      "source": "Estadão",
+      "publishedAt": "2027-01-02T02:23:45.000Z",
+      "summary": "Médico e estudante de Medicina são encontrados mortos em apartamento em João Pessoa Estadão",
+      "image": null,
+      "topics": [
+        "medicina"
+      ],
+      "score": 4.64,
+      "relevance": 5
+    },
+    {
+      "title": "Com apresentações musicais e grande show pirotécnico na Praça Rui Barbosa, Prefeitura de Jequié reúne milhares de pessoas e impulsiona a economia local",
+      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQbU9EaWNCNElibGZzc2NuRFFnT1Z5NEpiWWNCX081a3hPaV9GMUk5LTVZOWFJMlItQkZqZnFwc3dYNnBDU1l4T1poOE0yeGpid09ralhadVdlYmN5YnFZT1ZYdVU5Uk1DZ3hSRlRCdlRETmJGSDZ3V3dTbjVnc2Y2bkRDTF93Wk5maXREUmhWdi0tTjJzNVN0RW05dzQ4THVyOVlWUUVzTmRaaXctLVRJU01lSXFaQXNkVkxHZWQ2b3lvR0twN3ExZHBWZDFEckd2QXN6UFdNNjZFZks2VTBaS1AxdFJqUDdDQlJkX2twZGFkY3dpaGhJRkVPOXlNTk1jWmhaTDd1ZHpMWHZKekRuVDdyTmNkZkFwLVdiOW5UV1JrUQ?oc=5",
+      "source": "Prefeitura Municipal de Jequié",
+      "publishedAt": "2027-01-01T21:35:00.000Z",
+      "summary": "Com apresentações musicais e grande show pirotécnico na Praça Rui Barbosa, Prefeitura de Jequié reúne milhares de pessoas e impulsiona a economia local Prefeitura Municipal de Jequié",
+      "image": null,
+      "topics": [
+        "negocios"
+      ],
+      "score": 4.62,
+      "relevance": 6
+    },
+    {
+      "title": "Veja fotos e vídeos da ofensiva dos EUA contra o Irã",
+      "link": "https://www.poder360.com.br/poder-internacional/veja-fotos-e-videos-da-ofensiva-dos-eua-contra-o-ira/",
+      "source": "\n\t\t\t\t\tPoder360 · PODER360\n\t\t\t\t",
+      "publishedAt": "2027-01-02T01:10:03.000Z",
+      "summary": "Ataque conjunto com Israel atingiu instalações militares e provocou explosões em diferentes cidades iranianas",
+      "image": "https://static.poder360.com.br/uploads/2027/01/ataque-IEUA-IRA-3-jan.png",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 4.6,
+      "relevance": 5.2
+    },
+    {
+      "title": "Irã reage a ataque dos EUA e lança mísseis contra Israel",
+      "link": "https://www.poder360.com.br/poder-internacional/ira-reage-a-ataque-dos-eua-e-lanca-misseis-contra-israel/",
+      "source": "\n\t\t\t\t\tPoder360 · Leonardo Gimenes\n\t\t\t\t",
+      "publishedAt": "2027-01-02T00:02:42.000Z",
+      "summary": "O presidente Donald Trump anunciou uma nova ofensiva contra o território iraniano; nas redes sociais, fez novas ameaças",
+      "image": "https://static.poder360.com.br/uploads/2027/01/post-Trump-ataque-Ira-1jan2027.png",
+      "topics": [
+        "geopolitica"
+      ],
+      "score": 4.57,
+      "relevance": 5.4
     },
     {
       "title": "EUA tentaram derrubar governos 23 vezes na América Latina durante a Guerra Fria; Brasil está na lista",
@@ -279,7 +579,7 @@
         "historia",
         "negocios"
       ],
-      "score": 5.6,
+      "score": 4.57,
       "relevance": 9
     },
     {
@@ -292,7 +592,7 @@
       "topics": [
         "cinema"
       ],
-      "score": 5.54,
+      "score": 4.52,
       "relevance": 6
     },
     {
@@ -305,20 +605,7 @@
       "topics": [
         "negocios"
       ],
-      "score": 5.52,
-      "relevance": 6
-    },
-    {
-      "title": "Estes são os 3 melhores filmes nórdicos para ver na Netflix",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZVBEc0g1YUJlRFBpWFJHOE9Bb0FfUE8xNmRhVHNFZnFvUjNCV2JHaS13VWhaXzdSa2ZTTWpTRi1NeFQzZ1JVNVNRWi1QQW5JNXRBcTFxckg3cHdDbVJrd0VxbUxsZUFMS0hJQl9pSDI5NFpQNWJYbTAtM3JLR3luM1UwbFp2STAzYnlSYnBrVVhLdw?oc=5",
-      "source": "Magazine.HD",
-      "publishedAt": "2027-01-01T20:55:21.000Z",
-      "summary": "Estes são os 3 melhores filmes nórdicos para ver na Netflix Magazine.HD",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 5.52,
+      "score": 4.51,
       "relevance": 6
     },
     {
@@ -331,7 +618,7 @@
       "topics": [
         "cinema"
       ],
-      "score": 5.48,
+      "score": 4.47,
       "relevance": 6
     },
     {
@@ -344,326 +631,104 @@
       "topics": [
         "negocios"
       ],
-      "score": 5.45,
+      "score": 4.45,
       "relevance": 8
     },
     {
-      "title": "A Condessa de Monte Cristo estreia dia 4 na Netflix; conheça a minissérie",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYzNoeWdMMzdfSGFGZTJIdkZNenlMaTZ5LUZPVlE3azRmcEFRbXVnSlZjS2l4NjBwZWpfVHo1QTJVUEN2b0VzZ0U0ZF8weEJHTG1lUEZFSWVNSTdXU0JHVHMyN2hWTjFtaXVzMmcyel9zMXhzMUhETkZTZFU2aVhDXzA0ZUJDdnFlSVlyelNSVEx6TmFTVV9zRDdEdnBzWkVzaFFCbmtiNmtaNTR2M3Rqb2tBVXVFdWFPVk5sbnF3SzFSNGdhV3ZLaXJMdF9Va1A5UHpTOWQwQU9YTDN3X0tDOVNOdXhQSmFZWE9hQThTMmnSAfgBQVVfeXFMTVFNRmdwZ2ZRU3VzOUgxaVFST0RwVjlLSVBTVzFjQVIyN3p5ajVtc1dfY1lSRDlhVk0wNlhTUTI5ZGhBSjBZSDhmRE1sdmE5Mk1rQUZwODdPTU1qYXRRTzhmb2RWaDBfTFhCWUd5bGtZT0x0MXJzYTV2Nng4RlljTEU3NmhLVGwycG9MMjZFd3ZoaXJqVzdEZFB2X05lVUR0UFZnQ2lMUjMtWnNqMlM4blNaWlUwN2I3VXFaOWJoZzhaTkhhR25EZ1BTZnZOUzhlZjdsbmNyUnJtdkUtNnBrMVdFY29walNvcUg5QlZCdmVuaVV2eE9SVTI?oc=5",
-      "source": "GazetaWeb",
-      "publishedAt": "2027-01-01T20:00:00.000Z",
-      "summary": "A Condessa de Monte Cristo estreia dia 4 na Netflix; conheça a minissérie GazetaWeb",
+      "title": "Minions & Monstros estreia na HBO Max: filme celebra o cinema",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPRWltTloyZjltRzRkZV9meWxtSDY0NE9GQmkzTGI1emIyX004Xy1LbzRoVHo1cGlOcW1xS2ZyMV8tc3p4UnBITkRFc0hvLUFYajdhOUptcFV2Qmo5cFFPam94ZVhYdFRHZVpXbzNTaGR5YWk2WGJBXzNGU2NQeks4QWV1YjZyYmxZYjB3ZjJZdmlTTDMxenZFV2NTU2ZHTklMM3Z1VF9sTGhXQ1kxZXdqQmozdDVRZ2ZTUjhIMFh3Qzk2MnBpYldiNUQ2Q3VCc0FNZG5GZndjbzdpYU1Oc0NjNklUVGx0RFFESzQxOS1jVUx4TDV2QVROeHkxUDFSMXRwZ0wxWC1xMG9idjdzbTdr?oc=5",
+      "source": "GZH",
+      "publishedAt": "2027-01-01T20:22:28.000Z",
+      "summary": "Minions & Monstros estreia na HBO Max: filme celebra o cinema GZH",
       "image": null,
       "topics": [
         "cinema"
       ],
-      "score": 5.33,
+      "score": 4.41,
       "relevance": 6
     },
     {
-      "title": "China promete retaliar lei dos EUA que proíbe carros chineses",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdjZnV2dORWRobjNRTTlwdDlwU01vVmVaemRYTm8tREt4Y1ZqTzJsQlpxV3FRTUdMWk42ZU9JZnJKMHQ0NmpwMVJyUVlLd0pwNGlpRi1JbWhxbVZydmVZTUdpV0Q5YzdteF9qODhZS0llbWRtVGZGekROSUJJMEVRWi1LcDBzdDNuampJRk55ZUFnenREZmVYUTN1OWlyUTJWVXd3c3V1VUxOd2k5WkUyNFFRYnA3SDdsMVVwYw?oc=5",
-      "source": "Folha de S.Paulo",
-      "publishedAt": "2027-01-01T11:54:00.000Z",
-      "summary": "China promete retaliar lei dos EUA que proíbe carros chineses Folha de S.Paulo",
-      "image": "https://s2-g1.glbimg.com/co_sSWUiasT-cI65HZPmlLbWzSg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/m/o9tfnATLuLAY48z62USQ/whatsapp-image-2026-04-17-at-12.46.49.jpeg",
-      "topics": [
-        "negocios",
-        "geopolitica"
-      ],
-      "score": 5.33,
-      "relevance": 8.2
-    },
-    {
-      "title": "Explosões são registradas em Teerã",
-      "link": "https://g1.globo.com/mundo/noticia/2027/01/01/explosoes-sao-registradas-em-teera-diz-midia-estatal-iraniana.ghtml",
-      "source": "G1",
-      "publishedAt": "2027-01-01T22:41:39.000Z",
-      "summary": "Explosões são registradas em Teerã, diz mídia estatal iraniana Explosões foram ouvidas em Teerã, capital do Irã, na madrugada deste sábado (2), informou a TV estatal iraniana. Enquanto isso, a agência de notícias Mehr informou que os sistem",
-      "image": null,
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 5.32,
-      "relevance": 5.4
-    },
-    {
-      "title": "Municípios de Minas ganham força na economia com regras mais simples para empresas",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTkdQUDdEdmt1QS1zOWNJYU5FcUlSTHhsWUpXR1RzcThLQmJBVGFpQUQtRkl1bTFCTW1vUFF2NUJzVHpKdlp2QkFEQXdUa25fVTRwUTVodmRFTm92Z0JtM0ZQOWF4VFdyZDFMUUZsMXV4Wko3TnF1OExCdEd0LWthRHpYWFFuaElLTUpFSXZOMjFmc0NRRWJFb3V1UW9KSHBMazYyajg4TFZUMXBJZmdnb0FNQQ?oc=5",
-      "source": "Times Brasil | CNBC",
-      "publishedAt": "2027-01-01T19:34:00.000Z",
-      "summary": "Municípios de Minas ganham força na economia com regras mais simples para empresas Times Brasil | CNBC",
+      "title": "Sem reformas estruturais, estamos caminhando para a recessão, a inflação ou ambas",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUFIxeS12Q3lONzVUZ0s4TFYwZkg1TENHcEQwaGZWYWdVSHJZbExyUzN4MnJGT0FfejMwQzR2SmJ6UDRhQkFwVHN5cXBMMEtlenE5M3JUNm02VEVrNEtRM0lHcFh6aUFnM3VXMld4Um10UTZBbWFxRTdTTmw4cVFJRVNCdDdtNjk3eHdfSXVxQVJZelViYXZ3UlV4ck14ZGg3NktfZDhtZ3RxaFFWOHIxQjZ3RldEWnVqeXNhbXpfaTFIVktsU3hlZk8ybEZ1WExfNUHSAdcBQVVfeXFMTlFKemptNUtWLWxuSWxnZkF1ZmVjTmNFbFl0QVpOc253SnR2amt6a1dsdFZERmh5NFNuV2xPWXNLVXB0OEVGZ3FNaTVlVTlFV3dDS2pUZ2FFeWswQ2F1Q3NqWFNuWU5YR1dhT0tYcDFQTGV3bm9zQlBzTi1ITWw1dHR3VnpzbHVHMVFtYUpZN3hyelZUaHBYMmFIOVVnczdvTDlvVTZia0txNWF0UmRhemtoZ28tY3pfS1hSSzJGd2oxenlDcXpTTXh5ZGhQRUpfaUphZmxwYjQ?oc=5",
+      "source": "Estadão",
+      "publishedAt": "2027-01-02T01:00:00.000Z",
+      "summary": "Sem reformas estruturais, estamos caminhando para a recessão, a inflação ou ambas Estadão",
       "image": null,
       "topics": [
         "negocios"
       ],
-      "score": 5.24,
-      "relevance": 6
-    },
-    {
-      "title": "American Doctor chega aos cinemas brasileiros na semana do anúncio do Oscar; conheça o documentário",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNN3hGY0NIbklmMHZmOERLVWxwUUVtNG9hU0xmT2JqZ0QtTlJVLU9ka2t2MExEa0pXV24yZVdjZm10clFYc3ZsSkdQa0Q2c01CZEF3Z211MFJYbFF2TDRYNW8tNUE0Ulp5QWhUcnZtdlUtSVAwRGVSV1NNbFNoclV1cGp0bF9lYnE4Ui1XVVhIOFVCNWxSNm9oNkM0anUzaXdSeV9POGFPa0o3VDZPZUFOM3N0YlhUazBHREYxU0lwczA?oc=5",
-      "source": "Site GLP4",
-      "publishedAt": "2027-01-01T18:48:26.000Z",
-      "summary": "American Doctor chega aos cinemas brasileiros na semana do anúncio do Oscar; conheça o documentário Site GLP4",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 5.09,
-      "relevance": 6
-    },
-    {
-      "title": "Juros elevados e acesso ao crédito devem marcar cenário desafiador para as empresas brasileiras em 2027",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRW1Ua2xXQUVMbjNWTHhtd3JkSnpFMUdkOFhzeVFrdUplMTVXZHlUT1B2VkJELVgtU1lPUkNTVHl2eHFEZXc0T2NVcmpBMEdfMGxoUTRjNEJlSWFCYjh4M1NWVFZlNEhVQVNhMWxSc2NJbGJHUEN6S1BUVUxuaFdmelhpbTFLbHpHSEtoT2d3eDExcDNfWHZ2T2F5eF9QUVh1MGhlZlQwWUVpSFd1NTZDWVpGeVVmWldLNHpvSFlJX1RaVW5ldmVqLVpiWllQc09SQ2FCRQ?oc=5",
-      "source": "Times Brasil | CNBC",
-      "publishedAt": "2027-01-01T18:40:00.000Z",
-      "summary": "Juros elevados e acesso ao crédito devem marcar cenário desafiador para as empresas brasileiras em 2027 Times Brasil | CNBC",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.06,
-      "relevance": 6
-    },
-    {
-      "title": "Cinco filmes com estreias previstas nos cinemas brasileiros em janeiro",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa0kxUWh4VjN4T1lmNlJuQ1A4WFg5Ulh4REl4MHdKTUlFV1BvMzZNbEdOaUtEcWJTSWpjeG4tbm1TNDRqcWVqR2h4RUlqQUg4N2NIOTR6M052RWxMd1EzQ0VpUDhhVC1VclEtbWNVQ09VTGxncW1XT2lkMmtnWFhkenVrS3Y1U1k0aTBQdVIydkpicHBmMzBRZFdFRVRaTjVkTV9ObDVqaDV4TUtvdFJHNEp4UlBNRVY2UnhNWTJVNkg?oc=5",
-      "source": "Portal MPA",
-      "publishedAt": "2027-01-01T14:40:00.000Z",
-      "summary": "Cinco filmes com estreias previstas nos cinemas brasileiros em janeiro Portal MPA",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 5.06,
-      "relevance": 7
-    },
-    {
-      "title": "Ano novo, série nova: confira as 20 estreias mais aguardadas de 2027 em serviços de streaming",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVm93UGxkazdsVWlyT09NS0VtaVc2cmZZUko1aHZoYTVlaENVamx5OERDWml2RTN3aW9RYi1HUjBRcmczb2lLVTc4U05CSU1zY24tcVlPU1kwczREb2VpakR4bnd3RkpnekNnVVFidWRNTFkzR0VleWFhZnJIOXdSSnNTZncySkF1ZFpyRG9qNkpsR2ItRE8xNHk1b2ppV2NGcmhmNkw3eW1sT2dhUTJ4c3BFa05TaHdzVk10bWFIZTU2cnVMZGpkSzQwcU4wb0d6d0RtSHlsRFNtOHN2SmZwOWQtcw?oc=5",
-      "source": "UOL",
-      "publishedAt": "2027-01-01T18:33:03.000Z",
-      "summary": "Ano novo, série nova: confira as 20 estreias mais aguardadas de 2027 em serviços de streaming UOL",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 5.04,
-      "relevance": 6
-    },
-    {
-      "title": "Economia brasileira perde ritmo em 2026, com juros altos e inflação resistente",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcTBUeEt4bFI2T0N1SE9ndlNYRWpqZlYyVUszZW1rNWpLRjBrV0E3ZXo3VGt5aDZIbThfeXpnaTU5MDNGRzNJclFyTEFqY0Zad2ZnTHZ3Si00bXVBNHlCQmdDZTNDZkt2UU5XdDdERGM3R0NZWFZBUFlJaWxIMkNjRXJJUHc0OUFRcHlrRGFuWFZrSm5LOWhCVFo4UnpXVnBMVDZ3eS14am5UYVdGOXBXMDVCVnVQTWJyVHNDcVhUUThTeTZDZGlwZTJNY20zS0E?oc=5",
-      "source": "Capital News",
-      "publishedAt": "2027-01-01T14:34:00.000Z",
-      "summary": "Economia brasileira perde ritmo em 2026, com juros altos e inflação resistente Capital News",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 5.04,
-      "relevance": 7
-    },
-    {
-      "title": "Economia global e El Niño desafiam o mercado de grãos em 2027",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVk1nQ2llaGdYT1M3N0JsZV9EWlJoQVVjN1UzQ3g5b0hORi10dF9DdzZUckRtcHVwbjZQRGZwWTJiVTJQTUZRYTRIdFBJM2Q5MDItYllodjZRTFJhMEthaGc2UlNhME92aFZwY2UyaEJSeVM3TEk4OXpESUJYLUhZZmQ1MXZFbVhqT3ZPZXcxdmVrMERCRWJ5cFhUVjR2eUJZ?oc=5",
-      "source": "Jornal O Celeiro",
-      "publishedAt": "2027-01-01T18:14:33.000Z",
-      "summary": "Economia global e El Niño desafiam o mercado de grãos em 2027 Jornal O Celeiro",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 4.98,
-      "relevance": 6
-    },
-    {
-      "title": "Filmes cotados ao Oscar 2027: quem são os favoritos e onde assistir a cada um",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNTZXY3ZIbUFQRHFQT1RuSGdqdGdZTWhOSVRaTUwzVFYzVkRjeVNaZUJKZlotSFZnZW5sTFN5NW9LN3pNT0twY2FUZmNkSmxCTHBZeU9WeWJJVUdJdDBySVFONTJsZlhBaloxUDhjRERYOHFfcE1tczZMNDdwYmd3TjBndUlmQQ?oc=5",
-      "source": "virgula.me",
-      "publishedAt": "2027-01-01T18:11:59.000Z",
-      "summary": "Filmes cotados ao Oscar 2027: quem são os favoritos e onde assistir a cada um virgula.me",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 4.97,
-      "relevance": 6
-    },
-    {
-      "title": "Série com Jennifer Garner e filme de David Leitch: o que ver no streaming no sábado",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMXJhUWo2eDJGdjBCdGFvc2d5a0l3UE9RM3NMSVV0aVJHVTFMZy01SVM1M255bk5VQmtCTXhmX2xvTkRsOXJ0VjBjeW1oWmhHNG5JODB6TnJUQmduMUZna0NSOXhWbHNvblVrUnZrYk9hb2JFRGc5RVdXN0I1UG1zSWY2enhzSUg1X0J0bDJGRmdDTzVhOU5pSDBteUhncmMza2puZ3FZOGJFekJvNG9iZHNtQVY1LS1abnUzMGxDc2FRbnNSaVpxQlM5TWRTb25Rb1E?oc=5",
-      "source": "Folha de S.Paulo",
-      "publishedAt": "2027-01-01T18:00:00.000Z",
-      "summary": "Série com Jennifer Garner e filme de David Leitch: o que ver no streaming no sábado Folha de S.Paulo",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 4.93,
-      "relevance": 6
-    },
-    {
-      "title": "Economia: Pacote fiscal pode poupar R$ 56 bilhões",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaVFWbTJhMlpnSF9Kd1FqSF9pQ0ZJWXBBTjB3alFHNFJSWlQ5UE8yUEZYbGZ3bGZaWDZGYk1GeVNPT1VvYUg4R3Z1dXlELTZMT2RzdjJleWNiZDdpSXhpZkZ4blJzUkZXV0xQdFBmdWJVOHRKYUsycGhWLTltOGw3MEVYQ2hMd1ZJQjJFNVJObVpiNDNu?oc=5",
-      "source": "Portal Terra da Luz",
-      "publishedAt": "2027-01-01T22:35:20.000Z",
-      "summary": "Economia: Pacote fiscal pode poupar R$ 56 bilhões Portal Terra da Luz",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 4.91,
+      "score": 4.39,
       "relevance": 5
-    },
-    {
-      "title": "Férias no cinema: IMS tem quatro filmes para famílias em janeiro, com sessões gratuitas em Poços de Caldas",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdWJUNDhMRzFrNWs2bmJwb0ZMV0J1ak5FTFdVa2pUVHJKOTExekw1d3BWdS1kTzZUNDhwNHZSVzlIMHI3VjR1cElBaWM2VGEyc1ByX2lKdXBUUkZVanJzZ0xRWGFVMktqOUVPOWdDbUZHZVVZT1RGdjFkcmNmZmdqZU1DUWZjZERET1NVZU42Q3Jvd2N4VDEwejF0TEViako0NjRHWUtSNDFraXBKWm9SeG5CQXFTeVQtZldQWjhzakJ3YlU?oc=5",
-      "source": "Site GLP4",
-      "publishedAt": "2027-01-01T17:42:41.000Z",
-      "summary": "Férias no cinema: IMS tem quatro filmes para famílias em janeiro, com sessões gratuitas em Poços de Caldas Site GLP4",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 4.88,
-      "relevance": 6
-    },
-    {
-      "title": "Raúl Castro afirma que Cuba vencerá 'todos os obstáculos' em sua primeira mensagem após ataque dos EUA",
-      "link": "https://g1.globo.com/mundo/noticia/2027/01/01/raul-castro-afirma-que-cuba-vencera-todos-os-obstaculos-em-sua-primeira-mensagem-apos-ataque-dos-eua.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2027-01-01T12:44:41.000Z",
-      "summary": "Raúl Castro em 1º de maio de 2025 em Havana, Cuba Norlys Perez / Reuters O ex-presidente cubano Raúl Castro instou seus compatriotas a se unir e superar \"todos os obstáculos\" em uma mensagem de Ano-Novo que marca suas primeiras declarações ",
-      "image": "https://s2-g1.glbimg.com/K0mg_U9DKDPln8LZ8EsXaMx-y2s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/E/nf1uAbQs6aJwVL82HPzQ/2026-05-15t003856z-1065884124-rc2y8eaujeci-rtrmadp-3-usa-cuba-indictment-castro.jpg",
-      "topics": [
-        "geopolitica"
-      ],
-      "score": 4.84,
-      "relevance": 7.2
-    },
-    {
-      "title": "Por que Trump assinou lei que proíbe venda de carros chineses nos EUA até 2042",
-      "link": "https://g1.globo.com/mundo/noticia/2027/01/01/por-que-trump-assinou-lei-que-proibe-venda-de-carros-chineses-nos-eua-ate-2042.ghtml",
-      "source": "G1 Mundo",
-      "publishedAt": "2027-01-01T11:14:41.000Z",
-      "summary": "Da bicicleta ao carro voador: a revolução na China que atropela o ocidente Reprodução O presidente dos EUA, Donald Trump, sancionou uma lei que proíbe a importação, a fabricação e a venda de carros chineses nos Estados Unidos até pelo menos",
-      "image": "https://s2-g1.glbimg.com/4G7etaWjA3KDVww7XERc-WJ8Cvg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/r/h/1AcsPzTNWU3KBKs0dBOA/carrochina.jpg",
-      "topics": [
-        "geopolitica",
-        "negocios"
-      ],
-      "score": 4.82,
-      "relevance": 7.6
-    },
-    {
-      "title": "O Homem de Ouro, com Renato Góes, estreia em janeiro nos cinemas",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaWpYSnk4Y0c4OFdhREdKUXZBZ3pxQlNnbF9WeVhPVi1FdFIyOF90cEx4clI3MFhHU2RoWHdIcDJiR3QyQ3FtNWN6V1FRbVpxTTFxRkt4Z2FWeTB3RXlnNFZobnoteVlMRmd3UTBIam5nYWJuemFqVk5WdnFHUGF4RTVJdW1FOHFKeVdFZkU3alVXSExFcnN3T0w2a18?oc=5",
-      "source": "jwave.com.br",
-      "publishedAt": "2027-01-01T22:03:01.000Z",
-      "summary": "O Homem de Ouro, com Renato Góes, estreia em janeiro nos cinemas jwave.com.br",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 4.81,
-      "relevance": 5
-    },
-    {
-      "title": "Google cria barreiras para impedir que Gemini seja usado para quebrar sistemas de criptografia",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQQlhXZktveE5ZNmVOdlhXVkp6Q1dGWXZlUWtRZTNJemxVOGVoTmpDRWpqd2ZSVVZwLV9hUExuaHdNbDJoa0ZEamZLYUpOaUVmazhRTTdUYk1ZN1U0M2R6Tm5NR2ZXNlFPS0VnNG1qTXlIUU14N3Y4bXRQV19TTlpfLUFUY3FXVGRtblBfc3YxSUZoODVsSDdCTXJHcFljbW9rZElmREFJSGctY0tTNUt4WDBmZmdEb3NoOEJRd2JkM1E0TzMtQU03dmJIdzBOUV9LYklLT3d6aU5FMVFjUEREdGVKYU8xODlmTnNvWmdlejhVTGJKd2tn?oc=5",
-      "source": "Times Brasil | CNBC",
-      "publishedAt": "2027-01-01T22:00:00.000Z",
-      "summary": "Google cria barreiras para impedir que Gemini seja usado para quebrar sistemas de criptografia Times Brasil | CNBC",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 4.8,
-      "relevance": 5
-    },
-    {
-      "title": "Agenda: o que chega na Netflix em janeiro de 2027",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNamVBT3hNc2x0OU1OWE5oQldkV3l3WHhncDFiamw4Y014VUh3ZGFtUWsxRFo5dkx5RW5oblB1OU5vSXVfVDZQWXVfaEx1YnVUeHd0VUtDVTNpZ1IyeVRybWdXRzl3eU90MXB6U0loSmoxQU5FVG40SzBoOWlPOU1vOHAtaktmRzlGaWhZS25wMVM1WGM?oc=5",
-      "source": "Netflix",
-      "publishedAt": "2027-01-01T13:02:31.000Z",
-      "summary": "Agenda: o que chega na Netflix em janeiro de 2027 Netflix",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 4.76,
-      "relevance": 7
-    },
-    {
-      "title": "Oscar 2026 no streaming: HBO Max e Netflix reúnem os maiores vencedores da noite",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYlpSQm1NZHZ0XzYwbjFVdjhmX2I5aEwxWDFweDlhTTl0ZTFHVTlKQ3pTTG9OY2stVEdWSmNjZ29QYW9hcjBXYjBtVkpXYTlkSHU1NjhaTG8yTXVmZjJneURfWkQ3OUF3c205eWJhOUtXOXJwOUR1eTFGc0Z1c0M1TF8tVGstbnd2RXk1Q2x1RGlZUkNlenlVVlVMaGVRZEx6bFBVcVg2Q0dXM1oybk1DeERjVnBLRWpDZG9TaTNuQWJBQ29BckgzVEUxSFJkYVU?oc=5",
-      "source": "Band",
-      "publishedAt": "2027-01-01T17:00:00.000Z",
-      "summary": "Oscar 2026 no streaming: HBO Max e Netflix reúnem os maiores vencedores da noite Band",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 4.75,
-      "relevance": 6
-    },
-    {
-      "title": "As séries da Netflix que mais estamos ansiosos de ver em janeiro de 2027",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeHdmNndYeFlwZ2tQQnZqZ1pDMnVjX0dERjd1ZFNSTDhBN2JweG9hX0ZjX19PZ1lBRlFQY25mMGdrRXlTbWNhRDBZN3JQVlRvV25pa3R1T0ZCN3FEaFRQLXF0bFVMS0wwMlduV19KYUoxMVpicGFOZEItSGFWZ2VVOFF5eENJaC1HTmxUNC1rRUwxRE8ydVE?oc=5",
-      "source": "4gnews",
-      "publishedAt": "2027-01-01T21:30:02.000Z",
-      "summary": "As séries da Netflix que mais estamos ansiosos de ver em janeiro de 2027 4gnews",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 4.71,
-      "relevance": 5
-    },
-    {
-      "title": "Após reestruturação do GDF, Valdivino Oliveira segue na Secretaria de Economia",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMjEtekJtZmR3UXl6LU0xWUVXNUdEMmpiY0ZkalhnODZRdFp0Uy1mMVNXbGt3Z2xHNHYtQlZWSlc1LVl0YzVJOUlVdjVuVVVpUmxoNS1rOEhtczItTlpWU3RPeTRmYnZnVFY5V0p1T0VYZEZYZmhlNnlfbmpWVmlaNkVnNV9sNGVibEFhaEUwRHFnaTFrUjNJdUF2MkV4aUFmWFl3ZmdDU1g4ZldWOEdKbTJR?oc=5",
-      "source": "Vero Notícias",
-      "publishedAt": "2027-01-01T21:30:00.000Z",
-      "summary": "Após reestruturação do GDF, Valdivino Oliveira segue na Secretaria de Economia Vero Notícias",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 4.7,
-      "relevance": 5
-    },
-    {
-      "title": "Ações europeias superam EUA em 2026, mas dólar limita ganhos",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZTFsMFV3dW16YmN4YzlqX2xJb2FQUDNfMGt4UUZ2YzZHbW9CdDJlVExrRXVva0RBdnhaeVFjRklBdDNWOS13dkxlUWFNQnNaNFhjUGhybTgtNHp2RVNVUkFNY3p5dkZoZVpMNFROZWZyNXE5NXFLblRvbWNlN1k2MmdwamhIclVMVWRB?oc=5",
-      "source": "SpaceMoney",
-      "publishedAt": "2027-01-01T16:37:00.000Z",
-      "summary": "Ações europeias superam EUA em 2026, mas dólar limita ganhos SpaceMoney",
-      "image": null,
-      "topics": [
-        "negocios"
-      ],
-      "score": 4.68,
-      "relevance": 6
-    },
-    {
-      "title": "O Delator, adaptação de Rubem Fonseca, estreia nos cinemas em janeiro",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYnRFOEgzU0YtU0ZMUS0tMzd5RHY4TWdaR2ROdl9OQnBoNFhzd1ZLeFd4OVdyRTN6Z3BCRHJOQjNhUWlyWHFvN2pwVTB1Q3BySzhfbGN4MkJ4dVJBR0RxVFk1SDlCNEswejAtbGN3V2JxUmd5M0VPWGMyNmQzYVRYeDZKSWtWOTNuMkctcVlCOTVGOF85SXU5MEtQdUZVMnF3Vmdv?oc=5",
-      "source": "jwave.com.br",
-      "publishedAt": "2027-01-01T16:24:16.000Z",
-      "summary": "O Delator, adaptação de Rubem Fonseca, estreia nos cinemas em janeiro jwave.com.br",
-      "image": null,
-      "topics": [
-        "cinema"
-      ],
-      "score": 4.64,
-      "relevance": 6
     }
   ],
   "byTopic": {
     "historia": [
+      {
+        "title": "A influência dos Lakers, hoje rivais, na história de Splitter com o basquete e o que assistir no Disney+",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLUpWSU1FVDhVUmZOSVpZMHUxYURpa0lzb04zZ05FTWRCZVk5bkd0ai1XUmJPNUNLbi1UZ1ZoR2VwT1ZxMkpRSDFvSEFnbkx1M005YkY2Nmo4ajFqcnFCTzZjZm9mRWJIWkIwZEd0R3BFRDUyUkZCOEZQMFBKelVLMHBwVHVxekZXVXVOQkhNWXBnNzJoQWZNeWZ4eVhuUkdWa2djUDRsTDZ6VFBXT2xMQUd1clhWWlRyZWdHRnFIcEF0Q2pYbHdpM2FPLTc?oc=5",
+        "source": "ESPN Brasil",
+        "publishedAt": "2027-01-02T03:21:13.000Z",
+        "summary": "A influência dos Lakers, hoje rivais, na história de Splitter com o basquete e o que assistir no Disney+ ESPN Brasil",
+        "image": null,
+        "topics": [
+          "historia"
+        ],
+        "score": 3.85,
+        "relevance": 4
+      },
+      {
+        "title": "Um Lugar Silencioso: Parte III encerra a história da família Abbott nos cinemas em julho",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZVVpeENoUDFBSjJYa1BFUHRoRkdCbUloR2NtUEdobl9QNEoxQmo0eEJRNEJEbE9fME5HYnNpcUdZaHJhckFMTDRNRGY3S09UamxZOTJ1VV82bHJjZzdGWGdrRk03S2pJT3lncUV2ZU9pTUxJQVZ5QUZCU0o2RmVmcXlGM1BPMVdHWXJfSDlYcHdkSG1pbThlSzlXSC1oOUdNMUZGbTRZYUY2T1FTcDg0NVhRc25QeldjYTZWS0Rn?oc=5",
+        "source": "jwave.com.br",
+        "publishedAt": "2027-01-02T03:08:16.000Z",
+        "summary": "Um Lugar Silencioso: Parte III encerra a história da família Abbott nos cinemas em julho jwave.com.br",
+        "image": null,
+        "topics": [
+          "historia"
+        ],
+        "score": 3.82,
+        "relevance": 4
+      },
+      {
+        "title": "UMA DAS MAIORES NEGOCIAÇÕES FEITAS NA HISTÓRIA DO FLAMENGO FOI ARQUITETADA POR BAP!",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05dEoyQ0JjV2NMaFFfQWgweGYzMVA0OWduOFgweHRpdjVHTnhOUER2R29vdlNTZ0lBLTI4TmRwMnp3TTFNZVFBUm94VE9FSV9GamY1emVB?oc=5",
+        "source": "Instagram",
+        "publishedAt": "2027-01-02T03:05:00.000Z",
+        "summary": "UMA DAS MAIORES NEGOCIAÇÕES FEITAS NA HISTÓRIA DO FLAMENGO FOI ARQUITETADA POR BAP! Instagram",
+        "image": null,
+        "topics": [
+          "historia",
+          "negocios"
+        ],
+        "score": 3.81,
+        "relevance": 4
+      },
+      {
+        "title": "Uma história de família virou uma busca para a jovem Larissa Garcia dos Santos Andrade, de 35 anos. O fato, na verdade, é retratado em uma imagem analógica. Na foto está o pai Edson dos Santos, que faleceu aos 59 anos, em abril de 2018, após um AVC",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE53VnFoYmN6ZFI3VVhhQlJYYVJNdTk5dmJ0dmh5T184QW10ZUFRcDhpdVN4RjE4Ump6Uk15aHd5OFJjc09saEJkQzEwZ043MW8tOWc?oc=5",
+        "source": "Instagram",
+        "publishedAt": "2027-01-02T02:05:46.000Z",
+        "summary": "Uma história de família virou uma busca para a jovem Larissa Garcia dos Santos Andrade, de 35 anos. O fato, na verdade, é retratado em uma imagem analógica. Na foto está o pai Edson dos Santos, que faleceu aos 59 anos, em abril de 2018, apó",
+        "image": null,
+        "topics": [
+          "historia"
+        ],
+        "score": 3.67,
+        "relevance": 4
+      },
+      {
+        "title": "Lazinho se emociona ao relembrar história do Olodum: “Divisor de águas”",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMWZ5a0xMdlQ1cUY1dWpTaWVLb2RyRVRVdnZ3YVExSGhiU1JJbGVSaHFVcFRaUy0zVnVBTlRWQ2prWk03UTBieHVZNnZVbTFFWGFLVU1BdHU4UE5DekRXMU5sMEpQVFVYZmx6aDRiTTZRb2lCVnM3Ti1JZDU0cHhhODBYMThaV0NHNTBqblY5c1AtcXNQOW02bGd5MHFtR2ZFb3lqbmltT0tGTG8zajFsMVp4cnU?oc=5",
+        "source": "Portal Salvador FM",
+        "publishedAt": "2027-01-02T00:06:08.000Z",
+        "summary": "Lazinho se emociona ao relembrar história do Olodum: “Divisor de águas” Portal Salvador FM",
+        "image": null,
+        "topics": [
+          "historia"
+        ],
+        "score": 3.4,
+        "relevance": 4
+      },
       {
         "title": "“O Remo é um lugar muito especial na minha história”, afirma Marcinho",
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYTVUaTFvWmxjM0ZTeTZybER0SHFNWWFJbGtiQjN3dUJQMW9BSmEzUExPMHBxN1dQRmRjUkx3aS1lV1M3a05IMXNHVkdzaXBsX203UVlzaDNZZzR2SnNUVFdaTXdwa0VZQWdSR0tiWE05WFpBY0l5WUFZTW1uV1YyM1JNT1NqVFVuT21WRGdvcDF1TWthTkwwSjNfN0t1OWJOMmstSzg5eVTSAbABQVVfeXFMUEI2UXJCT3JOSnVLcS1YNnJzd2ZfU1JDWENSUzl0U1JGSlVXYlk2cFMtSENuc0xrQU9pVzhhSklDZWh2N2xUaGhReF9PYWN0UDRnallHSnZMMWtVV3pmR05OLXp2ZEpxcUQ0dFNvTm10QjFxdkZUOWhjaWJmT1hFMkUwSVJWNkhoUndNdHFYM3VKMVpIM1B2dXh6OWhIOGVyRTB1eXpYMWF0Umc5dWFhZzU?oc=5",
@@ -674,78 +739,50 @@
         "topics": [
           "historia"
         ],
-        "score": 3.92,
-        "relevance": 4
-      },
-      {
-        "title": "Pivetta promete fazer o governo mais popular da história de Mato Grosso",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeXd6TnBxZG01eDIxUGdPYUZCX2lCVUhha1I0OXl5YkF4aS1ycy1oeU5uYTJFOFJyMDdqcHk1ZjNIczAwXzNWYWVrdDhldlBGdzc4UzRPQk1ZVmlCS0FzV3lFVzgyNnVqNTZnTlVIdUpfUVJzOGtrZHRkWGVkU0FpckptY3JHTGd4dnJmQ3NLMmtvZkhNMHE4STZvNkkzZkp6VWZ5eENHbjlYdUVSMFJj?oc=5",
-        "source": "Repórter MT",
-        "publishedAt": "2027-01-01T21:50:00.000Z",
-        "summary": "Pivetta promete fazer o governo mais popular da história de Mato Grosso Repórter MT",
-        "image": null,
-        "topics": [
-          "historia"
-        ],
-        "score": 3.81,
-        "relevance": 4
-      },
-      {
-        "title": "Conheça a história de Marcola",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8tNWZ4dzZNSUcxWUxlVnhUa1lwLVF3VmZxSFNibHY0M1dOMTgya2FTblFZZU51YjJHTzE3dnhXNWwxN1NlSjZjUHR4UFduOHNDWFJQVXEtQ1FMNExSRkR3TjNvdTFfYTFSeXN0VmQ4VTBzdlVwNUJ1V0hLeHg?oc=5",
-        "source": "Brasil Paralelo",
-        "publishedAt": "2027-01-01T21:39:58.000Z",
-        "summary": "Conheça a história de Marcola Brasil Paralelo",
-        "image": null,
-        "topics": [
-          "historia"
-        ],
-        "score": 3.79,
-        "relevance": 4
-      },
-      {
-        "title": "UMA DAS MAIORES NEGOCIAÇÕES FEITAS NA HISTÓRIA DO FLAMENGO FOI ARQUITETADA POR BAP!",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05dEoyQ0JjV2NMaFFfQWgweGYzMVA0OWduOFgweHRpdjVHTnhOUER2R29vdlNTZ0lBLTI4TmRwMnp3TTFNZVFBUm94VE9FSV9GamY1emVB?oc=5",
-        "source": "Instagram",
-        "publishedAt": "2027-01-01T21:15:06.000Z",
-        "summary": "UMA DAS MAIORES NEGOCIAÇÕES FEITAS NA HISTÓRIA DO FLAMENGO FOI ARQUITETADA POR BAP! Instagram",
-        "image": null,
-        "topics": [
-          "historia",
-          "negocios"
-        ],
-        "score": 3.73,
-        "relevance": 4
-      },
-      {
-        "title": "Após conquistar 12 medalhas nos X Games, Letícia Bufoni, aos 33 anos, amplia carreira para os negócios e o automobilismo após fazer história no skate mundial",
-        "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQYlltdkRDLUlsRHNPV1pGZm5RZXlIaFM0d3M2S3hFZl9xbnZLME9rS05UQTF0SFItSmZ2LVZIQ0dQUkVUU0NLMktuTDZxb3JBektOSHZFc0pTQXBRRTM1cHk3RnVXWko4YmxJSk81anprdlZEX0Qtdnl1MG9XWUdsMHV6dHhYNVBoOXNhSVkxY09WbTFuSzZ4NEdkaWFnYVI2WXFSZ29mdVVicVBQRmNCWE5mVXJDU3JhQy1YYVhoRWhSeVloblJMRzVrcjRuRFc1dzRfdUE2OWI0SmdBT0JtM0MtSVNLTEM0bnRIdkJQTVpleDVkc0VnV0dQamtZUFl5dkhSUGFLR2l4bFdtc3BONTZnb0RBejB4LXRjOQ?oc=5",
-        "source": "Gazeta de São Paulo",
-        "publishedAt": "2027-01-01T20:45:00.000Z",
-        "summary": "Após conquistar 12 medalhas nos X Games, Letícia Bufoni, aos 33 anos, amplia carreira para os negócios e o automobilismo após fazer história no skate mundial Gazeta de São Paulo",
-        "image": null,
-        "topics": [
-          "historia",
-          "negocios"
-        ],
-        "score": 3.66,
-        "relevance": 4
-      },
-      {
-        "title": "Após 81 anos de história, ONU passa a ser comandada por uma mulher pela primeira vez",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR1lfSm5PYlp5ZHlvV20tTXQwYnpiYU9IQnVraVNocnN3a3VKS3RUTkxpbWxKN3RFM2xXNXhDOW9nUVVSeHotUDlieTRrMXFDZWZob0JiQ2MxMEZVNE12MEtUaW1yUi14ZEpuaF9mWlVyc01ySHYtRGlDZzBJZ2YtNUV2dDh3VWR3UUhFSG1sTEhER2QzM0c1bEl4bEwxQ3lSNER6VkZQOVdHWFZV?oc=5",
-        "source": "Exame",
-        "publishedAt": "2027-01-01T20:17:44.000Z",
-        "summary": "Após 81 anos de história, ONU passa a ser comandada por uma mulher pela primeira vez Exame",
-        "image": null,
-        "topics": [
-          "historia"
-        ],
-        "score": 3.59,
+        "score": 3.2,
         "relevance": 4
       }
     ],
     "geopolitica": [
+      {
+        "title": "SIGA: EUA e Israel retomam ataques de larga escala contra o Irã",
+        "link": "https://g1.globo.com/mundo/ao-vivo/eua-ataque-ira.ghtml",
+        "source": "G1 Mundo",
+        "publishedAt": "2027-01-01T23:57:36.000Z",
+        "summary": "SIGA: EUA e Israel retomam ataques de larga escala contra o Irã Teerã e demais cidades iranianas registraram bombardeio. Exército israelense afirma ter detectado mísseis iranianos no território. Estados Unidos e Israel retomaram nesta sexta",
+        "image": "https://s2-g1.glbimg.com/jj0GJyRSCBPRxYsZZ3L8v4zS_0o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/F/e/fkTOxuS0GQFDUPBNp4SQ/2027-01-01t232355z-156052137-rc2zjpapc5t5-rtrmadp-3-iran-crisis-usa-israel.jpg",
+        "topics": [
+          "geopolitica"
+        ],
+        "score": 8.95,
+        "relevance": 10.6
+      },
+      {
+        "title": "Trump confirma ataque dos EUA ao Irã: 'Ofensiva como poucas vezes se viu na era militar moderna'",
+        "link": "https://g1.globo.com/mundo/noticia/2027/01/01/trump-ataque-eua-ira.ghtml",
+        "source": "G1 Mundo",
+        "publishedAt": "2027-01-01T23:20:34.000Z",
+        "summary": "Correspondente em Israel mostra mísseis sendo interceptados no país Mojtaba Khamenei, novo líder supremo do Irã, estava entre os alvos de alguns dos ataques, segundo dois funcionários israelenses ouvidos pelo \"The New York Times\". De acordo",
+        "image": "https://s2-g1.glbimg.com/7-WwGN_ZLs93TED41AhcloyTgeY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/A/AxGsaFQuueyvX33CgJbg/2026-12-28t163650z-1912708253-rc24hpawifbi-rtrmadp-3-usa-trump.jpg",
+        "topics": [
+          "geopolitica"
+        ],
+        "score": 8.9,
+        "relevance": 10.8
+      },
+      {
+        "title": "Ex-negociador nuclear do Irã foi morto por bombardeio de Israel e EUA, diz mídia estatal iraniana",
+        "link": "https://g1.globo.com/mundo/noticia/2027/01/01/ex-negociador-nuclear-do-ira-foi-morto-em-ataques-diz-midia-estatal-iraniana.ghtml",
+        "source": "G1 Mundo",
+        "publishedAt": "2027-01-02T02:07:01.000Z",
+        "summary": "Ex-negociador nuclear do Irã acena para população em comício Yalda Moayeri / Reuters A emissora estatal iraniana Press TV informou que Saeed Jalili, conselheiro sênior do líder supremo do Irã e ex-negociador nuclear, e sua família foram mor",
+        "image": "https://s2-g1.glbimg.com/GjPsaK3ifrf2Ujl4dizrOc9uyYY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/1/x/MNu6M2TpGFL0BNdq59dg/2027-01-02t021848z-1165665986-rc22kpatrund-rtrmadp-3-iran-crisis-saeed-jalili-death.jpg",
+        "topics": [
+          "geopolitica"
+        ],
+        "score": 8.62,
+        "relevance": 9.4
+      },
       {
         "title": "Rubio x Vance: o que o ataque a Cuba projeta para a sucessão de Trump",
         "link": "https://g1.globo.com/mundo/noticia/2027/01/01/rubio-x-vance-o-que-o-ataque-a-cuba-projeta-para-a-sucessao-de-trump.ghtml",
@@ -756,13 +793,13 @@
         "topics": [
           "geopolitica"
         ],
-        "score": 9.03,
+        "score": 7.37,
         "relevance": 10.6
       },
       {
         "title": "EUA se preparam para novos ataques a Cuba, diz jornal",
         "link": "https://g1.globo.com/mundo/noticia/2027/01/01/eua-se-preparam-para-novos-ataques-a-cuba-diz-jornal.ghtml",
-        "source": "G1",
+        "source": "G1 Mundo",
         "publishedAt": "2027-01-01T21:15:53.000Z",
         "summary": "Soldados e veículos militares posicionados em Havana, capital de Cuba, em 31 de dezembro de 2026. Norlys Perez / Reuters Os Estados Unidos se preparam para uma possível segunda rodada de ataques contra Cuba e renovaram amplas exigências aos",
         "image": "https://s2-g1.glbimg.com/tEIdO68Etfobkf6P0K-XnB90SFE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/D/XeuAIbRJqr0l3FHmIS8w/design-sem-nome-2026-12-31t133318.016.jpg",
@@ -770,65 +807,50 @@
           "geopolitica",
           "negocios"
         ],
-        "score": 8.58,
+        "score": 7,
         "relevance": 9.2
       },
       {
-        "title": "Ataques de Israel matam 15 pessoas em Gaza, entre elas duas crianças, dizem autoridades palestinas",
-        "link": "https://g1.globo.com/mundo/noticia/2027/01/01/ataques-de-israel-matam-12-pessoas-em-gaza-entre-elas-duas-criancas-dizem-autoridades-palestinas.ghtml",
+        "title": "Irã diz já ter começado resposta 'esmagadora' contra ataques de Israel e UA",
+        "link": "https://g1.globo.com/mundo/noticia/2027/01/01/ira-diz-ja-ter-comecado-resposta-esmagadora-contra-ataques-de-israel-e-eua.ghtml",
         "source": "G1 Mundo",
-        "publishedAt": "2027-01-01T10:30:01.000Z",
-        "summary": "Funeral dos membros da família al-Khalili, mortos em ataques israelenses, segundo o Ministério da Saúde palestino, na cidade de Gaza Dawoud Abu Alkas / REUTERS Ataques de Israel mataram 15 pessoas na Faixa de Gaza nesta sexta-feira (1º), en",
-        "image": "https://s2-g1.glbimg.com/YsXE3_oiI1vW_9kSjQYyrdc26kc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/R/G/2deStKS0ivQ1kOIbvibQ/2027-01-01t093314z-1973887034-rc2ijpahaxqz-rtrmadp-3-israel-palestinians-gaza.jpg",
+        "publishedAt": "2027-01-02T00:16:27.000Z",
+        "summary": "Porta-voz do Comando Militar do Irã em pronunciamento na Tv estatal Telegram / Reprodução O alto comando militar conjunto do Irã confirmou, por meio de comunicado, que os Estados Unidos e Israel realizaram ataques contra alvos em território",
+        "image": "https://s2-g1.glbimg.com/kYEOxXjSZ_36v1BCjSUp1gxF3JY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/I/LXTwA1TC2wS9y4rHslRw/ira.jpg",
         "topics": [
           "geopolitica"
         ],
-        "score": 5.91,
-        "relevance": 9.6
-      },
-      {
-        "title": "EUA tentaram derrubar governos 23 vezes na América Latina durante a Guerra Fria; Brasil está na lista",
-        "link": "https://g1.globo.com/mundo/noticia/2027/01/01/o-historico-de-intervencoes-dos-eua-na-america-latina.ghtml",
-        "source": "G1 Mundo",
-        "publishedAt": "2027-01-01T10:45:52.000Z",
-        "summary": "Protesto contra os ataques dos EUA à Venezuela e a prisão de Nicolás Maduro na cidade de Nova York REUTERS/Jeenah Moon Recente ataque dos Estados Unidos a Cuba é mais um capítulo de uma longa história de intervenções militares e influência ",
-        "image": "https://s2-g1.glbimg.com/vZ4f5YgEtY-k3e_Vs28dNPgop_4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/z/upw9gzSUeizZTsUjMrBg/2026-01-05t144707z-376216995-rc22viaq2nv6-rtrmadp-3-usa-venezuela-maduro-new-york.jpg",
-        "topics": [
-          "geopolitica",
-          "historia",
-          "negocios"
-        ],
-        "score": 5.6,
-        "relevance": 9
-      },
-      {
-        "title": "Explosões são registradas em Teerã",
-        "link": "https://g1.globo.com/mundo/noticia/2027/01/01/explosoes-sao-registradas-em-teera-diz-midia-estatal-iraniana.ghtml",
-        "source": "G1",
-        "publishedAt": "2027-01-01T22:41:39.000Z",
-        "summary": "Explosões são registradas em Teerã, diz mídia estatal iraniana Explosões foram ouvidas em Teerã, capital do Irã, na madrugada deste sábado (2), informou a TV estatal iraniana. Enquanto isso, a agência de notícias Mehr informou que os sistem",
-        "image": null,
-        "topics": [
-          "geopolitica"
-        ],
-        "score": 5.32,
-        "relevance": 5.4
-      },
-      {
-        "title": "Raúl Castro afirma que Cuba vencerá 'todos os obstáculos' em sua primeira mensagem após ataque dos EUA",
-        "link": "https://g1.globo.com/mundo/noticia/2027/01/01/raul-castro-afirma-que-cuba-vencera-todos-os-obstaculos-em-sua-primeira-mensagem-apos-ataque-dos-eua.ghtml",
-        "source": "G1 Mundo",
-        "publishedAt": "2027-01-01T12:44:41.000Z",
-        "summary": "Raúl Castro em 1º de maio de 2025 em Havana, Cuba Norlys Perez / Reuters O ex-presidente cubano Raúl Castro instou seus compatriotas a se unir e superar \"todos os obstáculos\" em uma mensagem de Ano-Novo que marca suas primeiras declarações ",
-        "image": "https://s2-g1.glbimg.com/K0mg_U9DKDPln8LZ8EsXaMx-y2s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/E/nf1uAbQs6aJwVL82HPzQ/2026-05-15t003856z-1065884124-rc2y8eaujeci-rtrmadp-3-usa-cuba-indictment-castro.jpg",
-        "topics": [
-          "geopolitica"
-        ],
-        "score": 4.84,
-        "relevance": 7.2
+        "score": 6.49,
+        "relevance": 7.6
       }
     ],
     "negocios": [
+      {
+        "title": "Abono salarial PIS/Pasep 2027: veja calendário, quem tem direito e as regras para receber",
+        "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/02/abono-salarial-pispasep-2027-calendario-de-pagamentos.ghtml",
+        "source": "G1 Economia",
+        "publishedAt": "2027-01-02T03:00:00.000Z",
+        "summary": "Antigo PIS/Pasep: novo lote de dinheiro esquecido começa a ser pago nesta sexta (25) Quem trabalhou com carteira assinada em 2025 pode ter direito a receber o abono salarial em 2027. Os pagamentos começam em 15 de fevereiro e seguem até 16 ",
+        "image": "https://s2-g1.glbimg.com/UqNHyGRPY92QmbqHk9ke5bpTwpU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/d/v/hfKVQUQaaJzXq5MEANiA/saque-do-pis-foto-jose-cruz-agencia-brasil.jpg",
+        "topics": [
+          "negocios"
+        ],
+        "score": 6.83,
+        "relevance": 7.2
+      },
+      {
+        "title": "Entidades cobram ações em saúde, educação e economia para 2027",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdnRzZjliYW5YMDczdnpXTllHYW5oeG1QZ3p5b3JBbVpoN3FHY09FeVNHdUJldHMyVUh6Vzk0Nnk3clRRRE5kMjNfelFoYmtTU3ptcEd1M1N4YkJCUktqclhTSWpiUEV4V2pkajFMWTM5ZTFyRVFOa0JjX21qOTAySkFtYUNxN1J6Xy16UmhnOHE1dTN4bmM0LVdka1ppUzl4Z1AtU0hNdkVnalpIbEJCVQ?oc=5",
+        "source": "Diário da Região",
+        "publishedAt": "2027-01-02T03:40:00.000Z",
+        "summary": "Entidades cobram ações em saúde, educação e economia para 2027 Diário da Região",
+        "image": null,
+        "topics": [
+          "negocios"
+        ],
+        "score": 5.84,
+        "relevance": 6
+      },
       {
         "title": "Brl Educação debate inteligência artificial e processos em pequenas empresas brasileiras",
         "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM3dzdjJpNTdxdFlQLW9NTzAtb1gtdjZ4UDNZN1VJOXlnSmpaSkVKS29QQVkyR0w3OXFGX1NTWU5RQ3A0TTIzbUtFZ0FnbFhqQnc3S1BFWTRFeFFMT3VrVjQzVzBhLXB1LXo2cWJzWGI3c1Jfd3RTUW9OaERQc1BMTG9fWkJDUDRsQjZSdS1Sd01DaVhQT0VIbEFiMkZ0U2NsWjVfcGRnaENTMXdzanZxM2QwdUJVVFBZZWxZ?oc=5",
@@ -839,8 +861,35 @@
         "topics": [
           "negocios"
         ],
-        "score": 6.5,
+        "score": 5.31,
         "relevance": 7
+      },
+      {
+        "title": "+ ECONOMIA & MERCADOS",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ETTctOU1MZGhyQkVVR3F6Z0Rza18zLXZwYzlYcW0wckxORGN2N0d5MkdhZDhqNFVfeHNONzhPS3dIR2h1RllUTmg4dVBnSjNJXzVNWF83OG1vYjJu?oc=5",
+        "source": "Brasil Inovador",
+        "publishedAt": "2027-01-02T00:48:10.000Z",
+        "summary": "+ ECONOMIA & MERCADOS Brasil Inovador",
+        "image": null,
+        "topics": [
+          "negocios"
+        ],
+        "score": 5.23,
+        "relevance": 6
+      },
+      {
+        "title": "Grandes economias devem resistir ao impacto da IA no emprego em 2027",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMWx6dmxVTmt5NEhBcmNhOG0ydHNydDVGZklCM3lycEJmOUhuVmdDRFVyYUEtaFIwbTVabnBrUWtFVlhUT1V3dVVhV2xPY3N2VjF3LV9RUzNaZnVyWm1UOHpMM1dpSUlMMmtmMEZnVEo5ZTBGRFN1eHl2Y2hiU3RCNTV5Y1dwWTlYVHNsTVpnNG1aSVlIY0RUZXlLRDhZYlFQZUgtY2ptakFabFB4eVNtaW93?oc=5",
+        "source": "Poder360",
+        "publishedAt": "2027-01-02T00:22:13.000Z",
+        "summary": "Grandes economias devem resistir ao impacto da IA no emprego em 2027 Poder360",
+        "image": null,
+        "topics": [
+          "negocios",
+          "geopolitica"
+        ],
+        "score": 5.15,
+        "relevance": 6
       },
       {
         "title": "Mercado: B3 reabre segunda com Focus e IPCA no radar Bolsa ficou fechada no dia 31 e no feriado desta sexta (1º) e volta na segunda (4), às 10h; janeiro tem IPCA no dia 12 e reuniões do Copom e do Fed nos dias 26 e 27",
@@ -852,59 +901,7 @@
         "topics": [
           "negocios"
         ],
-        "score": 6.23,
-        "relevance": 8
-      },
-      {
-        "title": "Perspectiva 2027: tecnologia e nova rotina de trabalho redesenham o comércio e os negócios no Piauí",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOb2pLMC1KWDR6NlVPOWM3R2M5UXJEMDZEbnJramxHZkNINkVvbERXR1RlQWQtTGhsNG9OaDk2a0k5WFZiNTRhbUxkcUNhckwyMGpmYnBES2RaT0Q3NFNGX1hhZ2c1eWoxSDlVWkFKVGF3X25paWRITW1CVUw5enUxQnpBbUQ2ODhoQ0F2bzRWUzdpYVVmcEp4eFg3dzd5Y2pBZF9JSUV1OWN1ZDBXM2FvQVQ4eC1Xd3ZqYlVyUDA0U2g3M2hjd3V6SEdrV2E1Y2JBZTUzTzZwYWtUSGhfaEdtN252S3BEdEtxOWtN?oc=5",
-        "source": "Portal O Dia",
-        "publishedAt": "2027-01-01T19:00:00.000Z",
-        "summary": "Perspectiva 2027: tecnologia e nova rotina de trabalho redesenham o comércio e os negócios no Piauí Portal O Dia",
-        "image": null,
-        "topics": [
-          "negocios"
-        ],
-        "score": 5.98,
-        "relevance": 7
-      },
-      {
-        "title": "PIB cresce, mas indústria perde participação na economia brasileira em 2025",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE03ZHQzZjQtVXl5RHV5QjFwVG5lajVmZGlEOUwxTUJVSzRtMkVSNTVKTnlPa3ZQNFczTXN3c1hNS3NXY0NxOWdNTUZsZFE3Tlo3RS1yZG10dVVQQldZRzNJemkybHBkUWVmODkxZVJrX2wzczhCdkF5UUpCQQ?oc=5",
-        "source": "Jornal Plural",
-        "publishedAt": "2027-01-01T18:00:00.000Z",
-        "summary": "PIB cresce, mas indústria perde participação na economia brasileira em 2025 Jornal Plural",
-        "image": null,
-        "topics": [
-          "negocios"
-        ],
-        "score": 5.76,
-        "relevance": 7
-      },
-      {
-        "title": "Inteligência artificial transforma as vendas",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHVDamhtWmduMEd6b0x0d2hFWHg2d1dIeW5tdWEyWEFlb3JuVVpadENKczh5MDMwSi1EYjRoU1M4TUhDWm1YX0dmM2hucDNFMUFkS0ZUd1NhckZFTi1lZEd6MjRoWUd6OGI2RlRPUHJ2cFJMOXUxMmdYODh2WjdCM2hZTjc2d2xLNHdjM1lyOXdWckk?oc=5",
-        "source": "Band",
-        "publishedAt": "2027-01-01T20:55:29.000Z",
-        "summary": "Inteligência artificial transforma as vendas Band",
-        "image": null,
-        "topics": [
-          "negocios"
-        ],
-        "score": 5.52,
-        "relevance": 6
-      },
-      {
-        "title": "Economia em 2027: juros altos, inflação e desaceleração desafiam empresas e consumidores",
-        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQNzZjZFl4ZWpsX090TVNaWjBkWXJ6YTFYVU9TQkRhaU1zZWR4TnZnNjNfaF81U0ZHeWg0b21yQUtqd0lwaXVRWTZZRU4xYkU5amtfZU1nLVNmRFBZYTV3ZHVHR2RLTmhVdE9MVlJtaG9FWXdRanJLYXppVEh4cjJCS2VSTl8xUjJiZ1FhVkR1WkozZUpJY1B6eG9KNV9WM3JfS3JNdVhRdHZSUjcxYkFmZHBQZllydC1zVVNtdzhybGRCdGF6X0lId3pJLTQ3WFlpSFFvUDZHYS1JLXkyVmhNSFVLY0hUaU1kSFNsWk1fZFhST2JU?oc=5",
-        "source": "O Tempo",
-        "publishedAt": "2027-01-01T13:06:51.000Z",
-        "summary": "Economia em 2027: juros altos, inflação e desaceleração desafiam empresas e consumidores O Tempo",
-        "image": null,
-        "topics": [
-          "negocios"
-        ],
-        "score": 5.45,
+        "score": 5.09,
         "relevance": 8
       }
     ],
@@ -913,14 +910,40 @@
         "title": "COLEÇÃO DE LIVROS 📚 ‘Não há nada mais desastroso do que planos que nos obrigam a sermos felizes’, reflete o pastor e filósofo Jonas Madureira, que abriu sua biblioteca pessoal ao Estadão. Um das suas leituras do último ano foi a distopia 'Nós', de Iêv",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JcnE0RkNvazdEWXphT1lLTkRCazY3cnNlNW9vSDdNMFhPMC03UF8zSzNMZ3FVUTBaS0hzaXE2SzM4azliZmRSeEwxR0NpcXl2Y21QUzZ3?oc=5",
         "source": "Instagram",
-        "publishedAt": "2027-01-01T22:07:10.000Z",
+        "publishedAt": "2027-01-02T04:05:16.000Z",
         "summary": "COLEÇÃO DE LIVROS 📚 ‘Não há nada mais desastroso do que planos que nos obrigam a sermos felizes’, reflete o pastor e filósofo Jonas Madureira, que abriu sua biblioteca pessoal ao Estadão. Um das suas leituras do último ano foi a distopia '",
         "image": null,
         "topics": [
           "filosofia"
         ],
-        "score": 3.85,
+        "score": 3.96,
         "relevance": 4
+      },
+      {
+        "title": "O legado de Alvin Plantinga, o filósofo que desafiou o ateísmo",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVTNpcTVpU0x6a3VKUFpWaU1GdEUzd21mVjcxT3ZTOVVrMWt6Z1R0OXNYRHUySlZIVUE3Y3g3NVVPNmpBbDRyeXBjVzFTbnFIZ01kUDdlNDFJNHNFUzRXWWx2OV9XeUZXTlNMUi02R3BGZk82OGVjUmJNa0N0VWM3dFFiWjRLTzluUmlrVGc0Z1o3cVNqcW1Lb1F3V0Y4Zkl5QUVB?oc=5",
+        "source": "Gazeta do Povo",
+        "publishedAt": "2027-01-02T00:44:00.000Z",
+        "summary": "O legado de Alvin Plantinga, o filósofo que desafiou o ateísmo Gazeta do Povo",
+        "image": null,
+        "topics": [
+          "filosofia"
+        ],
+        "score": 3.48,
+        "relevance": 4
+      },
+      {
+        "title": "Zack Snyder prepara série de Ayn Rand e revive polêmicas do objetivismo",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRUJPbzNVVzliRWE3d21tYUJOT2puUHlpalpuRFRUTHFkQWIzS3FOQ05yakhRcDU4U3NBSzRUaHR1emduQUlSaXg2ZTYyVXNVNS1ZSkxCc1hmUklWNlcxWUMxWmwxR3Q4N1Z6UFJtUHlNZ0MzZ0VPenpsX2lpOVRWcmtWQUptZXlYQS1GMGowUUtkSW9vWVBCQTk5NWxNV1BIUWdramEzRGxQQUlFUWJ2RTdiMl9xdUxiOGI4?oc=5",
+        "source": "Gazeta do Povo",
+        "publishedAt": "2027-01-02T02:55:00.000Z",
+        "summary": "Zack Snyder prepara série de Ayn Rand e revive polêmicas do objetivismo Gazeta do Povo",
+        "image": null,
+        "topics": [
+          "filosofia"
+        ],
+        "score": 2.84,
+        "relevance": 3
       },
       {
         "title": "Na morte de António Damásio",
@@ -932,7 +955,7 @@
         "topics": [
           "filosofia"
         ],
-        "score": 2.85,
+        "score": 2.33,
         "relevance": 3
       },
       {
@@ -945,7 +968,7 @@
         "topics": [
           "filosofia"
         ],
-        "score": 1.86,
+        "score": 1.52,
         "relevance": 4
       },
       {
@@ -959,11 +982,63 @@
           "filosofia",
           "negocios"
         ],
-        "score": 1.38,
+        "score": 1.12,
         "relevance": 4
       }
     ],
     "cinema": [
+      {
+        "title": "Filme live-action City Hunter 2 estreia na Netflix em 10 de abril de 2027",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaDg1R2ttdkdjOFRISWRVQ05GUTN1RUlfVU11TVh4RGZpd0NOb0t3U1ZjNmxhSlhvTTFIUGdwMXhjSER0a3Z5V2wwT3dsbkM4azdvb1BETmpBM0k3eF9jZnItRHBtXzdjMmNRU1ZyUmJaQTc0VEZhcnRTTDNQbWxtM1pZMmdwbmp2Z0Y3dXVLdko0WjdIenVpUjNwTlZMdWNBd0FrYjgwZzZqbjlpMFhjVmNoR3pPajZqVmJkSzR3?oc=5",
+        "source": "Anime United",
+        "publishedAt": "2027-01-02T03:49:31.000Z",
+        "summary": "Filme live-action City Hunter 2 estreia na Netflix em 10 de abril de 2027 Anime United",
+        "image": null,
+        "topics": [
+          "cinema"
+        ],
+        "score": 5.88,
+        "relevance": 6
+      },
+      {
+        "title": "Filmes de 2027: veja as principais estreias do ano nos cinemas",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVGhjWUxFSHZ6SGVuOWhfV3JDd2VydllUWEh3TkpZd0huSUU2V00zSEFTNmpneXZfMXZOMUU2YS1XUk1uRG5SNkpfMVdqczhrUUh1eUh4WlZlYklZZ0hWMnd5N0hDOWN2Q0lsTXNZRzFhOFBkLWF2MGx6YVZqZ0Q2RklTRVRFT093WEtOTWQtX1RpM1IwdXJ1cXRBZk5PeUtORzM0d09aOUl5clF0amRhYXEyUjIwbUtlRGoySTJETUvSAcYBQVVfeXFMUDRQRTYxdkJPaDZYX0pRdGIyQTM3UVFCTVN3Uzc3Mk1JQ1VUNTZ4SDY2TlJ4aXVqYk05ZTBhN1lKdlFieGZGLWVJdGJQaVNabWNPY3JpME5yRUEybTdSYXpodzBpUmhvekRkbWM3UEpIRm93R0V6Uy02bFBSeG9mLXFLQy15aTBScV9qLVdRWTZ2bVdZWjAxRGxBUFU0bjNMam1rd21SZ0JEYWd2TlhVSXJVOS1qRHJka05ORnB1RGs4RWk5cFhR?oc=5",
+        "source": "BNews SP",
+        "publishedAt": "2027-01-01T19:00:00.000Z",
+        "summary": "Filmes de 2027: veja as principais estreias do ano nos cinemas BNews SP",
+        "image": null,
+        "topics": [
+          "cinema"
+        ],
+        "score": 5.58,
+        "relevance": 8
+      },
+      {
+        "title": "Saiba que dia ‘Sonic 4 – O Filme’ estreia nos cinemas nacionais",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNnVLUVdUVzF1R05QeFJWdmJwUUxIUDJobU1xR0lvTlRJcWMzRHItdUhVQzBOcjhsb3JfQUdHUlJFU1NLSU5HTDlIR1JCa0lxV1B5ZHJHYUdscWdUNzVibk5pdjkxelc2emI4QzhtU0ZueVZMSlZEckVEMzVrcWtMaU5BTzhrcTJDZ0RhNUxwMHltQ25P?oc=5",
+        "source": "CinePOP Cinema",
+        "publishedAt": "2027-01-02T01:35:28.000Z",
+        "summary": "Saiba que dia ‘Sonic 4 – O Filme’ estreia nos cinemas nacionais CinePOP Cinema",
+        "image": null,
+        "topics": [
+          "cinema"
+        ],
+        "score": 5.39,
+        "relevance": 6
+      },
+      {
+        "title": "Nova Cota de Tela: Entenda como a mudança vai favorecer os filmes nacionais nos cinemas brasileiros",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYjRNZjFIYU5KS0FIUjNtZGJhRkxkanBLekRRNU9SN0FieDB4bWdVZmxzN1Q2NGZMS0hKTktKdHhUSDdRT005UGxaSzRFUXE5SnltNWdxVENWdzdqc3VFZHliQmJUc1QyNENrYWVwY1ZyOGRUTXZ0MUtpcEpWbTJ3YnlMMDJ6aWh5X2VFM1d3a3IwQnBsWjlMRGVldHFlLU0zTHdzS0hXOVd2V05ieXBmZWRzNndlSThBcU1ORzBYb0J6VkxfLUR0Mg?oc=5",
+        "source": "CinePOP Cinema",
+        "publishedAt": "2027-01-02T00:41:51.000Z",
+        "summary": "Nova Cota de Tela: Entenda como a mudança vai favorecer os filmes nacionais nos cinemas brasileiros CinePOP Cinema",
+        "image": null,
+        "topics": [
+          "cinema"
+        ],
+        "score": 5.21,
+        "relevance": 6
+      },
       {
         "title": "De A Odisseia a O Convite: filmes favoritos ao Oscar 2027",
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM0FKOEkyR0p5Y1htYlh2STNfcW9STnF6V3VKVDVxdGJkektDS0MyVFJkUVJpTTlsY0VHZV9rOWpEWnV5WXhHbGFibW5ONlg0SXhNSFBkMUE3QUdwRHpOX3VXWDA1WWVkMFRGTFE0T25XdkQ5VXFmeklYNXdsTU1Iem5YNFo1R2p3Q050OFVNVWE3ZXFrVlFnNDVSX3llYVJJYmI0Rlh6eWJONGFQU3lsYUtlUHJPZXPSAbwBQVVfeXFMUDhMamxUYTYxcnlvcUZ0YV82R3ZLbmY1Qm44QlVQMW1kMDluR3pjTUQ0QlhpbVFGT2dKMUlCazFwZ0x5anhvWnBEbkNhUDB1OWo2NnB1S1RFTU1jcm9jWXJoOHBjcTl5N21qQUg4UmRMN2t2bHlFZzFGYlpmc044UXUtdlk1dWlzcy1iSWxGU183RU5OX0JJQjlHVTRLUWhWX2N3cnFxZEZKc09uYTVaZjYtNUR6Yi1kbXlBazg?oc=5",
@@ -974,73 +1049,21 @@
         "topics": [
           "cinema"
         ],
-        "score": 5.91,
+        "score": 4.82,
         "relevance": 6
-      },
-      {
-        "title": "Dicas de filmes e séries para o fim de semana | Confira as estreias da Netflix, HBO Max, Prime Video e Disney+",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORkhNSzd5SVVGa3NRcFBrOUhzRFFzcHQ2YzBrbjhQWXpHZ2ZpRmVMOU5DV1d1bHFZT05wVU5VdHhUMllXcUN0RkVidmpacFF2dVVGMzZNVV9LZGhmRlNuU2RhQkRsVDlfVkVRT3lxQm02bHBxRm9odzdnZHlMOEpXNG82VWFER0phMmVsajN5WXViajY2Y2FFb2theklOdW5FVnZQOG5LLS1GdXJsRE14ak9ZWi1pNjZFcEpPc01CY1czY191RWszeHBKSUVHUTltTGc?oc=5",
-        "source": "CinePOP Cinema",
-        "publishedAt": "2027-01-01T13:39:41.000Z",
-        "summary": "Dicas de filmes e séries para o fim de semana | Confira as estreias da Netflix, HBO Max, Prime Video e Disney+ CinePOP Cinema",
-        "image": null,
-        "topics": [
-          "cinema"
-        ],
-        "score": 5.84,
-        "relevance": 8.4
       },
       {
         "title": "Netflix começa 2027 com novos filmes, séries e realities no catálogo",
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUHpjYTFtWWNLQUlkMjhQaGNpdnAzdmVWZUJlT1ZmV0lLT2JIRmVNNEpWZDFDbmRMODhHanhRck5PTHpKclp1WkRKNWs3NlNFNVV5QU5kRHUtR1JEUDE2X015OFpzRjVsVVpIdlFRVWtpTEFEd0hLcEptYXF5UDBzeTdKVlJqQlNqYlY3bS1fUm5BN09CUmk3R1lB?oc=5",
         "source": "Fast Company Brasil",
-        "publishedAt": "2027-01-01T18:03:42.000Z",
+        "publishedAt": "2027-01-01T18:27:44.000Z",
         "summary": "Netflix começa 2027 com novos filmes, séries e realities no catálogo Fast Company Brasil",
         "image": null,
         "topics": [
           "cinema"
         ],
-        "score": 5.77,
+        "score": 4.78,
         "relevance": 7
-      },
-      {
-        "title": "5 grandes atores de Hollywood que vivem más fases no cinema",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE83RmRCdU5OVzRKX2RkVnlNWnl3SlpRSDJ0UndITjl5dm12Y01IYlp1dEhEQ2tLRjVQa3RxeHZYOEZwR3pBYTNZLWlZZVBjQm5SZG5kc0VpUE5RU2p1WW93SFJYZXF2b0tONTFEZmIwcVJId9IBd0FVX3lxTE9DX245eXJSV2piX0JuczdMUXMzaUlsS3p0aFYzc096bmg2SlptMWtVbWpoS3BiUE8xMVdqdHp2TXh3ZnJpQ0NreE45TDRTNFB6Y1V0NzQ1Z2oxdmhrNE9zWFBwclpZRWIwU1RCSjBXbThpRFNPQUdj?oc=5",
-        "source": "O Vício",
-        "publishedAt": "2027-01-01T21:00:53.000Z",
-        "summary": "5 grandes atores de Hollywood que vivem más fases no cinema O Vício",
-        "image": null,
-        "topics": [
-          "cinema"
-        ],
-        "score": 5.54,
-        "relevance": 6
-      },
-      {
-        "title": "Estes são os 3 melhores filmes nórdicos para ver na Netflix",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZVBEc0g1YUJlRFBpWFJHOE9Bb0FfUE8xNmRhVHNFZnFvUjNCV2JHaS13VWhaXzdSa2ZTTWpTRi1NeFQzZ1JVNVNRWi1QQW5JNXRBcTFxckg3cHdDbVJrd0VxbUxsZUFMS0hJQl9pSDI5NFpQNWJYbTAtM3JLR3luM1UwbFp2STAzYnlSYnBrVVhLdw?oc=5",
-        "source": "Magazine.HD",
-        "publishedAt": "2027-01-01T20:55:21.000Z",
-        "summary": "Estes são os 3 melhores filmes nórdicos para ver na Netflix Magazine.HD",
-        "image": null,
-        "topics": [
-          "cinema"
-        ],
-        "score": 5.52,
-        "relevance": 6
-      },
-      {
-        "title": "Star Wars: Starfighter, filme com Ryan Gosling, estreia em maio nos cinemas",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRDFsejFMS0txamR4VWEzcl9rTmZiSmJEMTE5MlRhc1RmUGVxd3Z6ZEc0TXNJVDRQem5ZbzB0cWlsc1VQUi1nME15VXp6VXdyZDVxQVZiaDU0T3JRZjVYUUJEa3hsQVgwb0Rwcm1nNlplNjRwYzJVaDgwN3J2dzJSU2NjTDdLSHptSkNJVWZZNlNnYnp6Rzc4aGhfQ052VmY2NlNKVG45THdOQQ?oc=5",
-        "source": "jwave.com.br",
-        "publishedAt": "2027-01-01T20:44:13.000Z",
-        "summary": "Star Wars: Starfighter, filme com Ryan Gosling, estreia em maio nos cinemas jwave.com.br",
-        "image": null,
-        "topics": [
-          "cinema"
-        ],
-        "score": 5.48,
-        "relevance": 6
       }
     ],
     "medicina": [
@@ -1048,13 +1071,13 @@
         "title": "Médico e estudante de Medicina são encontrados mortos em apartamento em João Pessoa",
         "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQUxfUTFndTItSldJbkRWczZYTG9PNWdYazVHamdXVmVKM0VyWlY1Z1FpeGhUSWxYWnlRYWFwYVBtbGRJWEpaWVByeFFiNW9IS0h2a0dHQUljZ19Sem5rSWxVdDhMd1dkVEstdjM2TlFidnBGOVh5ZE9HMDdIYUM1TEJOSThZWFRLaHZsWGVtX2p5aGFJdTdzMjBuM0Z3dzRiZldOeHRCZkp0UzV1UmdpNFV1TVdnaE8yVWd2d3RUbXItMmxPV25ILTNB?oc=5",
         "source": "Estadão",
-        "publishedAt": "2027-01-01T19:32:19.000Z",
+        "publishedAt": "2027-01-02T02:23:45.000Z",
         "summary": "Médico e estudante de Medicina são encontrados mortos em apartamento em João Pessoa Estadão",
         "image": null,
         "topics": [
           "medicina"
         ],
-        "score": 4.36,
+        "score": 4.64,
         "relevance": 5
       },
       {
@@ -1067,7 +1090,7 @@
         "topics": [
           "medicina"
         ],
-        "score": 4.31,
+        "score": 3.51,
         "relevance": 5
       },
       {
@@ -1080,7 +1103,7 @@
         "topics": [
           "medicina"
         ],
-        "score": 4.11,
+        "score": 3.36,
         "relevance": 5
       },
       {
@@ -1089,11 +1112,11 @@
         "source": "G1",
         "publishedAt": "2027-01-01T20:55:57.000Z",
         "summary": "Apaixonada por esportes e dedicada: quem era a estudante de medicina encontrada morta em São Roque G1",
-        "image": "https://s2-g1.glbimg.com/hSCVUxbhobMnTPAH9Y3_A0bOTrQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/E/QM4DkCTsqeeruNYEggeg/texto-do-seu-paragrafo-2026-12-31t131419.336.png",
+        "image": null,
         "topics": [
           "medicina"
         ],
-        "score": 3.68,
+        "score": 3.01,
         "relevance": 4
       },
       {
@@ -1106,7 +1129,7 @@
         "topics": [
           "medicina"
         ],
-        "score": 3.68,
+        "score": 3,
         "relevance": 4
       },
       {
@@ -1119,7 +1142,7 @@
         "topics": [
           "medicina"
         ],
-        "score": 3.66,
+        "score": 2.99,
         "relevance": 5
       }
     ]
